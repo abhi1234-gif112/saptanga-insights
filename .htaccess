@@ -1,0 +1,2 @@
+# Hide the Git folder from visitors
+RedirectMatch 404 /\.git
