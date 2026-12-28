@@ -302,5 +302,216 @@
   "129": "Barabanki",
   "164": "Maharajganj",
   "182": "Siddharthnagar"
+ },
+ "result_names": {
+  "Andaman and Nicobar Islands": [
+   "Andaman & Nicobar Islands"
+  ],
+  "Jammu and Kashmir": [
+   "Jammu & Kashmir"
+  ],
+  "The Dadra and Nagar Haveli and Daman and Diu": [
+   "Dadra & Nagar Haveli and Daman & Diu",
+   "Dadra & Nagar Haveli",
+   "Daman & Diu"
+  ],
+  "Goa": [
+   "Goa",
+   "Goa, Daman & Diu"
+  ]
+ },
+ "parents": {
+  "_note": "Seats a state inherited: rows of the parent state up to that year are used where the seat name matches.",
+  "Uttarakhand": [
+   [
+    "Uttar Pradesh",
+    1999
+   ]
+  ],
+  "Jharkhand": [
+   [
+    "Bihar",
+    1999
+   ]
+  ],
+  "Chhattisgarh": [
+   [
+    "Madhya Pradesh",
+    1999
+   ]
+  ],
+  "Telangana": [
+   [
+    "Andhra Pradesh",
+    2014
+   ],
+   [
+    "Hyderabad",
+    1951
+   ]
+  ],
+  "Haryana": [
+   [
+    "Punjab",
+    1962
+   ]
+  ],
+  "Himachal Pradesh": [
+   [
+    "Punjab",
+    1962
+   ]
+  ],
+  "Maharashtra": [
+   [
+    "Bombay",
+    1957
+   ]
+  ],
+  "Gujarat": [
+   [
+    "Bombay",
+    1957
+   ]
+  ],
+  "Ladakh": [
+   [
+    "Jammu & Kashmir",
+    2019
+   ]
+  ],
+  "Meghalaya": [
+   [
+    "Assam",
+    1971
+   ]
+  ],
+  "Mizoram": [
+   [
+    "Assam",
+    1971
+   ]
+  ],
+  "Tamil Nadu": [
+   [
+    "Madras",
+    1951
+   ]
+  ],
+  "Karnataka": [
+   [
+    "Mysore",
+    1951
+   ]
+  ],
+  "Kerala": [
+   [
+    "Travancore-Cochin",
+    1951
+   ]
+  ],
+  "The Dadra and Nagar Haveli and Daman and Diu": [
+   [
+    "Goa, Daman & Diu",
+    1984
+   ]
+  ]
+ },
+ "eci_code": {
+  "Andhra Pradesh": "S01",
+  "Arunachal Pradesh": "S02",
+  "Assam": "S03",
+  "Bihar": "S04",
+  "Goa": "S05",
+  "Gujarat": "S06",
+  "Haryana": "S07",
+  "Himachal Pradesh": "S08",
+  "Karnataka": "S10",
+  "Kerala": "S11",
+  "Madhya Pradesh": "S12",
+  "Maharashtra": "S13",
+  "Manipur": "S14",
+  "Meghalaya": "S15",
+  "Mizoram": "S16",
+  "Nagaland": "S17",
+  "Odisha": "S18",
+  "Punjab": "S19",
+  "Rajasthan": "S20",
+  "Sikkim": "S21",
+  "Tamil Nadu": "S22",
+  "Tripura": "S23",
+  "Uttar Pradesh": "S24",
+  "West Bengal": "S25",
+  "Chhattisgarh": "S26",
+  "Jharkhand": "S27",
+  "Uttarakhand": "S28",
+  "Telangana": "S29",
+  "Andaman and Nicobar Islands": "U01",
+  "Chandigarh": "U02",
+  "The Dadra and Nagar Haveli and Daman and Diu": "U03",
+  "Delhi": "U05",
+  "Lakshadweep": "U06",
+  "Puducherry": "U07",
+  "Jammu and Kashmir": "U08",
+  "Ladakh": "U09"
+ },
+ "reserved_fix": {
+  "Arunachal Pradesh": {
+   "1": "GEN",
+   "2": "GEN"
+  },
+  "Nagaland": {
+   "1": "GEN"
+  },
+  "Ladakh": {
+   "1": "GEN"
+  }
+ },
+ "seat_no_fix": {
+  "Gujarat": {
+   "Navsari": 25
+  }
+ },
+ "seat_names": {
+  "_note": "Preferred spelling by state and seat number where the ECI print is odd."
+ },
+ "seat_districts": {
+  "_note": "For places without assembly seats: seat number -> LGD district codes. A state with one seat needs no entry."
+ },
+ "no_seat_map": {
+  "_note": "The seat outline file predates the current seats here, so no seat map is drawn.",
+  "Assam": "Assam's seats were redrawn in 2023 and the open seat outline file still shows the old ones.",
+  "Jammu and Kashmir": "Jammu and Kashmir's seats were redrawn in 2022 and the open seat outline file still shows the old ones.",
+  "Ladakh": "The whole of Ladakh is one seat."
+ },
+ "delimitation": {
+  "_note": "How today's seats came about. type: 2008 (default) | unchanged (1976 map kept in 2008) | custom (year + text). Check each state before building.",
+  "Arunachal Pradesh": {
+   "type": "unchanged"
+  },
+  "Manipur": {
+   "type": "unchanged"
+  },
+  "Nagaland": {
+   "type": "unchanged"
+  },
+  "Jharkhand": {
+   "type": "unchanged"
+  },
+  "Assam": {
+   "type": "custom",
+   "year": 2023,
+   "first": 2024,
+   "text": "Assam was left out of the 2008 exercise. The Election Commission redrew its seats in August 2023, using the 2001 Census, and the new seats were first used in 2024."
+  },
+  "Jammu and Kashmir": {
+   "type": "custom",
+   "year": 2022,
+   "first": 2024,
+   "text": "The 2008 order did not apply to Jammu and Kashmir. A separate commission redrew its seats in May 2022, using the 2011 Census, and the new seats were first used for the Lok Sabha in 2024."
+  }
+ },
+ "state_note": {
+  "Uttar Pradesh": "In 2000, Uttarakhand was carved out of Uttar Pradesh, which took the state from 85 seats to 80."
  }
 }

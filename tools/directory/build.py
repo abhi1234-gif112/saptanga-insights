@@ -24,8 +24,7 @@ SNAP = J("snapshot.json")["lgd_snapshot"]
 VER = MPS["verified"]
 day = lambda d: (lambda x: f"{x.day} {x:%B %Y}")(datetime.date.fromisoformat(d))
 SHORT = {"ADAL": "AD(S)", "ASPKR": "ASP(KR)", "SHSUBT": "SHS(UBT)", "NCPSP": "NCP(SP)"}
-COL = {"BJP": "#E08A2E", "SP": "#2F7D5B", "INC": "#3E7CB8", "RLD": "#7C5BA6", "ADAL": "#B5476B", "ASPKR": "#0D254C"}
-STATE_FIX = {"Dadra & Nagar Haveli and Daman & Diu": "The Dadra and Nagar Haveli and Daman and Diu"}
+COL = {"AITC": "#4E9F6B", "DMK": "#B23A3A", "TDP": "#C9A400", "JD(U)": "#3B7A57", "YSRCP": "#2B6CB0", "SHS": "#C8571B", "SHSUBT": "#8C3B1A", "NCP": "#4C8FA8", "NCPSP": "#2F6F8F", "AAP": "#5E8FC9", "RJD": "#5A8F3C", "CPM": "#A02C2C", "LJPRV": "#6A5ACD", "SAD": "#3D5A98", "JMM": "#4B8B3B", "JKN": "#9C3848", "BJP": "#E08A2E", "SP": "#2F7D5B", "INC": "#3E7CB8", "RLD": "#7C5BA6", "ADAL": "#B5476B", "ASPKR": "#0D254C"}
 
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 def inr(n):
@@ -49,11 +48,17 @@ def nice(n):
     return n
 def party(year, code):
     n = CODES.get(f"{year}|{code}", code); return RULES["party_names"].get(n, n)
+def pany(c):
+    if c in RULES["by_party"]: return RULES["by_party"][c]
+    ys = [y for y in range(2024, 1950, -1) if f"{y}|{c}" in CODES]
+    if not ys: raise SystemExit(f"unknown party code {c}: add it to by_party in rules.json")
+    return party(ys[0], c)
 def ab(c): return SHORT.get(c, c)
 
 # ---------------------------------------------------------------- page frame, taken from the live blog template
 tpl = (ROOT / "what-is-delimitation/index.html").read_text()
 HEADER = tpl[tpl.index("<body>"):tpl.index("<main")]
+HEADER = HEADER.replace('<a class="nl cur" href="/insights/" aria-current="page">', '<a class="nl" href="/insights/">').replace('<a class="nl" href="/insights/directory/">', '<a class="nl cur" href="/insights/directory/" aria-current="page">')
 FOOTER = tpl[tpl.index("</main>") + 7:]
 FOOTER = re.sub(r"^\s*<script>.*?</script>", "", FOOTER, count=1, flags=re.S)
 BLOGCSS = re.search(r"<style>(.*?)</style>", tpl, re.S)[1]
@@ -96,7 +101,8 @@ def crumbs(trail):
 
 PAGES = []   # (url, indexed)
 def page(url, title, desc, kicker, h1, sub, body, trail, ld, img, indexed):
-    assert len(title) <= 70, title
+    if len(title) > 70: title = title.split(":")[0]
+    assert len(title) <= 90, title
     nav, bc = crumbs([("Home", "/"), ("Insights", "/insights/"), ("Directory", BASE)] + trail)
     robots = "index, follow, max-image-preview:large, max-snippet:-1" if indexed else "noindex, follow"
     full = SITE + url
@@ -155,44 +161,60 @@ def sources(extra=()):
 <p class="ver">Last verified: <b><time datetime="{VER}">{day(VER)}</time></b></p>
 <p class="sm">This page lists public records and takes no position for or against any party or person. Maps are simplified for screens and are not for legal or survey use. Found a mistake? Write to <a href="mailto:info@saptanga.com">info@saptanga.com</a>.</p></section>"""
 
+def link(x, small=""):
+    return f'<li><a href="{x["url"]}">{E(x["name"])}' + (f"<small>{E(small)}</small>" if small else "") + "</a></li>"
 def shape(url, sh, name, info, fill, go=""):
     g = f' data-go="{E(go)}"' if go else ""
     return f'<a href="{E(url)}" data-n="{E(name)}" data-t="{E(info)}"{g} aria-label="{E(name)}"><path fill="{fill}" d="{sh["d"]}"/></a>'
 
 # ---------------------------------------------------------------- one state
 def build_state(st):
-    S = J(f"state_{st['slug']}.json"); N = S["name"]; U = f"{BASE}{st['slug']}/"
-    mp = MPS[N]; breaks = RULES["name_breaks"].get(N, {}); old51 = RULES["old_1951"].get(N, {})
-    rows = [r for r in RES if r[1] == N]
+    S = J(f"state_{st['slug']}.json"); K = S["name"]; N = K.replace("The Dadra", "Dadra"); U = f"{BASE}{st['slug']}/"
+    mp = MPS[K]; breaks = RULES["name_breaks"].get(K, {}); old51 = RULES["old_1951"].get(K, {})
+    own = RULES["result_names"].get(K, [K]); nofix = RULES["seat_no_fix"].get(K, {}); resfix = RULES["reserved_fix"].get(K, {})
+    rows = [r[:2] + [nofix.get(r[3], r[2])] + r[3:] for r in RES if r[1] in own]
+    parents = [r for ps, last in RULES["parents"].get(K, []) for r in RES if r[1] == ps and r[0] <= last]
     latest = {r[2]: r for r in rows if r[0] == 2024}
-    canon = {r[2]: re.sub(r"\s+", " ", r[3]) for r in rows if r[0] == 2019}
-    assert set(canon) == set(latest) and len(canon) == sum(RULES["eci_seats"][N])
-    assert Counter(r[4] for r in latest.values())["SC"] == RULES["eci_seats"][N][1]
+    for no, v in resfix.items(): latest[int(no)] = latest[int(no)][:4] + [v] + latest[int(no)][5:]
+    prev = {r[2]: r[3] for r in rows if r[0] == 2019}; names = RULES["seat_names"].get(K, {})
+    canon = {}
+    for no, r in sorted(latest.items()):
+        a, b = re.sub(r"\s+", " ", r[3]).strip(), re.sub(r"\s+", " ", prev.get(no, "")).strip()
+        canon[no] = names.get(str(no)) or nice(b if key(K, a) == key(K, b) else a)
+    g, sc, stt = RULES["eci_seats"][K]; have = Counter(r[4] for r in latest.values())
+    assert len(canon) == g + sc + stt and (have["SC"], have["ST"]) == (sc, stt), f"{K}: seats {len(canon)}, reserved {have}, ECI {g, sc, stt}"
+    total, single = len(canon), len(canon) == 1
+    how = RULES["delimitation"].get(K, {"type": "2008"}); redraw = {"2008": 2009, "unchanged": None}.get(how["type"], how.get("first"))
     D = {d["code"]: d for d in S["districts"]}
     for d in D.values():
-        d["name"] = RULES["district_names"].get(str(d["code"]), d["name"]); d["former"] = RULES["district_former"].get(N, {}).get(str(d["code"]), "")
+        d["name"] = RULES["district_names"].get(str(d["code"]), d["name"]); d["former"] = RULES["district_former"].get(K, {}).get(str(d["code"]), "")
         d["url"] = f"{U}{slug(d['name'])}-district/"; d["segs"] = []
     P = {}
     for no, nm in canon.items():
-        w = latest[no][7][0]; k = key(N, nm)
+        w = latest[no][7][0]; k = key(K, nm)
         ch = mp["changes"].get(str(no), {})
         P[no] = {"no": no, "name": nm, "k": k, "url": f"{U}{slug(nm)}/", "res": latest[no][4], "segs": [],
-                 "mp": ch.get("mp", mp["names"][str(no)]), "party": ch.get("party", w[1]), "elected_as": w[1], "ch": ch}
+                 "won": mp["names"][str(no)], "vacant": ch.get("vacant"), "mp": "Vacant" if ch.get("vacant") else ch.get("mp", mp["names"][str(no)]), "party": ch.get("party", w[1]), "elected_as": w[1], "ch": ch}
     for s in S["segments"]: P[s["pc"]]["segs"].append(s); D[s["district"]]["segs"].append(s)
-    for p in P.values(): p["ds"] = [c for c, _ in Counter(s["district"] for s in p["segs"]).most_common()]
-    for d in D.values(): d["pcs"] = [c for c, _ in Counter(s["pc"] for s in d["segs"]).most_common()]
+    noseg = not S["segments"]; sd_ = RULES["seat_districts"].get(K, {})
+    for p in P.values(): p["ds"] = [c for c, _ in Counter(s["district"] for s in p["segs"]).most_common()] or sd_.get(str(p["no"])) or (list(D) if single else [])
+    for d in D.values(): d["pcs"] = [c for c, _ in Counter(s["pc"] for s in d["segs"]).most_common()] or [p["no"] for p in P.values() if d["code"] in p["ds"]]
+    assert all(p["ds"] for p in P.values()) and all(d["pcs"] for d in D.values()), "seat without district or district without seat: " + str([p["name"] for p in P.values() if not p["ds"]] + [d["name"] for d in D.values() if not d["pcs"]])
+    drawn = lambda m, i: bool(m) and str(i) in m["shapes"]
 
-    before = {key(N, r[3]): r for r in rows if r[0] == 2004}
-    now = {p["k"]: p for p in P.values()}
-    broke = {k for k, v in breaks.items() if v[0] == 2009}
-    new = [p for p in P.values() if p["k"] not in before or p["k"] in broke]
-    gone = sorted(nice(r[3].replace("(SC)", "").replace("(ST)", "").strip()) for k, r in before.items() if k not in now or k in broke)
+    now = {p["k"]: p for p in P.values()}; assert len(now) == total
+    lastold = max((r[0] for r in rows + parents if redraw and r[0] < redraw), default=None)
+    before = {key(K, r[3]): r for r in rows + parents if r[0] == lastold} if redraw else {}
+    if before and not any(r[0] == lastold for r in rows): before = {k: r for k, r in before.items() if k in now}  # parent state: keep our seats only
+    broke = {k for k, v in breaks.items() if v[0] == redraw}
+    new = [p for p in P.values() if redraw and (p["k"] not in before or p["k"] in broke)]
+    gone = sorted(nice(re.sub(r"\((SC|ST)\)", "", r[3]).strip()) for k, r in before.items() if k not in now or k in broke)
     ms, md = S["map_seats"], S["map_districts"]
     label = {"SC": "Reserved for Scheduled Castes (SC)", "ST": "Reserved for Scheduled Tribes (ST)", "GEN": "General (not reserved)"}
-    tag = lambda p: f"{ab(p['party'])} · {p['mp']}"
-    pn = lambda p: party(2024, p["party"])
+    tag = lambda p: "Vacant" if p["vacant"] else f"{ab(p['party'])} · {p['mp']}"
+    pn = lambda p: pany(p["party"])
     margin = lambda r: r[7][0][2] - r[8][0][2] if len(r[7]) == 1 and r[8] else None
-    col = lambda p: COL.get(p["party"], "#9AA6BA")
+    col = lambda p: "#DAD5C7" if p["vacant"] else COL.get(p["party"], "#9AA6BA")
 
     def zoom(m, ids, focus, near, link, fillon):
         b = [m["shapes"][str(i)]["b"] for i in ids]; x0, y0 = min(v[0] for v in b), min(v[1] for v in b); x1, y1 = max(v[2] for v in b), max(v[3] for v in b)
@@ -209,11 +231,13 @@ def build_state(st):
 
     # ---- seat pages
     hist = defaultdict(list)
-    for r in rows:
-        k = key(N, r[3])
+    have_years = {(key(K, r[3]), r[0]) for r in rows}
+    for r in rows + [r for r in parents if (key(K, r[3]), r[0]) not in have_years]:
+        k = key(K, r[3])
         if k in now and r[0] != 1951 and not (k in breaks and r[0] < breaks[k][0]): hist[now[k]["no"]].append(r)
     byes = defaultdict(list)
-    for b in BYE.get(N, []): byes[now[key(N, b[0])]["no"]].append(b)
+    for b in BYE.get(K, []): byes[now[key(K, b[0])]["no"]].append(b)
+    bysrc = [tuple(x) for x in BYE.get("sources", {}).get(K, [])]
     allrows = []
     for p in P.values():
         no, nm = p["no"], p["name"]; r24 = latest[no]; hs = hist[no]; first = min(r[0] for r in hs)
@@ -222,119 +246,182 @@ def build_state(st):
         tr = ""
         for y, isb, r in sorted(items, key=lambda x: (-x[0], -x[1])):
             if isb:
-                pt = RULES["by_party"][r[3]]
+                pt = pany(r[3])
                 note = r[8] if len(r) > 8 else (f"{inr(r[6])} votes" if r[6] is not None else "Margin not confirmed")
                 ru = f"{E(r[4])} ({E(ab(r[5]))})" if r[4] else ""
                 tr += f'<tr><td class="yr">{y}<br><span class="bye">By-election</span></td><td><b>{E(r[2])}</b><small>{E(pt)}</small></td><td>{E(note)}<small>{ru}</small></td></tr>'
                 allrows.append([N, nm, y, "by-election", r[2], pt, "", "" if r[6] is None else r[6], r[4]])
             else:
-                who = "".join(f'<b>{E(nice(w[0]) if y < 2024 else mp["names"][str(no)])}</b><small>{E(party(y, w[1]))} · {inr(w[2])} votes ({w[3]:.1f}%)</small>' for w in r[7])
+                who = "".join(f'<b>{E(nice(w[0]) if y < 2024 else mp["names"][str(no)])}</b><small>{E(party(y, w[1]))}' + (f" · {inr(w[2])} votes ({w[3]:.1f}%)" if w[2] else "") + "</small>" for w in r[7])
                 g = margin(r)
-                mg = f"{inr(g)} votes" if g is not None else "Two-member seat"
+                mg = f"{inr(g)} votes" if g is not None else "Elected unopposed" if len(r[7]) == 1 else f"{len(r[7])}-member seat"
                 ru = f"{E(nice(r[8][0][0]))} ({E(ab(r[8][0][1]))})" if r[8] else ""
                 tr += f'<tr><td class="yr">{y}</td><td>{who}</td><td>{mg}<small>{ru}</small></td></tr>'
                 for w in r[7]: allrows.append([N, nm, y, "general election", nice(w[0]), party(y, w[1]), w[2], "" if g is None else g, nice(r[8][0][0]) if r[8] else ""])
         toks = old51.get(p["k"], [p["k"]])
-        o51 = [r for r in rows if r[0] == 1951 and any(t in re.sub(r"[^A-Z]", "", r[3].upper()) for t in toks)] if p["k"] not in breaks else []
+        o51 = [r for r in rows + parents if r[0] == 1951 and any(t in re.sub(r"[^A-Z]", "", r[3].upper()) for t in toks)] if p["k"] not in breaks else []
         s51 = ""
         if o51:
             for r in o51:
                 for w in r[7]: allrows.append([N, r[3].title() + " (1951-52 seat)", 1951, "general election", nice(w[0]), party(1951, w[1]), w[2], "" if margin(r) is None else margin(r), ""])
-            s51 = '<h3>The first election, 1951–52</h3><p>In the first Lok Sabha election, seats were named after parts of districts, so none is an exact match for today\'s seat. These were the seats with this name in them:</p><div class="tw2"><table class="dt"><thead><tr><th>1951–52 seat</th><th>Winner</th></tr></thead><tbody>' + "".join(
+            s51 = '<h3>The first election, 1951–52</h3><p>Seat boundaries were very different then, so none of these is an exact match for today\'s seat. These were the seats with this name in them:</p><div class="tw2"><table class="dt"><thead><tr><th>1951–52 seat</th><th>Winner</th></tr></thead><tbody>' + "".join(
                 f'<tr><td>{E(re.sub(chr(92) + "bDist[a-z]*" + chr(92) + "b", "District", r[3].title()))}</td><td>' + "".join(f"<b>{E(nice(w[0]))}</b><small>{E(party(1951, w[1]))}</small>" for w in r[7]) + "</td></tr>" for r in o51) + "</tbody></table></div>"
-        gaps = [str(e) for e in (1957, 1962, 1967, 1971, 1977, 1980, 1984, 1989, 1991, 1996, 1998, 1999, 2004) if e > first and e not in {r[0] for r in hs}]
+        gaps = [str(e) for e in sorted({r[0] for r in rows + parents} - {1951}) if e > first and e not in {r[0] for r in hs}]
         gapnote = ""
         if gaps:
             gapnote = f'<p class="sm">No seat with this name appears in the ECI report for {listing(gaps)}.</p>'
         # delimitation text
-        res04 = before[p["k"]][4] if p["k"] in before and p["k"] not in broke else None
         L = {"SC": "reserved for Scheduled Castes", "ST": "reserved for Scheduled Tribes", "GEN": "a general seat"}
-        if res04 is None:
-            dl = f"<strong>{E(nm)} is a seat name created by the 2008 delimitation.</strong> It was first used in the 2009 general election, so its list of winners starts there."
-            if p["k"] in breaks: dl += " " + E(breaks[p["k"]][1])
+        old = before[p["k"]] if p["k"] in before and p["k"] not in broke else None; yr = how.get("year", 2008)
+        if single: dl = f"The whole of {E(N)} is one Lok Sabha seat, so redrawing boundaries inside it does not change who votes here."
+        elif not redraw: dl = f"The 2008 redrawing of seats was not applied to {E(N)}. Its Lok Sabha seats still follow the older boundaries fixed in 1976."
+        elif old is None: dl = f"<strong>{E(nm)} is a seat name created by the {yr} delimitation.</strong> It was first used in the {redraw} general election." + (" " + E(breaks[p["k"]][1]) if p["k"] in breaks else "")
         else:
-            dl = f"<strong>{E(nm)} existed before 2008 and kept its name.</strong> Its boundary was redrawn, so results up to 2004 and from 2009 cover areas that are not exactly the same. "
-            dl += f"It was {L[res04]} in 2004 and has been {L[p['res']]} since 2009." if res04 != p["res"] else f"It was {L[res04]} before the change and still is."
+            dl = f"<strong>{E(nm)} existed before {yr} and kept its name.</strong> Its boundary was redrawn, so results up to {lastold} and from {redraw} cover areas that are not exactly the same. "
+            dl += f"It was {L[old[4]]} in {lastold} and has been {L[p['res']]} since {redraw}." if old[4] != p["res"] else f"It was {L[old[4]]} before the change and still is."
+        if how["type"] == "custom": dl += " " + E(how["text"])
+        dh = "Seat boundaries" if single or not redraw else f"What the {yr} delimitation changed"
+        dfoot = "The 2008 order used the 2001 Census and took effect on 19 February 2008. " if how["type"] == "2008" and not single else ""
         seg = "".join(f'<tr><td class="n">{s["no"]}</td><td><b>{E(s["name"])}</b>{" (" + s["res"] + ")" if s["res"] else ""}</td><td><a href="{D[s["district"]]["url"]}">{E(D[s["district"]]["name"])}</a></td></tr>' for s in sorted(p["segs"], key=lambda s: s["no"]))
         near = [n for n in S["near_seats"].get(str(no), []) if n in P]
-        vb, inner = zoom(ms, [no], [no], near, lambda i: (P[i]["url"], P[i]["name"], tag(P[i])), "#F9C309")
+        nearby = near or [n for n in P if n != no][:12]
+        if drawn(ms, no): vb, inner = zoom(ms, [no], [no], near, lambda i: (P[i]["url"], P[i]["name"], tag(P[i])), "#F9C309")
         ps = Counter(party(r[0], w[1]) for r in hs for w in r[7])
         top, tn = ps.most_common(1)[0]
-        body = f"""<section><div class="mp"><div class="who"><span class="caption-5 muted">Member of Parliament</span><b>{E(p['mp'])}</b><span>{E(pn(p))}</span></div><dl><div><dt>Elected</dt><dd>4 June 2024</dd></div><div><dt>Margin</dt><dd>{inr(m)} votes</dd></div><div><dt>Vote share</dt><dd>{r24[7][0][3]:.1f}%</dd></div><div><dt>Turnout</dt><dd>{r24[6]:.1f}%</dd></div></dl></div>
-<p>{E(nm)} is seat number {no} of the 80 Lok Sabha seats in <a href="{U}">{E(N)}</a>. It is {L[p['res']]}. {E(p['mp'])} of the {E(pn(p))} won it in 2024 with {inr(r24[7][0][2])} votes, ahead of {E(nice(r24[8][0][0]))} ({E(party(2024, r24[8][0][1]))}). The seat had {lakh(r24[5])} registered voters. Its area falls in {listing(f'<a href="{D[c]["url"]}">{E(D[c]["name"])}</a>' for c in p['ds'])} district{'s' if len(dn) > 1 else ''}.</p></section>
-<div class="two"><section><h2>Where it is</h2><div class="mapbox"><svg {vb} role="group" aria-label="Map of {E(nm)} and neighbouring seats">{inner}</svg><div class="read" aria-live="polite">Tap a neighbouring seat to see its MP</div></div></section>
-<section><h2>Assembly seats inside it</h2><div class="tw2"><table class="dt"><thead><tr><th class="n">No.</th><th>Assembly seat</th><th>District</th></tr></thead><tbody>{seg}</tbody></table></div></section></div>
+        ch, w24 = p["ch"], r24[7][0]; w24n = party(2024, w24[1])
+        facts = [("Elected", ch.get("elected", "4 June 2024"))] if not p["vacant"] else [("Vacant since", ch["vacant"])]
+        if not ch.get("mp") and not p["vacant"]: facts += [("Margin", f"{inr(m)} votes" if m is not None else "Elected unopposed")] + ([("Vote share", f"{w24[3]:.1f}%"), ("Turnout", f"{r24[6]:.1f}%")] if m is not None else [])
+        elif ch.get("margin"): facts += [("Margin", f"{inr(ch['margin'])} votes")]
+        dl_ = "".join(f"<div><dt>{a}</dt><dd>{E(b)}</dd></div>" for a, b in facts)
+        won = f"with {inr(w24[2])} votes, ahead of {E(nice(r24[8][0][0]))} ({E(party(2024, r24[8][0][1]))})" if r24[8] else "without a contest, because no other candidate was left in the race"
+        where = f"covers the whole of {E(N)}" if single else "falls in " + (listing(f'<a href="{D[c]["url"]}">{E(D[c]["name"])}</a>' for c in p["ds"]) + (" districts" if len(dn) > 1 else " district"))
+        pos = f'{E(nm)} is the only Lok Sabha seat of <a href="{U}">{E(N)}</a>' if single else f'{E(nm)} is seat number {no} of the {total} Lok Sabha seats in <a href="{U}">{E(N)}</a>'
+        note = f'<div class="note"><p>{E(ch["note"])}</p></div>' if ch.get("note") else ""
+        if drawn(ms, no) and not single: mapsec = f'<section><h2>Where it is</h2><div class="mapbox"><svg {vb} role="group" aria-label="Map of {E(nm)} and neighbouring seats">{inner}</svg><div class="read" aria-live="polite">Tap a neighbouring seat to see its MP</div></div></section>'
+        else:
+            have_ = [c for c in p["ds"] if drawn(md, c)]
+            vb, inner = zoom(md, have_, have_, [], lambda i: (D[i]["url"], D[i]["name"] + " district", listing(P[c]["name"] for c in D[i]["pcs"])), "#F9C309")
+            why = "" if single else f'<p class="sm">{E(RULES["no_seat_map"].get(K, ""))} This map shows the districts the seat touches.</p>'
+            mapsec = f'<section><h2>Districts it covers</h2><div class="mapbox"><svg {vb} role="group" aria-label="Districts of the {E(nm)} seat">{inner}</svg><div class="read" aria-live="polite">Tap a district to open its page</div></div>{why}</section>'
+        segsec = f'<section><h2>Assembly seats inside it</h2><div class="tw2"><table class="dt"><thead><tr><th class="n">No.</th><th>Assembly seat</th><th>District</th></tr></thead><tbody>{seg}</tbody></table></div></section>' if p["segs"] else f'<section><h2>Districts</h2><ul class="links">{"".join(link(D[c]) for c in p["ds"])}</ul></section>'
+        nearsec = f'<section><h2>{"Nearby seats" if near else "Other seats in " + E(N)}</h2><ul class="links">{"".join(link(P[n], tag(P[n])) for n in nearby)}</ul></section>' if nearby else ""
+        party_line = "" if p["vacant"] else f"<span>{E(pn(p))}</span>"
+        body = f"""<section><div class="mp"><div class="who"><span class="caption-5 muted">Member of Parliament</span><b>{E(p['mp'])}</b>{party_line}</div><dl>{dl_}</dl></div>{note}
+<p>{pos}. It is {L[p['res']]}. {E(p['won'])} of the {E(w24n)} won it in 2024 {won}. The seat had {lakh(r24[5])} registered voters. Its area {where}.</p></section>
+<div class="two">{mapsec}
+{segsec}</div>
 <section><h2>Every winner since {first}</h2><p>{plural(len(hs), 'general election')} so far{', plus ' + plural(len(byes[no]), 'by-election') + ' we have on record' if byes[no] else ''}. The {E(top)} has won most often: {tn} of the {sum(ps.values())} general-election wins{", counting both members of a two-member seat" if any(len(r[7]) > 1 for r in hs) else ""}.</p>
 <div class="tw2"><table class="dt"><thead><tr><th>Year</th><th>Winner</th><th>Margin over runner-up</th></tr></thead><tbody>{tr}</tbody></table></div><p class="sm">Older names are spelled the way the Election Commission printed them, so one person can appear with different spellings.</p>{gapnote}{s51}</section>
-<section><h2>What the 2008 delimitation changed</h2><p>{dl}</p><p class="sm">Delimitation means redrawing seat boundaries. The 2008 order used the 2001 Census and took effect on 19 February 2008. A new round is due: read <a href="/insights/what-is-delimitation/">what delimitation is and what the 2026 law changes</a>.</p></section>
-<section><h2>Nearby seats</h2><ul class="links">{''.join(f'<li><a href="{P[n]["url"]}">{E(P[n]["name"])}<small>{E(tag(P[n]))}</small></a></li>' for n in near)}</ul></section>
-{sources(([("IndiaVotes: list of bye-elections", "https://www.indiavotes.com/bye-elections/"), ("Wikipedia: 2019 general election in Uttar Pradesh (by-election table) and constituency pages", "https://en.wikipedia.org/wiki/2019_Indian_general_election_in_Uttar_Pradesh")] if byes[no] else []) + [("ECI: 2024 result for this seat", f"https://results.eci.gov.in/PcResultGenJune2024/candidateswise-S24{no}.htm"), ("Members of the 18th Lok Sabha (cross-check of sitting MPs)", "https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha")])}"""
-        ok = len(hs) >= 3 and len(p["segs"]) >= 4 and bool(p["mp"])
+<section><h2>{dh}</h2><p>{dl}</p><p class="sm">Delimitation means redrawing seat boundaries. {dfoot}A new round is due: read <a href="/insights/what-is-delimitation/">what delimitation is and what the 2026 law changes</a>.</p></section>
+{nearsec}
+{sources((bysrc if byes[no] else []) + [("ECI: 2024 result for this seat", f"https://results.eci.gov.in/PcResultGenJune2024/candidateswise-{RULES['eci_code'][K]}{no}.htm"), ("Members of the 18th Lok Sabha (cross-check of sitting MPs)", "https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha")])}"""
+        ok = (len(hs) >= 3 or len(p["segs"]) >= 4) and bool(p["ds"])
         place = {"@context": "https://schema.org", "@type": "AdministrativeArea", "name": f"{nm} Lok Sabha constituency", "url": SITE + p["url"], "identifier": f"{N} {no}",
                  "containedInPlace": {"@type": "State", "name": N, "url": SITE + U}, "containsPlace": [{"@type": "AdministrativeArea", "name": f"{s['name']} assembly constituency"} for s in p["segs"]]}
         ds = {"@context": "https://schema.org", "@type": "Dataset", "name": f"{nm} Lok Sabha election winners, {first}–2024", "description": f"Winner, party, votes and margin for every general election held in the {nm} Lok Sabha seat of {N} from {first} to 2024, with known by-elections.",
               "url": SITE + p["url"], "temporalCoverage": f"{first}/2024", "spatialCoverage": {"@type": "Place", "name": f"{nm}, {N}, India"}, "creator": ORG, "isBasedOn": "https://github.com/sameerumralkar/india-lok-sabha-results", "dateModified": VER,
               "isAccessibleForFree": True, "variableMeasured": ["Winner", "Party", "Votes", "Vote share", "Margin"], "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}{U}lok-sabha-winners.csv"}}
         t = f"{nm} Lok Sabha Seat: MP, Winners Since {first}, Map"
-        page(p["url"], t, f"{nm} Lok Sabha seat, {N}: current MP {p['mp']} ({ab(p['party'])}), every winner since {first} with margins, assembly seats, districts and the 2008 delimitation change.",
-             f"Lok Sabha seat · {N}", f"{nm} Lok Sabha seat", f"Current MP, every winner since {first}, its assembly seats and districts.", body, [(N, U), (nm, p["url"])], [place, ds], f"{st['slug']}/cover.jpg", ok)
+        page(p["url"], t, f"{nm} Lok Sabha seat, {N}: {'seat vacant' if p['vacant'] else f"current MP {p['mp']} ({ab(p['party'])})"}, every winner since {first} with margins, assembly seats, districts and the 2008 delimitation change.",
+             f"Lok Sabha seat · {N}", f"{nm} Lok Sabha seat", f"Current MP, every winner since {first}, its assembly seats and districts." if p["segs"] else f"Current MP, every winner since {first} and its districts.", body, [(N, U), (nm, p["url"])], [place, ds], f"{st['slug']}/cover.jpg", ok)
 
     # ---- district pages
     for d in D.values():
         nm = d["name"]; f = d["former"]
         segrows = "".join(f'<tr><td class="n">{s["no"]}</td><td><b>{E(s["name"])}</b>{" (" + s["res"] + ")" if s["res"] else ""}</td><td><a href="{P[s["pc"]]["url"]}">{E(P[s["pc"]]["name"])}</a><small>{E(tag(P[s["pc"]]))}</small></td></tr>' for s in sorted(d["segs"], key=lambda s: s["no"]))
         near = [n for n in S["near_districts"].get(str(d["code"]), []) if n in D]
-        vb, inner = zoom(md, [d["code"]], [d["code"]], near, lambda i: (D[i]["url"], D[i]["name"] + " district", listing(P[c]["name"] for c in D[i]["pcs"])), "#F9C309")
+        near = [n for n in near if drawn(md, n)]
+        if drawn(md, d["code"]): vb, inner = zoom(md, [d["code"]], [d["code"]], near, lambda i: (D[i]["url"], D[i]["name"] + " district", listing(P[c]["name"] for c in D[i]["pcs"])), "#F9C309")
         census = d["c11"] if d["c11"] != "0" else "None: the district was formed after the 2011 Census list"
         gp = f"<dt>Gram panchayats</dt><dd>{inr(d['gp'])}</dd>" if d["gp"] else ""
         seats = listing(f'<a href="{P[c]["url"]}">{E(P[c]["name"])}</a>' for c in d["pcs"])
         only = [c for c in d["pcs"] if P[c]["ds"] == [d["code"]]]
-        body = f"""<section><p>{E(nm)} is one of the {len(D)} districts of <a href="{U}">{E(N)}</a>{f" (it was earlier called {E(f)})" if f else ""}. It has {plural(len(d['segs']), 'assembly seat')} and falls in {plural(len(d['pcs']), 'Lok Sabha seat')}: {seats}. {'A Lok Sabha seat can cross district lines, so some of these also cover neighbouring districts.' if len(only) < len(d['pcs']) else 'No part of these seats lies in another district.'}</p></section>
-<section><h2>Lok Sabha seats and MPs</h2><ul class="links">{''.join(f'<li><a href="{P[c]["url"]}">{E(P[c]["name"])}<small>{E(P[c]["mp"])} · {E(ab(P[c]["party"]))}<br>{plural(sum(s["pc"] == c for s in d["segs"]), "assembly seat")} from this district</small></a></li>' for c in d['pcs'])}</ul></section>
-<div class="two"><section><h2>Where it is</h2><div class="mapbox"><svg {vb} role="group" aria-label="Map of {E(nm)} district and its neighbours">{inner}</svg><div class="read" aria-live="polite">Tap a neighbouring district to see its Lok Sabha seats</div></div></section>
-<section><h2>Assembly seats</h2><div class="tw2"><table class="dt"><thead><tr><th class="n">No.</th><th>Assembly seat</th><th>Lok Sabha seat</th></tr></thead><tbody>{segrows}</tbody></table></div></section></div>
-<section><h2>Basic facts</h2><dl class="facts"><dt>State</dt><dd><a href="{U}">{E(N)}</a></dd><dt>LGD district code</dt><dd>{d['code']}</dd><dt>Census 2011 code</dt><dd>{census}</dd>{f"<dt>Earlier name</dt><dd>{E(f)}</dd>" if f else ""}<dt>Tehsils ({len(d['sub'])})</dt><dd>{E(', '.join(d['sub']))}</dd><dt>Blocks ({len(d['blocks'])})</dt><dd>{E(', '.join(d['blocks']))}</dd>{gp}</dl><p class="sm">LGD is the Local Government Directory, the government's official list of districts, tehsils, blocks and panchayats. Figures are from its {day(SNAP)} snapshot.</p></section>
-<section><h2>Neighbouring districts in {E(N)}</h2><ul class="links">{''.join(f'<li><a href="{D[n]["url"]}">{E(D[n]["name"])}</a></li>' for n in near)}</ul></section>
+        cross = "" if single else ("A Lok Sabha seat can cross district lines, so some of these also cover neighbouring districts." if len(d["pcs"]) > 1 else "This seat also covers other districts.") if len(only) < len(d["pcs"]) else "No part of these seats lies in another district." if len(only) > 1 else "The seat lies fully inside this district."
+        has = f"It has {plural(len(d['segs']), 'assembly seat')} and falls" if d["segs"] else "It falls"
+        cards = "".join(f'<li><a href="{P[c]["url"]}">{E(P[c]["name"])}<small>{E(P[c]["mp"])}' + ("" if P[c]["vacant"] else f' · {E(ab(P[c]["party"]))}') + (f'<br>{plural(sum(s["pc"] == c for s in d["segs"]), "assembly seat")} from this district' if d["segs"] else "") + "</small></a></li>" for c in d["pcs"])
+        mapsec = f'<section><h2>Where it is</h2><div class="mapbox"><svg {vb} role="group" aria-label="Map of {E(nm)} district and its neighbours">{inner}</svg><div class="read" aria-live="polite">{"Tap a neighbouring district to see its Lok Sabha seats" if near else E(nm) + " district"}</div></div></section>' if drawn(md, d["code"]) else '<section><h2>Where it is</h2><p>This is a new district. The open official map files do not show its outline yet, so there is no map here for now.</p></section>'
+        segsec = f'<section><h2>Assembly seats</h2><div class="tw2"><table class="dt"><thead><tr><th class="n">No.</th><th>Assembly seat</th><th>Lok Sabha seat</th></tr></thead><tbody>{segrows}</tbody></table></div></section>' if d["segs"] else ""
+        kind = lambda n, w: f"{w} ({n})"
+        facts2 = (f"<dt>Tehsils ({len(d['sub'])})</dt><dd>{E(', '.join(d['sub']))}</dd>" if d["sub"] else "") + (f"<dt>Blocks ({len(d['blocks'])})</dt><dd>{E(', '.join(d['blocks']))}</dd>" if d["blocks"] else "")
+        others = near or [c for c in D if c != d["code"]][:12]
+        nearsec = f'<section><h2>{"Neighbouring" if near else "Other"} districts in {E(N)}</h2><ul class="links">{"".join(link(D[n]) for n in others)}</ul></section>' if others else ""
+        body = f"""<section><p>{E(nm)} is {"the only district" if len(D) == 1 else f"one of the {len(D)} districts"} of <a href="{U}">{E(N)}</a>{f" (it was earlier called {E(f)})" if f else ""}. {has} in {plural(len(d['pcs']), 'Lok Sabha seat')}: {seats}. {cross}</p></section>
+<section><h2>Lok Sabha {"seat and MP" if len(d["pcs"]) == 1 else "seats and MPs"}</h2><ul class="links">{cards}</ul></section>
+<div class="two">{mapsec}
+{segsec}</div>
+<section><h2>Basic facts</h2><dl class="facts"><dt>State</dt><dd><a href="{U}">{E(N)}</a></dd><dt>LGD district code</dt><dd>{d['code']}</dd><dt>Census 2011 code</dt><dd>{census}</dd>{f"<dt>Earlier name</dt><dd>{E(f)}</dd>" if f else ""}{facts2}{gp}</dl><p class="sm">LGD is the Local Government Directory, the government's official list of districts, tehsils, blocks and panchayats. Figures are from its {day(SNAP)} snapshot.</p></section>
+{nearsec}
 {sources()}"""
-        ok = len(d["segs"]) >= 1 and len(d["sub"]) >= 1 and len(d["blocks"]) >= 1
+        ok = bool(d["segs"] or len(D) <= 8) and bool(d["sub"])
         place = {"@context": "https://schema.org", "@type": "AdministrativeArea", "name": f"{nm} district", "url": SITE + d["url"], "identifier": {"@type": "PropertyValue", "propertyID": "LGD district code", "value": str(d["code"])}, "containedInPlace": {"@type": "State", "name": N, "url": SITE + U}}
         if f: place["alternateName"] = f
         il = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Lok Sabha seats in {nm} district", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": P[c]["name"], "url": SITE + P[c]["url"]} for i, c in enumerate(d["pcs"])]}
-        page(d["url"], f"{nm} District: Lok Sabha & Assembly Seats, MPs, Tehsils", f"{nm} district, {N}: its Lok Sabha seats ({', '.join(P[c]['name'] for c in d['pcs'])}) and MPs, {plural(len(d['segs']), 'assembly seat')}, tehsils, blocks and LGD code {d['code']}.",
+        page(d["url"], f"{nm} District: Lok Sabha & Assembly Seats, MPs, Tehsils", f"{nm} district, {N}: its Lok Sabha seats ({', '.join(P[c]['name'] for c in d['pcs'])}) and MPs, {plural(len(d['segs']), 'assembly seat') + ', ' if d['segs'] else ''}tehsils, blocks and LGD code {d['code']}.",
              f"District · {N}", f"{nm} district", "Its Lok Sabha seats and MPs, assembly seats, tehsils and blocks.", body, [(N, U), (f"{nm} district", d["url"])], [place, il], f"{st['slug']}/cover.jpg", ok)
 
     # ---- state page
-    pc = Counter(p["party"] for p in P.values()); el = Counter(p["elected_as"] for p in P.values())
-    sv = "".join(shape(P[int(i)]["url"], sh, P[int(i)]["name"], tag(P[int(i)]), col(P[int(i)])) for i, sh in ms["shapes"].items())
+    pc = Counter("vacant" if p["vacant"] else p["party"] for p in P.values()); el = Counter(p["elected_as"] for p in P.values())
+    sv = "".join(shape(P[int(i)]["url"], sh, P[int(i)]["name"], tag(P[int(i)]), col(P[int(i)])) for i, sh in ms["shapes"].items()) if ms else ""
     dv = "".join(shape(D[int(i)]["url"], sh, D[int(i)]["name"] + " district", listing(P[c]["name"] for c in D[int(i)]["pcs"]), "#C9D3E2" if n % 2 else "#B4C2D6") for n, (i, sh) in enumerate(md["shapes"].items()))
-    keyh = "".join(f'<span><i style="background:{COL.get(c, "#9AA6BA")}"></i>{E(party(2024, c))} {n}</span>' for c, n in pc.most_common())
-    seatrows = "".join(f'<tr data-q="{E((p["name"] + " " + p["mp"] + " " + " ".join(D[c]["name"] for c in p["ds"])).lower())}"><td class="n hide-s">{p["no"]}</td><td><a href="{p["url"]}"><b>{E(p["name"])}</b></a>{" (SC)" if p["res"] == "SC" else " (ST)" if p["res"] == "ST" else ""}</td><td><span class="pt" style="background:{col(p)}"></span>{E(p["mp"])}<small>{E(pn(p))}</small><small class="only-s">Won by {inr(margin(latest[p["no"]]))} votes</small></td><td class="n hide-s">{inr(margin(latest[p["no"]]))}</td></tr>' for p in P.values())
-    close = sorted(P.values(), key=lambda p: margin(latest[p["no"]])); big = close[-1]; close = close[0]
+    keyh = "".join(f'<span><i style="background:{COL.get(c, "#9AA6BA")}"></i>{E("Vacant" if c == "vacant" else pany(c))} {n}</span>' for c, n in pc.most_common())
+    def mtext(p):
+        x = margin(latest[p["no"]])
+        return "2024: elected unopposed" if x is None else f"2024 margin: {inr(x)} votes"
+    seatrows = "".join(f'<tr data-q="{E((p["name"] + " " + p["mp"] + " " + " ".join(D[c]["name"] for c in p["ds"])).lower())}"><td class="n hide-s">{p["no"]}</td><td><a href="{p["url"]}"><b>{E(p["name"])}</b></a>{" (SC)" if p["res"] == "SC" else " (ST)" if p["res"] == "ST" else ""}</td><td><span class="pt" style="background:{col(p)}"></span>{E(p["mp"])}<small>{"" if p["vacant"] else E(pn(p))}</small><small class="only-s">{mtext(p)}</small></td><td class="n hide-s">{"–" if margin(latest[p["no"]]) is None else inr(margin(latest[p["no"]]))}</td></tr>' for p in P.values())
+    close = sorted((p for p in P.values() if margin(latest[p["no"]]) is not None), key=lambda p: margin(latest[p["no"]])); big = close[-1]; close = close[0]
     r51 = "".join(f'<tr><td>{E(re.sub(chr(92) + "bDist[a-z]*" + chr(92) + "b", "District", r[3].title()))}</td><td>' + "".join(f"<b>{E(nice(w[0]))}</b><small>{E(party(1951, w[1]))}</small>" for w in r[7]) + "</td></tr>" for r in rows if r[0] == 1951)
-    turn = {}
-    tot = sum(r[5] for r in latest.values())
-    g, sc, stt = RULES["eci_seats"][N]
-    body = f"""<section><p>{E(N)} sends {len(P)} members to the Lok Sabha, the most of any state. {sc} of its seats are reserved for Scheduled Castes. In the 2024 general election the {E(party(2024, el.most_common(1)[0][0]))} won {el.most_common(1)[0][1]} seats, the {E(party(2024, el.most_common(2)[1][0]))} {el.most_common(2)[1][1]} and the {E(party(2024, el.most_common(3)[2][0]))} {el.most_common(3)[2][1]}. The state has {len(D)} districts and 403 assembly seats.</p>
-<div class="tiles"><div class="stat"><b>{len(P)}</b><span class="body-6 muted">Lok Sabha seats</span></div><div class="stat"><b>{len(D)}</b><span class="body-6 muted">districts</span></div><div class="stat"><b>{sc}</b><span class="body-6 muted">seats reserved for SC</span></div><div class="stat"><b>{lakh(tot)}</b><span class="body-6 muted">registered voters in 2024</span></div></div></section>
-<section><h2>Map of {E(N)}</h2><div class="mapbox"><div class="tabs"><button type="button" class="tab on" data-lay="lay-s" aria-pressed="true">Lok Sabha seats</button><button type="button" class="tab" data-lay="lay-d" aria-pressed="false">Districts</button></div>
+    tot = sum(r[5] for r in latest.values()); ac = len(S["segments"])
+    biggest = max(sum(v) for v in RULES["eci_seats"].values()) == total
+    rs = [f"{sc} {'is' if sc == 1 else 'are'} reserved for Scheduled Castes"] * (sc > 0) + [f"{stt} {'is' if stt == 1 else 'are'} reserved for Scheduled Tribes"] * (stt > 0)
+    rtext = ("Of these seats, " + listing(rs) + "." if rs else "None of them is reserved.") if not single else f"The seat is {'reserved for Scheduled Castes' if sc else 'reserved for Scheduled Tribes' if stt else 'not reserved'}."
+    tops = el.most_common(3); wins = listing(f"the {E(party(2024, c))} won {n}" if i == 0 else f"the {E(party(2024, c))} {n}" for i, (c, n) in enumerate(tops)) if "IND" not in dict(tops) else listing(f"{'independents' if c == 'IND' else 'the ' + E(party(2024, c))} won {n}" for c, n in tops)
+    p1 = next(iter(P.values()))
+    wtext = f"In the 2024 general election, {wins}" + (f" of the {total} seats." if len(el) <= 3 else f" of the {total} seats, and smaller parties or independents the rest.") if not single else f"{E(p1['won'])} of the {E(party(2024, p1['elected_as']))} won it in 2024."
+    undrawn = [d["name"] for d in D.values() if not drawn(md, d["code"])]
+    tiles = [(total, "Lok Sabha seat" + "s" * (total > 1)), (len(D), "district" + "s" * (len(D) > 1))] + ([(f"{sc} + {stt}", "reserved for SC and ST")] if sc and stt else [(sc, "reserved for SC")] if sc else [(stt, "reserved for ST")] if stt else [(ac, "assembly seats")] if ac else []) + [(lakh(tot), "registered voters in 2024")]
+    if ms and not single:
+        mapin = f"""<div class="tabs"><button type="button" class="tab on" data-lay="lay-s" aria-pressed="true">Lok Sabha seats</button><button type="button" class="tab" data-lay="lay-d" aria-pressed="false">Districts</button></div>
 <svg id="lay-s" viewBox="-4 -4 {ms['w'] + 8} {ms['h'] + 8:g}" role="group" aria-label="Lok Sabha seats of {E(N)}">{sv}</svg><svg id="lay-d" hidden viewBox="-4 -4 {md['w'] + 8} {ms['h'] + 8:g}" role="group" aria-label="Districts of {E(N)}">{dv}</svg>
-<div class="read" aria-live="polite">Tap a seat or district on the map</div><div class="key" data-key="lay-s">{keyh}</div></div><p class="sm">On the seats map, colours show the party of the sitting MP as of {day(VER)}.</p></section>
-<section id="seats"><h2>All {len(P)} seats and their MPs</h2><p>Closest result in 2024: <a href="{close['url']}">{E(close['name'])}</a>, by {inr(margin(latest[close['no']]))} votes. Largest margin: <a href="{big['url']}">{E(big['name'])}</a>, by {inr(margin(latest[big['no']]))} votes.</p>
-<label class="fld" style="max-width:420px"><span class="body-6 muted">Find a seat, MP or district</span><input class="in" id="q" type="search" placeholder="For example, Varanasi" autocomplete="off"></label>
+<div class="read" aria-live="polite">Tap a seat or district on the map</div><div class="key" data-key="lay-s">{keyh}</div>"""
+        mapnote = f"On the seats map, colours show the party of the sitting MP as of {day(VER)}."
+    else:
+        mapin = f"""<svg id="lay-s" viewBox="-4 -4 {md['w'] + 8} {md['h'] + 8:g}" role="group" aria-label="Districts of {E(N)}">{dv}</svg><div class="read" aria-live="polite">Tap a district on the map</div>"""
+        mapnote = "This map shows districts. " + E(RULES["no_seat_map"].get(K, ""))
+    if undrawn: mapnote += f" Newer districts not yet in the open map files: {E(listing(undrawn))}."
+    near_margin = f"<p>Closest result in 2024: <a href=\"{close['url']}\">{E(close['name'])}</a>, by {inr(margin(latest[close['no']]))} votes. Largest margin: <a href=\"{big['url']}\">{E(big['name'])}</a>, by {inr(margin(latest[big['no']]))} votes.</p>" if total > 2 else ""
+    find = '<label class="fld" style="max-width:420px"><span class="body-6 muted">Find a seat, MP or district</span><input class="in" id="q" type="search" placeholder="Type a name" autocomplete="off"></label>' if total > 8 or len(D) > 15 else ""
+    yr = how.get("year", 2008)
+    if single: dh, dt_ = "Seat boundaries", f"The whole of {E(N)} is one Lok Sabha seat, so there are no seat lines to redraw inside it for now."
+    elif not redraw: dh, dt_ = "The 2008 delimitation", f"Most of India's seats were redrawn in 2008, but the change was not applied to {E(N)}. Its Lok Sabha seats still follow the boundaries fixed in 1976."
+    else:
+        o = Counter(r[4] for r in before.values()); full = any(r[0] == lastold for r in rows)
+        dh = f"What the {yr} delimitation changed"
+        dt_ = (E(how["text"]) + " " if how["type"] == "custom" else "The map was redrawn using the 2001 Census. ") + (f"{len(new)} seat {'name is' if len(new) == 1 else 'names are'} new" if new else "No seat name is new") + f" since {redraw}" + (f", and {len(gone)} older {'name was' if len(gone) == 1 else 'names were'} dropped." if gone else "." )
+        if full and len(before) == total:
+            for c, w, v in (("SC", "Scheduled Castes", sc), ("ST", "Scheduled Tribes", stt)):
+                if o[c] != v: dt_ += f" Seats reserved for {w} went from {o[c]} to {v}."
+    box = "".join([f'<p><strong>New names since {redraw}:</strong> ' + ", ".join(f'<a href="{p["url"]}">{E(p["name"])}</a>' for p in new) + ".</p>"] * bool(new) + [f'<p style="margin-top:10px"><strong>Dropped after {lastold}:</strong> {E(", ".join(gone))}.' + (" A name in both lists was reused for a different area." if broke else "") + "</p>"] * bool(gone))
+    n51 = [r for r in rows if r[0] == 1951]
+    s51 = f"""<section><h2>The first election, 1951–52</h2><p>Seats were drawn very differently then, and some elected two members. They do not match today's seats one to one, so they are listed here in full.</p><details><summary style="cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center">Show all {len(n51)} seats and winners</summary><div class="tw2"><table class="dt"><thead><tr><th>1951–52 seat</th><th>Winner</th></tr></thead><tbody>{r51}</tbody></table></div></details></section>""" if n51 else ""
+    snote = E(RULES["state_note"].get(K, "")); snote = snote + " " if snote else ""
+    body = f"""<section><p>{E(N)} sends {plural(total, 'member')} to the Lok Sabha{', the most of any state' if biggest else ''}. {rtext} {wtext} It has {plural(len(D), 'district')}{f' and {ac} assembly seats' if ac else ''}.</p>
+<div class="tiles">{''.join(f'<div class="stat"><b>{a}</b><span class="body-6 muted">{b}</span></div>' for a, b in tiles)}</div></section>
+<section><h2>Map of {E(N)}</h2><div class="mapbox">{mapin}</div><p class="sm">{mapnote}</p></section>
+<section id="seats"><h2>{"The seat and its MP" if single else f"All {total} seats and their MPs"}</h2>{near_margin}
+{find}
 <div class="tw2"><table class="dt"><thead><tr><th class="n hide-s">No.</th><th>Seat</th><th>MP and party</th><th class="n hide-s">2024 margin</th></tr></thead><tbody>{seatrows}</tbody></table></div></section>
-<section id="districts"><h2>All {len(D)} districts</h2><ul class="links">{''.join(f'<li data-q="{E((d["name"] + " " + d["former"]).lower())}"><a href="{d["url"]}">{E(d["name"])}<small>{E(listing(P[c]["name"] for c in d["pcs"]))}</small></a></li>' for d in sorted(D.values(), key=lambda d: d["name"]))}</ul></section>
-<section><h2>What the 2008 delimitation changed</h2><p>The number of seats stayed at {len(P)}, but the map was redrawn using the 2001 Census. {len(new)} seat names were new in 2009, and {len(gone)} older names were dropped. Seats reserved for Scheduled Castes went from 18 to 17.</p>
-<div class="note"><p><strong>New in 2009:</strong> {', '.join(f'<a href="{p["url"]}">{E(p["name"])}</a>' for p in new)}.</p><p style="margin-top:10px"><strong>Dropped after 2004:</strong> {E(', '.join(gone))}.{' The name Akbarpur appears in both lists because it was reused for a different area.' if broke else ''}</p></div>
-<p class="sm">In 2000, Uttarakhand was carved out of {E(N)}, which took the state from 85 seats to 80. A new national delimitation is due: <a href="/insights/what-is-delimitation/">read our explainer</a>.</p></section>
-<section><h2>The first election, 1951–52</h2><p>Seats were named after parts of districts then, and some elected two members. They do not match today's seats one to one, so they are listed here in full.</p><details><summary style="cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center">Show all {sum(r[0] == 1951 for r in rows)} seats and winners</summary><div class="tw2"><table class="dt"><thead><tr><th>1951–52 seat</th><th>Winner</th></tr></thead><tbody>{r51}</tbody></table></div></details></section>
+<section id="districts"><h2>{"The district" if len(D) == 1 else f"All {len(D)} districts"}</h2><ul class="links">{''.join(f'<li data-q="{E((d["name"] + " " + d["former"]).lower())}"><a href="{d["url"]}">{E(d["name"])}<small>{E(listing(P[c]["name"] for c in d["pcs"]))}</small></a></li>' for d in sorted(D.values(), key=lambda d: d["name"]))}</ul></section>
+<section><h2>{dh}</h2><p>{dt_}</p>{f'<div class="note">{box}</div>' if box and not single else ''}
+<p class="sm">{snote}A new national delimitation is due: <a href="/insights/what-is-delimitation/">read our explainer</a>.</p></section>
+{s51}
 <section><h2>Get the data</h2><p><a href="{U}lok-sabha-winners.csv" download>Download every winner as a spreadsheet file (CSV)</a>. Please credit the Election Commission of India and SAPTANGA Labs.</p></section>
-{sources([("Ministry of External Affairs: state-wise Lok Sabha seats before and after the 2008 delimitation", "https://www.mea.gov.in/Uploads/PublicationDocs/19167_State_wise_seats_in_Lok_Sabha_18-03-2009.pdf"), ("Members of the 18th Lok Sabha (cross-check of sitting MPs)", "https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha"), ("IndiaVotes: assembly seats by district and Lok Sabha seat (cross-check)", "https://www.indiavotes.com/seat/vidhan-sabha/uttar-pradesh/")])}"""
+{sources([("Ministry of External Affairs: state-wise Lok Sabha seats before and after the 2008 delimitation", "https://www.mea.gov.in/Uploads/PublicationDocs/19167_State_wise_seats_in_Lok_Sabha_18-03-2009.pdf"), ("Members of the 18th Lok Sabha (cross-check of sitting MPs)", "https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha"), *bysrc])}"""
     sd = [{"@context": "https://schema.org", "@type": "State", "name": N, "url": SITE + U, "containedInPlace": {"@type": "Country", "name": "India"}, "identifier": {"@type": "PropertyValue", "propertyID": "LGD state code", "value": str(st["lgd"])}},
           {"@context": "https://schema.org", "@type": "ItemList", "name": f"Lok Sabha seats in {N}", "numberOfItems": len(P), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": SITE + p["url"]} for i, p in enumerate(P.values())]},
           {"@context": "https://schema.org", "@type": "ItemList", "name": f"Districts of {N}", "numberOfItems": len(D), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": d["name"] + " district", "url": SITE + d["url"]} for i, d in enumerate(sorted(D.values(), key=lambda d: d["name"]))]},
-          {"@context": "https://schema.org", "@type": "Dataset", "name": f"{N} Lok Sabha election winners, 1951–2024", "description": f"Winner, party, votes, margin and runner-up for Lok Sabha elections in {N}, listed under today's {len(P)} seats.", "url": SITE + U, "temporalCoverage": "1951/2024", "spatialCoverage": {"@type": "Place", "name": f"{N}, India"}, "creator": ORG, "dateModified": VER, "isAccessibleForFree": True, "isBasedOn": "https://github.com/sameerumralkar/india-lok-sabha-results", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}{U}lok-sabha-winners.csv"}}]
-    page(U, f"{N} Lok Sabha Seats: Map, All {len(P)} MPs, {len(D)} Districts", f"Clickable map of {N}'s {len(P)} Lok Sabha seats and {len(D)} districts, with every MP, party, 2024 margin and winners since 1951.",
-         "State", N, f"All {len(P)} Lok Sabha seats and {len(D)} districts on one map, with every MP and past winner.", body, [(N, U)], sd, f"{st['slug']}/cover.jpg", True)
+          {"@context": "https://schema.org", "@type": "Dataset", "name": f"{N} Lok Sabha election winners to 2024", "description": f"Winner, party, votes, margin and runner-up for Lok Sabha elections in {N}, listed under today's {len(P)} seats.", "url": SITE + U, "temporalCoverage": f"{min(r[0] for r in rows)}/2024", "spatialCoverage": {"@type": "Place", "name": f"{N}, India"}, "creator": ORG, "dateModified": VER, "isAccessibleForFree": True, "isBasedOn": "https://github.com/sameerumralkar/india-lok-sabha-results", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE}{U}lok-sabha-winners.csv"}}]
+    page(U, f"{N} Lok Sabha Seats: Map, All {len(P)} MPs, {len(D)} Districts" if not single else f"{N} Lok Sabha Seat: MP, Past Winners, {plural(len(D), 'District')}", f"Clickable map of {N}: {plural(total, 'Lok Sabha seat')} and {plural(len(D), 'district')}, with every MP, party, 2024 margin and winners since 1951.",
+         "State", N, f"{plural(total, 'Lok Sabha seat')} and {plural(len(D), 'district')} on one map, with every MP and past winner.", body, [(N, U)], sd, f"{st['slug']}/cover.jpg", True)
     with open(OUT / st["slug"] / "lok-sabha-winners.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["state", "seat", "year", "election", "winner", "party", "votes", "margin", "runner_up"])
         seen = set()
@@ -399,7 +486,7 @@ def main():
     OUT.mkdir(parents=True)
     for k, v in keep.items(): (OUT / k).parent.mkdir(parents=True, exist_ok=True); (OUT / k).write_bytes(v)
     (OUT / "directory.css").write_text(CSS)
-    live = [s["slug"] for s in STATES if (DATA / f"state_{s['slug']}.json").exists()]
+    live = [s["slug"] for s in STATES if (DATA / f"state_{s['slug']}.json").exists() and s["name"] in MPS]
     for s in STATES:
         if s["slug"] in live: print(s["name"], build_state(s))
     build_hub(live)
