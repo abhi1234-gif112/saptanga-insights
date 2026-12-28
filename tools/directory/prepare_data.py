@@ -142,11 +142,13 @@ for slug in STATES:
 
     # assembly segments
     a = gpd.read_parquet(RAW / "geo/LGD_Assembly_Constituencies.parquet")
-    mine = a[a.State_LGD == code]; seg = {}
+    mine = a[a.State_LGD == code]; seg = {}; off = RULES["renumber"].get(name, {"pc": 0, "ac": 0})
+    if name in RULES["stale_segments"]["list"]: mine = mine.iloc[:0]
     if len(mine):
-        a = a[a.st_code.astype(int) == int(mine.st_code.mode()[0])]; a = a[a.ac_no.astype(int) > 0]
+        a = a[a.st_code.astype(int) == int(mine.st_code.mode()[0])]; a["ac_no"] = a.ac_no.astype(int) - off["ac"]; a["pc_no"] = a.pc_no.astype(int) - off["pc"]; a = a[a.ac_no > 0]
         a = a.assign(sz=a.to_crs(CRS).geometry.area).sort_values("sz", ascending=False)
         nums = sorted(set(a.ac_no.astype(int))); print("segments:", len(nums), "gaps in numbering:", sorted(set(range(nums[0], nums[-1] + 1)) - set(nums))[:20])
+        sg = gpd.read_parquet(RAW / "geo/SOI_States.parquet"); sg = sg[sg.State_LGD == code].to_crs(CRS).buffer(0).union_all().buffer(2000)
         qq = q.to_crs(CRS); qq["geometry"] = qq.buffer(0)
         for r in a.itertuples():
             no = str(int(r.ac_no)); n = re.sub(r"\s+", " ", r.ac_name).strip()
@@ -154,9 +156,12 @@ for slug in STATES:
                 if seg[no]["pc"] != int(r.pc_no) or key(seg[no]["name"]) != key(n): print("CHECK segment", no, "appears twice:", seg[no], "and", n, int(r.pc_no))
                 continue
             res = re.search(r"\((SC|ST)\)", n); g = gpd.GeoSeries([r.geometry], crs=a.crs).to_crs(CRS).buffer(0).iloc[0]
+            if sg.intersection(g).area < .3 * g.area: print("dropped segment", no, n, "(lies in another state)"); continue
             share = (qq.geometry.intersection(g).area / g.area); best = int(qq.id[share.idxmax()]); d = int(r.Dist_LGD or 0)
             mine_share = float(share[qq.id == d].sum())
-            if str(d) not in D: print("CHECK segment", no, n, "listed district", r.dist_name, "is not current; using", D[str(best)]["name"], f"({share.max():.0%})"); d = best
+            if best != d and share.max() >= .8 and mine_share < .2:
+                print("moved segment", no, n, "from", D[str(d)]["name"] if str(d) in D else r.dist_name, "to", D[str(best)]["name"], f"({share.max():.0%} of its area)"); d = best
+            elif str(d) not in D: print("CHECK segment", no, n, "listed district", r.dist_name, "is not current; best guess", D[str(best)]["name"], f"({share.max():.0%})"); d = best
             elif best != d and mine_share < .3: print("CHECK segment", no, n, "listed in", D[str(d)]["name"], f"({mine_share:.0%}) but lies mostly in", D[str(best)]["name"], f"({share.max():.0%})")
             seg[no] = {"no": int(no), "name": re.sub(r"\s*\((SC|ST)\)", "", n).strip(), "res": res and res[1] or "", "pc": int(r.pc_no), "district": d}
     for no, f in fix.items():
@@ -165,7 +170,7 @@ for slug in STATES:
     for x in seg.values(): assert str(x["district"]) in D, x
     print("segments per seat:", dict(sorted(collections.Counter(x["pc"] for x in seg.values()).items())))
 
-    p = gpd.read_parquet(RAW / "geo/LGD_Parliament_Constituencies.parquet"); p = p[p.State_LGD == code].copy(); p["pc_no"] = p.pc_no.astype(int)
+    p = gpd.read_parquet(RAW / "geo/LGD_Parliament_Constituencies.parquet"); p = p[p.State_LGD == code].copy(); p["pc_no"] = p.pc_no.astype(int) - off["pc"]
     p = p[["pc_no", "geometry"]].dissolve("pc_no").reset_index() if len(p) and name not in RULES["no_seat_map"] else p.iloc[:0]
     box = gpd.GeoSeries(list(p.to_crs(CRS).geometry) + list(q.to_crs(CRS).geometry)).total_bounds
     pct = lambda n, lo: f"{min(60, lo * max(1, (80 / max(n, 1)) ** .8)):.1f}%"

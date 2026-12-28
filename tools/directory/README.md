@@ -23,6 +23,6 @@ kamalkavin96/LocalGovDirectoryIndia was checked and not used: it holds no data f
 - Segment layer: Kheragarh missing, Salon under the wrong district, Noorpur under the wrong Lok Sabha seat.
 
 ## Adding a state
-1. Download `lgd-<tag>-<state>.zip` to RAW/lgd/`<slug>`.zip and run `prepare_data.py RAW RESULTS_REPO <slug> ...` with every live state.
+1. `sh fetch_raw.sh RAW`, then run `prepare_data.py RAW RAW/results <slug>`.
 2. Add its MPs, by-elections, aliases and ECI checks to `data/`. Check for seats that reuse an old name for a different area (`name_breaks`).
-3. Some text in `build.py` is still specific to Uttar Pradesh (2000 split, "most of any state", 403 assembly seats, 18 to 17 SC seats): move it to `rules.json` first.
+3. Follow `DAILY.md`, which covers every check.

@@ -1,0 +1,225 @@
+{
+ "note": "Order: next assembly election first (asked for by Abhi, 28 Dec 2026). If the ECI announces different dates, move the state. Places with no assembly come last.",
+ "stage1_lok_sabha_and_districts": [
+  {
+   "state": "Uttar Pradesh",
+   "slug": "uttar-pradesh",
+   "next_assembly_election": "2027",
+   "live": "2026-12-28"
+  },
+  {
+   "state": "Manipur",
+   "slug": "manipur",
+   "next_assembly_election": "Mar 2027",
+   "live": null
+  },
+  {
+   "state": "Goa",
+   "slug": "goa",
+   "next_assembly_election": "Mar 2027",
+   "live": null
+  },
+  {
+   "state": "Punjab",
+   "slug": "punjab",
+   "next_assembly_election": "Mar 2027",
+   "live": null
+  },
+  {
+   "state": "Uttarakhand",
+   "slug": "uttarakhand",
+   "next_assembly_election": "Mar 2027",
+   "live": null
+  },
+  {
+   "state": "Himachal Pradesh",
+   "slug": "himachal-pradesh",
+   "next_assembly_election": "late 2027",
+   "live": null
+  },
+  {
+   "state": "Gujarat",
+   "slug": "gujarat",
+   "next_assembly_election": "late 2027",
+   "live": null
+  },
+  {
+   "state": "Meghalaya",
+   "slug": "meghalaya",
+   "next_assembly_election": "early 2028",
+   "live": null
+  },
+  {
+   "state": "Nagaland",
+   "slug": "nagaland",
+   "next_assembly_election": "early 2028",
+   "live": null
+  },
+  {
+   "state": "Tripura",
+   "slug": "tripura",
+   "next_assembly_election": "early 2028",
+   "live": null
+  },
+  {
+   "state": "Karnataka",
+   "slug": "karnataka",
+   "next_assembly_election": "May 2028",
+   "live": null
+  },
+  {
+   "state": "Mizoram",
+   "slug": "mizoram",
+   "next_assembly_election": "late 2028",
+   "live": null
+  },
+  {
+   "state": "Chhattisgarh",
+   "slug": "chhattisgarh",
+   "next_assembly_election": "late 2028",
+   "live": null
+  },
+  {
+   "state": "Madhya Pradesh",
+   "slug": "madhya-pradesh",
+   "next_assembly_election": "late 2028",
+   "live": null
+  },
+  {
+   "state": "Rajasthan",
+   "slug": "rajasthan",
+   "next_assembly_election": "late 2028",
+   "live": null
+  },
+  {
+   "state": "Telangana",
+   "slug": "telangana",
+   "next_assembly_election": "late 2028",
+   "live": null
+  },
+  {
+   "state": "Sikkim",
+   "slug": "sikkim",
+   "next_assembly_election": "mid 2029",
+   "live": null
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "slug": "arunachal-pradesh",
+   "next_assembly_election": "mid 2029",
+   "live": null
+  },
+  {
+   "state": "Andhra Pradesh",
+   "slug": "andhra-pradesh",
+   "next_assembly_election": "mid 2029",
+   "live": null
+  },
+  {
+   "state": "Odisha",
+   "slug": "odisha",
+   "next_assembly_election": "mid 2029",
+   "live": null
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "slug": "jammu-and-kashmir",
+   "next_assembly_election": "late 2029",
+   "live": null
+  },
+  {
+   "state": "Haryana",
+   "slug": "haryana",
+   "next_assembly_election": "late 2029",
+   "live": null
+  },
+  {
+   "state": "Maharashtra",
+   "slug": "maharashtra",
+   "next_assembly_election": "late 2029",
+   "live": null
+  },
+  {
+   "state": "Jharkhand",
+   "slug": "jharkhand",
+   "next_assembly_election": "late 2029",
+   "live": null
+  },
+  {
+   "state": "Delhi",
+   "slug": "delhi",
+   "next_assembly_election": "early 2030",
+   "live": null
+  },
+  {
+   "state": "Bihar",
+   "slug": "bihar",
+   "next_assembly_election": "late 2030",
+   "live": null
+  },
+  {
+   "state": "West Bengal",
+   "slug": "west-bengal",
+   "next_assembly_election": "mid 2031",
+   "live": null
+  },
+  {
+   "state": "Assam",
+   "slug": "assam",
+   "next_assembly_election": "mid 2031",
+   "live": null
+  },
+  {
+   "state": "Tamil Nadu",
+   "slug": "tamil-nadu",
+   "next_assembly_election": "mid 2031",
+   "live": null
+  },
+  {
+   "state": "Kerala",
+   "slug": "kerala",
+   "next_assembly_election": "mid 2031",
+   "live": null
+  },
+  {
+   "state": "Puducherry",
+   "slug": "puducherry",
+   "next_assembly_election": "mid 2031",
+   "live": null
+  },
+  {
+   "state": "Ladakh",
+   "slug": "ladakh",
+   "next_assembly_election": "no assembly",
+   "live": null
+  },
+  {
+   "state": "Chandigarh",
+   "slug": "chandigarh",
+   "next_assembly_election": "no assembly",
+   "live": null
+  },
+  {
+   "state": "The Dadra and Nagar Haveli and Daman and Diu",
+   "slug": "the-dadra-and-nagar-haveli-and-daman-and-diu",
+   "next_assembly_election": "no assembly",
+   "live": null
+  },
+  {
+   "state": "Lakshadweep",
+   "slug": "lakshadweep",
+   "next_assembly_election": "no assembly",
+   "live": null
+  },
+  {
+   "state": "Andaman and Nicobar Islands",
+   "slug": "andaman-and-nicobar-islands",
+   "next_assembly_election": "no assembly",
+   "live": null
+  }
+ ],
+ "stage2_assembly_seats": {
+  "note": "Starts when every stage 1 state is live. One page per assembly constituency, same order, starting with the live states whose election is nearest.",
+  "live": {}
+ }
+}

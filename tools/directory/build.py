@@ -21,7 +21,7 @@ E = lambda s: html.escape(str(s), quote=True)
 RULES, RES, ELE, STATES, INDIA, CODES, MPS, BYE = (J(n) for n in ("rules.json", "results.json", "elections.json", "states.json",
     "map_india.json", "party_codes.json", "current_mps.json", "byelections.json"))
 SNAP = J("snapshot.json")["lgd_snapshot"]
-VER = MPS["verified"]
+VER = max(v["verified"] for v in MPS.values() if isinstance(v, dict))  # set again for each state in build_state
 day = lambda d: (lambda x: f"{x.day} {x:%B %Y}")(datetime.date.fromisoformat(d))
 SHORT = {"ADAL": "AD(S)", "ASPKR": "ASP(KR)", "SHSUBT": "SHS(UBT)", "NCPSP": "NCP(SP)"}
 COL = {"AITC": "#4E9F6B", "DMK": "#B23A3A", "TDP": "#C9A400", "JD(U)": "#3B7A57", "YSRCP": "#2B6CB0", "SHS": "#C8571B", "SHSUBT": "#8C3B1A", "NCP": "#4C8FA8", "NCPSP": "#2F6F8F", "AAP": "#5E8FC9", "RJD": "#5A8F3C", "CPM": "#A02C2C", "LJPRV": "#6A5ACD", "SAD": "#3D5A98", "JMM": "#4B8B3B", "JKN": "#9C3848", "BJP": "#E08A2E", "SP": "#2F7D5B", "INC": "#3E7CB8", "RLD": "#7C5BA6", "ADAL": "#B5476B", "ASPKR": "#0D254C"}
@@ -147,7 +147,7 @@ def page(url, title, desc, kicker, h1, sub, body, trail, ld, img, indexed):
 {MAPJS}
 {FOOTER.lstrip()}"""
     p = OUT / url[len(BASE):] / "index.html"; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(doc)
-    PAGES.append((url, indexed))
+    PAGES.append((url, indexed, VER))
 
 def sources(extra=()):
     items = list(extra) + [
@@ -169,8 +169,9 @@ def shape(url, sh, name, info, fill, go=""):
 
 # ---------------------------------------------------------------- one state
 def build_state(st):
+    global VER
     S = J(f"state_{st['slug']}.json"); K = S["name"]; N = K.replace("The Dadra", "Dadra"); U = f"{BASE}{st['slug']}/"
-    mp = MPS[K]; breaks = RULES["name_breaks"].get(K, {}); old51 = RULES["old_1951"].get(K, {})
+    mp = MPS[K]; VER = mp["verified"]; breaks = RULES["name_breaks"].get(K, {}); old51 = RULES["old_1951"].get(K, {})
     own = RULES["result_names"].get(K, [K]); nofix = RULES["seat_no_fix"].get(K, {}); resfix = RULES["reserved_fix"].get(K, {})
     rows = [r[:2] + [nofix.get(r[3], r[2])] + r[3:] for r in RES if r[1] in own]
     parents = [r for ps, last in RULES["parents"].get(K, []) for r in RES if r[1] == ps and r[0] <= last]
@@ -199,6 +200,10 @@ def build_state(st):
     noseg = not S["segments"]; sd_ = RULES["seat_districts"].get(K, {})
     for p in P.values(): p["ds"] = [c for c, _ in Counter(s["district"] for s in p["segs"]).most_common()] or sd_.get(str(p["no"])) or (list(D) if single else [])
     for d in D.values(): d["pcs"] = [c for c, _ in Counter(s["pc"] for s in d["segs"]).most_common()] or [p["no"] for p in P.values() if d["code"] in p["ds"]]
+    for c, pcs in RULES["district_seats"].get(K, {}).items():
+        for n in pcs:
+            if n not in D[int(c)]["pcs"]: D[int(c)]["pcs"].append(n)
+            if int(c) not in P[n]["ds"]: P[n]["ds"].append(int(c))
     assert all(p["ds"] for p in P.values()) and all(d["pcs"] for d in D.values()), "seat without district or district without seat: " + str([p["name"] for p in P.values() if not p["ds"]] + [d["name"] for d in D.values() if not d["pcs"]])
     drawn = lambda m, i: bool(m) and str(i) in m["shapes"]
 
@@ -376,7 +381,8 @@ def build_state(st):
     rtext = ("Of these seats, " + listing(rs) + "." if rs else "None of them is reserved.") if not single else f"The seat is {'reserved for Scheduled Castes' if sc else 'reserved for Scheduled Tribes' if stt else 'not reserved'}."
     tops = el.most_common(3); wins = listing(f"the {E(party(2024, c))} won {n}" if i == 0 else f"the {E(party(2024, c))} {n}" for i, (c, n) in enumerate(tops)) if "IND" not in dict(tops) else listing(f"{'independents' if c == 'IND' else 'the ' + E(party(2024, c))} won {n}" for c, n in tops)
     p1 = next(iter(P.values()))
-    wtext = f"In the 2024 general election, {wins}" + (f" of the {total} seats." if len(el) <= 3 else f" of the {total} seats, and smaller parties or independents the rest.") if not single else f"{E(p1['won'])} of the {E(party(2024, p1['elected_as']))} won it in 2024."
+    if redraw and not single: print(f"REVIEW {N}: new names {[p['name'] for p in new]} | dropped names {gone} -> any pair that is only a spelling change belongs in aliases (rules.json)")
+    wtext = f"In the 2024 general election, {wins}" + (f" of the {total} seats." if len(el) <= 3 else f" of the {total} seats, and smaller parties or independents the rest.") if not single and len(el) > 1 else f"In the 2024 general election, {'independents' if tops[0][0] == 'IND' else 'the ' + E(party(2024, tops[0][0]))} won {'both' if total == 2 else f'all {total}'} seats." if not single else f"{E(p1['won'])} of the {E(party(2024, p1['elected_as']))} won it in 2024."
     undrawn = [d["name"] for d in D.values() if not drawn(md, d["code"])]
     tiles = [(total, "Lok Sabha seat" + "s" * (total > 1)), (len(D), "district" + "s" * (len(D) > 1))] + ([(f"{sc} + {stt}", "reserved for SC and ST")] if sc and stt else [(sc, "reserved for SC")] if sc else [(stt, "reserved for ST")] if stt else [(ac, "assembly seats")] if ac else []) + [(lakh(tot), "registered voters in 2024")]
     if ms and not single:
@@ -431,6 +437,8 @@ def build_state(st):
 
 # ---------------------------------------------------------------- India page
 def build_hub(live):
+    global VER
+    VER = max(MPS[s["name"]]["verified"] for s in STATES if s["slug"] in live)
     sts = sorted(STATES, key=lambda s: s["name"].replace("The ", ""))
     for s in sts: s["show"] = {"The Dadra and Nagar Haveli and Daman and Diu": "Dadra and Nagar Haveli and Daman and Diu"}.get(s["name"], s["name"]); s["n"] = RULES["eci_seats"][s["name"]]; s["url"] = f"{BASE}{s['slug']}/" if s["slug"] in live else f"{BASE}#{s['slug']}"
     by = {str(s["lgd"]): s for s in sts}
@@ -472,7 +480,7 @@ def build_hub(live):
 
 def sitemap():
     p = ROOT / "sitemap.xml"; t = p.read_text()
-    block = "  <!-- directory:start (written by tools/directory/build.py) -->\n" + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{VER}</lastmod></url>\n" for u, i in PAGES if i) + "  <!-- directory:end -->\n"
+    block = "  <!-- directory:start (written by tools/directory/build.py) -->\n" + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{v}</lastmod></url>\n" for u, i, v in PAGES if i) + "  <!-- directory:end -->\n"
     t = re.sub(r"  <!-- directory:start.*?directory:end -->\n", "", t, flags=re.S)
     p.write_text(t.replace("</urlset>", block + "</urlset>"))
 
@@ -491,6 +499,6 @@ def main():
         if s["slug"] in live: print(s["name"], build_state(s))
     build_hub(live)
     if not preview: sitemap()
-    print(len(PAGES), "pages,", sum(i for _, i in PAGES), "indexed")
+    print(len(PAGES), "pages,", sum(i for _, i, _ in PAGES), "indexed")
 
 if __name__ == "__main__": main()

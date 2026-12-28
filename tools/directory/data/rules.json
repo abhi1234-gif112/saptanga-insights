@@ -14,6 +14,10 @@
    "DOMARIAGANJ": "DOMARIYAGANJ",
    "MACHHALISHAHR": "MACHHLISHAHR",
    "BAHARAICH": "BAHRAICH"
+  },
+  "The Dadra and Nagar Haveli and Daman and Diu": {
+   "DADARNAGARHAVELI": "DADRANAGARHAVELI",
+   "DADRAANDNAGARHAVELI": "DADRANAGARHAVELI"
   }
  },
  "name_breaks": {
@@ -469,14 +473,28 @@
  },
  "seat_no_fix": {
   "Gujarat": {
-   "Navsari": 25
+   "Navsari": 25,
+   "Valsad": 26
   }
  },
  "seat_names": {
-  "_note": "Preferred spelling by state and seat number where the ECI print is odd."
+  "_note": "Preferred spelling by state and seat number where the ECI print is odd.",
+  "The Dadra and Nagar Haveli and Daman and Diu": {
+   "1": "Daman and Diu",
+   "2": "Dadra and Nagar Haveli"
+  }
  },
  "seat_districts": {
-  "_note": "For places without assembly seats: seat number -> LGD district codes. A state with one seat needs no entry."
+  "_note": "For places without assembly seats: seat number -> LGD district codes. A state with one seat needs no entry.",
+  "The Dadra and Nagar Haveli and Daman and Diu": {
+   "1": [
+    463,
+    464
+   ],
+   "2": [
+    465
+   ]
+  }
  },
  "no_seat_map": {
   "_note": "The seat outline file predates the current seats here, so no seat map is drawn.",
@@ -513,5 +531,24 @@
  },
  "state_note": {
   "Uttar Pradesh": "In 2000, Uttarakhand was carved out of Uttar Pradesh, which took the state from 85 seats to 80."
- }
+ },
+ "renumber": {
+  "_note": "The outline file still numbers these seats as in undivided Andhra Pradesh: subtract these.",
+  "Andhra Pradesh": {
+   "pc": 17,
+   "ac": 119
+  }
+ },
+ "stale_segments": {
+  "_note": "The assembly segment layer predates the current seats: it is ignored. Fill seat_districts (from the delimitation order) instead, or add every current segment to segment_fixes.",
+  "list": [
+   "Assam",
+   "Jammu and Kashmir",
+   "Ladakh"
+  ]
+ },
+ "district_seats": {
+  "_note": "For a district that is not the main district of any assembly segment (usually a new one): LGD district code -> Lok Sabha seat numbers it lies in. Say in why_district_seats where this was read."
+ },
+ "why_district_seats": {}
 }

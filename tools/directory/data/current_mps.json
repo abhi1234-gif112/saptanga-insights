@@ -1,6 +1,5 @@
 {
-"note": "Common spelling of sitting MPs' names, keyed by seat number. changes = anything after the 2024 general election: by-election winners, vacancies, party changes.",
-"verified": "2026-12-28",
+"note": "Common spelling of MPs' names, keyed by seat number. names = who won in the 2024 general election. changes = anything after it, keyed by seat number: {mp, party, elected, margin, note} for a by-election winner; {party, note} for a member who changed party; {vacant: 'date', note} for an empty seat. verified = the day this state's sitting MPs were last checked.",
 "Uttar Pradesh": {
 "names": {
 "1": "Imran Masood",
@@ -84,6 +83,7 @@
 "79": "Anupriya Patel",
 "80": "Chhotelal Kharwar"
 },
-"changes": {}
+"changes": {},
+"verified": "2026-12-28"
 }
 }
