@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Turn the raw downloads into the small files build.py reads.
+
+  python3 -I prepare_data.py RAW_DIR LOK_SABHA_REPO [state-slug ...]
+
+RAW_DIR holds geo/*.parquet (Survey of India / LGD layers), lgd/<slug>.zip and
+lgd/man.json (LGD snapshot), and node_modules (mapshaper). Needs geopandas, lxml.
+Only this step needs them: build.py uses plain Python.
+"""
+import csv, difflib, json, re, subprocess, sys, tempfile, zipfile, pathlib, collections
+import geopandas as gpd
+from lxml import etree
+
+HERE = pathlib.Path(__file__).resolve().parent
+OUT = HERE / "data"
+RAW, REPO = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+STATES = sys.argv[3:]
+RULES = json.loads((OUT / "rules.json").read_text())
+CRS = 7755  # India NSF LCC, metres
+SS = "{urn:schemas-microsoft-com:office:spreadsheet}"
+
+def dump(name, obj):
+    (OUT / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+def rows(zf, prefix):
+    name = next(n for n in zf.namelist() if n.startswith(prefix))
+    with zf.open(name) as f:
+        for _, row in etree.iterparse(f, tag=SS + "Row", resolve_entities=False, huge_tree=True):
+            yield ["".join(c.itertext()).strip() for c in row.iter(SS + "Cell")]
+            row.clear()
+
+def num(x): return str(int(float(x)))
+
+def paths(gdf, key, pct, width, box=None):
+    """Simplify with shared borders kept together, then write SVG paths."""
+    with tempfile.TemporaryDirectory() as t:
+        a, b = f"{t}/a.geojson", f"{t}/b.geojson"
+        g = gdf[[key, "geometry"]].to_crs(CRS)
+        g.to_file(a, driver="GeoJSON", COORDINATE_PRECISION=0)
+        subprocess.run([str(RAW / "node_modules/.bin/mapshaper"), a, "-snap", "-simplify", "visvalingam", "weighted", pct, "keep-shapes",
+                        "-o", b, "format=geojson"], check=True, capture_output=True)
+        fs = json.load(open(b))["features"]
+    x0, y0, x1, y1 = g.total_bounds if box is None else box
+    k = width / (x1 - x0)
+    out = {}
+    for f in fs:
+        if not f["geometry"]: 
+            assert str(f["properties"][key])[0] == "x", f["properties"]  # only a sliver between two states may vanish
+            continue
+        geom = f["geometry"]; polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
+        d, xs, ys, best = "", [], [], None
+        for p in polys:
+            for r in p:
+                pts = [(round((x - x0) * k, 1), round((y1 - y) * k, 1)) for x, y in r]
+                d += "M" + "L".join(f"{x:g} {y:g}" for x, y in pts[:-1]) + "Z"
+                xs += [q[0] for q in pts]; ys += [q[1] for q in pts]
+        out[str(f["properties"][key])] = {"d": d, "b": [min(xs), min(ys), max(xs), max(ys)]}
+    pt = g.set_index(g[key].astype(str)).representative_point()
+    for i, p in pt.items():
+        if i in out: out[i]["c"] = [round((p.x - x0) * k, 1), round((y1 - p.y) * k, 1)]
+    return {"w": width, "h": round((y1 - y0) * k, 1), "shapes": out}, [float(v) for v in (x0, y0, x1, y1)]
+
+# 1. every winner and runner-up, 1951-2024
+cand = collections.defaultdict(list)
+for r in csv.DictReader(open(REPO / "data/candidates.csv")):
+    if r["party"] != "NOTA": cand[r["year"], r["state"], r["pc_no"], r["pc_name"]].append(r)
+pname = {(r["year"], r["party"]): r["name"] for r in csv.DictReader(open(REPO / "data/parties.csv"))}
+seats, codes = [], {}
+for c in csv.DictReader(open(REPO / "data/constituencies.csv")):
+    cs = sorted(cand[c["year"], c["state"], c["pc_no"], c["pc_name"]], key=lambda r: -int(r["votes"] or 0))
+    win = [r for r in cs if r["won"] == "1"]; lose = [r for r in cs if r["won"] != "1"]
+    assert len(win) == int(c["seats"]), c
+    for r in win + lose[:1]: codes[r["year"] + "|" + r["party"]] = pname.get((r["year"], r["party"]), r["party"])
+    seats.append([int(c["year"]), c["state"], int(c["pc_no"]), c["pc_name"], c["reserved"], int(c["electors"] or 0), float(c["turnout"] or 0),
+                  [[r["candidate"], r["party"], int(r["votes"] or 0), round(float(r["vote_share"] or 0), 2), int(r["uncontested"])] for r in win],
+                  [[r["candidate"], r["party"], int(r["votes"] or 0)] for r in lose[:1]], c["source"]])
+with open(OUT / "results.json", "w") as f:
+    f.write("[\n" + ",\n".join(json.dumps(s, ensure_ascii=False, separators=(",", ":")) for s in seats) + "\n]\n")
+dump("party_codes.json", codes)
+dump("elections.json", list(csv.DictReader(open(REPO / "data/election_summary.csv"))))
+
+# 2. national map and district counts
+man = json.load(open(RAW / "lgd/man.json"))
+s = gpd.read_parquet(RAW / "geo/SOI_States.parquet")
+s["id"] = [str(c) if c else f"x{i}" for i, c in enumerate(s.State_LGD)]
+m, _ = paths(s, "id", "0.7%", 1000)
+m["disputed"] = {r.id: r.STATE_C for r in s.itertuples() if r.id[0] == "x"}
+dump("map_india.json", m)
+dump("states.json", [{"lgd": int(x["lgd_state_code"]), "slug": x["slug"], "name": x["name"],
+                      "districts": x["reports"]["districts"]["rows"] - 7} for x in man["states"]])  # 7 = header and footer rows
+(OUT / "snapshot.json").write_text(json.dumps({"lgd_snapshot": man["generated_at"][:10]}) + "\n")
+
+# 3. each requested state
+for slug in STATES:
+    st = next(x for x in man["states"] if x["slug"] == slug); code, name = int(st["lgd_state_code"]), st["name"]
+    fix = RULES["segment_fixes"].get(name, {})
+    z = zipfile.ZipFile(RAW / f"lgd/{slug}.zip")
+    D = {}
+    for r in rows(z, "districtof"):
+        if len(r) >= 7 and re.match(r"[\d.]+$", r[0]) and r[1].isdigit():
+            D[r[1]] = {"code": int(r[1]), "name": r[3], "c01": num(r[5] or 0), "c11": num(r[6] or 0), "sub": [], "blocks": [], "gp": 0, "seg": []}
+    assert len(D) == st["reports"]["districts"]["rows"] - 7
+    for r in rows(z, "subDistrict"):
+        if len(r) >= 7 and r[1] in D: D[r[1]]["sub"].append(r[5])
+    for r in rows(z, "blockof"):
+        if len(r) >= 6 and r[1] in D: D[r[1]]["blocks"].append(r[5])
+    up, dz = {}, {}
+    byname = {d["name"].upper(): k for k, d in D.items()}
+    gp, zn = [], {}
+    for r in rows(z, "priLb"):
+        if len(r) < 8 or not r[1].isdigit(): continue
+        if r[1] == "1": dz[r[3]] = byname.get(r[5].upper()); zn[r[3]] = r[5]
+        elif r[1] == "2": up[r[3]] = r[7]
+        elif r[1] == "3": gp.append(r[7])
+    miss = [k for k, v in dz.items() if v is None]
+    for k in miss + miss:  # two passes;
+        if dz[k]: continue
+        # spelling differs: take the closest of the districts still unmatched
+        free = [n for n, c in byname.items() if c not in dz.values()]
+        hit = difflib.get_close_matches(zn[k].upper(), free, 1, 0.6)
+        if not hit and len(free) == 1: hit = free  # e.g. Sant Ravidas Nagar, now called Bhadohi
+        if hit: dz[k] = byname[hit[0]]
+        print("zilla panchayat", zn[k], "->", hit)
+    lost = 0
+    for p in gp:
+        d = dz.get(up.get(p))
+        if d: D[d]["gp"] += 1
+        else: lost += 1
+    print(name, "gram panchayats", len(gp), "unplaced", lost)
+    for d in D.values(): d["sub"].sort(); d["blocks"].sort()
+
+    a = gpd.read_parquet(RAW / "geo/LGD_Assembly_Constituencies.parquet")
+    a = a[a.st_code.astype(int) == int(a[a.State_LGD == code].st_code.mode()[0])]
+    seg = {}
+    for r in a.itertuples():
+        no = str(int(r.ac_no)); n = re.sub(r"\s+", " ", r.ac_name).strip()
+        res = re.search(r"\((SC|ST)\)", n)
+        seg[no] = {"no": int(no), "name": re.sub(r"\s*\((SC|ST)\)", "", n), "res": res and res[1] or "", "pc": int(r.pc_no), "district": int(r.Dist_LGD)}
+    for no, f in fix.items():
+        seg.setdefault(no, {"no": int(no), "res": ""}).update({k: v for k, v in f.items() if k != "why"})
+    for x in seg.values(): assert str(x["district"]) in D, x
+
+    p = gpd.read_parquet(RAW / "geo/LGD_Parliament_Constituencies.parquet"); p = p[p.State_LGD == code].copy(); p["pc_no"] = p.pc_no.astype(int)
+    q = gpd.read_parquet(RAW / "geo/SOI_Districts.parquet"); q = q[q.State_LGD.astype(int) == code].copy(); q["id"] = q.DISTRICT_L.astype(int)
+    assert set(q.id.astype(str)) == set(D), set(D) ^ set(q.id.astype(str))
+    box = gpd.GeoSeries(list(p.to_crs(CRS).geometry) + list(q.to_crs(CRS).geometry)).total_bounds
+    mp, _ = paths(p, "pc_no", "4%", 1000, box); mq, _ = paths(q, "id", "3%", 1000, box)
+    def near(g, key):
+        g = g[[key, "geometry"]].to_crs(CRS); g["geometry"] = g.simplify(100).buffer(400)
+        j = gpd.sjoin(g, g, predicate="intersects"); o = collections.defaultdict(list)
+        geo = g.set_index(key).geometry
+        for l, r in zip(j[key + "_left"], j[key + "_right"]):
+            if l != r and geo[l].intersection(geo[r]).area > 800 * 2500: o[str(l)].append(int(r))
+        return {k: sorted(v) for k, v in o.items()}
+    dump(f"state_{slug}.json", {"name": name, "slug": slug, "lgd": code, "districts": sorted(D.values(), key=lambda d: d["name"]),
+         "segments": sorted(seg.values(), key=lambda x: x["no"]), "map_seats": mp, "map_districts": mq,
+         "near_seats": near(p, "pc_no"), "near_districts": near(q, "id")})

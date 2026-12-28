@@ -1,0 +1,306 @@
+{
+ "aliases": {
+  "Uttar Pradesh": {
+   "BUDAUN": "BADAUN",
+   "GAZIPUR": "GHAZIPUR",
+   "MARODABAD": "MORADABAD",
+   "MERUT": "MEERUT",
+   "HATRAS": "HATHRAS",
+   "BULANDSAHAR": "BULANDSHAHR",
+   "ROBERTGANJ": "ROBERTSGANJ",
+   "MISHRIKH": "MISRIKH",
+   "MAHRAJGANJ": "MAHARAJGANJ",
+   "KAISARGANJ": "KAISERGANJ",
+   "DOMARIAGANJ": "DOMARIYAGANJ",
+   "MACHHALISHAHR": "MACHHLISHAHR",
+   "BAHARAICH": "BAHRAICH"
+  }
+ },
+ "name_breaks": {
+  "Uttar Pradesh": {
+   "AKBARPUR": [
+    2009,
+    "An older, SC-reserved seat was also called Akbarpur until 2004, but it was a different area (around today's Ambedkar Nagar district). Its winners are not listed here because it is not the same seat."
+   ]
+  }
+ },
+ "old_1951": {
+  "Uttar Pradesh": {
+   "VARANASI": [
+    "BANARAS"
+   ],
+   "MUZAFFARNAGAR": [
+    "MUZAFFARNAGAR",
+    "MUZAFFERNAGAR"
+   ],
+   "SHAHJAHANPUR": [
+    "SHAHJAHANPUR",
+    "SHAHJANPUR",
+    "SHAJAHANPUR"
+   ],
+   "BADAUN": [
+    "BUDAUN"
+   ],
+   "FATEHPUR": [
+    "FATEHPUR"
+   ]
+  }
+ },
+ "segment_fixes": {
+  "Uttar Pradesh": {
+   "181": {
+    "district": 175,
+    "why": "Layer lists Salon under Amethi; its area lies in Rae Bareli district"
+   },
+   "92": {
+    "name": "Kheragarh",
+    "district": 118,
+    "pc": 19,
+    "why": "Missing from the segment layer; IndiaVotes lists it in Agra district and the Fatehpur Sikri seat"
+   },
+   "24": {
+    "pc": 5,
+    "why": "Layer lists Noorpur under Moradabad; Wikipedia, villageinfo.in and others list it under Nagina, which otherwise has only four segments"
+   }
+  }
+ },
+ "district_former": {
+  "Uttar Pradesh": {
+   "140": "Faizabad",
+   "120": "Allahabad",
+   "154": "Jyotiba Phule Nagar",
+   "163": "Mahamaya Nagar",
+   "633": "Kanshiram Nagar",
+   "659": "Bhimnagar",
+   "660": "Prabuddh Nagar",
+   "661": "Panchsheel Nagar",
+   "179": "Sant Ravidas Nagar"
+  }
+ },
+ "party_names": {
+  "Indian Natioanl Congress (I)": "Indian National Congress (I)",
+  "Congress": "Indian National Congress",
+  "Janta Party": "Janata Party",
+  "Janta Party (Secular)": "Janata Party (Secular)",
+  "Jan Sangh": "Bharatiya Jana Sangh",
+  "All India Bhartiya Jan Sangh": "Bharatiya Jana Sangh",
+  "Bharatiya Jana Sang": "Bharatiya Jana Sangh",
+  "Cummunist Party Of India": "Communist Party of India",
+  "Communist Party Of India": "Communist Party of India",
+  "Cummunist Party Of India (Marxist)": "Communist Party of India (Marxist)",
+  "Communist Party Of India (Marxist)": "Communist Party of India (Marxist)",
+  "Bharatiya Janta Party": "Bharatiya Janata Party",
+  "Socialist": "Socialist Party",
+  "Swatantra": "Swatantra Party",
+  "Akhil Bharatiya Hindu Mahasabha": "Hindu Mahasabha",
+  "Republican Party Of India": "Republican Party of India",
+  "Prepublican Party Of India": "Republican Party of India",
+  "Samajwadi Janata Party(Rashtriya)": "Samajwadi Janata Party (Rashtriya)",
+  "Abc": "JP (as printed by ECI)",
+  "Akhil Bhartiya Lok Tantrik Congress": "Akhil Bharatiya Loktantrik Congress",
+  "Indian National Congress (Org)": "Indian National Congress (Organisation)",
+  "Bharatiya Lok Dal": "Janata Party (Bharatiya Lok Dal symbol)"
+ },
+ "by_party": {
+  "SP": "Samajwadi Party",
+  "BJP": "Bharatiya Janata Party",
+  "BSP": "Bahujan Samaj Party",
+  "INC": "Indian National Congress",
+  "RLD": "Rashtriya Lok Dal",
+  "IND": "Independent",
+  "INC(I)": "Indian National Congress (I)",
+  "BKKP": "Bharatiya Kisan Kamgar Party",
+  "NCJ": "Congress (Jagjivan Ram group)",
+  "BKD": "Bharatiya Kranti Dal",
+  "SSP": "Samyukta Socialist Party",
+  "CPI": "Communist Party of India",
+  "SOC": "Socialist Party"
+ },
+ "eci_seats": {
+  "Andaman and Nicobar Islands": [
+   1,
+   0,
+   0
+  ],
+  "Andhra Pradesh": [
+   20,
+   4,
+   1
+  ],
+  "Arunachal Pradesh": [
+   2,
+   0,
+   0
+  ],
+  "Assam": [
+   11,
+   1,
+   2
+  ],
+  "Bihar": [
+   34,
+   6,
+   0
+  ],
+  "Chandigarh": [
+   1,
+   0,
+   0
+  ],
+  "Chhattisgarh": [
+   6,
+   1,
+   4
+  ],
+  "The Dadra and Nagar Haveli and Daman and Diu": [
+   1,
+   0,
+   1
+  ],
+  "Goa": [
+   2,
+   0,
+   0
+  ],
+  "Gujarat": [
+   20,
+   2,
+   4
+  ],
+  "Haryana": [
+   8,
+   2,
+   0
+  ],
+  "Himachal Pradesh": [
+   3,
+   1,
+   0
+  ],
+  "Jammu and Kashmir": [
+   5,
+   0,
+   0
+  ],
+  "Jharkhand": [
+   8,
+   1,
+   5
+  ],
+  "Karnataka": [
+   21,
+   5,
+   2
+  ],
+  "Kerala": [
+   18,
+   2,
+   0
+  ],
+  "Ladakh": [
+   1,
+   0,
+   0
+  ],
+  "Lakshadweep": [
+   0,
+   0,
+   1
+  ],
+  "Madhya Pradesh": [
+   19,
+   4,
+   6
+  ],
+  "Maharashtra": [
+   39,
+   5,
+   4
+  ],
+  "Manipur": [
+   1,
+   0,
+   1
+  ],
+  "Meghalaya": [
+   0,
+   0,
+   2
+  ],
+  "Mizoram": [
+   0,
+   0,
+   1
+  ],
+  "Nagaland": [
+   1,
+   0,
+   0
+  ],
+  "Delhi": [
+   6,
+   1,
+   0
+  ],
+  "Odisha": [
+   13,
+   3,
+   5
+  ],
+  "Puducherry": [
+   1,
+   0,
+   0
+  ],
+  "Punjab": [
+   9,
+   4,
+   0
+  ],
+  "Rajasthan": [
+   18,
+   4,
+   3
+  ],
+  "Sikkim": [
+   1,
+   0,
+   0
+  ],
+  "Tamil Nadu": [
+   32,
+   7,
+   0
+  ],
+  "Telangana": [
+   12,
+   3,
+   2
+  ],
+  "Tripura": [
+   1,
+   0,
+   1
+  ],
+  "Uttar Pradesh": [
+   63,
+   17,
+   0
+  ],
+  "Uttarakhand": [
+   4,
+   1,
+   0
+  ],
+  "West Bengal": [
+   30,
+   10,
+   2
+  ]
+ },
+ "district_names": {
+  "129": "Barabanki",
+  "164": "Maharajganj",
+  "182": "Siddharthnagar"
+ }
+}

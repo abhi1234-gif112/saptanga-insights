@@ -1,2 +1,4 @@
 # Hide the Git folder from visitors
 RedirectMatch 404 /\.git
+# Build scripts and raw data are not web pages
+RedirectMatch 404 ^/insights/tools(/|$)

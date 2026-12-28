@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Checks to run after build.py and before publishing. Exits with an error if any fails."""
+import json, pathlib, re, sys
+from collections import Counter
+H = pathlib.Path(__file__).resolve().parent; R = H.parent.parent; D = R / "directory"
+J = lambda n: json.loads((H / "data" / n).read_text())
+bad = []
+res, chk = J("results.json"), J("eci_checks.json")
+for st, seats in chk.items():
+    if st in ("note", "party_seats"): continue
+    for no, (v, m) in seats.items():
+        r = next(r for r in res if r[0] == 2024 and r[1] == st and r[2] == int(no))
+        if (r[7][0][2], r[7][0][2] - r[8][0][2]) != (v, m): bad.append(f"ECI mismatch {st} {no}")
+for st, want in chk["party_seats"].items():
+    got = Counter(r[7][0][1] for r in res if r[0] == 2024 and r[1] == st)
+    if any(got[p] != n for p, n in want.items()): bad.append(f"party totals {st} {got}")
+pages = {p: p.read_text() for p in D.rglob("index.html")}
+titles, descs = Counter(), Counter()
+ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}
+linked = set()
+for p, t in pages.items():
+    n = str(p.relative_to(R))
+    titles[re.search("<title>(.*?)</title>", t)[1]] += 1; descs[re.search('name="description" content="(.*?)"', t)[1]] += 1
+    for u in re.findall(r'href="(/insights/[^"]*)"', t):
+        path, _, frag = u.partition("#"); f = R / path[len("/insights/"):]; f = f / "index.html" if path.endswith("/") else f
+        if not f.exists(): bad.append(f"{n}: broken link {u}")
+        elif frag and f in ids and frag not in ids[f]: bad.append(f"{n}: missing anchor {u}")
+        if f in pages and f != p: linked.add(f)
+    for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t): json.loads(x)
+    if "Last verified" not in t or "<h2>Sources" not in t: bad.append(f"{n}: no sources or date")
+    if re.search(r"\bcrorepati|criminal case|net worth|declared assets", t, re.I): bad.append(f"{n}: assets or cases text")
+    if re.search(r"\bNone\b(?!:)|\bnan\b|\{[a-z]+\}", re.sub(r"<(script|style).*?</\1>", "", t, flags=re.S)): bad.append(f"{n}: stray placeholder")
+bad += [f"duplicate title {k}" for k, v in titles.items() if v > 1] + [f"duplicate description {k}" for k, v in descs.items() if v > 1]
+bad += [f"orphan page {p}" for p in pages if p not in linked]
+sm = (R / "sitemap.xml").read_text(); import xml.dom.minidom; xml.dom.minidom.parseString(sm)
+idx = {p for p, t in pages.items() if 'content="index' in t}
+want = {f"https://saptanga.com/insights/{p.parent.relative_to(R)}/" for p in idx}
+got = {u for u in re.findall("<loc>(.*?)</loc>", sm) if "/directory/" in u}
+if want != got: bad.append(f"sitemap differs: {len(want ^ got)}")
+print(len(pages), "pages checked,", len(idx), "indexed,", sum(len(v) for k, v in chk.items() if k not in ("note", "party_seats")), "seats match ECI")
+print("\n".join(bad[:40]) or "all checks passed"); sys.exit(bool(bad))
