@@ -66,6 +66,428 @@
     "pc": 5,
     "why": "Layer lists Noorpur under Moradabad; Wikipedia, villageinfo.in and others list it under Nagina, which otherwise has only four segments"
    }
+  },
+  "Manipur": {
+   "1": {
+    "name": "Khundrakpam",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "2": {
+    "name": "Heingang",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "3": {
+    "name": "Khurai",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "4": {
+    "name": "Kshetrigao",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "5": {
+    "name": "Thongju",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "6": {
+    "name": "Keirao",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "7": {
+    "name": "Andro",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "8": {
+    "name": "Lamlai",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "9": {
+    "name": "Thangmeiband",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "10": {
+    "name": "Uripok",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "11": {
+    "name": "Sagolband",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "12": {
+    "name": "Keishamthong",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "13": {
+    "name": "Singjamei",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "14": {
+    "name": "Yaiskul",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "15": {
+    "name": "Wangkhei",
+    "district": 255,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal East district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "16": {
+    "name": "Sekmai",
+    "district": 256,
+    "pc": 1,
+    "res": "SC",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "17": {
+    "name": "Lamsang",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "18": {
+    "name": "Konthoujam",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "19": {
+    "name": "Patsoi",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "20": {
+    "name": "Langthabal",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "21": {
+    "name": "Naoriya Pakhanglakpa",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "22": {
+    "name": "Wangoi",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "23": {
+    "name": "Mayang Imphal",
+    "district": 256,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Imphal West district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "24": {
+    "name": "Nambol",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "25": {
+    "name": "Oinam",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "26": {
+    "name": "Bishnupur",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "27": {
+    "name": "Moirang",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "28": {
+    "name": "Thanga",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "29": {
+    "name": "Kumbi",
+    "district": 252,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Bishnupur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "30": {
+    "name": "Lilong",
+    "district": 259,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "31": {
+    "name": "Thoubal",
+    "district": 259,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "32": {
+    "name": "Wangkhem",
+    "district": 259,
+    "pc": 1,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "33": {
+    "name": "Heirok",
+    "district": 259,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "34": {
+    "name": "Wangjing Tentha",
+    "district": 259,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "35": {
+    "name": "Khangabok",
+    "district": 259,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Thoubal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "36": {
+    "name": "Wabgai",
+    "district": 711,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Kakching district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "37": {
+    "name": "Kakching",
+    "district": 711,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Kakching district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "38": {
+    "name": "Hiyanglam",
+    "district": 711,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Kakching district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "39": {
+    "name": "Sugnu",
+    "district": 711,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Kakching district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "40": {
+    "name": "Jiribam",
+    "district": 713,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Jiribam district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "41": {
+    "name": "Chandel",
+    "district": 253,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Chandel district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "42": {
+    "name": "Tengnoupal",
+    "district": 716,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Tengnoupal district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "43": {
+    "name": "Phungyar",
+    "district": 717,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Kamjong district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "44": {
+    "name": "Ukhrul",
+    "district": 260,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Ukhrul district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "45": {
+    "name": "Chingai",
+    "district": 260,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Ukhrul district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "46": {
+    "name": "Saikul",
+    "district": 712,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Kangpokpi district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "47": {
+    "name": "Karong",
+    "district": 257,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Senapati district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "48": {
+    "name": "Mao",
+    "district": 257,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Senapati district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "49": {
+    "name": "Tadubi",
+    "district": 257,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Senapati district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "50": {
+    "name": "Kangpokpi",
+    "district": 712,
+    "pc": 2,
+    "res": "",
+    "why": "CEO Manipur electoral map of Kangpokpi district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "51": {
+    "name": "Saitu",
+    "district": 712,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Kangpokpi district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "52": {
+    "name": "Tamei",
+    "district": 258,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Tamenglong district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "53": {
+    "name": "Tamenglong",
+    "district": 258,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Tamenglong district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "54": {
+    "name": "Nungba",
+    "district": 714,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Noney district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "55": {
+    "name": "Tipaimukh",
+    "district": 715,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Pherzawl district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "56": {
+    "name": "Thanlon",
+    "district": 715,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Pherzawl district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "57": {
+    "name": "Henglep",
+    "district": 254,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Churachandpur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "58": {
+    "name": "Churachandpur",
+    "district": 254,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Churachandpur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "59": {
+    "name": "Saikot",
+    "district": 254,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Churachandpur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   },
+   "60": {
+    "name": "Singhat",
+    "district": 254,
+    "pc": 2,
+    "res": "ST",
+    "why": "CEO Manipur electoral map of Churachandpur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
+   }
   }
  },
  "district_former": {
@@ -118,7 +540,8 @@
   "BKD": "Bharatiya Kranti Dal",
   "SSP": "Samyukta Socialist Party",
   "CPI": "Communist Party of India",
-  "SOC": "Socialist Party"
+  "SOC": "Socialist Party",
+  "JNP": "Janata Party"
  },
  "eci_seats": {
   "Andaman and Nicobar Islands": [
@@ -482,6 +905,10 @@
   "The Dadra and Nagar Haveli and Daman and Diu": {
    "1": "Daman and Diu",
    "2": "Dadra and Nagar Haveli"
+  },
+  "Manipur": {
+   "1": "Inner Manipur",
+   "2": "Outer Manipur"
   }
  },
  "seat_districts": {
@@ -550,5 +977,20 @@
  "district_seats": {
   "_note": "For a district that is not the main district of any assembly segment (usually a new one): LGD district code -> Lok Sabha seat numbers it lies in. Say in why_district_seats where this was read."
  },
- "why_district_seats": {}
+ "why_district_seats": {},
+ "district_note": {
+  "_note": "One extra neutral sentence on a district page: state -> LGD district code -> text.",
+  "Manipur": {
+   "717": "The Chief Electoral Officer's map of Kamjong district also names the Chingai assembly seat, which is listed here under Ukhrul district."
+  }
+ },
+ "state_sources": {
+  "_note": "Extra official sources printed on every page of a state.",
+  "Manipur": [
+   [
+    "Chief Electoral Officer, Manipur: district electoral maps (assembly seats in each district)",
+    "https://ceomanipur.nic.in/ACMap/ACSMap"
+   ]
+  ]
+ }
 }

@@ -1,8 +1,12 @@
 {
  "note": "Lok Sabha by-elections. ECI general-election reports do not cover these. src iv = IndiaVotes bye-election list; wp = Wikipedia constituency/election page; news = press report of the count. margin is null where the source does not give one or reports disagree.",
  "sources": {
+  "Manipur": [ [ "IndiaVotes: list of bye-elections", "https://www.indiavotes.com/bye-elections/" ]],
   "Uttar Pradesh": [ [  "IndiaVotes: list of bye-elections",  "https://www.indiavotes.com/bye-elections/" ], [  "Wikipedia: 2019 general election in Uttar Pradesh (by-election table) and constituency pages",  "https://en.wikipedia.org/wiki/2019_Indian_general_election_in_Uttar_Pradesh" ]]
  },
+ "Manipur": [
+  [ "Outer Manipur", "1978", "Kaiho", "JNP", "", "", null, "iv"]
+ ],
  "Uttar Pradesh": [
   [ "Azamgarh", "2022", "Dinesh Lal Yadav", "BJP", "Dharmendra Yadav", "SP", 8679, "wp"],
   [ "Rampur", "2022", "Ghanshyam Singh Lodhi", "BJP", "Mohammad Asim Raza", "SP", 42192, "wp"],

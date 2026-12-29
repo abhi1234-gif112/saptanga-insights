@@ -44,6 +44,7 @@ Rules for every page: neutral facts only, sources and "last verified" on every p
 Search for changes since yesterday among MPs of live states (death, resignation, by-election result, Speaker's decision on a merger). Update `changes` and that state's `verified` only when that state's whole list was actually rechecked. Recheck one older live state fully each Sunday.
 
 ## Known traps
+- Manipur (live): the open assembly layer is misplaced around Imphal, so all 60 district links come from the CEO's district electoral maps. For any state, test the layer against the CEO's list before trusting it.
 - Gujarat: ECI file gives Surat and Navsari the same number (handled). Surat was uncontested in 2024. District Vav-Tharad is new.
 - Goa: Kushavati district is new. Nagaland: Meluri, Niuland, Shamator. Haryana: Hansi. Madhya Pradesh: Mauganj, Maihar, Pandhurna. Rajasthan: eight new districts. Arunachal: seven. Mizoram: Saitual. Andhra Pradesh: Markapuram, Polavaram.
 - Delhi: districts were reorganised to 13. The open outline files show the old 11, and old and new districts share names, so today's outlines are wrong for Delhi: research each segment's district and do not draw district outlines that are out of date.
