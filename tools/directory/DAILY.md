@@ -64,3 +64,7 @@ Manipur is the model (live 30 Dec 2026). For each state:
 
 ## Municipal corporations
 `prepare_municipal.py RAW CITIES_JSON` writes `data/municipal.json` (run it after `prepare_data.py` for each new state, so its cities appear on the state map). CITIES_JSON is `data/cities_in.json` (GeoNames, CC BY 4.0). Corrections live in `data/municipal_rules.json`. Mayors go in `data/mayors.json`, one whole state at a time and only when two places agree; Wikipedia's all-India mayor list has errors.
+City outlines, area and position are written by the same script (sources and exceptions: `outline` in `municipal_rules.json`; `NO OUTLINE` lines are cities still shown as a ring). Populations: `municipal_population.json`. Ward counts show only for codes in `wards_checked`.
+
+## Assembly layer on a state map
+Off by default. Before switching it on, test the open outline file: every seat must lie at least 80% inside its own district and Lok Sabha seat, and the Chief Electoral Officer's list must agree. If it passes, add the state to `ac_map` in rules.json (`drop` for rows of another state, `gap` for a missing seat) and read the `moved` and `CHECK assembly outline` lines. If it fails (Manipur), add a sentence to `no_ac_map`.

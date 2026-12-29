@@ -9,6 +9,7 @@ Only this step needs them: build.py uses plain Python.
 """
 import csv, difflib, json, re, subprocess, sys, tempfile, zipfile, pathlib, collections
 import geopandas as gpd
+from shapely.ops import unary_union
 from lxml import etree
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -176,6 +177,22 @@ for slug in STATES:
     pct = lambda n, lo: f"{min(60, lo * max(1, (80 / max(n, 1)) ** .8)):.1f}%"
     mp = paths(p, "pc_no", pct(len(p), 4), 1000, box)[0] if len(p) else None
     mq, _ = paths(q, "id", pct(len(q), 3), 1000, box)
+    ma = None; ar = RULES["ac_map"].get(name)
+    if ar:  # assembly seats, tested and allowed in rules.json
+        x = gpd.read_parquet(RAW / "geo/LGD_Assembly_Constituencies.parquet"); x = x[x.State_LGD == code].to_crs(CRS); x["n"] = x.ac_no.astype(int) - off["ac"]; x["geometry"] = x.buffer(0)
+        for n, nm in ar["drop"]: x = x[~((x.n == n) & x.ac_name.str.startswith(nm))]
+        x = x[["n", "geometry"]].dissolve("n").reset_index(); pcg = p.to_crs(CRS).set_index("pc_no").buffer(0)
+        for n, pc in ar["gap"].items():
+            g = pcg[pc].difference(x.union_all().buffer(1)); g = max(getattr(g, "geoms", [g]), key=lambda z: z.area); x = gpd.GeoDataFrame({"n": [*x.n, int(n)]}, geometry=[*x.geometry, g], crs=CRS)
+        assert set(x.n) == {s["no"] for s in seg.values()}, set(x.n) ^ {s["no"] for s in seg.values()}
+        for z in x.itertuples():
+            sh = pcg[seg[str(z.n)]["pc"]].intersection(z.geometry).area / z.geometry.area
+            if sh < .2:  # the seat outline file puts it in the wrong Lok Sabha seat: move it
+                right = seg[str(z.n)]["pc"]; print("moved", seg[str(z.n)]["name"], "into the outline of Lok Sabha seat", right); pcg = pcg.difference(z.geometry.buffer(5)); pcg[right] = pcg[right].buffer(20).union(z.geometry.buffer(20)).buffer(-20)
+                pcg = pcg.apply(lambda g: unary_union([y for y in getattr(g, "geoms", [g]) if y.geom_type == "Polygon" and y.area > 2e6]) if g.geom_type != "Polygon" else g)
+                p = gpd.GeoDataFrame({"pc_no": pcg.index}, geometry=pcg.values, crs=CRS); mp = paths(p, "pc_no", pct(len(p), 4), 1000, box)[0]
+            elif sh < .8: print("CHECK assembly outline", z.n, seg[str(z.n)]["name"], f"only {sh:.0%} inside its Lok Sabha seat")
+        ma = paths(x, "n", pct(len(x), 3), 1000, box)[0]
     def near(g, key):
         if len(g) < 2: return {}
         g = g[[key, "geometry"]].to_crs(CRS); g["geometry"] = g.simplify(100).buffer(400)
@@ -185,5 +202,5 @@ for slug in STATES:
             if l != r and geo[l].intersection(geo[r]).area > 800 * 2500: o[str(l)].append(int(r))
         return {k: sorted(v) for k, v in o.items()}
     dump(f"state_{slug}.json", {"name": name, "slug": slug, "lgd": code, "districts": sorted(D.values(), key=lambda d: d["name"]),
-         "segments": sorted(seg.values(), key=lambda x: x["no"]), "map_seats": mp, "map_districts": mq, "box": [round(float(v)) for v in box],
+         "segments": sorted(seg.values(), key=lambda x: x["no"]), "map_seats": mp, "map_districts": mq, **({"map_ac": ma} if ma else {}), "box": [round(float(v)) for v in box],
          "near_seats": near(p, "pc_no"), "near_districts": near(q, "id")})

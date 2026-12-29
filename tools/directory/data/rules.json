@@ -996,5 +996,26 @@
     "https://ceomanipur.nic.in/ACMap/ACSMap"
    ]
   ]
+ },
+ "ac_map": {
+  "_note": "States whose open assembly outlines were tested against districts and Lok Sabha seats and are good enough to draw. drop: [seat number, name] rows that belong to another state. gap: a seat missing from the file, taken as what is left of its Lok Sabha seat.",
+  "Uttar Pradesh": {
+   "drop": [
+    [
+     46,
+     "Niwari"
+    ],
+    [
+     48,
+     "Maharajpur"
+    ]
+   ],
+   "gap": {
+    "92": 19
+   }
+  }
+ },
+ "no_ac_map": {
+  "Manipur": "There is no assembly seat layer here yet, because the open outline file for Manipur's assembly seats is misplaced around Imphal."
  }
 }

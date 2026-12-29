@@ -16,6 +16,9 @@ for st, want in chk["party_seats"].items():
     if any(got[p] != n for p, n in want.items()): bad.append(f"party totals {st} {got}")
 cities, mlas, mayors = J("municipal.json"), J("current_mlas.json"), J("mayors.json"); slugs = {s["name"]: s["slug"] for s in J("states.json")}
 if len(cities) != 279 or any("xy" not in c for c in cities): bad.append(f"municipal corporations: {len(cities)}, expected 279 each with a position")  # change 279 only with a source
+if sum("d" in c for c in cities) < 263: bad.append("municipal corporations: some outlines were lost")
+up = J("state_uttar-pradesh.json")
+if len(up["map_ac"]["shapes"]) != 403: bad.append("Uttar Pradesh assembly map is incomplete")
 for st, m in mlas.items():
     if st == "note": continue
     a = J(f"assembly_{slugs[st]}.json")["seats"]; got = Counter(h[0][2] for h in a.values())

@@ -365,5 +365,359 @@
    28.62137
   ]
  },
- "_near": "GeoNames has no entry for Risali, Manesar, Bidhannagar and Adityapur, so the neighbouring town's position is used."
+ "_near": "GeoNames has no entry for Risali, Manesar, Bidhannagar and Adityapur, so the neighbouring town's position is used.",
+ "outline": {
+  "_note": "Where each outline comes from when it is not simply the Swachh Bharat Mission (SBM) city outline around the city's position. SBM = city code(s) in SBM_ULBs, SBMW = SBM_Wards joined, LA = LivingAtlas_Wards layer joined, WB = West Bengal AMRUT (by LGD code), null = no usable outline.",
+  "Risali": [
+   "SBM",
+   "900507"
+  ],
+  "Bhilai": [
+   "SBM",
+   "802008"
+  ],
+  "Bhilai Charoda": [
+   "SBM",
+   "802007"
+  ],
+  "Delhi": [
+   "SBM",
+   "800441"
+  ],
+  "Ambala": [
+   "LA",
+   "Ambala Wards"
+  ],
+  "Baddi": [
+   "SBM",
+   "800124"
+  ],
+  "Kollam": [
+   "SBM",
+   "803306"
+  ],
+  "Ulhasnagar": [
+   "SBM",
+   "802791"
+  ],
+  "Kozhikode": [
+   "SBM",
+   "803267"
+  ],
+  "Kannur": [
+   "LA",
+   "Kannur Ward Boundary"
+  ],
+  "Kochi": [
+   "SBMW",
+   "803288"
+  ],
+  "Mango": [
+   "SBMW",
+   "801780"
+  ],
+  "248156": [
+   "LA",
+   "Sri_Nagar_Ward_Boundary"
+  ],
+  "Jammu": [
+   "LA",
+   "Jammu Ward Boundary"
+  ],
+  "Silchar": [
+   "LA",
+   "Silchar Ward Boundary"
+  ],
+  "Itanagar": [
+   "LA",
+   "Itanagar Ward Boundary"
+  ],
+  "Guwahati": [
+   "LA",
+   "Guwahati_Ward_Boundary"
+  ],
+  "Kolkata": [
+   "LA",
+   "Kolkata_Municipal_Wards2023"
+  ],
+  "Imphal": [
+   "LA",
+   "Imphal Ward Boundary"
+  ],
+  "Aizawl": [
+   "LA",
+   "Aizawl Ward Boundary"
+  ],
+  "Agartala": [
+   "LA",
+   "Agartala Ward Boundary"
+  ],
+  "Varanasi": [
+   "LA",
+   "Varanasi Wards"
+  ],
+  "Dindigul": [
+   "LA",
+   "Dindigul Ward Boundary"
+  ],
+  "Erode": [
+   "LA",
+   "Erode Ward Boundary"
+  ],
+  "Hosur": [
+   "LA",
+   "Hosur Ward Boundary"
+  ],
+  "Karur": [
+   "LA",
+   "Karur Ward Boundary"
+  ],
+  "Madurai": [
+   "LA",
+   "Madurai Ward Boundary"
+  ],
+  "Tiruppur": [
+   "LA",
+   "IndiaWards_Tiruppur"
+  ],
+  "Thanjavur": [
+   "LA",
+   "Thanjavur Ward Boundary"
+  ],
+  "Greater Warangal": [
+   "LA",
+   "Warangal Ward Boundary"
+  ],
+  "Haridwar": [
+   "LA",
+   "Haridwar Ward Boundary"
+  ],
+  "Jaipur": [
+   "SBM",
+   "800522",
+   "900600"
+  ],
+  "Jodhpur": [
+   "SBM",
+   "800544",
+   "900595"
+  ],
+  "Kota": [
+   "SBM",
+   "900596",
+   "800609"
+  ],
+  "Adityapur": null,
+  "Manesar": null,
+  "Asansol": [
+   "WB"
+  ],
+  "Bidhannagar": [
+   "WB"
+  ],
+  "Chandannagar": [
+   "WB"
+  ],
+  "Durgapur": [
+   "WB"
+  ],
+  "Howrah": [
+   "WB"
+  ],
+  "Siliguri": [
+   "WB"
+  ]
+ },
+ "shared": {
+  "_note": "Cities split into several corporations after the open outline was drawn: one outline stands for all of them, and no area or population is given for each part.",
+  "Bengaluru": [
+   "Bengaluru Central",
+   "Bengaluru East",
+   "Bengaluru North",
+   "Bengaluru South",
+   "Bengaluru West"
+  ],
+  "Hyderabad": [
+   "Greater Hyderabad",
+   "Cyberabad",
+   "Malkajgiri"
+  ]
+ },
+ "wards_checked": [
+  "248112",
+  "248122",
+  "251739",
+  "251757",
+  "251782",
+  "251731",
+  "251789",
+  "251750",
+  "251752",
+  "251772",
+  "251766",
+  "251725",
+  "251700",
+  "248121",
+  "251746",
+  "251709",
+  "276621",
+  "249854",
+  "249659",
+  "249624",
+  "249630",
+  "249612",
+  "249600",
+  "249680",
+  "249595",
+  "249568",
+  "249634",
+  "249603",
+  "249650",
+  "249592",
+  "249670",
+  "249575",
+  "276386",
+  "250639",
+  "250616",
+  "250598",
+  "250653",
+  "252071",
+  "251096",
+  "251174",
+  "251165",
+  "251050",
+  "251133",
+  "251068",
+  "251118",
+  "251187",
+  "251245",
+  "251138",
+  "251120",
+  "251231",
+  "251114",
+  "251209",
+  "251264",
+  "248491",
+  "248585",
+  "248576",
+  "248546",
+  "248517",
+  "297117",
+  "248489",
+  "248521",
+  "248557",
+  "248529",
+  "248500",
+  "248242",
+  "248211",
+  "248229",
+  "248225",
+  "248217",
+  "248248",
+  "248244",
+  "248194",
+  "248156",
+  "253166",
+  "248056",
+  "248049",
+  "250378",
+  "250349",
+  "248130",
+  "250324",
+  "250413",
+  "251927",
+  "251824",
+  "305851",
+  "305850",
+  "305853",
+  "305852",
+  "305854",
+  "251867",
+  "251941",
+  "252012",
+  "248127",
+  "252021",
+  "251876",
+  "251951",
+  "251973",
+  "251993",
+  "252125",
+  "252220",
+  "252255",
+  "252160",
+  "252260",
+  "252194",
+  "250946",
+  "251026",
+  "250694",
+  "250901",
+  "250843",
+  "250797",
+  "250851",
+  "276547",
+  "250543",
+  "250520",
+  "250501",
+  "250467",
+  "253100",
+  "248355",
+  "248273",
+  "248367",
+  "248308",
+  "248296",
+  "248283",
+  "248338",
+  "248347",
+  "248325",
+  "248256",
+  "248399",
+  "248286",
+  "248788",
+  "248699",
+  "248708",
+  "248812",
+  "248667",
+  "303088",
+  "303089",
+  "303090",
+  "248778",
+  "248822",
+  "249694",
+  "252276",
+  "252653",
+  "252773",
+  "252707",
+  "252568",
+  "252294",
+  "252399",
+  "252336",
+  "252725",
+  "252889",
+  "253079",
+  "252474",
+  "252319",
+  "252833",
+  "252970",
+  "252749",
+  "253011",
+  "252621",
+  "252381",
+  "251664",
+  "251691",
+  "248105",
+  "249785",
+  "249062",
+  "249149",
+  "249314",
+  "249286",
+  "249234",
+  "248449",
+  "248430",
+  "248459",
+  "248485",
+  "248463",
+  "248441",
+  "248434"
+ ],
+ "_wards": "LGD codes whose ward count agrees (within 6%) with Wikipedia's list of municipal corporations, 30 Dec 2026. Other counts are out of date or unconfirmed and are not shown."
 }
