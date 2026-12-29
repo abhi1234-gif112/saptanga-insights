@@ -1,0 +1,369 @@
+{
+ "_note": "Corrections to the LGD list of municipal corporations. drop: LGD code -> why. names: usual English spelling. districts: LGD code -> district codes where LGD's ward list is wrong or missing. add: corporations LGD does not list as such yet. geonames: other spellings to look up. points: a position read from GeoNames under another place name.",
+ "drop": {
+  "276400": "North, South and East Delhi corporations were merged in May 2022 into the Municipal Corporation of Delhi",
+  "276401": "see 276400",
+  "276402": "see 276400",
+  "300371": "Hariharganj: LGD type looks wrong; it is not in independent lists of Jharkhand's nine corporations",
+  "257865": "Badangpet merged into GHMC on 2 December 2025",
+  "290098": "Bandlaguda Jagir merged into GHMC on 2 December 2025",
+  "276410": "Meerpet merged into GHMC on 2 December 2025"
+ },
+ "names": {
+  "251782": "Kadapa",
+  "251725": "Rajamahendravaram",
+  "251750": "Machilipatnam",
+  "251752": "Mangalagiri Tadepalli",
+  "251772": "Nellore",
+  "251746": "Vijayawada",
+  "251719": "Greater Visakhapatnam",
+  "251709": "Vizianagaram",
+  "249642": "Bihar Sharif",
+  "249612": "Chhapra",
+  "249592": "Purnia",
+  "250578": "Chirmiri",
+  "252071": "Panaji",
+  "251096": "Ahmedabad",
+  "251068": "Mehsana",
+  "251245": "Navsari",
+  "248194": "Jammu",
+  "248156": "Srinagar",
+  "250349": "Giridih",
+  "248130": "Hazaribagh",
+  "250324": "Medininagar",
+  "305851": "Bengaluru Central",
+  "305850": "Bengaluru East",
+  "305853": "Bengaluru North",
+  "305852": "Bengaluru South",
+  "305854": "Bengaluru West",
+  "248127": "Kalaburagi",
+  "250979": "Katni",
+  "251548": "Ahilyanagar",
+  "251428": "Chhatrapati Sambhajinagar",
+  "251477": "Bhiwandi Nizampur",
+  "251488": "Mumbai (Brihanmumbai)",
+  "251639": "Sangli-Miraj-Kupwad",
+  "251528": "Pimpri-Chinchwad",
+  "277318": "Aizawl",
+  "250543": "Berhampur",
+  "250501": "Cuttack",
+  "250467": "Rourkela",
+  "248325": "Mohali (S.A.S. Nagar)",
+  "249694": "Gangtok",
+  "252294": "Greater Chennai",
+  "305330": "Cyberabad",
+  "251664": "Greater Hyderabad",
+  "305331": "Malkajgiri",
+  "251691": "Greater Warangal",
+  "249785": "Agartala",
+  "248459": "Haldwani-Kathgodam",
+  "248441": "Kotdwar"
+ },
+ "districts": {
+  "248485": [
+   50
+  ],
+  "251664": [
+   507
+  ]
+ },
+ "add": [
+  {
+   "state": "telangana",
+   "name": "Kothagudem",
+   "districts": [
+    690
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "telangana",
+   "name": "Mahabubnagar",
+   "districts": [
+    512
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "telangana",
+   "name": "Mancherial",
+   "districts": [
+    684
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "telangana",
+   "name": "Nalgonda",
+   "districts": [
+    514
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "tamil-nadu",
+   "name": "Namakkal",
+   "districts": [
+    580
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "tamil-nadu",
+   "name": "Tiruvannamalai",
+   "districts": [
+    593
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "assam",
+   "name": "Silchar",
+   "districts": [
+    282
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "assam",
+   "name": "Dibrugarh",
+   "districts": [
+    286
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "punjab",
+   "name": "Barnala",
+   "districts": [
+    605
+   ],
+   "why": "Listed as a corporation by Wikipedia and the state; LGD still shows the earlier type"
+  },
+  {
+   "state": "delhi",
+   "name": "Delhi",
+   "districts": [],
+   "why": "Merged Municipal Corporation of Delhi, May 2022"
+  }
+ ],
+ "geonames": {
+  "Kadapa": [
+   "Cuddapah"
+  ],
+  "Eluru": [
+   "Ellore"
+  ],
+  "Mangalagiri Tadepalli": [
+   "Mangalagiri"
+  ],
+  "Rajamahendravaram": [
+   "Rajahmundry"
+  ],
+  "Greater Visakhapatnam": [
+   "Visakhapatnam"
+  ],
+  "Chhapra": [
+   "Chapra"
+  ],
+  "Motihari": [
+   "Mothihari"
+  ],
+  "Munger": [
+   "Monghyr"
+  ],
+  "Greater Hyderabad": [
+   "Hyderabad"
+  ],
+  "Delhi": [
+   "New Delhi"
+  ],
+  "Mehsana": [
+   "Mahesana"
+  ],
+  "Gurugram": [
+   "Gurgaon"
+  ],
+  "Dharamshala": [
+   "Dharamsala"
+  ],
+  "Medininagar": [
+   "Daltonganj"
+  ],
+  "Ballari": [
+   "Bellary"
+  ],
+  "Belagavi": [
+   "Belgaum"
+  ],
+  "Bengaluru Central": [
+   "Bengaluru"
+  ],
+  "Bengaluru East": [
+   "Bengaluru"
+  ],
+  "Bengaluru North": [
+   "Bengaluru"
+  ],
+  "Bengaluru South": [
+   "Bengaluru"
+  ],
+  "Bengaluru West": [
+   "Bengaluru"
+  ],
+  "Davanagere": [
+   "Davangere"
+  ],
+  "Hubballi-Dharwad": [
+   "Hubli"
+  ],
+  "Kalaburagi": [
+   "Gulbarga"
+  ],
+  "Mangaluru": [
+   "Mangalore"
+  ],
+  "Mysuru": [
+   "Mysore"
+  ],
+  "Shivamogga": [
+   "Shimoga"
+  ],
+  "Tumakuru": [
+   "Tumkur"
+  ],
+  "Vijayapura": [
+   "Bijapur"
+  ],
+  "Kochi": [
+   "Cochin"
+  ],
+  "Katni": [
+   "Murwara"
+  ],
+  "Sagar": [
+   "Saugor"
+  ],
+  "Ahilyanagar": [
+   "Ahmadnagar"
+  ],
+  "Chhatrapati Sambhajinagar": [
+   "Aurangabad"
+  ],
+  "Bhiwandi Nizampur": [
+   "Bhiwandi"
+  ],
+  "Chandrapur": [
+   "Chanda"
+  ],
+  "Dhule": [
+   "Dhulia"
+  ],
+  "Mumbai (Brihanmumbai)": [
+   "Mumbai"
+  ],
+  "Kalyan-Dombivli": [
+   "Kalyan"
+  ],
+  "Mira-Bhayandar": [
+   "Bhayandar"
+  ],
+  "Nanded-Waghala": [
+   "Nanded"
+  ],
+  "Pimpri-Chinchwad": [
+   "Pimpri"
+  ],
+  "Sangli-Miraj-Kupwad": [
+   "Sangli"
+  ],
+  "Vasai-Virar": [
+   "Virar"
+  ],
+  "Bhubaneswar": [
+   "Bhubaneshwar"
+  ],
+  "Berhampur": [
+   "Brahmapur"
+  ],
+  "Rourkela": [
+   "Raurkela"
+  ],
+  "Mohali (S.A.S. Nagar)": [
+   "Mohali"
+  ],
+  "Greater Chennai": [
+   "Chennai"
+  ],
+  "Kancheepuram": [
+   "Kanchipuram"
+  ],
+  "Karaikudi": [
+   "Karaikkudi"
+  ],
+  "Thanjavur": [
+   "Tanjore"
+  ],
+  "Greater Warangal": [
+   "Warangal"
+  ],
+  "Ayodhya": [
+   "Ajodhya"
+  ],
+  "Mathura-Vrindavan": [
+   "Mathura"
+  ],
+  "Prayagraj": [
+   "Allahabad"
+  ],
+  "Shahjahanpur": [
+   "Shahjanpur"
+  ],
+  "Haldwani-Kathgodam": [
+   "Haldwani"
+  ],
+  "Kotdwar": [
+   "Kotdwara"
+  ],
+  "Howrah": [
+   "Haora"
+  ],
+  "Kothagudem": [
+   "Kottagudem"
+  ],
+  "Mahabubnagar": [
+   "Mahbubnagar"
+  ],
+  "Mancherial": [
+   "Mancheral"
+  ],
+  "Risali": [
+   "Bhilai"
+  ],
+  "Manesar": [
+   "Gurgaon"
+  ],
+  "Bidhannagar": [
+   "Baranagar"
+  ]
+ },
+ "points": {
+  "253166": [
+   86.18545,
+   22.80278
+  ],
+  "305330": [
+   78.30196,
+   17.49313
+  ],
+  "305331": [
+   78.52633,
+   17.44781
+  ],
+  "Delhi": [
+   77.2148,
+   28.62137
+  ]
+ },
+ "_near": "GeoNames has no entry for Risali, Manesar, Bidhannagar and Adityapur, so the neighbouring town's position is used."
+}

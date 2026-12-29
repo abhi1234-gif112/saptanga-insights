@@ -728,7 +728,11 @@
  "district_names": {
   "129": "Barabanki",
   "164": "Maharajganj",
-  "182": "Siddharthnagar"
+  "182": "Siddharthnagar",
+  "350": "Cuttack",
+  "373": "Sundargarh",
+  "749": "NTR",
+  "760": "Manendragarh-Chirmiri-Bharatpur"
  },
  "result_names": {
   "Andaman and Nicobar Islands": [

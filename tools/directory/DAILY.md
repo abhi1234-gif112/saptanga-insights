@@ -56,3 +56,11 @@ Search for changes since yesterday among MPs of live states (death, resignation,
 
 ## Stage 2: assembly constituencies
 When all stage 1 states are live, add one page per assembly constituency, state by state in election order, at `/insights/directory/<state>/assembly/<seat>/`: sitting MLA and party, every winner with party and margin (data: `data/state_assemblies.db.gz` in the results repo), reservation, its Lok Sabha seat and district, map where a current outline exists, sources and "last verified". Extend the generator and verify.py, keep the same design and rules, link the pages from the Lok Sabha seat, district and state pages. Build one state first, publish it, and give Abhi the link. If a state's pages would push one sitemap past 45,000 URLs, split it.
+
+Manipur is the model (live 30 Dec 2026). For each state:
+1. `python3 -I tools/directory/prepare_assembly.py RAW/results "State Name" slug FIRST_YEAR`. FIRST_YEAR is the first election on today's boundaries (usually the first after the 2008 order). Explain every `CHECK name` line.
+2. Add the state to `data/current_mlas.json`: names, `changes` (deaths, resignations, by-elections, party changes the assembly has recorded), `expect` (seats won by party, from an independent source), `sources`, `verified`.
+3. Build, covers, build, verify, look, publish, and record it under `stage2_assembly_seats.live` in the queue.
+
+## Municipal corporations
+`prepare_municipal.py RAW CITIES_JSON` writes `data/municipal.json` (run it after `prepare_data.py` for each new state, so its cities appear on the state map). CITIES_JSON is `data/cities_in.json` (GeoNames, CC BY 4.0). Corrections live in `data/municipal_rules.json`. Mayors go in `data/mayors.json`, one whole state at a time and only when two places agree; Wikipedia's all-India mayor list has errors.

@@ -185,5 +185,5 @@ for slug in STATES:
             if l != r and geo[l].intersection(geo[r]).area > 800 * 2500: o[str(l)].append(int(r))
         return {k: sorted(v) for k, v in o.items()}
     dump(f"state_{slug}.json", {"name": name, "slug": slug, "lgd": code, "districts": sorted(D.values(), key=lambda d: d["name"]),
-         "segments": sorted(seg.values(), key=lambda x: x["no"]), "map_seats": mp, "map_districts": mq,
+         "segments": sorted(seg.values(), key=lambda x: x["no"]), "map_seats": mp, "map_districts": mq, "box": [round(float(v)) for v in box],
          "near_seats": near(p, "pc_no"), "near_districts": near(q, "id")})

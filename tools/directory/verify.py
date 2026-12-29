@@ -14,6 +14,15 @@ for st, seats in chk.items():
 for st, want in chk["party_seats"].items():
     got = Counter(r[7][0][1] for r in res if r[0] == 2024 and r[1] == st)
     if any(got[p] != n for p, n in want.items()): bad.append(f"party totals {st} {got}")
+cities, mlas, mayors = J("municipal.json"), J("current_mlas.json"), J("mayors.json"); slugs = {s["name"]: s["slug"] for s in J("states.json")}
+if len(cities) != 279 or any("xy" not in c for c in cities): bad.append(f"municipal corporations: {len(cities)}, expected 279 each with a position")  # change 279 only with a source
+for st, m in mlas.items():
+    if st == "note": continue
+    a = J(f"assembly_{slugs[st]}.json")["seats"]; got = Counter(h[0][2] for h in a.values())
+    if dict(got) != m["expect"] or set(a) != set(m["names"]): bad.append(f"assembly winners {st} {got}")
+    if not all((D / slugs[st] / "assembly").glob("*/index.html")) or len(list((D / slugs[st] / "assembly").glob("*/index.html"))) != len(a): bad.append(f"assembly pages {st}")
+for st, m in mayors.items():
+    if st != "note" and set(m["mayors"]) != {c["name"] for c in cities if c["state"] == slugs[st]}: bad.append(f"mayors {st}: names do not match the corporations")
 pages = {p: p.read_text() for p in D.rglob("index.html")}
 titles, descs = Counter(), Counter()
 ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}

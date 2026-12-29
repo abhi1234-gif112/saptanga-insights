@@ -1,0 +1,152 @@
+{
+ "note": "Sitting MLAs, same layout as current_mps.json. names = winners of the latest assembly general election.",
+ "Manipur": {
+  "assembly": "12th Manipur Legislative Assembly",
+  "result_day": "10 March 2022",
+  "names": {
+   "1": "Thokchom Lokeshwar Singh",
+   "2": "Nongthombam Biren Singh",
+   "3": "Leishangthem Susindro Meitei",
+   "4": "Sheikh Noorul Hassan",
+   "5": "Thongam Biswajit Singh",
+   "6": "Lourembam Rameshwor Meetei",
+   "7": "Thounaojam Shyamkumar",
+   "8": "Khongbantabam Ibomcha",
+   "9": "Khumukcham Joykisan Singh",
+   "10": "Khwairakpam Raghumani Singh",
+   "11": "Rajkumar Imo Singh",
+   "12": "Nishikant Sapam",
+   "13": "Yumnam Khemchand Singh",
+   "14": "Thokchom Satyabrata Singh",
+   "15": "Thangjam Arunkumar",
+   "16": "Heikham Dingo Singh",
+   "17": "Sorokhaibam Rajen Singh",
+   "18": "Sapam Ranjan Singh",
+   "19": "Sapam Kunjakeswor (Keba) Singh",
+   "20": "Karam Shyam",
+   "21": "Sagolshem Kebi Devi",
+   "22": "Khuraijam Loken Singh",
+   "23": "Kongkham Robindro Singh",
+   "24": "Thounaojam Basanta Kumar Singh",
+   "25": "Irengbam Nalini Devi",
+   "26": "Konthoujam Govindas Singh",
+   "27": "Thongam Shanti Singh",
+   "28": "Tongbram Robindro Singh",
+   "29": "Sanasam Premchandra Singh",
+   "30": "Mohd Abdul Nasir",
+   "31": "Okram Ibobi Singh",
+   "32": "Keisham Meghachandra Singh",
+   "33": "Thokchom Radheshyam Singh",
+   "34": "Paonam Brojen Singh",
+   "35": "Surjakumar Okram",
+   "36": "Usham Deben Singh",
+   "37": "Mayanglambam Rameshwar Singh",
+   "38": "Yumnam Radheshyam Singh",
+   "39": "Kangujam Ranjit Singh",
+   "40": "Achab Uddin",
+   "41": "SS. Olish",
+   "42": "Letpao Haokip",
+   "43": "Leishiyo Keishing",
+   "44": "Ram Muivah",
+   "45": "Khashim Vashum",
+   "46": "Kimneo Haokip Hangshing",
+   "47": "J Kumo Sha",
+   "48": "Losii Dikho",
+   "49": "N. Kayisii",
+   "50": "Nemcha Kipgen",
+   "51": "Haokholet Kipgen",
+   "52": "Awangbow Newmai",
+   "53": "Janghemlung Panmei",
+   "54": "Dinganglung Gangmei",
+   "55": "Ngursanglur Sanate",
+   "56": "Vungzagin Valte",
+   "57": "Letzamang Haokip",
+   "58": "L.M. Khaute",
+   "59": "Paolienlal Haokip",
+   "60": "Chinlunthang"
+  },
+  "changes": {
+   "9": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Janata Dal (United). The Speaker accepted the merger of five of its members into the BJP on 2 September 2022."
+   },
+   "15": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Janata Dal (United). The Speaker accepted the merger of five of its members into the BJP on 2 September 2022."
+   },
+   "40": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Janata Dal (United). The Speaker accepted the merger of five of its members into the BJP on 2 September 2022."
+   },
+   "55": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Janata Dal (United). The Speaker accepted the merger of five of its members into the BJP on 2 September 2022."
+   },
+   "58": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Janata Dal (United). The Speaker accepted the merger of five of its members into the BJP on 2 September 2022."
+   },
+   "4": {
+    "note": "Elected in 2022 for the National People's Party. Joined the BJP on 23 December 2026, according to news reports. The assembly's own member list still showed the earlier position on 30 December 2026, so that is what we show."
+   },
+   "12": {
+    "note": "Elected in 2022 as an independent. Joined the BJP on 23 December 2026, according to news reports. The assembly's own member list still showed the earlier position on 30 December 2026, so that is what we show."
+   },
+   "19": {
+    "vacant": "20 November 2026",
+    "note": "Sapam Kunjakeswor (Keba) Singh of the BJP, elected in 2022, died on 20 November 2026."
+   },
+   "49": {
+    "vacant": "18 January 2025",
+    "note": "N. Kayisii of the National People's Party, elected in 2022, died on 18 January 2025."
+   },
+   "56": {
+    "vacant": "20 February 2026",
+    "note": "Vungzagin Valte of the BJP, elected in 2022, died on 20 February 2026."
+   }
+  },
+  "verified": "2026-12-30",
+  "expect": {
+   "BJP": 32,
+   "NPEP": 7,
+   "JD(U)": 6,
+   "INC": 5,
+   "NPF": 5,
+   "IND": 3,
+   "KPA": 2
+  },
+  "party_fix": {
+   "1990|MPP": [
+    "Manipur Peoples Party",
+    "ECI's 1990 party list expands MPP as Mahabharath People's Party, but the MPP that won seats was the Manipur Peoples Party"
+   ],
+   "2017|NEINDP": [
+    "North East India Development Party",
+    ""
+   ]
+  },
+  "no_map": "The open outline file for assembly seats is misplaced around Imphal, so this map shows the district instead.",
+  "sources": [
+   [
+    "Manipur Legislative Assembly: members of the 12th assembly",
+    "https://assembly.mn.gov.in/members"
+   ],
+   [
+    "Manipur Legislative Assembly bulletin, 2 September 2022: merger of JD(U) members",
+    "https://assembly.mn.gov.in/user/pages/files/bulletin/part-ii/No.%2017%20Merger%20of%20JD(U)%20Members%20to%20BJP.pdf"
+   ],
+   [
+    "Wikipedia: 12th Manipur Assembly (changes since 2022)",
+    "https://en.wikipedia.org/wiki/12th_Manipur_Assembly"
+   ],
+   [
+    "EastMojo, 20 November 2026: death of the Patsoi MLA",
+    "https://eastmojo.com/manipur/2026/11/20/manipur-mla-sapam-kunjakeswor-singh-dies-in-delhi/"
+   ],
+   [
+    "The News Mill, 24 December 2026: two MLAs join the BJP",
+    "https://thenewsmill.com/2026/12/suspended-npp-and-independent-mlas-join-bjp-in-manipur/"
+   ]
+  ]
+ }
+}

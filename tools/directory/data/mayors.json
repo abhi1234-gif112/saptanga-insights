@@ -1,0 +1,91 @@
+{
+ "note": "Mayors and their party, only for states where the current mayor was confirmed in two places. Do not copy Wikipedia's all-India list as it stands: on 30 Dec 2026 it named one person as mayor of two Andhra Pradesh cities and gave a mayor's party for Kapurthala that does not fit the ward result.",
+ "Uttar Pradesh": {
+  "verified": "2026-12-30",
+  "elected": "May 2023",
+  "mayors": {
+   "Agra": [
+    "Hemlata Divakar",
+    "BJP"
+   ],
+   "Aligarh": [
+    "Prashant Singhal",
+    "BJP"
+   ],
+   "Ayodhya": [
+    "Girish Pati Tripathi",
+    "BJP"
+   ],
+   "Bareilly": [
+    "Umesh Gautam",
+    "BJP"
+   ],
+   "Firozabad": [
+    "Kamini Rathore",
+    "BJP"
+   ],
+   "Ghaziabad": [
+    "Sunita Dayal",
+    "BJP"
+   ],
+   "Gorakhpur": [
+    "Manglesh Srivastava",
+    "BJP"
+   ],
+   "Jhansi": [
+    "Bihari Lal Arya",
+    "BJP"
+   ],
+   "Kanpur": [
+    "Pramila Pandey",
+    "BJP"
+   ],
+   "Lucknow": [
+    "Sushma Kharakwal",
+    "BJP"
+   ],
+   "Mathura-Vrindavan": [
+    "Vinod Agarwal",
+    "BJP"
+   ],
+   "Meerut": [
+    "Harikant Ahluwalia",
+    "BJP"
+   ],
+   "Moradabad": [
+    "Vinod Agrawal",
+    "BJP"
+   ],
+   "Prayagraj": [
+    "Ganesh Kesarwani",
+    "BJP"
+   ],
+   "Saharanpur": [
+    "Ajay Kumar Singh",
+    "BJP"
+   ],
+   "Shahjahanpur": [
+    "Archana Verma",
+    "BJP"
+   ],
+   "Varanasi": [
+    "Ashok Tiwari",
+    "BJP"
+   ]
+  },
+  "sources": [
+   [
+    "Wikipedia: 2023 Uttar Pradesh local elections",
+    "https://en.wikipedia.org/wiki/2023_Uttar_Pradesh_local_elections"
+   ],
+   [
+    "Wikipedia: list of current Indian mayors",
+    "https://en.wikipedia.org/wiki/List_of_current_Indian_mayors"
+   ],
+   [
+    "Zee News: BJP wins all 17 mayoral seats, 2023",
+    "https://zeenews.india.com/india/live-updates/up-municipal-corporation-election-results-2023-uttar-pradesh-nagar-nikay-chunav-civic-urban-local-body-polls-mayors-ghaziabad-shahjahanpur-aligarh-kanpur-yogi-adityanath-akhilesh-yadav-bjp-sp-bsp-2606732/amp"
+   ]
+  ]
+ }
+}
