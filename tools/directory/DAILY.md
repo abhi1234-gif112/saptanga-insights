@@ -68,3 +68,9 @@ City outlines, area and position are written by the same script (sources and exc
 
 ## Assembly layer on a state map
 Off by default. Before switching it on, test the open outline file: every seat must lie at least 80% inside its own district and Lok Sabha seat, and the Chief Electoral Officer's list must agree. If it passes, add the state to `ac_map` in rules.json (`drop` for rows of another state, `gap` for a missing seat) and read the `moved` and `CHECK assembly outline` lines. If it fails (Manipur), add a sentence to `no_ac_map`.
+
+## Assembly election results
+`prepare_assembly_history.py RAW/results` writes `data/assembly_elections.json` for all states. Run it again after each assembly election, once the results repository has the new ECI file. When a state gets its MLA pages, check `reserved` (SC and ST counts) against ECI's latest result file: the outline file's reservations have errors.
+
+## Page layout
+Long pages are split into tabs by `panels()` in build.py. The stylesheet address carries a version (`?v=`), so style changes reach phones at once: keep it.

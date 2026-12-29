@@ -23,6 +23,8 @@ for st, m in mlas.items():
     if st == "note": continue
     a = J(f"assembly_{slugs[st]}.json")["seats"]; got = Counter(h[0][2] for h in a.values())
     if dict(got) != m["expect"] or set(a) != set(m["names"]): bad.append(f"assembly winners {st} {got}")
+    rv = Counter(s["res"] for s in J(f"state_{slugs[st]}.json")["segments"] if s["res"])
+    if dict(rv) != m["reserved"]: bad.append(f"assembly reservations {st} {rv}")
     if not all((D / slugs[st] / "assembly").glob("*/index.html")) or len(list((D / slugs[st] / "assembly").glob("*/index.html"))) != len(a): bad.append(f"assembly pages {st}")
 for st, m in mayors.items():
     if st != "note" and set(m["mayors"]) != {c["name"] for c in cities if c["state"] == slugs[st]}: bad.append(f"mayors {st}: names do not match the corporations")

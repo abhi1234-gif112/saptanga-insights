@@ -221,7 +221,8 @@
  "stage2_assembly_seats": {
   "note": "Starts when every stage 1 state is live. One page per assembly constituency, same order, starting with the live states whose election is nearest.",
   "live": {
-   "manipur": "2026-12-30"
+   "manipur": "2026-12-30",
+   "uttar-pradesh": "2026-12-30"
   }
  },
  "stage3_mayors": {

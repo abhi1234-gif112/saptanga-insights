@@ -88,6 +88,22 @@ def svg(u, X0, Y1, k, tol, nd):
 for i, u in geo.items():
     m = out[i]; m["d"] = svg(u, x0, y1, k, 250, 2)
     if m["state"] in BOX: b = BOX[m["state"]]; m["sd"] = svg(u, b[0], b[3], 1000 / (b[2] - b[0]), 120, 1)
+# all-India district map under the cities, same frame as map_india.json
+q = gpd.read_parquet(RAW / "geo/SOI_Districts.parquet").to_crs(7755).reset_index(drop=True); q["i"] = q.index.astype(int)
+with tempfile.TemporaryDirectory() as td:
+    q[["i", "geometry"]].to_file(f"{td}/a.geojson", driver="GeoJSON", COORDINATE_PRECISION=0)
+    subprocess.run([str(RAW / "node_modules/.bin/mapshaper"), f"{td}/a.geojson", "-snap", "-simplify", "visvalingam", "weighted", "0.22%", "keep-shapes", "-o", f"{td}/b.geojson", "format=geojson"], check=True, capture_output=True)
+    fs = json.load(open(f"{td}/b.geojson"))["features"]
+dm = {}
+for f in fs:
+    if not f["geometry"]: continue
+    g = f["geometry"]; dm[f["properties"]["i"]] = "".join("M" + "L".join(f"{round((x - x0) * k, 1):g} {round((y1 - y) * k, 1):g}" for x, y in r[:-1]) + "Z" for z in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]) for r in z)
+qb = q.buffer(0)
+for i, m in enumerate(out):
+    pt = geo[i].representative_point() if i in geo else Point(m["xy"][0] / k + x0, y1 - m["xy"][1] / k)
+    m["di"] = [int(qb.distance(pt).idxmin())]
+    if i in geo: m["di"] = sorted({*m["di"], *(int(n) for n in qb.index[qb.intersects(geo[i])] if qb[n].intersection(geo[i]).area > .3 * qb[n].area)})  # Delhi, Mumbai
+(H / "map_india_districts.json").write_text(json.dumps(dm, separators=(",", ":")) + "\n"); print("district map", len(dm), "of", len(q), "shapes,", len({n for m in out for n in m["di"]}), "with a corporation")
 print("outlines", len(geo), "| none:", [m["name"] for i, m in enumerate(out) if i not in geo], "| no population:", sum(not m["pop"] for m in out), "| no wards:", [m["name"] for m in out if not m["wards"]])
 (H / "municipal.json").write_text("[\n" + ",\n".join(json.dumps(m, ensure_ascii=False) for m in out) + "\n]\n")
 print(len(out), "corporations,", sum("xy" in m for m in out), "with a position", dict(collections.Counter(m["state"] for m in out)))

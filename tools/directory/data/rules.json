@@ -65,6 +65,22 @@
    "24": {
     "pc": 5,
     "why": "Layer lists Noorpur under Moradabad; Wikipedia, villageinfo.in and others list it under Nagina, which otherwise has only four segments"
+   },
+   "373": {
+    "res": "SC",
+    "why": "Reservation as in ECI's 2022 result file; the outline file has it wrong"
+   },
+   "376": {
+    "res": "",
+    "why": "Reservation as in ECI's 2022 result file; the outline file has it wrong"
+   },
+   "402": {
+    "res": "ST",
+    "why": "Reservation as in ECI's 2022 result file; the outline file has it wrong"
+   },
+   "403": {
+    "res": "ST",
+    "why": "Reservation as in ECI's 2022 result file; the outline file has it wrong"
    }
   },
   "Manipur": {
@@ -525,7 +541,11 @@
   "Abc": "JP (as printed by ECI)",
   "Akhil Bhartiya Lok Tantrik Congress": "Akhil Bharatiya Loktantrik Congress",
   "Indian National Congress (Org)": "Indian National Congress (Organisation)",
-  "Bharatiya Lok Dal": "Janata Party (Bharatiya Lok Dal symbol)"
+  "Bharatiya Lok Dal": "Janata Party (Bharatiya Lok Dal symbol)",
+  "Nirbal Indian Shoshit Hamara Aam Dal": "NISHAD Party",
+  "Suheldev Bhartiya Samaj Party": "Suheldev Bharatiya Samaj Party",
+  "Jansatta Dal Loktantrik": "Jansatta Dal (Loktantrik)",
+  "Telugu Desam": "Telugu Desam Party"
  },
  "by_party": {
   "SP": "Samajwadi Party",
@@ -541,7 +561,12 @@
   "SSP": "Samyukta Socialist Party",
   "CPI": "Communist Party of India",
   "SOC": "Socialist Party",
-  "JNP": "Janata Party"
+  "JNP": "Janata Party",
+  "NINSHAD": "NISHAD Party",
+  "BHRS": "Bharat Rashtra Samithi",
+  "ZPM": "Zoram People's Movement",
+  "TVK": "Tamilaga Vettri Kazhagam",
+  "JS": "Bharatiya Jana Sangh"
  },
  "eci_seats": {
   "Andaman and Nicobar Islands": [

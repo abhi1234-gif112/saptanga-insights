@@ -147,6 +147,824 @@
     "The News Mill, 24 December 2026: two MLAs join the BJP",
     "https://thenewsmill.com/2026/12/suspended-npp-and-independent-mlas-join-bjp-in-manipur/"
    ]
-  ]
+  ],
+  "bye_note": "By-elections are not listed here yet.",
+  "reserved": {
+   "SC": 1,
+   "ST": 19
+  }
+ },
+ "Uttar Pradesh": {
+  "assembly": "18th Uttar Pradesh Legislative Assembly",
+  "result_day": "10 March 2022",
+  "names": {
+   "1": "Umar Ali Khan",
+   "2": "Mukesh Choudhary",
+   "3": "Rajeev Gumber",
+   "4": "Ashu Malik",
+   "5": "Brijesh",
+   "6": "Devender Kumar Nim",
+   "7": "Kirat Singh",
+   "8": "Nahid Hasan",
+   "9": "Ashraf Ali Khan",
+   "10": "Persann Kumar",
+   "11": "Rajpal Singh Baliyan",
+   "12": "Pankaj Kumar Malik",
+   "13": "Anil Kumar",
+   "14": "Kapil Dev Agarwal",
+   "15": "Vikram Singh",
+   "16": "Chandan Chauhan",
+   "17": "Tasleem Ahmad",
+   "18": "Manoj Kumar Paras",
+   "19": "Kunwar Sushant Singh",
+   "20": "Ashok Kumar Rana",
+   "21": "Omkumar",
+   "22": "Suchi",
+   "23": "Swami Omvesh",
+   "24": "Ram Avatar Singh",
+   "25": "Kamal Akhtar",
+   "26": "Navab Jan",
+   "27": "Mohd Nasir",
+   "28": "Ritesh Kumar Gupta",
+   "29": "Zia Ur Rehman",
+   "30": "Mohammad Faheem Irfan",
+   "31": "Gulab Debi",
+   "32": "Pinki Singh",
+   "33": "Iqbal Mehmood",
+   "34": "Mohammad Abdullah Azam Khan",
+   "35": "Naseer Ahmad Khan",
+   "36": "Baldev Singh Aulakh",
+   "37": "Mohammad Azam Khan",
+   "38": "Rajbala Singh",
+   "39": "Rajeev Kumar",
+   "40": "Samarpal Singh",
+   "41": "Mehboob Ali",
+   "42": "Mahendra",
+   "43": "Ghulam Mohammad",
+   "44": "Atul Pradhan",
+   "45": "Dinesh",
+   "46": "Shahid Manzoor",
+   "47": "Amit Agarwal",
+   "48": "Rafiq Ansari",
+   "49": "Dr. Somendra Singh Tomar",
+   "50": "Ajay Kumar",
+   "51": "Krishan Pal Malik",
+   "52": "Yogesh Dhama",
+   "53": "Nandkishor",
+   "54": "Ajit Pal Tyagi",
+   "55": "Sunil Kumar Sharma",
+   "56": "Atul Garg",
+   "57": "Dr. Manju Shiwach",
+   "58": "Dharmesh Singh Tomar",
+   "59": "Vijaypal (Aadhti)",
+   "60": "Harendra Singh",
+   "61": "Pankaj Singh",
+   "62": "Tejpal Singh Nagar",
+   "63": "Dhirendra Singh",
+   "64": "Lakshmi Raj",
+   "65": "Pradeep Kumar Chaudhary",
+   "66": "Devendra Singh Lodhi",
+   "67": "Sanjay Kumar Sharma",
+   "68": "Chandrapal Singh",
+   "69": "Anil Sharma",
+   "70": "Minakshi Singh",
+   "71": "Anoop Pradhan",
+   "72": "Thakur Jaiveer Singh",
+   "73": "Sandeep Kumar Singh",
+   "74": "Ravendra Pal Singh",
+   "75": "Anil Parashar",
+   "76": "Mukta Raja",
+   "77": "Rajkumar Sahyogi",
+   "78": "Anjula Singh Mahaur",
+   "79": "Pradeep Kumar Singh",
+   "80": "Birendra Singh Rana",
+   "81": "Laxmi Narayan",
+   "82": "Rajesh Chaudhary",
+   "83": "Meghshyam",
+   "84": "Shrikant Sharma",
+   "85": "Puran Prakash",
+   "86": "Dr. Dharmpal Singh",
+   "87": "Dr. G S Dharmesh",
+   "88": "Yogendra Upadhyaya",
+   "89": "Purshottam Khandelwal",
+   "90": "Baby Rani Maurya",
+   "91": "Babulal",
+   "92": "Bhagwan Singh Kushwaha",
+   "93": "Chhotey Lal Verma",
+   "94": "Rani Pakshalika Singh",
+   "95": "Prem Pal Singh Dhangar",
+   "96": "Sachin Yadav",
+   "97": "Manish Asija",
+   "98": "Mukesh Verma",
+   "99": "Sarvesh Singh",
+   "100": "Devendra Singh",
+   "101": "Hariom",
+   "102": "Nadira Sultan",
+   "103": "Satyapal Singh Rathore",
+   "104": "Vipin kumar David",
+   "105": "Virendra Singh Lodhi",
+   "106": "Sanjeev Kumar",
+   "107": "Jayveer Singh",
+   "108": "Ram Naresh Agnihotri",
+   "109": "Eng. Brajesh Katheriya",
+   "110": "Akhilesh Yadav",
+   "111": "Ramkhiladi Singh",
+   "112": "Ashutosh Maurya",
+   "113": "Brajesh Yadav",
+   "114": "Harish Chandra",
+   "115": "Mahesh Chandra Gupta",
+   "116": "Himanshu Yadav",
+   "117": "Rajeev Singh",
+   "118": "Ataur Rehman",
+   "119": "Dr. D. C. Verma",
+   "120": "Shazil Islam Ansari",
+   "121": "Dr. M. P. Arya",
+   "122": "Prof. Shyam Bihari Lal",
+   "123": "Dr. Raghavendra Sharma",
+   "124": "Dr Arun Kumar",
+   "125": "Sanjeev Agarwal",
+   "126": "Dharmpal Singh",
+   "127": "Sanjay Singh Gangwar",
+   "128": "Jaydrath",
+   "129": "Baburam",
+   "130": "Vivek Kumar Verma",
+   "131": "Veer Vikram Singh",
+   "132": "Hari Prakash Verma",
+   "133": "Salona Kushwaha",
+   "134": "Chetram",
+   "135": "Suresh Kumar Khanna",
+   "136": "Manvendra Singh",
+   "137": "Harvinder Kumar Sahni",
+   "138": "Shashank Verma",
+   "139": "Arvind Giri",
+   "140": "Manju Tyagi",
+   "141": "Vinod Shankar Awasthi",
+   "142": "Yogesh Verma",
+   "143": "Saurabh Singh",
+   "144": "Lokendra Pratap Singh",
+   "145": "Shashank Trivedi",
+   "146": "Rakesh Rathour",
+   "147": "Suresh Rahi",
+   "148": "Anil Kumar Verma",
+   "149": "Nirmal Verma",
+   "150": "Gyan Tiwari",
+   "151": "Asha Maurya",
+   "152": "Manish Rawat",
+   "153": "Ramkrishna Bhargava",
+   "154": "Madhavendra Pratap Singh",
+   "155": "Rajni Tiwari",
+   "156": "Nitin Agarwal",
+   "157": "Shyam Prakash",
+   "158": "Prabhash Kumar",
+   "159": "Ashish Kumar Singh",
+   "160": "Rampal Verma",
+   "161": "Alka Singh",
+   "162": "Shrikant Katiyar",
+   "163": "Bamba Lal",
+   "164": "Brajesh Kumar",
+   "165": "Pankaj Gupta",
+   "166": "Ashutosh Shukla",
+   "167": "Anil Kumar Singh",
+   "168": "Jai Devi",
+   "169": "Yogesh Shukla",
+   "170": "Rajeshwar Singh",
+   "171": "Armaan Khan",
+   "172": "Dr. Neeraj Bora",
+   "173": "Ashutosh Tandon",
+   "174": "Ravidas Mehrotra",
+   "175": "Brajesh Pathak",
+   "176": "Amresh Kumar",
+   "177": "Shyam Sunder",
+   "178": "Mayankeshwar Sharan Singh",
+   "179": "RAHUL RAJPOOT",
+   "180": "Aditi Singh",
+   "181": "Ashok Kumar",
+   "182": "Devendra Pratap Singh",
+   "183": "Manoj Kumar Pandey",
+   "184": "Suresh Kumar",
+   "185": "Rakesh Pratap Singh",
+   "186": "Maharaji Prajapati",
+   "187": "Mohd Tahir Khan",
+   "188": "Vinod Singh",
+   "189": "Raj Prasad Upadhyay",
+   "190": "Sitaram Verma",
+   "191": "Rajesh Kumar Gautam",
+   "192": "Dr. SURABHI",
+   "193": "Sushil Kumar Shakya",
+   "194": "Major Sunil Dutt Dwivedi",
+   "195": "Nagendra Singh Rathour",
+   "196": "Archana Pandey",
+   "197": "Kailash Rajput",
+   "198": "Asim Arun",
+   "199": "Shivpal Singh Yadav",
+   "200": "Sarita Bhadauriya",
+   "201": "Raghvendra Kumar Singh",
+   "202": "Rekha Verma",
+   "203": "Pradeep Kumar Yadav",
+   "204": "Gudiya Katheriya",
+   "205": "Poonam Sankhwar",
+   "206": "Pratibha Shukla",
+   "207": "Ajit Singh Pal",
+   "208": "Rakesh Sachan",
+   "209": "Rahul Bachha",
+   "210": "Abhijeet Singh Sanga",
+   "211": "Neelima Katiyar",
+   "212": "Surendra Maithani",
+   "213": "Haji Irfan Solanki",
+   "214": "Amitabh Bajpai",
+   "215": "Mahesh Trivedi",
+   "216": "Mohammad Hasan",
+   "217": "Satish Mahana",
+   "218": "Saroj Kureel",
+   "219": "Mool Chandra Singh",
+   "220": "Vinod Chaturvedi",
+   "221": "Gauri Shankar",
+   "222": "Rajeev SinghParichha",
+   "223": "Ravi Sharma",
+   "224": "Dr Rashmi Arya",
+   "225": "Jawahar Lal Rajput",
+   "226": "Ramratan Kushwaha",
+   "227": "Manohar Lal",
+   "228": "Dr. Manoj Kumar Prajapati",
+   "229": "Manisha",
+   "230": "Rakesh Kumar Goswami",
+   "231": "Brijbhushan Rajput",
+   "232": "Ramkesh Nishad",
+   "233": "Vishambhar Singh Yadav",
+   "234": "Ommani Varma",
+   "235": "Prakash Dwivedi",
+   "236": "Anil Kumar Anil Pradhan",
+   "237": "Avinash Chandra Dwivedi",
+   "238": "Rajendra Singh Patel",
+   "239": "Jay Kumar Singh Jaiki",
+   "240": "Chandra Prakash",
+   "241": "Vikas Gupta",
+   "242": "Usha Maurya",
+   "243": "Krishna Paswan",
+   "244": "Aradhana Mishra",
+   "245": "Vinod Kumar",
+   "246": "Raghuraj Pratap Singh",
+   "247": "Jeet Lal",
+   "248": "Rajendra Kumar",
+   "249": "Ram Singh",
+   "250": "R. K. Verma",
+   "251": "Dr. Pallavi Patel",
+   "252": "Indrajeet Saroj",
+   "253": "Pooja Pal",
+   "254": "Guru Prasad Maurya",
+   "255": "Geeta Shastri (Pasi)",
+   "256": "Praveen Patel",
+   "257": "Vijama Yadav",
+   "258": "Hakim Lal Bind",
+   "259": "Sandeep Singh",
+   "260": "Piyush Ranjan Nishad",
+   "261": "Sidharth Nath Singh",
+   "262": "Harshvardhan Bajpai",
+   "263": "Nand Gopal Gupta",
+   "264": "Vachaspati",
+   "265": "Rajmani",
+   "266": "Sakendra Pratap",
+   "267": "Fareed Mahfooz Kidwai",
+   "268": "Dharmraj Singh Yadav",
+   "269": "Gaurav Kumar",
+   "270": "Satish Chandra Sharma",
+   "271": "Ram Chandra Yadav",
+   "272": "Dinesh Rawat",
+   "273": "Awadhesh Prasad",
+   "274": "Amit Singh Chauhan",
+   "275": "Ved Prakash Gupta",
+   "276": "Abhay Singh",
+   "277": "Lalji Verma",
+   "278": "Ram Murti Verma",
+   "279": "Tribhuwan Dutt",
+   "280": "Rakesh Pandey",
+   "281": "Ram Achal Rajbhar",
+   "282": "Saroj Sonkar",
+   "283": "Ram Niwas Verma",
+   "284": "Mariya",
+   "285": "Sureshwar Singh",
+   "286": "Anupma Jaiswal",
+   "287": "Subhash Tripathi",
+   "288": "Anand Kumar Yadav",
+   "289": "Indrani Devi",
+   "290": "Ram Feran",
+   "291": "Kailash Nath",
+   "292": "Dr. Shiv Pratap Yadav",
+   "293": "Rampratap Verma",
+   "294": "Paltoo Ram",
+   "295": "Vinay Kumar",
+   "296": "Prateek Bhushan Singh",
+   "297": "Bawan Singh",
+   "298": "Ajay",
+   "299": "Prem Nrayan Pandey",
+   "300": "Ramapati Shastri",
+   "301": "Prabhat Kumar Verma",
+   "302": "Vinay Verma",
+   "303": "Shyamdhani Rahi",
+   "304": "Jai Pratap Singh",
+   "305": "Mata Prasad Pandey",
+   "306": "Saiyada Khatoon",
+   "307": "Ajay Singh",
+   "308": "Kavindra Chaudhary",
+   "309": "Rajendra Prasad Chaudhary",
+   "310": "Mahendra Nath Yadav",
+   "311": "Dudhram",
+   "312": "Anil Kumar Tripathi",
+   "313": "Ankur Tiwari",
+   "314": "Ganesh Chandra",
+   "315": "Virendra Chaudhary",
+   "316": "Rishi Tripathi",
+   "317": "Premsagar Patel",
+   "318": "Jay Mangal",
+   "319": "Gyanendra Singh",
+   "320": "Fateh Bahadur",
+   "321": "Mahendra Pal Singh",
+   "322": "Yogi Adityanath",
+   "323": "Bipin Singh",
+   "324": "Pradeep Shukla",
+   "325": "Shriram Chauhan",
+   "326": "Sarvan Kumar Nishad",
+   "327": "Dr. Vimlesh Paswan",
+   "328": "Rajesh Tripathi",
+   "329": "Viveka Nand Pandey",
+   "330": "Manish Kumar",
+   "331": "Asim Kumar",
+   "332": "Surendra Kumar Kushwaha",
+   "333": "Panchanand Pathak (P.N. Pathak)",
+   "334": "Mohan Verma",
+   "335": "Vinay Prakash Gond",
+   "336": "Jai Prakash Nishad",
+   "337": "Shalabh Mani Tripathi",
+   "338": "Surya Pratap Shahi",
+   "339": "Surendra Chaurasia",
+   "340": "Sabhakunwar",
+   "341": "Bijaylaxmi Gautam",
+   "342": "Deepak Kumar Mishra",
+   "343": "Dr. Sangram Yadav",
+   "344": "Nafees Ahmad",
+   "345": "Hriday Narayan Singh Patel",
+   "346": "Akhilesh",
+   "347": "Durga Prasad Yadav",
+   "348": "Alam Badi",
+   "349": "Ramakant Yadav",
+   "350": "Kamlakant Rajbhar",
+   "351": "Bechai",
+   "352": "Puja",
+   "353": "Ram Bilash Chauhan",
+   "354": "Dara Singh Chauhan",
+   "355": "Rajendra Kumar",
+   "356": "Abbas Ansari",
+   "357": "Hansu Ram",
+   "358": "Umashankar Singh",
+   "359": "Ziyauddin Rizvi",
+   "360": "Sangram Singh",
+   "361": "Daya Shankar Singh",
+   "362": "Ketakee Singh",
+   "363": "Jai Prakash Anchal",
+   "364": "Ramesh Chandra Mishra",
+   "365": "Ramesh",
+   "366": "Girish Chandra Yadav",
+   "367": "Lucky Yadav",
+   "368": "Pankaj",
+   "369": "Dr. Ragini",
+   "370": "Dr R.K. Patel",
+   "371": "Jagdish Narayan",
+   "372": "Tufani Saroj",
+   "373": "Bedi",
+   "374": "Ankit Bharti",
+   "375": "Jaikishan",
+   "376": "Virendra Kumar Yadav",
+   "377": "Om Prakash Rajbhar",
+   "378": "SUHAIB",
+   "379": "Om Prakash",
+   "380": "Ramesh Jaiswal",
+   "381": "Prabhu Narayan Singh Yadav",
+   "382": "Sushil Singh",
+   "383": "Kailash",
+   "384": "Awadhesh Kumar Singh",
+   "385": "Tribhuwan Ram",
+   "386": "Anil Rajbhar",
+   "387": "Dr. Sunil Patel",
+   "388": "Ravindra Jaiswal",
+   "389": "Dr. Neelkanth Tiwari",
+   "390": "Saurabh Srivastava",
+   "391": "Neel Ratan Singh",
+   "392": "Zahid",
+   "393": "Vipul Dubey",
+   "394": "Dinanath Bhashkar",
+   "395": "Rahul Prakash Kol",
+   "396": "Ratnakar Mishra",
+   "397": "Dr. Vinod Kumar Bind",
+   "398": "Anurag Singh",
+   "399": "Rama Shankar Singh",
+   "400": "Dr. Anil Kumar Maurya",
+   "401": "Bhupesh Chaubey",
+   "402": "Sanjeev Kumar Gond",
+   "403": "Ramdular"
+  },
+  "changes": {
+   "15": {
+    "mla": "Madan Bhaiya",
+    "party": "RLD",
+    "elected": "8 December 2022",
+    "note": "Madan Bhaiya of the Rashtriya Lok Dal won a by-election in 2022, after the seat fell vacant in November 2022, when Vikram Singh was disqualified."
+   },
+   "37": {
+    "mla": "Akash Saxena",
+    "party": "BJP",
+    "elected": "8 December 2022",
+    "note": "Akash Saxena of the BJP won a by-election in 2022, after the seat fell vacant in October 2022, when Mohammad Azam Khan was disqualified."
+   },
+   "139": {
+    "mla": "Aman Giri",
+    "party": "BJP",
+    "elected": "November 2022",
+    "note": "Aman Giri of the BJP won a by-election in 2022, after Arvind Giri died in September 2022."
+   },
+   "34": {
+    "mla": "Shafeek Ahmed Ansari",
+    "party": "ADAL",
+    "elected": "May 2023",
+    "note": "Shafeek Ahmed Ansari of the Apna Dal (Soneylal) won a by-election in 2023, after the seat fell vacant in February 2023, when Mohammad Abdullah Azam Khan was disqualified."
+   },
+   "395": {
+    "mla": "Rinki Kol",
+    "party": "ADAL",
+    "elected": "2023",
+    "note": "Rinki Kol of the Apna Dal (Soneylal) won a by-election in 2023, after Rahul Prakash Kol died in February 2023."
+   },
+   "136": {
+    "mla": "Arvind Kumar Singh",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Arvind Kumar Singh of the BJP won a by-election in 2024, after Manvendra Singh died in January 2024.",
+    "margin": 16795
+   },
+   "173": {
+    "mla": "O. P. Srivastava",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "O. P. Srivastava of the BJP won a by-election in 2024, after Ashutosh Tandon died in November 2023.",
+    "margin": 53887
+   },
+   "292": {
+    "mla": "Rakesh Kumar Yadav",
+    "party": "SP",
+    "elected": "4 June 2024",
+    "note": "Rakesh Kumar Yadav of the Samajwadi Party won a by-election in 2024, after Shiv Pratap Yadav died in January 2024.",
+    "margin": 9437
+   },
+   "16": {
+    "mla": "Mithlesh Pal",
+    "party": "RLD",
+    "elected": "23 November 2024",
+    "note": "Mithlesh Pal of the Rashtriya Lok Dal won a by-election in 2024, after Chandan Chauhan was elected to the Lok Sabha.",
+    "margin": 30796
+   },
+   "29": {
+    "mla": "Ramveer Singh",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Ramveer Singh of the BJP won a by-election in 2024, after Zia Ur Rehman was elected to the Lok Sabha.",
+    "margin": 144791
+   },
+   "56": {
+    "mla": "Sanjeev Sharma",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Sanjeev Sharma of the BJP won a by-election in 2024, after Atul Garg was elected to the Lok Sabha.",
+    "margin": 69351
+   },
+   "71": {
+    "mla": "Surender Diler",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Surender Diler of the BJP won a by-election in 2024, after Anoop Pradhan was elected to the Lok Sabha.",
+    "margin": 38393
+   },
+   "110": {
+    "mla": "Tej Pratap Singh Yadav",
+    "party": "SP",
+    "elected": "23 November 2024",
+    "note": "Tej Pratap Singh Yadav of the Samajwadi Party won a by-election in 2024, after Akhilesh Yadav was elected to the Lok Sabha.",
+    "margin": 14801
+   },
+   "213": {
+    "mla": "Naseem Solanki",
+    "party": "SP",
+    "elected": "23 November 2024",
+    "note": "Naseem Solanki of the Samajwadi Party won a by-election in 2024, after the seat fell vacant in June 2024, when Haji Irfan Solanki was disqualified.",
+    "margin": 8564
+   },
+   "256": {
+    "mla": "Deepak Patel",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Deepak Patel of the BJP won a by-election in 2024, after Praveen Patel was elected to the Lok Sabha.",
+    "margin": 11305
+   },
+   "277": {
+    "mla": "Dharmraj Nishad",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Dharmraj Nishad of the BJP won a by-election in 2024, after Lalji Verma was elected to the Lok Sabha.",
+    "margin": 34514
+   },
+   "397": {
+    "mla": "Suchismita Maurya",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Suchismita Maurya of the BJP won a by-election in 2024, after Dr. Vinod Kumar Bind was elected to the Lok Sabha.",
+    "margin": 4922
+   },
+   "273": {
+    "mla": "Chandrabhanu Paswan",
+    "party": "BJP",
+    "elected": "February 2025",
+    "note": "Chandrabhanu Paswan of the BJP won a by-election in 2025, after Awadhesh Prasad was elected to the Lok Sabha."
+   },
+   "69": {
+    "vacant": "2 September 2026",
+    "note": "Anil Sharma of the BJP, elected in 2022, died on 2 September 2026."
+   },
+   "93": {
+    "vacant": "24 September 2026",
+    "note": "Chhotey Lal Verma of the BJP, elected in 2022, died on 24 September 2026."
+   },
+   "122": {
+    "vacant": "2 January 2026",
+    "note": "Shyam Bihari Lal of the BJP, elected in 2022, died on 2 January 2026."
+   },
+   "348": {
+    "vacant": "22 July 2026",
+    "note": "Alam Badi of the Samajwadi Party, elected in 2022, died on 22 July 2026."
+   },
+   "358": {
+    "vacant": "5 August 2026",
+    "note": "Umashankar Singh of the Bahujan Samaj Party, elected in 2022, died on 5 August 2026."
+   },
+   "354": {
+    "vacant": "20 November 2025",
+    "note": "Dara Singh Chauhan, elected in 2022 for the Samajwadi Party, resigned in July 2023. Sudhakar Singh of the Samajwadi Party won the by-election and died on 20 November 2025."
+   },
+   "403": {
+    "vacant": "8 January 2026",
+    "note": "Ramdular of the BJP, elected in 2022, was disqualified in December 2023. Vijay Singh Gond of the Samajwadi Party won the by-election and died on 8 January 2026."
+   },
+   "183": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Samajwadi Party. Moved to the BJP in May 2024."
+   },
+   "185": {
+    "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
+   },
+   "219": {
+    "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
+   },
+   "276": {
+    "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
+   },
+   "253": {
+    "note": "Elected in 2022 for the Samajwadi Party, which expelled her in August 2025. The seat is shown with the party that won it."
+   }
+  },
+  "byes": {
+   "15": [
+    [
+     "2022",
+     "Madan Bhaiya",
+     "RLD",
+     "",
+     "",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "2022",
+     "Akash Saxena",
+     "BJP",
+     "",
+     "",
+     null
+    ]
+   ],
+   "139": [
+    [
+     "2022",
+     "Aman Giri",
+     "BJP",
+     "",
+     "",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "2023",
+     "Shafeek Ahmed Ansari",
+     "ADAL",
+     "",
+     "",
+     null
+    ]
+   ],
+   "395": [
+    [
+     "2023",
+     "Rinki Kol",
+     "ADAL",
+     "",
+     "",
+     null
+    ]
+   ],
+   "354": [
+    [
+     "2023",
+     "Sudhakar Singh",
+     "SP",
+     "",
+     "",
+     null
+    ]
+   ],
+   "136": [
+    [
+     "2024",
+     "Arvind Kumar Singh",
+     "BJP",
+     "Avadhesh Kumar Verma",
+     "SP",
+     16795
+    ]
+   ],
+   "173": [
+    [
+     "2024",
+     "O. P. Srivastava",
+     "BJP",
+     "Mukesh Chauhan",
+     "INC",
+     53887
+    ]
+   ],
+   "292": [
+    [
+     "2024",
+     "Rakesh Kumar Yadav",
+     "SP",
+     "Shailesh Kumar Singh",
+     "BJP",
+     9437
+    ]
+   ],
+   "403": [
+    [
+     "2024",
+     "Vijay Singh Gond",
+     "SP",
+     "Saravan Kumar",
+     "BJP",
+     3208
+    ]
+   ],
+   "16": [
+    [
+     "2024",
+     "Mithlesh Pal",
+     "RLD",
+     "Sumbul Rana",
+     "SP",
+     30796
+    ]
+   ],
+   "29": [
+    [
+     "2024",
+     "Ramveer Singh",
+     "BJP",
+     "Mohammad Rizwan",
+     "SP",
+     144791
+    ]
+   ],
+   "56": [
+    [
+     "2024",
+     "Sanjeev Sharma",
+     "BJP",
+     "Singh Raj Jatav",
+     "SP",
+     69351
+    ]
+   ],
+   "71": [
+    [
+     "2024",
+     "Surender Diler",
+     "BJP",
+     "Charu Kain",
+     "SP",
+     38393
+    ]
+   ],
+   "110": [
+    [
+     "2024",
+     "Tej Pratap Singh Yadav",
+     "SP",
+     "Anujesh Pratap Singh",
+     "BJP",
+     14801
+    ]
+   ],
+   "213": [
+    [
+     "2024",
+     "Naseem Solanki",
+     "SP",
+     "Suresh Awasthi",
+     "BJP",
+     8564
+    ]
+   ],
+   "256": [
+    [
+     "2024",
+     "Deepak Patel",
+     "BJP",
+     "Mohammad Mujtaba Siddiqui",
+     "SP",
+     11305
+    ]
+   ],
+   "277": [
+    [
+     "2024",
+     "Dharmraj Nishad",
+     "BJP",
+     "Shobhawati Verma",
+     "SP",
+     34514
+    ]
+   ],
+   "397": [
+    [
+     "2024",
+     "Suchismita Maurya",
+     "BJP",
+     "Jyoti Bind",
+     "SP",
+     4922
+    ]
+   ],
+   "273": [
+    [
+     "2025",
+     "Chandrabhanu Paswan",
+     "BJP",
+     "",
+     "",
+     null
+    ]
+   ]
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "verified": "2026-12-30",
+  "expect": {
+   "BJP": 255,
+   "SP": 111,
+   "ADAL": 12,
+   "RLD": 8,
+   "SBSP": 6,
+   "NINSHAD": 6,
+   "INC": 2,
+   "JDL": 2,
+   "BSP": 1
+  },
+  "party_fix": {},
+  "sources": [
+   [
+    "Wikipedia: 18th Uttar Pradesh Assembly (changes since 2022)",
+    "https://en.wikipedia.org/wiki/18th_Uttar_Pradesh_Assembly"
+   ],
+   [
+    "Netakaun: Uttar Pradesh MLA list (cross-check)",
+    "https://netakaun.com/en/uttar-pradesh/vidhayak-list"
+   ],
+   [
+    "Wikipedia: 2024 by-elections to the Uttar Pradesh assembly",
+    "https://en.wikipedia.org/wiki/2024_Uttar_Pradesh_Legislative_Assembly_by-elections"
+   ],
+   [
+    "ANI, 14 October 2026: three MLAs join the BJP",
+    "https://www.aninews.in/news/national/politics/3-sp-rebel-mlas-rakesh-pratap-singh-abhay-singh-vinod-chaturvedi-join-bjp-today20261014173941/"
+   ]
+  ],
+  "reserved": {
+   "SC": 84,
+   "ST": 2
+  }
  }
 }
