@@ -34,7 +34,7 @@ for p, t in pages.items():
     n = str(p.relative_to(R))
     titles[re.search("<title>(.*?)</title>", t)[1]] += 1; descs[re.search('name="description" content="(.*?)"', t)[1]] += 1
     for u in re.findall(r'href="(/insights/[^"]*)"', t):
-        path, _, frag = u.partition("#"); f = R / path[len("/insights/"):]; f = f / "index.html" if path.endswith("/") else f
+        path, _, frag = u.partition("#"); path = path.split("?")[0]; f = R / path[len("/insights/"):]; f = f / "index.html" if path.endswith("/") else f
         if not f.exists(): bad.append(f"{n}: broken link {u}")
         elif frag and f in ids and frag not in ids[f]: bad.append(f"{n}: missing anchor {u}")
         if f in pages and f != p: linked.add(f)
