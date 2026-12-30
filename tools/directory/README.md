@@ -11,6 +11,7 @@ kamalkavin96/LocalGovDirectoryIndia was checked and not used: it holds no data f
 
 ## Files
 - `prepare_data.py` turns raw downloads into `data/*.json`. `build.py` and `verify.py` need only plain Python.
+- `seat_finder.js` + `build_finder()` in build.py: the seat finder page. Its data file is written on every build from the same rows as the state pages, so there is nothing to update by hand. Keep it to facts: no ratings, forecasts or labels such as "safe" or "weak" seats.
 - `data/current_mps.json`: sitting MPs. Put by-election winners, vacancies and party changes in `changes`, and update `verified`.
 - `data/byelections.json`: by-elections, which ECI general-election reports leave out.
 - `data/rules.json`: spelling aliases, corrections to source errors (each with its reason), ECI seat counts.

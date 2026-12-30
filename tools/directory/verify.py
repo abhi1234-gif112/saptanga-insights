@@ -31,6 +31,17 @@ for st, m in mlas.items():
     if not all((D / slugs[st] / "assembly").glob("*/index.html")) or len(list((D / slugs[st] / "assembly").glob("*/index.html"))) != len(a): bad.append(f"assembly pages {st}")
 for st, m in mayors.items():
     if st != "note" and set(m["mayors"]) != {c["name"] for c in cities if c["state"] == slugs[st]}: bad.append(f"mayors {st}: names do not match the corporations")
+fd = json.loads((D / "seat-finder/seats.json").read_text()); fr = [dict(zip(fd["cols"], r)) for r in fd["rows"]]; al = {"AIADMK": "ADMK", "CPIM": "CPM", "TRS": "BHRS"}
+if sum(r["h"] == "L" for r in fr) != 543: bad.append("seat finder: not 543 Lok Sabha seats")
+for i, s in enumerate(fd["states"]):
+    m = next((m for k, m in mlas.items() if k != "note" and slugs[k] == s["slug"]), None); rs = [r for r in fr if r["h"] == "A" and r["s"] == i]
+    if m and Counter(r["wparty"] for r in rs) != Counter({al.get(k, k): v for k, v in m["expect"].items()}): bad.append(f"seat finder: winners by party differ in {s['slug']}")
+    if m and {str(r["no"]) for r in rs if r["flag"] == "v"} != {k for k, c in m["changes"].items() if c.get("vacant")}: bad.append(f"seat finder: vacant seats differ in {s['slug']}")
+for r in fr:
+    if (r["margin"] is not None and not (0 <= r["margin"] <= r["votes"] and 0 < r["share"] <= 100)) or (r["turnout"] or 0) > 100: bad.append(f"seat finder: impossible figures {r['name']} {r['year']}")
+    if r["hist"][0] != [r["year"], r["wparty"]]: bad.append(f"seat finder: history of {r['name']} does not start with the last election")
+    f = D / fd["states"][r["s"]]["slug"] / ("assembly" if r["h"] == "A" else "") / r["u"] / "index.html"
+    if not f.exists(): bad.append(f"seat finder: no page for {r['name']}")
 pages = {p: p.read_text() for p in D.rglob("index.html")}
 titles, descs = Counter(), Counter()
 ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}
@@ -41,6 +52,8 @@ for p, t in pages.items():
     for u in re.findall(r'href="(/insights/[^"]*)"', t):
         path, _, frag = u.partition("#"); path = path.split("?")[0]; f = R / path[len("/insights/"):]; f = f / "index.html" if path.endswith("/") else f
         if not f.exists(): bad.append(f"{n}: broken link {u}")
+        elif path == "/insights/directory/seat-finder/" and frag:  # a saved search, not an anchor
+            if frag.removeprefix("s=") not in slugs.values(): bad.append(f"{n}: unknown state in seat finder link {u}")
         elif frag and f in ids and frag not in ids[f]: bad.append(f"{n}: missing anchor {u}")
         if f in pages and f != p: linked.add(f)
     for u in re.findall(r'<img[^>]* src="/insights/([^"?]*)"', t):

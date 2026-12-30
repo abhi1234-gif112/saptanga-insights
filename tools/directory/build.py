@@ -21,7 +21,7 @@ E = lambda s: html.escape(str(s), quote=True)
 RULES, RES, ELE, STATES, INDIA, CODES, MPS, BYE = (J(n) for n in ("rules.json", "results.json", "elections.json", "states.json",
     "map_india.json", "party_codes.json", "current_mps.json", "byelections.json"))
 MLAS, MAYORS, CITY = J("current_mlas.json"), J("mayors.json"), J("municipal.json")
-MUNI, AEU = BASE + "municipal-corporations/", BASE + "assembly-elections/"
+MUNI, AEU, FINDU = BASE + "municipal-corporations/", BASE + "assembly-elections/", BASE + "seat-finder/"
 AEH, INDIAD = J("assembly_elections.json"), J("map_india_districts.json")
 SNAP = J("snapshot.json")["lgd_snapshot"]
 VER = max(v["verified"] for v in MPS.values() if isinstance(v, dict))  # set again for each state in build_state
@@ -102,6 +102,10 @@ CSS = BLOGCSS + """
 @media (max-width:640px){.pnav{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px -8px;padding:10px 16px;scrollbar-width:none}.pnav button{flex:none;padding:0 14px;font-size:14px}}
 .flat .gh{display:none}#ct th{white-space:normal;vertical-align:bottom}@media (max-width:640px){#ct{font-size:14px}#ct td,#ct th{padding:10px 6px}#ct td:first-child,#ct th:first-child{padding-left:12px}}.mapbox .lb text{stroke:#fff;font-weight:600}.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end}.ctl label{display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:18px;color:#5B6475}.ctl select{min-height:44px;padding:0 12px;border:1px solid #DCD6C8;border-radius:6px;background:#fff;font:inherit;font-size:15px;color:#0D254C}.ctl button{min-width:44px;min-height:44px;border:1px solid #DCD6C8;border-radius:6px;background:#fff;font:inherit;font-weight:600;color:#0D254C;cursor:pointer}#cm{touch-action:pan-y}#cm.z{cursor:grab;touch-action:none}.dt tr[id]{scroll-margin-top:120px}
 .sy{background:#fff;border:1px solid #DCD6C8;border-radius:4px;vertical-align:middle;margin-right:7px;object-fit:contain}.key .sy{margin:0 5px 0 0}.mp .pty{display:flex;align-items:center;gap:4px;margin-top:8px}.only-s{display:none!important}.ver{display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:#5B6475}.ver b{color:#0D254C;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{min-height:44px;padding:8px 16px;border:1px solid #DCD6C8;border-radius:6px;background:#fff;font:inherit;font-size:15px;line-height:20px;font-weight:600;color:#0D254C;cursor:pointer;text-align:left}.chip:hover{border-color:#0D254C}.chip:disabled{opacity:.5;cursor:default}.chip[hidden]{display:none}
+#app{display:flex;flex-direction:column;gap:32px}#app[hidden],#cmp[hidden]{display:none!important}.fnd{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.fnd select,.fnd .in{width:100%;min-width:0;min-height:44px;box-sizing:border-box}#sum{max-width:none}.pk{display:flex;align-items:center;justify-content:center;min-width:28px;min-height:32px}.pk input{width:20px;height:20px;accent-color:#0D254C}#ctab th{white-space:normal;font-size:15px;line-height:20px;vertical-align:top}#ctab td,#ctab th{min-width:130px}#ctab .lab{color:#5B6475;min-width:110px}
+@media print{body>:not(main),header,footer,.dark,.crumb,.pnav,.chips,#app>section:not(#cmp),.dwrap>section{display:none!important}#cmp{display:flex!important}.tw2{overflow:visible}}
+@media (max-width:640px){.fnd{grid-template-columns:repeat(2,minmax(0,1fr))}.fdt td:first-child,.fdt th:first-child{padding-left:4px;padding-right:0}}
 @media (max-width:880px){.two{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.dwrap h2{font-size:24px;line-height:30px}.dwrap p{font-size:16px;line-height:26px}.mp{padding:18px}.mp .who b{font-size:26px;line-height:32px}.tiles b{font-size:23px;line-height:30px}.tiles .stat{padding:14px}.dt td,.dt th{padding:10px}.hide-s{display:none}.only-s{display:block!important}.dt td,.dt th{padding-left:9px;padding-right:9px}.dt th{white-space:normal}.dt td.yr{width:1%}.dt td.yr+td{width:52%}.facts{grid-template-columns:minmax(110px,38%) minmax(0,1fr)}.facts dt,.facts dd{padding:10px 12px}}
 """
@@ -355,7 +359,7 @@ def build_state(st):
         return f'viewBox="{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}"', o + t
 
     # ---- seat pages
-    hist = defaultdict(list)
+    hist = defaultdict(list)  # also feeds the seat finder
     have_years = {(key(K, r[3]), r[0]) for r in rows}
     for r in rows + [r for r in parents if (key(K, r[3]), r[0]) not in have_years]:
         k = key(K, r[3])
@@ -365,6 +369,11 @@ def build_state(st):
     bysrc = [tuple(x) for x in BYE.get("sources", {}).get(K, [])]
     allrows = []
     for p in P.values():
+        r = latest[p["no"]]; w = r[7][0]; ch = p["ch"]
+        FIND.append(["L", K, p["no"], p["name"], slug(p["name"]), ", ".join(D[c]["name"] for c in p["ds"]), "", "" if p["res"] == "GEN" else p["res"], p["mp"], "" if p["vacant"] else fcode(2024, p["party"]), fflag(ch, ch.get("mp"), p["elected_as"]),
+                     2024, mp["names"][str(p["no"])], fcode(2024, w[1]), w[2], w[3], margin(r), nice(r[8][0][0]) if r[8] else "", fcode(2024, r[8][0][1]) if r[8] else "", r[6] or None, r[5] or None,
+                     [[h[0], fcode(h[0], h[7][0][1])] for h in sorted(hist[p["no"]], key=lambda h: -h[0]) if h[0] >= (redraw or 2009)][:4]])
+        for c in {p["party"], w[1]} | {z[1] for z in r[8][:1]}: FNAME.setdefault(fcode(2024, c), pany(c))
         no, nm = p["no"], p["name"]; r24 = latest[no]; hs = hist[no]; first = min(r[0] for r in hs)
         dn = [D[c]["name"] for c in p["ds"]]; m = margin(r24)
         items = [(r[0], 0, r) for r in hs] + [(int(b[1]), 1, b) for b in byes[no]]
@@ -623,6 +632,12 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
         c = A["changes"].get(str(s["no"]), {}); h = A["seats"][str(s["no"])]
         s["won"] = MLAS[K]["names"][str(s["no"])]
         s["code"] = c.get("party", h[0][2]); s["vac"] = c.get("vacant"); s["mla"] = "Vacant" if s["vac"] else c.get("mla", s["won"]); s["ch"] = c
+    for s in segs:
+        c, h = s["ch"], A["seats"][str(s["no"])]; y, _, w, v, sh, un, ru, el, tu = h[0]; opp = ru and not un
+        FIND.append(["A", K, s["no"], s["name"], slug(s["name"]), D[s["district"]]["name"] if s["district"] else "", P[s["pc"]]["name"], s["res"], s["mla"], "" if s["vac"] else fcode(Y, s["code"]), fflag(c, c.get("mla"), w),
+                     y, s["won"], fcode(y, w), v if opp else 0, sh if opp else 0, v - ru[2] if opp else None, nice(ru[0]) if opp else "", fcode(y, ru[1]) if opp else "", tu or None, el or None, [[x[0], fcode(x[0], x[2])] for x in h if x[0] >= 2007][:4]])
+        for x in h[:4]: FNAME.setdefault(fcode(x[0], x[2]), ap(x[0], x[2]))
+        for z in [s["code"]] + ([ru[1]] if opp else []): FNAME.setdefault(fcode(y, z), ap(Y, z))
     tag = lambda s: "Vacant" if s["vac"] else f"{ab(s['code'])} · {s['mla']}"
     for s in segs:
         no, nm = s["no"], s["name"]; h = A["seats"][str(no)]; d = D.get(s["district"]); p = P[s["pc"]]; top = h[0]; opp = top[6] and not top[5]; c = s["ch"]; first = h[-1][0]
@@ -669,7 +684,7 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
         amap = f'<section><h2>Assembly map of {E(N)}</h2><div class="mapbox">{sv_}<div class="read" aria-live="polite">Tap a seat to see its MLA</div><div class="key">{key_}</div></div><p class="sm">Colours show the party of the sitting MLA as of {day(VER)}. Dark lines mark Lok Sabha seats.{E(acgap(S))}</p></section>'
     p_party = f"""<section><h2>Seats by party</h2><div class="tw2"><table class="dt"><thead><tr><th>Party</th><th class="n">Won in {Y}</th><th class="n">Now</th></tr></thead><tbody>{tally}</tbody></table></div><p class="sm">"Now" is as of {day(VER)}. A change of party counts only when it is confirmed by the assembly or by both our sources. Each seat's page has the details.</p></section>"""
     p_seats = f"""<section id="seats"><h2>All {len(segs)} seats and MLAs</h2><label class="fld" style="max-width:420px"><span class="body-6 muted">Find a seat, MLA or district</span><input class="in" id="q" type="search" placeholder="Type a name" autocomplete="off"></label><div class="tw2"><table class="dt"><thead><tr><th class="n hide-s">No.</th><th>Seat and district</th><th>MLA and party</th><th class="n hide-s">{Y} margin</th></tr></thead><tbody>{rows}</tbody></table></div></section>"""
-    p_data = f"""<section><h2>Get the data</h2><p><a href="{AU}assembly-winners.csv" download>Download every winner since {A['years'][-1]} as a spreadsheet file (CSV)</a>. Please credit the Election Commission of India and SAPTANGA Labs.</p></section>"""
+    p_data = f"""<section><h2>Get the data</h2><p><a href="{FINDU}#s={st["slug"]}">Open {E(N)} in the seat finder</a> to filter by party, margin or district and compare seats.</p><p><a href="{AU}assembly-winners.csv" download>Download every winner since {A['years'][-1]} as a spreadsheet file (CSV)</a>. Please credit the Election Commission of India and SAPTANGA Labs.</p></section>"""
     p_hist = f'<section><h2>Every assembly election in {E(N)}</h2>{aetable(K)}<p class="sm">{aenote(K)}</p></section>'
     body = f"""<section><p>The {E(A['assembly'])} has {len(segs)} seats. {("Of these, " + listing([f"{'one is' if r[z] == 1 else f'{r[z]} are'} reserved for Scheduled {w}" for z, w in (("SC", "Castes"), ("ST", "Tribes")) if r[z]]) + ".") if r['SC'] or r['ST'] else "None of them is reserved."}{" " + E(A["extra"]) if A.get("extra") else ""} The last general election was in {Y}.{f" {len(vac)} seats are vacant today: " + listing(f'<a href="{s["url"]}">{E(s["name"])}</a>' for s in vac) + "." if len(vac) > 1 else ""}</p></section>
 {amap}
@@ -716,6 +731,61 @@ def build_cities(live):
 {CITYJS}"""
     il = {"@context": "https://schema.org", "@type": "ItemList", "name": "Municipal corporations of India", "numberOfItems": len(CITY), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{c["name"]}, {nm[c["state"]]}'} for i, c in enumerate(CITY)]}
     page(MUNI, f"Municipal Corporations in India: Map and List of All {len(CITY)}", f"Map and full list of India's {len(CITY)} municipal corporations by state, with the district each city is in and official sources.", "Directory", "Municipal corporations of India", f"All {len(CITY)} on one map, listed by state and district.", body, [("Municipal corporations", MUNI)], [il], "cover.jpg", True)
+
+# ---------------------------------------------------------------- seat finder
+FIND, FNAME = [], {}   # one row per seat, filled while the states are built
+FCOLS = "h s no name u district ls res member party flag year winner wparty votes share margin runner rparty turnout electors hist".split()
+def fcode(y, c):
+    """One code for a party that ECI's files list under two codes or that was only renamed."""
+    return {"AIADMK": "ADMK", "CPIM": "CPM", "TRS": "BHRS"}.get(c) or ("NPEP" if c == "NPP" and y >= 2013 else c)
+def fflag(ch, by, elected): return "v" if ch.get("vacant") else "b" if by else "p" if ch.get("party", elected) != elected else ""
+def build_finder(live):
+    global VER, STSRC
+    STSRC = []; VER = min([MPS[s["name"]]["verified"] for s in STATES] + [v["verified"] for v in MLAS.values() if isinstance(v, dict)])
+    due = {q["slug"] for q in J("queue.json")["stage1_lok_sabha_and_districts"] if "2027" in q["next_assembly_election"]}
+    nm = lambda s: s["name"].replace("The Dadra", "Dadra"); sts = sorted((s for s in STATES if s["slug"] in live), key=nm); ix = {s["name"]: i for i, s in enumerate(sts)}
+    rows = sorted([r[:1] + [ix[r[1]]] + r[2:] for r in FIND], key=lambda r: (r[0], r[1], r[2])); na, nl = (sum(r[0] == h for r in rows) for h in "AL")
+    used = {r[i] for r in rows for i in (9, 13, 18)} | {z[1] for r in rows for z in r[21]}
+    data = json.dumps({"cols": FCOLS, "states": [{"name": nm(s), "slug": s["slug"], "due": s["slug"] in due} for s in sts], "parties": {c: [FNAME.get(c) or pany(c), ab(c)] for c in sorted(used - {""})}, "rows": rows}, ensure_ascii=False, separators=(",", ":"))
+    d = OUT / "seat-finder"; d.mkdir(parents=True, exist_ok=True); (d / "seats.json").write_text(data)
+    js = (HERE / "seat_finder.js").read_text(); (d / "finder.js").write_text(js); h = lambda t: hashlib.md5(t.encode()).hexdigest()[:8]
+    sel = lambda i, l, o: f'<label>{l}<select id="f-{i}">' + "".join(f'<option value="{E(a)}">{E(b)}</option>' for a, b in o) + "</select></label>"
+    chip = lambda l, o: f"<button type=\"button\" class=\"chip\" data-set='{json.dumps(o)}'>{l}</button>"
+    body = f"""<section><p>Search all {inr(na)} assembly seats and {nl} Lok Sabha seats in one place. Filter by state, party, reservation or margin, compare seats side by side, and download the list for your own work.</p></section>
+<p id="wait" class="sm" role="status">Loading the seat list. This page needs JavaScript; without it, open a <a href="{BASE}">state page</a> instead.</p>
+<div id="app" data-src="{FINDU}seats.json?v={h(data)}" hidden>
+<section><h2>Quick searches</h2><div class="chips">{chip("Won by under 2%, states voting in 2027", {"s": "due", "m": "0-2"})}{chip("Party changed at the last election", {"w": "chg"})}{chip("Same party three times in a row", {"w": "3", "o": "M"})}{chip("Vacant assembly seats", {"k": "v", "o": "n"})}{chip("Lok Sabha seats won by under 2%", {"h": "L", "m": "0-2"})}{chip("Lowest turnout", {"o": "t"})}</div></section>
+<section><h2>Find seats</h2><div class="ctl fnd">
+{sel("h", "House", [("A", "Assembly (MLA)"), ("L", "Lok Sabha (MP)")])}
+{sel("s", "State", [("", "All states"), ("due", "States voting in 2027")] + [(s["slug"], nm(s)) for s in sts])}
+{sel("dt", "District", [("", "Pick one state first")])}
+{sel("p", "Party", [("", "All parties")])}
+{sel("as", "Show the party as", [("now", "Holding the seat now"), ("won", "Winner of the last election"), ("second", "Second in the last election")])}
+{sel("m", "Winning margin", [("", "Any margin"), ("0-1", "Under 1% of votes"), ("0-2", "Under 2%"), ("0-5", "Under 5%"), ("5-10", "5% to 10%"), ("10-20", "10% to 20%"), ("20-101", "20% or more")])}
+{sel("w", "Past winners", [("", "Any"), ("chg", "Party changed last time"), ("2", "Same party, last 2 or more"), ("3", "Same party, last 3 or more")])}
+{sel("r", "Reservation", [("", "All seats"), ("G", "General"), ("SC", "Scheduled Castes (SC)"), ("ST", "Scheduled Tribes (ST)")])}
+{sel("k", "Since the election", [("", "Any"), ("v", "Seat is vacant"), ("b", "By-election held"), ("p", "Member changed party")])}
+{sel("o", "Sort by", [("m", "Smallest margin first"), ("M", "Largest margin first"), ("t", "Lowest turnout first"), ("T", "Highest turnout first"), ("e", "Most registered voters first"), ("n", "State and seat number")])}
+<label>Name<input class="in" id="f-q" type="search" placeholder="Seat, person or district" autocomplete="off"></label></div>
+<div class="note" id="sum" aria-live="polite"></div>
+<div class="chips"><button type="button" class="chip" id="csv">Download this list (CSV)</button><button type="button" class="chip" id="cp">Copy link to this search</button><button type="button" class="chip" id="clr">Clear all filters</button></div>
+<p class="sm" id="pmsg" aria-live="polite">Tick up to 4 seats to compare them side by side.</p>
+<div class="tw2"><table class="dt fdt"><thead><tr><th></th><th>Seat</th><th>Member now</th><th class="n">Margin, last election</th><th class="hide-s">Result then</th><th class="n hide-s">Turnout</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="chips"><button type="button" class="chip" id="more" hidden>Show 100 more</button></div></section>
+<section id="cmp" hidden><h2>Compare seats</h2><div class="tw2"><table class="dt" id="ctab"></table></div><p class="sm">Source: Election Commission of India results, compiled in the SAPTANGA Political Directory (saptanga.com/insights/directory). Members last verified: {day(VER)}. Past results only, not a forecast.</p><div class="chips"><button type="button" class="chip" id="prt">Print or save as PDF</button><button type="button" class="chip" id="cclr">Clear comparison</button></div></section></div>
+<section><h2>How to read these figures</h2><ul class="src">
+<li><b>Margin, votes and turnout</b> are from the last general election to that house, not from later by-elections. The margin percentage is the lead over second place as a share of votes.</li>
+<li><b>Member now</b> includes by-elections and party changes confirmed by the Speaker or the assembly. Open a seat to see its notes and sources.</li>
+<li><b>Past winners</b> count general elections on today's boundaries only. Assam and Jammu and Kashmir have had one assembly and one Lok Sabha election on their present boundaries, so they do not appear in "party changed" or "same party" searches. Wins by independents are left out of both.</li>
+<li><b>Party splits:</b> the Shiv Sena and the Nationalist Congress Party each split after 2019. The Election Commission lists the two sides as separate parties, and so do we. Older wins stay with the original name.</li>
+<li><b>States voting in 2027</b> are Goa, Gujarat, Himachal Pradesh, Manipur, Punjab, Uttar Pradesh and Uttarakhand, where assembly polls are due that year. The Election Commission sets the dates.</li>
+<li>These are past results. They do not say who will win next time.</li></ul></section>
+{sources([(f"ECI statistical reports of assembly elections, compiled by Sameer Umralkar (MIT licence)", "https://github.com/sameerumralkar/india-lok-sabha-results")])}
+<script src="{FINDU}finder.js?v={h(js)}" defer></script>"""
+    assert {s["slug"] for s in STATES if s["slug"] in due} == {"goa", "gujarat", "himachal-pradesh", "manipur", "punjab", "uttar-pradesh", "uttarakhand"}, "states voting in 2027 changed: update the text"
+    ld = {"@context": "https://schema.org", "@type": "Dataset", "name": "Assembly and Lok Sabha seats of India: members, margins and past winners", "description": f"Current member, party, last result, margin and turnout for {inr(na)} assembly seats and {nl} Lok Sabha seats.", "url": SITE + FINDU, "creator": ORG, "dateModified": VER, "isAccessibleForFree": True}
+    page(FINDU, "Seat Finder: Compare Assembly and Lok Sabha Seats in India", f"Filter {inr(na)} assembly and {nl} Lok Sabha seats by state, party, margin and turnout. Compare seats side by side and download the list free.", "Directory", "Seat finder", "For candidates, party workers, consultants and reporters: every seat, ready to filter, compare and download.", body, [("Seat finder", FINDU)], [ld], "cover.jpg", True)
+    print("seat finder:", na, "assembly,", nl, "Lok Sabha"); return na, nl
 
 # ---------------------------------------------------------------- party symbols
 def build_symbols():
@@ -771,10 +841,11 @@ def build_hub(live):
     p_why = f"""<section><h2>Why seat maps change</h2><p>Seats are redrawn through delimitation. Today's boundaries mostly come from the 2008 order, which used the 2001 Census. Parliament passed a new delimitation law in December 2026, so these seats will change again. Read <a href="/insights/what-is-delimitation/">what is delimitation</a> and <a href="/insights/delimitation-commission/">how the Delimitation Commission works</a>.</p></section>"""
     p_ase = f'<section><h2>Latest assembly election in every state</h2>{latesttable(live)}<p class="sm">See <a href="{AEU}">every assembly election since 1951</a>, state by state.</p></section>'
     body = f"""<section><p>India elects 543 members to the Lok Sabha, the lower house of Parliament, from 28 states and 8 union territories. This directory shows who represents each seat today, who won it before, and which districts it covers. Pick a state on the map to start.</p>
+<p><a href="{FINDU}"><b>Open the seat finder</b></a> to filter, compare and download every assembly and Lok Sabha seat.</p>
 <div class="tiles"><div class="stat"><b>543</b><span class="body-6 muted">Lok Sabha seats</span></div><div class="stat"><b>84 + 47</b><span class="body-6 muted">reserved for SC and ST</span></div><div class="stat"><b>{nd}</b><span class="body-6 muted">districts</span></div><div class="stat"><b>36</b><span class="body-6 muted">states and union territories</span></div></div></section>
 <section><h2>Map of India</h2><div class="mapbox"><div class="tabs"><button type="button" class="tab on" data-lay="lay-i" aria-pressed="true">States</button><button type="button" class="tab" data-lay="lay-e" aria-pressed="false">Assembly winners</button><button type="button" class="tab" data-lay="lay-m" aria-pressed="false">Municipal corporations</button></div>{esvg}<svg viewBox="-6 -6 {INDIA['w'] + 12} {INDIA['h'] + 12:g}" id="lay-i" role="group" aria-label="States and union territories of India">{sv}</svg><svg id="lay-m" hidden viewBox="-6 -6 {INDIA['w'] + 12} {INDIA['h'] + 12:g}" role="group" aria-label="Municipal corporations of India">{indiacities()}</svg><div class="read" aria-live="polite">Tap a state on the map</div>
 <div class="key" data-key="lay-i">{'<span><i style="background:#F9C309"></i>Pages open now</span>' if not full else "Lok Sabha seats:"}<span><i style="background:#8FA3C0"></i>25 seats or more</span><span><i style="background:#B3C1D6"></i>10 to 24</span><span><i style="background:#CFD8E5"></i>Under 10</span></div><div class="key" data-key="lay-m" hidden>People in the district's corporation cities, 2011: {ckey()}</div><div class="key" data-key="lay-e" hidden>Largest party in the latest assembly election: {ekey}</div></div><p class="sm">Boundaries follow the Survey of India. "Assembly winners" shows the party that won the most seats, which is not always the party in government. To zoom in on cities, open the <a href="{MUNI}">municipal corporations map</a>.</p></section>
-<section><h2>{"All states and union territories" if full else "Open now"}</h2><ul class="links">{''.join(f'<li><a href="{s["url"]}">{E(s["show"])}<small>{plural(sum(s["n"]), "seat")}, {plural(s["districts"], "district")}</small></a></li>' for s in sts if s['slug'] in live)}<li><a href="{MUNI}">Municipal corporations<small>All {len(CITY)}, on a map and by state</small></a></li><li><a href="{AEU}">Assembly elections<small>Every state, since 1951</small></a></li><li><a href="{SYMU}">Party symbols<small>{len(SYMS)} parties</small></a></li></ul></section>
+<section><h2>{"All states and union territories" if full else "Open now"}</h2><ul class="links">{''.join(f'<li><a href="{s["url"]}">{E(s["show"])}<small>{plural(sum(s["n"]), "seat")}, {plural(s["districts"], "district")}</small></a></li>' for s in sts if s['slug'] in live)}<li><a href="{MUNI}">Municipal corporations<small>All {len(CITY)}, on a map and by state</small></a></li><li><a href="{AEU}">Assembly elections<small>Every state, since 1951</small></a></li><li><a href="{FINDU}">Seat finder<small>Filter, compare and download</small></a></li><li><a href="{SYMU}">Party symbols<small>{len(SYMS)} parties</small></a></li></ul></section>
 {panels([("st", "States", p_st), ("lse", "Lok Sabha elections", p_lse), ("ase", "Assembly elections", p_ase), ("maps", "Why maps change", p_why)])}
 {sources(AESRC)}"""
     sd = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "India Political Directory", "url": SITE + BASE, "publisher": ORG, "dateModified": VER, "about": {"@type": "Country", "name": "India"}},
@@ -805,7 +876,7 @@ def main():
     for sl in live: TWICE.update(slug(RULES["district_names"].get(str(d["code"]), d["name"])) + "-d" for d in J(f"state_{sl}.json")["districts"])
     for s in STATES:
         if s["slug"] in live: print(s["name"], build_state(s))
-    build_cities(live); build_assembly_elections(live); build_symbols(); build_hub(live)
+    build_cities(live); build_assembly_elections(live); build_symbols(); build_finder(live); build_hub(live)
     if not preview: sitemap()
     print(len(PAGES), "pages,", sum(i for _, i, _ in PAGES), "indexed")
 
