@@ -1,0 +1,1179 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+West Bengal,1,Mekliganj,2026,Dadhiram Ray,Bharatiya Janata Party,119109,29584,Adhikary Paresh Chandra
+West Bengal,1,Mekliganj,2021,Adhikary Paresh Chandra,All India Trinamool Congress,99338,14685,Dadhiram Ray
+West Bengal,1,Mekliganj,2016,Arghya Roy Pradhan (Bilu),All India Trinamool Congress,74823,6637,Paresh Chandra Adhikary
+West Bengal,1,Mekliganj,2011,Adhikary Paresh Chandra,All India Forward Bloc,72040,32632,Jayanta Kumar Ray
+West Bengal,2,Mathabhanga,2026,Nishith Pramanik,Bharatiya Janata Party,143340,57090,Dr. Sablu Barman
+West Bengal,2,Mathabhanga,2021,Sushil Barman,Bharatiya Janata Party,113249,26134,Girindra Nath Barman
+West Bengal,2,Mathabhanga,2016,Binay Krishna Barman,All India Trinamool Congress,96383,31918,Khagen Chandra Barman
+West Bengal,2,Mathabhanga,2011,Binay Krishna Barman,All India Trinamool Congress,78249,5324,Ananta Roy
+West Bengal,3,Coochbehar Uttar,2026,Sukumar Ray,Bharatiya Janata Party,155327,70384,Partha Pratim Ray
+West Bengal,3,Coochbehar Uttar,2021,Sukumar Roy,Bharatiya Janata Party,120483,14615,Binay Krishna Barman
+West Bengal,3,Coochbehar Uttar,2016,Nagendra Nath Roy,All India Forward Bloc,97629,12293,Parimal Barman
+West Bengal,3,Coochbehar Uttar,2011,Nagendra Nath Roy,All India Forward Bloc,84825,2197,Prasenjit Barman
+West Bengal,4,Coochbehar Dakshin,2026,Rathindra Bose,Bharatiya Janata Party,108482,23284,Avijit De Bhowmik
+West Bengal,4,Coochbehar Dakshin,2021,Nikhil Ranjan Dey,Bharatiya Janata Party,91560,4931,Avijit De Bhowmik
+West Bengal,4,Coochbehar Dakshin,2016,Mihir Goswami,All India Trinamool Congress,82849,18195,Debasis Banik
+West Bengal,4,Coochbehar Dakshin,2011,Akshay Thakur,All India Forward Bloc,72028,2863,Abdul Jalil Ahmed
+West Bengal,5,Sitalkuchi,2026,Sabitri Barman,Bharatiya Janata Party,144367,25278,Harihar Das
+West Bengal,5,Sitalkuchi,2021,Baren Chandra Barman,Bharatiya Janata Party,124955,17815,Partha Pratim Ray
+West Bengal,5,Sitalkuchi,2016,Hiten Barman,All India Trinamool Congress,101647,15483,Namadipti Adhikary
+West Bengal,5,Sitalkuchi,2011,Hiten Barman,All India Trinamool Congress,84651,257,Biswanath Pramanik
+West Bengal,6,Sitai,2026,Sangita Roy,All India Trinamool Congress,128188,2721,Ashutosh Barma
+West Bengal,6,Sitai,2021,Jagadish Chandra Barma Basunia,All India Trinamool Congress,117908,10112,Dipak Kumar Roy
+West Bengal,6,Sitai,2016,Jagadish Chandra Barma Basunia,All India Trinamool Congress,103410,25251,Keshab Chandra Ray
+West Bengal,6,Sitai,2011,Keshab Ch. Ray,Indian National Congress,79791,1577,Dipak Kumar Roy
+West Bengal,7,Dinhata,2026,Ajay Ray,Bharatiya Janata Party,138255,17447,Udayan Guha
+West Bengal,7,Dinhata,2021,Nisith Pramanik,Bharatiya Janata Party,116035,57,Udayan Guha
+West Bengal,7,Dinhata,2016,Udayan Guha,All India Trinamool Congress,100732,21793,Akshay Thakur
+West Bengal,7,Dinhata,2011,Udayan Guha,All India Forward Bloc,93050,30026,Dr. Md. Fazle Haque
+West Bengal,8,Natabari,2026,Girija Shankar Ray,Bharatiya Janata Party,126911,34613,Sailendra Nath Barma
+West Bengal,8,Natabari,2021,Mihir Goswami,Bharatiya Janata Party,111743,23440,Rabindra Nath Ghosh
+West Bengal,8,Natabari,2016,Rabindra Nath Ghosh,All India Trinamool Congress,93257,16157,Tamser Ali
+West Bengal,8,Natabari,2011,Rabindra Nath Ghosh,All India Trinamool Congress,81951,7565,Tamser Ali
+West Bengal,9,Tufanganj,2026,Malati Rava Roy,Bharatiya Janata Party,122525,26457,Shibsankar Paul
+West Bengal,9,Tufanganj,2021,Malati Rava Roy,Bharatiya Janata Party,114503,31198,Pranab Kumar Dey
+West Bengal,9,Tufanganj,2016,Fazal Karim Miah,All India Trinamool Congress,85052,15270,Shyamal Choudhury
+West Bengal,9,Tufanganj,2011,Arghya Roy Pradhan,All India Trinamool Congress,73721,6182,Dhananjoy Rava
+West Bengal,10,Kumargram,2026,Manoj Kumar Oraon,Bharatiya Janata Party,143044,52877,Rajeev Tirkey
+West Bengal,10,Kumargram,2021,Manoj Kumar Oraon,Bharatiya Janata Party,111974,11001,Leos Kujur (Urao)
+West Bengal,10,Kumargram,2016,James Kujur,All India Trinamool Congress,77668,6153,Manoj Kumar Oraon
+West Bengal,10,Kumargram,2011,Dasrath Tirkey,Revolutionary Socialist Party,71545,12581,Joachim Baxla
+West Bengal,11,Kalchini,2026,Bishal Lama,Bharatiya Janata Party,114759,37843,Birendra Bara (Oraon)
+West Bengal,11,Kalchini,2021,Bishal Lama,Bharatiya Janata Party,103104,28576,Passang Lama
+West Bengal,11,Kalchini,2016,Wilson Champramary,All India Trinamool Congress,62061,1511,Bishal Lama
+West Bengal,11,Kalchini,2011,Wilson Champramary,Independent,46455,7245,Binay Bhusan Kerketta
+West Bengal,12,Alipurduars,2026,Paritosh Das,Bharatiya Janata Party,143242,70420,Suman Kanjilal
+West Bengal,12,Alipurduars,2021,Suman Kanjilal,Bharatiya Janata Party,107333,16007,Sourav Chakraborty (Ghutis)
+West Bengal,12,Alipurduars,2016,Sourav Chakraborty(Ghutish),All India Trinamool Congress,89695,11958,Biswa Ranjan Sarkar
+West Bengal,12,Alipurduars,2011,Debaprasad Roy (Mithu),Indian National Congress,79605,6783,Kshiti Goswami
+West Bengal,13,Falakata,2026,Dipak Barman,Bharatiya Janata Party,134370,45999,Subhash Chandra Roy
+West Bengal,13,Falakata,2021,Dipak Barman,Bharatiya Janata Party,102993,3990,Subhash Chandra Roy
+West Bengal,13,Falakata,2016,Anil Adhikari,All India Trinamool Congress,86647,16839,Kshitish Chandra Ray
+West Bengal,13,Falakata,2011,Anil Adhikari,All India Trinamool Congress,77821,8046,Rabindra Nath Barman
+West Bengal,14,Madarihat,2026,Laxuman Limbu,Bharatiya Janata Party,102488,40910,Jayprakash Toppo
+West Bengal,14,Madarihat,2021,Manoj Tigga,Bharatiya Janata Party,90718,29685,Rajesh Lakra
+West Bengal,14,Madarihat,2016,Manoj Tigga,Bharatiya Janata Party,66989,22038,Padam Lama
+West Bengal,14,Madarihat,2011,Kumari Kujur,Revolutionary Socialist Party,42539,7909,Manoj Tigga
+West Bengal,15,Dhupguri,2026,Naresh Roy,Bharatiya Janata Party,134798,38550,Nirmal Chandra Roy
+West Bengal,15,Dhupguri,2021,Bishnu Pada Ray,Bharatiya Janata Party,104688,4355,Mitali Roy
+West Bengal,15,Dhupguri,2016,Mitali Roy,All India Trinamool Congress,90781,19264,Mamata Roy
+West Bengal,15,Dhupguri,2011,Mamata Roy,Communist Party of India (Marxist),73644,4238,Mina Barman
+West Bengal,16,Maynaguri,2026,Dalim Chandra Roy,Bharatiya Janata Party,147403,56503,Rammohan Ray
+West Bengal,16,Maynaguri,2021,Kaushik Roy,Bharatiya Janata Party,115306,11911,Manoj Roy
+West Bengal,16,Maynaguri,2016,Ananta Deb Adhikari,All India Trinamool Congress,100837,34907,Chhaya Dey (Roy)
+West Bengal,16,Maynaguri,2011,Ananta Deb Adhikari,Revolutionary Socialist Party,84887,16276,Juthika Roy Basunia
+West Bengal,17,Jalpaiguri,2026,Ananta Deb Adhikary,Bharatiya Janata Party,142987,68805,Krishna Das
+West Bengal,17,Jalpaiguri,2021,Dr. Pradip Kumar Barma,All India Trinamool Congress,95668,941,Soujit Singha (Piku)
+West Bengal,17,Jalpaiguri,2016,Sukhbilas Barma,Indian National Congress,94553,5157,Dharttimohan Roy
+West Bengal,17,Jalpaiguri,2011,Sukhbilas Barma,Indian National Congress,86273,11051,Gobinda Chandra Roy
+West Bengal,18,Rajganj,2026,Dinesh Sarkar,Bharatiya Janata Party,114657,21477,Swapna Barman
+West Bengal,18,Rajganj,2021,Khageswar Roy,All India Trinamool Congress,104641,15773,Supen Roy
+West Bengal,18,Rajganj,2016,Khageswar Roy,All India Trinamool Congress,89785,14677,Satyendra Nath Mondal
+West Bengal,18,Rajganj,2011,Khageswar Roy,All India Trinamool Congress,74546,7020,Amulya Kumar Roy
+West Bengal,19,Dabgram-Fulbari,2026,Sikha Chatterjee,Bharatiya Janata Party,166300,97715,Ranjan Sil Sharma
+West Bengal,19,Dabgram-Fulbari,2021,Sikha Chatterjee,Bharatiya Janata Party,129088,27593,Goutam Deb
+West Bengal,19,Dabgram-Fulbari,2016,Goutam Deb,All India Trinamool Congress,105769,23811,Dilip Singh
+West Bengal,19,Dabgram-Fulbari,2011,Goutam Deb,All India Trinamool Congress,84649,11236,Dilip Singh
+West Bengal,20,Mal,2026,Sukra Munda,Bharatiya Janata Party,112095,15492,Bulu Chik Baraik
+West Bengal,20,Mal,2021,Bulu Chik Baraik,All India Trinamool Congress,99086,5465,Mahesh Bagey
+West Bengal,20,Mal,2016,Bulu Chik Baraik,All India Trinamool Congress,84877,18462,Augustus Kerketta
+West Bengal,20,Mal,2011,Bulu Chik Baraik,Communist Party of India (Marxist),62037,4216,Hiraman Oraon
+West Bengal,21,Nagrakata,2026,Puna Bhengra,Bharatiya Janata Party,103478,25858,Sanjay Kujur
+West Bengal,21,Nagrakata,2021,Puna Bhengra,Bharatiya Janata Party,94722,23475,Joseph Munda
+West Bengal,21,Nagrakata,2016,Sukra Munda,All India Trinamool Congress,57306,3228,Joseph Munda
+West Bengal,21,Nagrakata,2011,Joseph Munda,Indian National Congress,46537,763,Sukhmoith (Piting) Oraon
+West Bengal,22,Kalimpong,2026,Bharat Kumar Chetri,Bharatiya Janata Party,84290,21464,Ruden Sada Lepcha
+West Bengal,22,Kalimpong,2021,Ruden Sada Lepcha,Independent,58206,3870,Suva Pradhan
+West Bengal,22,Kalimpong,2016,Sarita Rai,Gorkha Janmukti Morcha,67693,11431,Harka Bahadur Chettri
+West Bengal,22,Kalimpong,2011,Dr. Harka Bahadur Chettri,Gorkha Janmukti Morcha,109102,101675,Prakash Dahal
+West Bengal,23,Darjeeling,2026,Noman Rai,Bharatiya Janata Party,62076,6057,Bijoy Kumar Rai
+West Bengal,23,Darjeeling,2021,Neeraj Tamang Zimba,Bharatiya Janata Party,68907,21276,Keshav Raj Sharma
+West Bengal,23,Darjeeling,2016,Amar Singh Rai,Gorkha Janmukti Morcha,95386,49913,Sarda Rai Subba
+West Bengal,23,Darjeeling,2011,Trilok Kumar Dewan,Gorkha Janmukti Morcha,120532,106555,Bim Subba
+West Bengal,24,Kurseong,2026,Sonam Lama,Bharatiya Janata Party,74878,17007,Amar Lama
+West Bengal,24,Kurseong,2021,Bishnu Prasad Sharma (alias B.P. Bajgain),Bharatiya Janata Party,73475,15515,Tshering Lama
+West Bengal,24,Kurseong,2016,Rohit Sharma,Gorkha Janmukti Morcha,86947,33726,Shanta Chhetri
+West Bengal,24,Kurseong,2011,Rohit Sharma,Gorkha Janmukti Morcha,114297,93096,Pemu Chhetri
+West Bengal,25,Matigara-Naxalbari,2026,Anandamay Barman,Bharatiya Janata Party,166905,104265,Shankar Malakar
+West Bengal,25,Matigara-Naxalbari,2021,Anandamay Barman,Bharatiya Janata Party,139785,70848,Rajen Sundas
+West Bengal,25,Matigara-Naxalbari,2016,Sankar Malakar,Indian National Congress,86441,18627,Amar Sinha
+West Bengal,25,Matigara-Naxalbari,2011,Sankar Malakar,Indian National Congress,74334,6833,Jharen Roy
+West Bengal,26,Siliguri,2026,Shankar Ghosh,Bharatiya Janata Party,120760,73192,Goutam Deb
+West Bengal,26,Siliguri,2021,Sankar Ghosh,Bharatiya Janata Party,89370,35586,Dr. Omprakash Mishra
+West Bengal,26,Siliguri,2016,Asok Bhattacharya,Communist Party of India (Marxist),78054,14072,Bhaichung Bhutia
+West Bengal,26,Siliguri,2011,Rudra Nath Bhattacharya,All India Trinamool Congress,72019,5006,Asok Narayan Bhattacharya
+West Bengal,27,Phansidewa,2026,Durga Murmu,Bharatiya Janata Party,118241,45263,Reena Topno Ekka
+West Bengal,27,Phansidewa,2021,Durga Murmu,Bharatiya Janata Party,105651,27711,Chhotan Kisku
+West Bengal,27,Phansidewa,2016,Sunil Chandra Tirkey,Indian National Congress,73158,7074,Carolus Lakra
+West Bengal,27,Phansidewa,2011,Sunil Chandra Tirkey,Indian National Congress,61388,2237,Chhotan Kisku
+West Bengal,28,Chopra,2026,Hamidul Rahaman,All India Trinamool Congress,120986,69124,Sankar Adhikari
+West Bengal,28,Chopra,2021,Hamidul Rahaman,All India Trinamool Congress,124923,64905,Md. Shahin Akhter
+West Bengal,28,Chopra,2016,Hamidul Rahaman,All India Trinamool Congress,74390,16860,Akramul Hoque
+West Bengal,28,Chopra,2011,Hamidul Rahaman,Independent,64289,6570,Anwarul Haque
+West Bengal,29,Islampur,2026,Agarwal Kanaia Lal,All India Trinamool Congress,108117,40063,Chitrajit Roy
+West Bengal,29,Islampur,2021,Abdul Karim Chowdhary,All India Trinamool Congress,100131,37440,Saumyaroop Mandal
+West Bengal,29,Islampur,2016,Kanaia Lal Agarwal,Indian National Congress,65559,7718,Abdul Karim Chowdhary
+West Bengal,29,Islampur,2011,Abdul Karim Chowdhary,All India Trinamool Congress,49326,11272,Sayeda Farhat Afroz
+West Bengal,30,Goalpokhar,2026,Md Ghulam Rabbani,All India Trinamool Congress,122105,83790,Sarajit Biswas
+West Bengal,30,Goalpokhar,2021,Md. Ghulam Rabbani,All India Trinamool Congress,105649,73514,Md. Ghulam Sarwar
+West Bengal,30,Goalpokhar,2016,Md Gulam Rabbani,All India Trinamool Congress,64869,7748,Afjal Hosen
+West Bengal,30,Goalpokhar,2011,Md. Ghulam Rabbani,Indian National Congress,61313,13413,Safiur Rahaman
+West Bengal,31,Chakulia,2026,Azad Minhajul Arfin,All India Trinamool Congress,90277,28011,Manoj Kumar Jain
+West Bengal,31,Chakulia,2021,Azad Minhajul Arfin,All India Trinamool Congress,86311,33837,Sachin Prasad
+West Bengal,31,Chakulia,2016,Ali Imran Ramz,All India Forward Bloc,64185,27529,Ashim Kumar Mridha
+West Bengal,31,Chakulia,2011,Ali Imran Ramz,All India Forward Bloc,65265,20413,Serajul Islam
+West Bengal,32,Karandighi,2026,Biraj Biswas,Bharatiya Janata Party,96260,19869,Goutam Paul
+West Bengal,32,Karandighi,2021,Goutam Paul,All India Trinamool Congress,116594,36626,Subhas Chandra Sinha
+West Bengal,32,Karandighi,2016,Manodeb Sinha,All India Trinamool Congress,54599,3232,Gokul Roy
+West Bengal,32,Karandighi,2011,Gokul Roy,All India Forward Bloc,57023,5778,Subhas Goswami
+West Bengal,33,Hemtabad,2026,Haripada Barman,Bharatiya Janata Party,115529,12361,Satyajit Barman
+West Bengal,33,Hemtabad,2021,Satyajit Barman,All India Trinamool Congress,116425,27215,Chandima Roy
+West Bengal,33,Hemtabad,2016,Debendra Nath Roy,Communist Party of India (Marxist),80419,13136,Sabita Kshetry
+West Bengal,33,Hemtabad,2011,Khagendra Nath Sinha,Communist Party of India (Marxist),71553,35704,Shekhar Chandra Roy
+West Bengal,34,Kaliaganj,2026,Utpal Brahmacharo,Bharatiya Janata Party,158349,76425,Nitai Baishya
+West Bengal,34,Kaliaganj,2021,Soumen Roy,Bharatiya Janata Party,116768,21820,Tapan Deb Singha
+West Bengal,34,Kaliaganj,2016,Pramatha Nath Ray,Indian National Congress,112868,46602,Basanta Roy
+West Bengal,34,Kaliaganj,2011,Pramatha Nath Ray,Indian National Congress,84873,7290,Nani Gopal Roy
+West Bengal,35,Raiganj,2026,Koushik Chowdhury,Bharatiya Janata Party,105561,58641,Krishna Kalyani
+West Bengal,35,Raiganj,2021,Krishna Kalyani,Bharatiya Janata Party,79775,20748,Agarwal Kanaia Lal
+West Bengal,35,Raiganj,2016,Mohit Sengupta,Indian National Congress,87983,51247,Purnendu Dey (Bablu)
+West Bengal,35,Raiganj,2011,Mohit Sengupta,Indian National Congress,62864,5409,Kiranmay Nanda
+West Bengal,36,Itahar,2026,Mosaraf Hussen,All India Trinamool Congress,98172,27878,Sabita Barman
+West Bengal,36,Itahar,2021,Mosaraf Hussen,All India Trinamool Congress,114645,43975,Amit Kumar Kundu
+West Bengal,36,Itahar,2016,Amal Acharjee,All India Trinamool Congress,88507,19120,Srikumar Mukherjee
+West Bengal,36,Itahar,2011,Amal Acharjee,All India Trinamool Congress,61707,7052,Srikumar Mukherjee
+West Bengal,37,Kushmandi,2026,Tapas Chandra Roy,Bharatiya Janata Party,97437,9063,Rekha Roy
+West Bengal,37,Kushmandi,2021,Rekha Roy,All India Trinamool Congress,89968,12584,Ranjit Kumar Roy
+West Bengal,37,Kushmandi,2016,Narmada Chandra Roy,Revolutionary Socialist Party,68965,3529,Rekha Roy
+West Bengal,37,Kushmandi,2011,Narmada Chandra Roy,Revolutionary Socialist Party,66368,3643,Parthasarathi Sarkar
+West Bengal,38,Kumarganj,2026,Toraf Hossain Mandal,All India Trinamool Congress,82791,6685,Subhendu Sarkar
+West Bengal,38,Kumarganj,2021,Toraf Hossain Mandal,All India Trinamool Congress,89763,29367,Manas Sarkar
+West Bengal,38,Kumarganj,2016,Toraf Hossain Mandal,All India Trinamool Congress,64501,3496,Mafuja Khatun
+West Bengal,38,Kumarganj,2011,Begam Mahamuda,All India Trinamool Congress,62212,4218,Khatun Mafuja
+West Bengal,39,Balurghat,2026,Bidyut Kumar Roy,Bharatiya Janata Party,95697,47576,Arpita Ghosh
+West Bengal,39,Balurghat,2021,Ashok Kumar Lahiri,Bharatiya Janata Party,72129,13436,Sekhar Dasgupta
+West Bengal,39,Balurghat,2016,Biswanath Choudhury,Revolutionary Socialist Party,60590,1450,Chakravorti Shankar
+West Bengal,39,Balurghat,2011,Chakraborty Shankar,All India Trinamool Congress,67495,18291,Biswanath Choudhury
+West Bengal,40,Tapan,2026,Budhrai Tudu,Bharatiya Janata Party,105780,36987,Chintamani Biha
+West Bengal,40,Tapan,2021,Budhrai Tudu,Bharatiya Janata Party,84381,1650,Kalpana Kisku
+West Bengal,40,Tapan,2016,Bachchu Hansda,All India Trinamool Congress,72511,4401,Urow Raghu
+West Bengal,40,Tapan,2011,Bachchu Hansda,All India Trinamool Congress,72643,18657,Khara Soren
+West Bengal,41,Gangarampur,2026,Satyendra Nath Roy,Bharatiya Janata Party,105083,28339,Goutam Das
+West Bengal,41,Gangarampur,2021,Satyendra Nath Ray,Bharatiya Janata Party,88724,4592,Goutam Das
+West Bengal,41,Gangarampur,2016,Goutam Das,Indian National Congress,80401,10733,Satyendra Nath Roy
+West Bengal,41,Gangarampur,2011,Satyendra Nath Roy,All India Trinamool Congress,65666,668,Nandalal Hazra
+West Bengal,42,Harirampur,2026,Biplab Mitra,All India Trinamool Congress,93098,1986,Debabrata Majumder
+West Bengal,42,Harirampur,2021,Biplab Mitra,All India Trinamool Congress,96131,22672,Nilanjan Roy
+West Bengal,42,Harirampur,2016,Rafikul Islam,Communist Party of India (Marxist),71447,4504,Biplab Mitra
+West Bengal,42,Harirampur,2011,Biplab Mitra,All India Trinamool Congress,65099,7067,Narayan Biswas
+West Bengal,43,Habibpur,2026,Joyel Murmu,Bharatiya Janata Party,142062,78188,Amal Kisku
+West Bengal,43,Habibpur,2021,Joyel Murmu,Bharatiya Janata Party,94075,19517,Prodip Baskey
+West Bengal,43,Habibpur,2016,Khagen Murmu,Communist Party of India (Marxist),64095,2512,Amal Kisku
+West Bengal,43,Habibpur,2011,Khagen Murmu,Communist Party of India (Marxist),59286,2258,Mohan Tudu
+West Bengal,44,Gazole,2026,Chinmoy Deb Barman,Bharatiya Janata Party,131541,38192,Prasenjit Das
+West Bengal,44,Gazole,2021,Chinmoy Deb Barman,Bharatiya Janata Party,100655,1798,Basanti Barman
+West Bengal,44,Gazole,2016,Dipali Biswas,Communist Party of India (Marxist),85949,20602,Sushil Chandra Roy
+West Bengal,44,Gazole,2011,Sushil Chandra Ray,Indian National Congress,74654,5584,Gobinda Mandal
+West Bengal,45,Chanchal,2026,Prasun Banerjee,All India Trinamool Congress,128014,63874,Ratan Das
+West Bengal,45,Chanchal,2021,Nihar Ranjan Ghosh,All India Trinamool Congress,115966,67338,Dipankar Ram (Bankat)
+West Bengal,45,Chanchal,2016,Asif Mehbub,Indian National Congress,92590,52368,Soumitra Ray
+West Bengal,45,Chanchal,2011,Asif Mehbub,Indian National Congress,68586,14187,Anjuman Ara Begam
+West Bengal,46,Harischandrapur,2026,Md. Matibur Rahaman,All India Trinamool Congress,113104,48271,Ratan Das
+West Bengal,46,Harischandrapur,2021,Tajmul Hossain,All India Trinamool Congress,122527,77473,Md. Matibur Rahaman
+West Bengal,46,Harischandrapur,2016,Alam Mostaque,Indian National Congress,60047,17857,Tajmul Hossain
+West Bengal,46,Harischandrapur,2011,Tajmul Hossain,All India Forward Bloc,62019,2441,Alam Mostaque
+West Bengal,47,Malatipur,2026,Abdur Rahim Boxi,All India Trinamool Congress,104123,59747,Mausam B Noor
+West Bengal,47,Malatipur,2021,Abdur Rahim Boxi,All India Trinamool Congress,126157,91949,Mousumi Das
+West Bengal,47,Malatipur,2016,Alberuni Zulkarnain,Indian National Congress,50643,2600,Abdur Rahim Boxi
+West Bengal,47,Malatipur,2011,Abdur Rahim Boxi,Revolutionary Socialist Party,54794,6701,Al-Beruni
+West Bengal,48,Ratua,2026,Samar Mukherjee,All India Trinamool Congress,106834,32562,Abishek Singhania
+West Bengal,48,Ratua,2021,Samar Mukherjee,All India Trinamool Congress,130674,75650,Abishek Singhania
+West Bengal,48,Ratua,2016,Samar Mukherjee,Indian National Congress,96587,43275,Shehnaz Quadery
+West Bengal,48,Ratua,2011,Samar Mukherjee,Indian National Congress,74936,6861,Sailen Sarkar
+West Bengal,49,Manikchak,2026,Gour Chandra Mandal,Bharatiya Janata Party,110118,13938,Kabita Mandal
+West Bengal,49,Manikchak,2021,Sabitri Mitra,All India Trinamool Congress,110234,33878,Gour Chandra Mandal
+West Bengal,49,Manikchak,2016,Md. Mottakin Alam,Indian National Congress,78472,12603,Sabitri Mitra
+West Bengal,49,Manikchak,2011,Sabitri Mitra,All India Trinamool Congress,64641,6217,Ratna Bhattacharya
+West Bengal,50,Maldaha,2026,Gopal Chandra Saha,Bharatiya Janata Party,123656,50128,Lipika Barman Ghosh
+West Bengal,50,Maldaha,2021,Gopal Chandra Saha,Bharatiya Janata Party,93398,15456,Ujjwal Kumar Chowdhury
+West Bengal,50,Maldaha,2016,Bhupendra Nath Halder,Indian National Congress,88243,33309,Dulal Sarkar (Babla)
+West Bengal,50,Maldaha,2011,Bhupendra Nath Halder (Arjun),Indian National Congress,68155,10755,Rahul Ranjan Das
+West Bengal,51,English Bazar,2026,Amlan Bhaduri (Buro),Bharatiya Janata Party,154096,93784,Asis Kundu (Pata)
+West Bengal,51,English Bazar,2021,Sreerupa Mitra Chaudhury(Nirbhoy Didi),Bharatiya Janata Party,107755,20099,Krishnendu Narayan Choudhury
+West Bengal,51,English Bazar,2016,Nihar Ranjan Ghosh,Independent,107183,39727,Krishnendu Narayan Choudhury
+West Bengal,51,English Bazar,2011,Krishnendu Narayan Choudhury,Indian National Congress,89421,21829,Samar Roy
+West Bengal,52,Mothabari,2026,Islam Md Najrul,All India Trinamool Congress,65705,10496,Nibaran Ghosh
+West Bengal,52,Mothabari,2021,Yeasmin Sabina,All India Trinamool Congress,97397,56573,Shyamchand Ghosh
+West Bengal,52,Mothabari,2016,Yeasmin Sabina,Indian National Congress,69089,38174,Md. Najrul Islam
+West Bengal,52,Mothabari,2011,Sabina Yeasmin,Indian National Congress,47466,6020,Naimuddin Sheikh
+West Bengal,53,Sujapur,2026,Sabina Yeasmin,All India Trinamool Congress,112795,60287,Abdul Hannan
+West Bengal,53,Sujapur,2021,Md Abdul Ghani,All India Trinamool Congress,152445,130163,Isha Khan Choudhury
+West Bengal,53,Sujapur,2016,Isha Khan Choudhury,Indian National Congress,97332,47080,Abu Nasar Khan Choudhury
+West Bengal,53,Sujapur,2011,Abu Nasar Khan Choudhury,Indian National Congress,70640,17361,Hazi Ketabuddin
+West Bengal,54,Baisnabnagar,2026,Raju Karmakar,Bharatiya Janata Party,108692,46881,Chandana Sarkar
+West Bengal,54,Baisnabnagar,2021,Chandana Sarkar,All India Trinamool Congress,83061,2471,Swadhin Kumar Sarkar
+West Bengal,54,Baisnabnagar,2016,Swadhin Kumar Sarkar,Bharatiya Janata Party,70185,4497,Azizul Haque
+West Bengal,54,Baisnabnagar,2011,Isha Khan Choudhury,Indian National Congress,62589,5023,Biswanath Ghosh
+West Bengal,55,Farakka,2026,Motab Shaikh,Indian National Congress,63050,8193,Sunil Chowdhuri
+West Bengal,55,Farakka,2021,Manirul Islam,All India Trinamool Congress,102319,59945,Ghosh Hemanta
+West Bengal,55,Farakka,2016,Mainul Haque,Indian National Congress,83314,28167,Md. Mustafa
+West Bengal,55,Farakka,2011,Mainul Haque,Indian National Congress,52780,4739,Abdus Salam
+West Bengal,56,Samserganj,2026,Mohammed Noor Alam,All India Trinamool Congress,61918,7587,Md Najme Alam
+West Bengal,56,Samserganj,2021,Amirul Islam,All India Trinamool Congress,96417,26379,Zaidur Rahaman
+West Bengal,56,Samserganj,2016,Amirul Islam,All India Trinamool Congress,48381,1780,Touab Ali
+West Bengal,56,Samserganj,2011,Touab Ali,Communist Party of India (Marxist),61138,7789,Mousumi Begum
+West Bengal,57,Suti,2026,Emani Biswas,All India Trinamool Congress,81330,12357,Mahabir Ghosh
+West Bengal,57,Suti,2021,Emani Biswas,All India Trinamool Congress,127351,70701,Koushik Das
+West Bengal,57,Suti,2016,Humayun Reza,Indian National Congress,84017,3950,Emani Biswas
+West Bengal,57,Suti,2011,Emani Biswas,Indian National Congress,73465,17409,Jane Alam Mian
+West Bengal,58,Jangipur,2026,Chitta Mukherjee,Bharatiya Janata Party,91201,10542,Jakir Hossain
+West Bengal,58,Jangipur,2021,Jakir Hossain,All India Trinamool Congress,136444,92480,Sujit Das
+West Bengal,58,Jangipur,2016,Jakir Hossain,All India Trinamool Congress,66869,20633,Somnath Singha Ray
+West Bengal,58,Jangipur,2011,Md. Sohrab,Indian National Congress,68699,6336,Purnima Bhattacharya
+West Bengal,59,Raghunathganj,2026,Akhruzzaman,All India Trinamool Congress,88909,40555,Nasir Saikh
+West Bengal,59,Raghunathganj,2021,Akhruzzaman,All India Trinamool Congress,126834,98313,Golam Modaswer
+West Bengal,59,Raghunathganj,2016,Akhruzzaman,Indian National Congress,78497,23786,Abul Kasem Molla
+West Bengal,59,Raghunathganj,2011,Akhruzzaman,Indian National Congress,74683,15540,Abul Hasnat
+West Bengal,60,Sagardighi,2026,Bayron Biswas,All India Trinamool Congress,90781,34260,Tapas Kumar Chakraborty
+West Bengal,60,Sagardighi,2021,Subrata Saha,All India Trinamool Congress,95189,50206,Khatun Mafuja
+West Bengal,60,Sagardighi,2016,Subrata Saha,All India Trinamool Congress,44817,5214,Aminul Islam
+West Bengal,60,Sagardighi,2011,Subrata Saha,All India Trinamool Congress,54708,4574,Ismail Sekh
+West Bengal,61,Lalgola,2026,Abdul Aziz Doctor,All India Trinamool Congress,67954,18960,Touhidur Rahaman Suman
+West Bengal,61,Lalgola,2021,Ali Mohammad,All India Trinamool Congress,107860,60707,Abu Hena
+West Bengal,61,Lalgola,2016,Abu Hena,Indian National Congress,100110,53475,Chand Mohammad
+West Bengal,61,Lalgola,2011,Abu Hena,Indian National Congress,74317,16184,Md Yean Ali
+West Bengal,62,Bhagawangola,2026,Reyat Hossain Sarkar,All India Trinamool Congress,105997,56407,Mahamudal Hasan
+West Bengal,62,Bhagawangola,2021,Idris Ali,All India Trinamool Congress,153795,106008,Md. Kamal Hossain
+West Bengal,62,Bhagawangola,2016,Mahasin Ali,Communist Party of India (Marxist),105037,36305,Abu Sufian Sarkar
+West Bengal,62,Bhagawangola,2011,Chand Mohammad,Samajwadi Party,62862,13334,Sagir Hossain
+West Bengal,63,Raninagar,2026,Julfikar Ali,Indian National Congress,79423,2701,Abdul Soumik Hossain
+West Bengal,63,Raninagar,2021,Abdul Soumik Hossain,All India Trinamool Congress,134957,79702,Firoza Begam
+West Bengal,63,Raninagar,2016,Firoza Begam (E),Indian National Congress,111132,48382,Dr. Humayun Kabir
+West Bengal,63,Raninagar,2011,Firoza Begam,Indian National Congress,76092,1089,Mst. Maksuda Begum
+West Bengal,64,Murshidabad,2026,Gouri Sankar Ghosh,Bharatiya Janata Party,114443,31521,Shaoni Singha Roy
+West Bengal,64,Murshidabad,2021,Gouri Sankar Ghosh,Bharatiya Janata Party,95967,2491,Shaoni Singha Roy
+West Bengal,64,Murshidabad,2016,Shaoni Singha Roy,Indian National Congress,94579,25139,Ashim Krishna Bhatta
+West Bengal,64,Murshidabad,2011,Shaoni Singha Roy,Indian National Congress,75441,6352,Bivas Chakraborty
+West Bengal,65,Nabagram,2026,Dilip Saha,Bharatiya Janata Party,78739,5919,Pronab Chandra Das
+West Bengal,65,Nabagram,2021,Kanai Chandra Mondal,All India Trinamool Congress,100455,35533,Mohan Halder
+West Bengal,65,Nabagram,2016,Kanai Chandra Mondal,Communist Party of India (Marxist),99545,38443,Dilip Saha
+West Bengal,65,Nabagram,2011,Kanai Chandra Mandal,Communist Party of India (Marxist),78703,7556,Probal Sarkar
+West Bengal,66,Khargram,2026,Mitali Mal,Bharatiya Janata Party,77748,9333,Ashis Marjit
+West Bengal,66,Khargram,2021,Ashis Marjit,All India Trinamool Congress,93255,32573,Aditya Moulik
+West Bengal,66,Khargram,2016,Ashis Marjit,Indian National Congress,88913,33173,Madhab Chandra Marjit
+West Bengal,66,Khargram,2011,Ashis Marjit,Indian National Congress,74093,8970,Goutam Mondal
+West Bengal,67,Burwan,2026,Sukhen Kumar Bagdi,Bharatiya Janata Party,91661,22300,Protima Rajak
+West Bengal,67,Burwan,2021,Jiban Krishna Saha,All India Trinamool Congress,81890,2749,Amiya Kumar Das
+West Bengal,67,Burwan,2016,Protima Rajak,Indian National Congress,55906,15002,Shasthi Charan Mal
+West Bengal,67,Burwan,2011,Protima Rajak,Indian National Congress,66304,616,Binoy Sarkar
+West Bengal,68,Kandi,2026,Gargi Das Ghosh,Bharatiya Janata Party,73355,10335,Apurba Sarkar (David)
+West Bengal,68,Kandi,2021,Apurba Sarkar (David),All India Trinamool Congress,95399,38080,Goutam Roy
+West Bengal,68,Kandi,2016,Apurba Sarkar (David),Indian National Congress,81723,20780,Dr. Santanu Sen
+West Bengal,68,Kandi,2011,Apurba Sarkar(David),Indian National Congress,66513,7810,Ainal Haque
+West Bengal,69,Bharatpur,2026,Mustafijur Rahaman (Suman),All India Trinamool Congress,90870,30753,Anamika Ghosh
+West Bengal,69,Bharatpur,2021,Humayun Kabir,All India Trinamool Congress,96226,43083,Iman Kalyan Mukherjee
+West Bengal,69,Bharatpur,2016,Kamalesh Chatterjee (Gopal),Indian National Congress,59789,11017,Khadem A Dastegir (Khadu)
+West Bengal,69,Bharatpur,2011,Id Mohammad,Revolutionary Socialist Party,70658,1929,Daliya Begum
+West Bengal,70,Rejinagar,2026,Shankharav Sarkar,Bharatiya Janata Party (by-election),,,
+West Bengal,70,Rejinagar,2026,Humayun Kabir,Aam Janata Unnayan Party,123536,58876,Bapan Ghosh
+West Bengal,70,Rejinagar,2021,Rabiul Alam Chowdhury,All India Trinamool Congress,118494,68268,Arabinda Biswas
+West Bengal,70,Rejinagar,2016,Rabiul Alam Chowdhury,Indian National Congress,79770,5560,Humayun Kabir
+West Bengal,70,Rejinagar,2011,Humayun Kabir,Indian National Congress,77542,8761,Sirajul Islam Mondal
+West Bengal,71,Beldanga,2026,Bharat Kumar Jhawar,Bharatiya Janata Party,72872,13208,Rabiul Alam Chowdhury
+West Bengal,71,Beldanga,2021,Hasanuzzaman Sk,All India Trinamool Congress,112862,53832,Sumit Ghosh
+West Bengal,71,Beldanga,2016,Seikh Safiujjaman,Indian National Congress,87017,30281,Golam Kibria Mia
+West Bengal,71,Beldanga,2011,Safiujjaman Seikh,Indian National Congress,67888,13883,Md. Refatullah
+West Bengal,72,Baharampur,2026,Subrata Maitra (Kanchan),Bharatiya Janata Party,91088,17548,Adhir Ranjan Chowdhury
+West Bengal,72,Baharampur,2021,Subrata Maitra (Kanchan),Bharatiya Janata Party,89340,26852,Naru Gopal Mukherjee
+West Bengal,72,Baharampur,2016,Manoj Chakraborty,Indian National Congress,127762,92273,Dr. Sujata Banerjee
+West Bengal,72,Baharampur,2011,Manoj Chakraborty,Indian National Congress,91578,43313,Tarit Kumar Brahmachari
+West Bengal,73,Hariharpara,2026,Niamot Sheikh,All India Trinamool Congress,80338,12665,Bijoy Sekh
+West Bengal,73,Hariharpara,2021,Niamot Sheikh,All India Trinamool Congress,102660,14066,Mir Alamgir (Palash)
+West Bengal,73,Hariharpara,2016,Niamot Sheikh,All India Trinamool Congress,71502,5003,Alamgir Mir (Palash)
+West Bengal,73,Hariharpara,2011,Insar Ali Biswas,Communist Party of India (Marxist),58293,6358,Niamot Sheikh
+West Bengal,74,Nowda,2026,Humayun Kabir,Aam Janata Unnayan Party,86463,27943,Rana Mandal
+West Bengal,74,Nowda,2021,Sahina Momtaz Khan,All India Trinamool Congress,117684,74153,Anupam Mandal
+West Bengal,74,Nowda,2016,Abu Taher Khan,Indian National Congress,62639,19262,Masud Karim
+West Bengal,74,Nowda,2011,Abu Taher Khan,Indian National Congress,80758,13795,Jayanta Kumar Biswas
+West Bengal,75,Domkal,2026,Md. Mostafijur Rahaman,Communist Party of India (Marxist),107882,16296,Humayun Kabir
+West Bengal,75,Domkal,2021,Jafikul Islam,All India Trinamool Congress,127671,47229,Md. Mostafijur Rahaman (Rana)
+West Bengal,75,Domkal,2016,Anisur Rahaman,Communist Party of India (Marxist),71703,6890,Soumik Hossain
+West Bengal,75,Domkal,2011,Anisur Rahaman,Communist Party of India (Marxist),81812,3075,Soumik Hossain
+West Bengal,76,Jalangi,2026,Babar Ali,All India Trinamool Congress,88684,21516,Ianus Ali Sarkar
+West Bengal,76,Jalangi,2021,Abdur Razzak,All India Trinamool Congress,123840,79276,Saiful Islam Molla
+West Bengal,76,Jalangi,2016,Abdur Razzak,Communist Party of India (Marxist),96250,25267,Alok Das
+West Bengal,76,Jalangi,2011,Abdur Razzak,Communist Party of India (Marxist),85144,37861,Idris Ali
+West Bengal,77,Karimpur,2026,Samarendranath Ghosh,Bharatiya Janata Party,105234,10185,Soham Chakraborty
+West Bengal,77,Karimpur,2021,Bimalendu Sinha Roy,All India Trinamool Congress,110911,23575,Samarendranath Ghosh
+West Bengal,77,Karimpur,2016,Mahua Moitra,All India Trinamool Congress,90989,15989,Samarendranath Ghosh
+West Bengal,77,Karimpur,2011,Samarendranath Ghosh,Communist Party of India (Marxist),82244,5085,Dr. Ramendra Nath Sarkar
+West Bengal,78,Tehatta,2026,Subrata Kabiraj,Bharatiya Janata Party,112138,28253,Dilip Kumar Poddar
+West Bengal,78,Tehatta,2021,Tapas Kumar Saha,All India Trinamool Congress,97848,6915,Ashutosh Paul
+West Bengal,78,Tehatta,2016,Dutta Gouri Sankar,All India Trinamool Congress,97611,17396,Ranjit Kumar Mandal
+West Bengal,78,Tehatta,2011,Ranjit Kumar Mandal,Communist Party of India (Marxist),75445,19197,Tapas Kumar Saha
+West Bengal,79,Palashipara,2026,Rukbanur Rahman,All India Trinamool Congress,89241,11454,Anima Dutta
+West Bengal,79,Palashipara,2021,Dr. Manik Bhattacharya,All India Trinamool Congress,110274,51336,Bibhash Chandra Mandal
+West Bengal,79,Palashipara,2016,Tapas Kumar Saha,All India Trinamool Congress,82127,5559,S.M. Sadi
+West Bengal,79,Palashipara,2011,S.M. Sadi,Communist Party of India (Marxist),73619,1652,Manik Bhattacharjee
+West Bengal,80,Kaliganj,2026,Alifa Ahmed,All India Trinamool Congress,89292,10172,Bapan Ghosh
+West Bengal,80,Kaliganj,2021,Nasiruddin Ahamed (Lal),All India Trinamool Congress,111696,46987,Abhijit Ghosh
+West Bengal,80,Kaliganj,2016,Hasanuzzaman Sk,Indian National Congress,85125,1227,Ahamed Nasiruddin (Lal)
+West Bengal,80,Kaliganj,2011,Nasiruddin Ahamed(Lal),All India Trinamool Congress,74091,17178,Sankar Sarkar
+West Bengal,81,Nakashipara,2026,Santanu Dey,Bharatiya Janata Party,100600,17327,Kallol Khan
+West Bengal,81,Nakashipara,2021,Kallol Khan,All India Trinamool Congress,104812,21271,Santanu Dey
+West Bengal,81,Nakashipara,2016,Kallol Khan,All India Trinamool Congress,88032,6250,Tanmay Ganguli
+West Bengal,81,Nakashipara,2011,Kollol Khan,All India Trinamool Congress,79644,16474,Gayatri Sardar
+West Bengal,82,Chapra,2026,Jeber Sekh,All India Trinamool Congress,97085,30780,Saikat Sarkar
+West Bengal,82,Chapra,2021,Rukbanur Rahman,All India Trinamool Congress,73866,12118,Jeber Sekh
+West Bengal,82,Chapra,2016,Rukbanur Rahman,All India Trinamool Congress,89556,13463,Shamsul Islam Mollah
+West Bengal,82,Chapra,2011,Rukbanur Rahman,All India Trinamool Congress,77435,2633,Shamsul Islam Mollah
+West Bengal,83,Krishnanagar Uttar,2026,Tarak Nath Chatterjee,Bharatiya Janata Party,133211,78361,Somnath Dutta
+West Bengal,83,Krishnanagar Uttar,2021,Mukul Roy,Bharatiya Janata Party,109357,35089,Koushani Mukherjee
+West Bengal,83,Krishnanagar Uttar,2016,Abani Mohan Joardar,All India Trinamool Congress,82864,12915,Asim Kumar Saha
+West Bengal,83,Krishnanagar Uttar,2011,Abani Mohan Joardar,All India Trinamool Congress,96677,35110,Ghosh Subinay
+West Bengal,84,Nabadwip,2026,Srutisekhar Goswami,Bharatiya Janata Party,108631,21444,Pundarikakshya Saha
+West Bengal,84,Nabadwip,2021,Pundarikakshya Saha,All India Trinamool Congress,102170,18571,Sidhartha Shankar Naskar
+West Bengal,84,Nabadwip,2016,Pundarikakshya Saha,All India Trinamool Congress,102228,35796,Sumit Biswas
+West Bengal,84,Nabadwip,2011,Pundarikakshya Saha,All India Trinamool Congress,94117,22835,Biswas Sumit
+West Bengal,85,Krishnanagar Dakshin,2026,Sadhan Ghosh,Bharatiya Janata Party,102862,27801,Ujjal Biswas
+West Bengal,85,Krishnanagar Dakshin,2021,Ujjal Biswas,All India Trinamool Congress,91738,9305,Mahadev Sarkar
+West Bengal,85,Krishnanagar Dakshin,2016,Ujjal Biswas,All India Trinamool Congress,80711,12814,Meghlal Sheikh
+West Bengal,85,Krishnanagar Dakshin,2011,Ujjal Biswas,All India Trinamool Congress,71392,11028,Biswas Rama
+West Bengal,86,Santipur,2026,Swapan Kumar Das,Bharatiya Janata Party,117941,45376,Brajakishore Goswami
+West Bengal,86,Santipur,2021,Jagannath Sarkar,Bharatiya Janata Party,109722,15878,Ajoy Dey
+West Bengal,86,Santipur,2016,Arindam Bhattacharya,Indian National Congress,103566,19488,Ajoy Dey
+West Bengal,86,Santipur,2011,Ajoy Dey,Indian National Congress,98902,38158,Iyar Mallik
+West Bengal,87,Ranaghat Uttar Paschim,2026,Partha Sarathi Chatterjee(Babu),Bharatiya Janata Party,129046,57551,Tapas Kumar Ghosh
+West Bengal,87,Ranaghat Uttar Paschim,2021,Parthasarathi Chatterjee,Bharatiya Janata Party,113637,23128,Sankar Singha
+West Bengal,87,Ranaghat Uttar Paschim,2016,Sankar Singha,Indian National Congress,109607,23420,Parthasarathi Chatterjee (Babu)
+West Bengal,87,Ranaghat Uttar Paschim,2011,Partha Sarathi Chatterjee (Babu),All India Trinamool Congress,101395,27344,Bhattacharya Mina
+West Bengal,88,Krishnaganj,2026,Sukanta Biswas,Bharatiya Janata Party,139838,60899,Samir Kumar Poddar
+West Bengal,88,Krishnaganj,2021,Ashis Kumar Biswas,Bharatiya Janata Party,117668,21277,Dr. Tapas Mandal
+West Bengal,88,Krishnaganj,2016,Satyajit Biswas,All India Trinamool Congress,114626,43928,Mrinal Biswas(Mini)
+West Bengal,88,Krishnaganj,2011,Sushil Biswas,All India Trinamool Congress,96550,20934,Barun Biswas
+West Bengal,89,Ranaghat Uttar Purba,2026,Ashim Biswas,Bharatiya Janata Party,126235,51743,Barnali Dey Roy
+West Bengal,89,Ranaghat Uttar Purba,2021,Ashim Biswas,Bharatiya Janata Party,116786,31782,Samir Kumar Poddar
+West Bengal,89,Ranaghat Uttar Purba,2016,Samir Kumar Poddar,All India Trinamool Congress,93215,14972,Babusona Sarkar
+West Bengal,89,Ranaghat Uttar Purba,2011,Samir Kumar Poddar,All India Trinamool Congress,93836,31192,Archana Biswas
+West Bengal,90,Ranaghat Dakshin,2026,Ashim Kumar Biswas,Bharatiya Janata Party,140010,64464,Sougata Kumar Burman
+West Bengal,90,Ranaghat Dakshin,2021,Mukut Mani Adhikari,Bharatiya Janata Party,119260,16515,Barnali Dey Roy
+West Bengal,90,Ranaghat Dakshin,2016,Rama Biswas,Communist Party of India (Marxist),104159,17253,Abir Ranjan Biswas
+West Bengal,90,Ranaghat Dakshin,2011,Abir Ranjan Biswas,All India Trinamool Congress,99432,19608,Aloke Kumar Das
+West Bengal,91,Chakdaha,2026,Bankim Chandra Ghosh,Bharatiya Janata Party,115433,36945,Subhankar Singha (Jishu)
+West Bengal,91,Chakdaha,2021,Bankim Chandra Ghosh,Bharatiya Janata Party,99368,11680,Subhankar Singha (Jishu)
+West Bengal,91,Chakdaha,2016,Kar Ratna Ghosh,All India Trinamool Congress,94241,23653,Biswanath Gupta
+West Bengal,91,Chakdaha,2011,Naresh Chandra Chaki,All India Trinamool Congress,88771,14099,Biswanath Gupta
+West Bengal,92,Kalyani,2026,Anupam Biswas,Bharatiya Janata Party,114469,34792,Dr. Atindra Nath Mondal
+West Bengal,92,Kalyani,2021,Ambika Roy,Bharatiya Janata Party,97026,2206,Aniruddha Biswas
+West Bengal,92,Kalyani,2016,Dr. Ramendra Nath Biswas,All India Trinamool Congress,95795,26095,Alakesh Das
+West Bengal,92,Kalyani,2011,Dr. Ramendra Nath Biswas,All India Trinamool Congress,92322,15690,Jyotsna Sarkar (Sikder)
+West Bengal,93,Haringhata,2026,Asim Kumar Sarkar,Bharatiya Janata Party,107900,22055,Dr. Rajib Biswas.
+West Bengal,93,Haringhata,2021,Asim Kumar Sarkar,Bharatiya Janata Party,97666,15200,Nilima Nag (Mallick)
+West Bengal,93,Haringhata,2016,Nilima Nag (Mallick),All India Trinamool Congress,94530,21349,Ajoy Das
+West Bengal,93,Haringhata,2011,Nilima Nag (Mallick),All India Trinamool Congress,83366,13003,Biswajit Paul
+West Bengal,94,Bagda,2026,Soma Thakur,Bharatiya Janata Party,121307,34616,Madhuparna Thakur
+West Bengal,94,Bagda,2021,Biswajit Das,Bharatiya Janata Party,108111,9792,Paritosh Kumar Saha
+West Bengal,94,Bagda,2016,Dulal Chandra Bar,Indian National Congress,102026,12236,Upendra Nath Biswas
+West Bengal,94,Bagda,2011,Upendra Nath Biswas,All India Trinamool Congress,91821,20956,Mrinal Kanti Sikdar
+West Bengal,95,Bangaon Uttar,2026,Ashok Kirtania,Bharatiya Janata Party,119317,40670,Biswajit Das
+West Bengal,95,Bangaon Uttar,2021,Ashok Kirtania,Bharatiya Janata Party,97761,10488,Shyamal Roy
+West Bengal,95,Bangaon Uttar,2016,Biswajit Das,All India Trinamool Congress,95822,33192,Sushanta Bowali
+West Bengal,95,Bangaon Uttar,2011,Biswajit Das,All India Trinamool Congress,89265,23620,Dr. Biswajit Kumar Biswas
+West Bengal,96,Bangaon Dakshin,2026,Swapan Majumder,Bharatiya Janata Party,119399,37814,Rituparna Addhya
+West Bengal,96,Bangaon Dakshin,2021,Swapan Majumder,Bharatiya Janata Party,97828,2004,Alo Rani Sarkar
+West Bengal,96,Bangaon Dakshin,2016,Surajit Kumar Biswas,All India Trinamool Congress,92379,26904,Ramendranath Audhya
+West Bengal,96,Bangaon Dakshin,2011,Surajit Kumar Biswas,All India Trinamool Congress,87677,21889,Anuj Baran Sarkar
+West Bengal,97,Gaighata,2026,Subrata Thakur,Bharatiya Janata Party,121322,47683,Narottam Biswas
+West Bengal,97,Gaighata,2021,Subrata Thakur,Bharatiya Janata Party,100808,9578,Narottam Biswas
+West Bengal,97,Gaighata,2016,Pulin Bihari Ray,All India Trinamool Congress,93812,29572,Kapil Krishna Thakur
+West Bengal,97,Gaighata,2011,Manjul Krishna Thakur,All India Trinamool Congress,91487,25447,Manoj Kanti Biswas
+West Bengal,98,Swarupnagar,2026,Bina Mondal,All India Trinamool Congress,94813,16017,Tarak Saha
+West Bengal,98,Swarupnagar,2021,Bina Mondal,All India Trinamool Congress,99784,34800,Brindaban Sarkar
+West Bengal,98,Swarupnagar,2016,Bina Mandal,All India Trinamool Congress,93807,11941,Dhiman Sarkar
+West Bengal,98,Swarupnagar,2011,Bina Mondal,All India Trinamool Congress,83641,7414,Siva Pada Das
+West Bengal,99,Baduria,2026,Burhanul Mukaddim (Liton),All India Trinamool Congress,103334,40061,Sukriti Kumar Sarkar
+West Bengal,99,Baduria,2021,Abdur Rahim Quazi,All India Trinamool Congress,109701,56444,Sukalyan Baidya
+West Bengal,99,Baduria,2016,Abdur Rahim Quazi,Indian National Congress,98408,22245,Amir Ali
+West Bengal,99,Baduria,2011,Abdul Gaffar Quazi,Indian National Congress,89952,22960,Md. Shelim Gain
+West Bengal,100,Habra,2026,Debdas Mondal,Bharatiya Janata Party,104645,31462,Jyoti Priya Mallick
+West Bengal,100,Habra,2021,Jyoti Priya Mallick,All India Trinamool Congress,90533,3841,Rahul (Biswajit) Sinha
+West Bengal,100,Habra,2016,Jyoti Priya Mallick,All India Trinamool Congress,101590,45947,Ashis Kantha Mukherjee
+West Bengal,100,Habra,2011,Jyoti Priya Mallick,All India Trinamool Congress,86218,25392,Pranab Kumar Bhattacharyya
+West Bengal,101,Ashoknagar,2026,Dr. Sumay Hira,Bharatiya Janata Party,96807,9408,Narayan Goswami
+West Bengal,101,Ashoknagar,2021,Narayan Goswami,All India Trinamool Congress,93587,23532,Tanuja Chakraborty
+West Bengal,101,Ashoknagar,2016,Dhiman Roy,All India Trinamool Congress,98042,22899,Satyasebi Kar
+West Bengal,101,Ashoknagar,2011,Dhiman Roy,All India Trinamool Congress,94451,27692,Satyasebi Kar
+West Bengal,102,Amdanga,2026,Mohammad Kasem Siddique,All India Trinamool Congress,81670,2995,Arindam Dey
+West Bengal,102,Amdanga,2021,Rafiqur Rahaman,All India Trinamool Congress,88935,25480,Joydev Manna
+West Bengal,102,Amdanga,2016,Rafiqur Rahaman,All India Trinamool Congress,96193,22965,Abdus Sattar
+West Bengal,102,Amdanga,2011,Rafiqur Rahaman,All India Trinamool Congress,87162,21557,Abdus Sattar
+West Bengal,103,Bijpur,2026,Sudipta Das,Bharatiya Janata Party,71799,13343,Subodh Adhikary
+West Bengal,103,Bijpur,2021,Subodh Adhikary,All India Trinamool Congress,66625,13347,Subhranshu Roy
+West Bengal,103,Bijpur,2016,Subhranshu Roy,All India Trinamool Congress,76842,47954,Dr. Rabindra Nath Mukherjee
+West Bengal,103,Bijpur,2011,Subhranshu Roy,All India Trinamool Congress,65479,12612,Dr. Nirjharini Chakraborty
+West Bengal,104,Naihati,2026,Sumitro Chatterjee,Bharatiya Janata Party,77484,10430,Sanat Dey
+West Bengal,104,Naihati,2021,Partha Bhowmick,All India Trinamool Congress,77753,18855,Phalguni Patra
+West Bengal,104,Naihati,2016,Partha Bhowmick,All India Trinamool Congress,74057,28628,Gargi Chatterjee
+West Bengal,104,Naihati,2011,Partha Bhowmick,All India Trinamool Congress,75482,27470,Ranjit Kundu
+West Bengal,105,Bhatpara,2026,Pawan Kumar Singh,Bharatiya Janata Party,61683,22807,Amit Gupta
+West Bengal,105,Bhatpara,2021,Pawan Kumar Singh,Bharatiya Janata Party,57244,13687,Jitendra Shaw (Jitu)
+West Bengal,105,Bhatpara,2016,Arjun Singh,All India Trinamool Congress,59253,28935,Jitendra Shaw (Jitu)
+West Bengal,105,Bhatpara,2011,Arjun Singh,All India Trinamool Congress,66938,44385,Nepaldeb Bhattacharyya
+West Bengal,106,Jagatdal,2026,Dr. Rajesh Kumar,Bharatiya Janata Party,94351,20909,Somenath Shyam Ichini
+West Bengal,106,Jagatdal,2021,Somenath Shyam Ichini,All India Trinamool Congress,87030,18364,Arindam Bhattacharya
+West Bengal,106,Jagatdal,2016,Parash Dutta,All India Trinamool Congress,76712,27045,Haripada Biswas
+West Bengal,106,Jagatdal,2011,Parash Dutta,All India Trinamool Congress,86388,36032,Haripada Biswas
+West Bengal,107,Noapara,2026,Arjun Singh,Bharatiya Janata Party,94415,17656,Trinankur Bhattacharjee
+West Bengal,107,Noapara,2021,Manju Basu,All India Trinamool Congress,94203,26710,Sunil Singh
+West Bengal,107,Noapara,2016,Madhusudan Ghose,Indian National Congress,79548,1095,Manju Basu
+West Bengal,107,Noapara,2011,Manju Basu,All India Trinamool Congress,100369,41148,Kusadhwaj Ghosh
+West Bengal,108,Barrackpur,2026,Kaustuv Bagchi,Bharatiya Janata Party,78466,15822,Raj Chakraborty (Raju)
+West Bengal,108,Barrackpur,2021,Raju Chakraborty (Raj),All India Trinamool Congress,68887,9222,Chandramani Shukla
+West Bengal,108,Barrackpur,2016,Silbhadra Datta,All India Trinamool Congress,58109,7319,Debasish Bhowmick
+West Bengal,108,Barrackpur,2011,Silbhadra Datta,All India Trinamool Congress,79515,36123,Dr. Madhusudan Samanta
+West Bengal,109,Khardaha,2026,Kalyan Chakraborti,Bharatiya Janata Party,97752,24486,Devadeep Purohit
+West Bengal,109,Khardaha,2021,Kajal Sinha,All India Trinamool Congress,89807,28140,Silbhadra Datta
+West Bengal,109,Khardaha,2016,Amit Mitra,All India Trinamool Congress,83688,21200,Asim Kumar Dasgupta
+West Bengal,109,Khardaha,2011,Amit Mitra,All India Trinamool Congress,83608,26154,Asim Kumar Dasgupta
+West Bengal,110,Dum Dum Uttar,2026,Sourav Sikdar,Bharatiya Janata Party,103284,26404,Chandrima Bhattacharya
+West Bengal,110,Dum Dum Uttar,2021,Chandrima Bhattacharya,All India Trinamool Congress,95465,28499,Dr. Archana Majumdar
+West Bengal,110,Dum Dum Uttar,2016,Tanmoy Bhattacharya,Communist Party of India (Marxist),91959,6549,Chandrima Bhattacharya
+West Bengal,110,Dum Dum Uttar,2011,Chandrima Bhattacharya,All India Trinamool Congress,94676,19026,Rekha Goswami
+West Bengal,111,Panihati,2026,Ratna Debnath,Bharatiya Janata Party,87977,28836,Tirthankar Ghosh
+West Bengal,111,Panihati,2021,Nirmal Ghosh,All India Trinamool Congress,86495,25177,Sanmoy Bandyopadhyay
+West Bengal,111,Panihati,2016,Nirmal Ghosh,All India Trinamool Congress,73545,3030,Sanmoy Bandyopadhyay
+West Bengal,111,Panihati,2011,Nirmal Ghosh,All India Trinamool Congress,88334,31432,Ahibhusan (Dulal)Chakraborty
+West Bengal,112,Kamarhati,2026,Madan Mitra,All India Trinamool Congress,64817,5646,Arup Choudhury (Pulak)
+West Bengal,112,Kamarhati,2021,Madan Mitra,All India Trinamool Congress,73845,35408,Anindya Banerjee
+West Bengal,112,Kamarhati,2016,Manash Mukherjee,Communist Party of India (Marxist),62194,4198,Madan Mitra
+West Bengal,112,Kamarhati,2011,Madan Mitra,All India Trinamool Congress,74112,24354,Manash Mukherjee
+West Bengal,113,Baranagar,2026,Sajal Ghosh,Bharatiya Janata Party,81730,16956,Sayantika Banerjee
+West Bengal,113,Baranagar,2021,Tapas Roy,All India Trinamool Congress,85615,35147,Parno Mittra
+West Bengal,113,Baranagar,2016,Tapas Roy,All India Trinamool Congress,76531,16100,Sukumar Ghosh
+West Bengal,113,Baranagar,2011,Tapas Roy,All India Trinamool Congress,89883,36828,Sukumar Ghosh
+West Bengal,114,Dum Dum,2026,Arijit Bakshi,Bharatiya Janata Party,99181,25273,Bratyabrata Basu
+West Bengal,114,Dum Dum,2021,Bratya Basu,All India Trinamool Congress,87999,26731,Bimalshankar Nanda
+West Bengal,114,Dum Dum,2016,Bratya Basu,All India Trinamool Congress,81579,9316,Palash Das
+West Bengal,114,Dum Dum,2011,Bratya Basu,All India Trinamool Congress,92635,31497,Gautam Deb
+West Bengal,115,Rajarhat New Town,2026,Piyush Kanodia,Bharatiya Janata Party,106564,316,Tapash Chatterjee
+West Bengal,115,Rajarhat New Town,2021,Tapash Chatterjee,All India Trinamool Congress,127374,56432,Bhaskar Roy
+West Bengal,115,Rajarhat New Town,2016,Sabya Sachi Dutta,All India Trinamool Congress,90671,9193,Narendra Nath Chatterjee (Balai)
+West Bengal,115,Rajarhat New Town,2011,Sabyasachi Dutta,All India Trinamool Congress,80738,7747,Tapash Chatterjee
+West Bengal,116,Bidhannagar,2026,Sharadwat Mukherjee,Bharatiya Janata Party,97979,37330,Sujit Bose
+West Bengal,116,Bidhannagar,2021,Sujit Bose,All India Trinamool Congress,75912,7997,Sabya Sachi Dutta
+West Bengal,116,Bidhannagar,2016,Sujit Bose,All India Trinamool Congress,66130,6988,Arunava Ghosh
+West Bengal,116,Bidhannagar,2011,Sujit Bose,All India Trinamool Congress,88642,35925,Palash Das
+West Bengal,117,Rajarhat Gopalpur,2026,Tarunjyoti Tewari,Bharatiya Janata Party,101277,27757,Aditi Munshi
+West Bengal,117,Rajarhat Gopalpur,2021,Aditi Munshi,All India Trinamool Congress,87650,25296,Samik Bhattacharya
+West Bengal,117,Rajarhat Gopalpur,2016,Purnendu Basu,All India Trinamool Congress,72793,6874,Nepaldeb Bhattacharjee
+West Bengal,117,Rajarhat Gopalpur,2011,Purnendu Basu,All India Trinamool Congress,89829,35725,Rabindra Nath Mandal
+West Bengal,118,Madhyamgram,2026,Rathin Ghosh,All India Trinamool Congress,95995,2399,Anindya Banerjee
+West Bengal,118,Madhyamgram,2021,Rathin Ghosh,All India Trinamool Congress,112741,48126,Rajasree Rajbanshi
+West Bengal,118,Madhyamgram,2016,Rathin Ghosh,All India Trinamool Congress,110271,35804,Tapas Majumder
+West Bengal,118,Madhyamgram,2011,Rathin Ghosh,All India Trinamool Congress,99841,34668,Ranjit Chowdhury
+West Bengal,119,Barasat,2026,Sankar Chatterjee,Bharatiya Janata Party,122171,34558,Sabyasachi Dutta
+West Bengal,119,Barasat,2021,Chiranjeet Chakrabarti,All India Trinamool Congress,104431,23783,Sankar Chatterjee
+West Bengal,119,Barasat,2016,Chiranjeet Chakrabarti,All India Trinamool Congress,99667,24999,Chattopadhyay Sanjib
+West Bengal,119,Barasat,2011,Chiranjeet Chakrabarti,All India Trinamool Congress,103954,40211,Sanjib Chattopadhaya
+West Bengal,120,Deganga,2026,Anisur Rahaman Bidesh,All India Trinamool Congress,101114,17818,Md Mofidul Hoque Sahaji Mintu
+West Bengal,120,Deganga,2021,Rahima Mondal,All India Trinamool Congress,100105,32537,Karim Ali
+West Bengal,120,Deganga,2016,Rahima Mondal,All India Trinamool Congress,97412,25990,Md. Hasanoor Jaman Chowdhury
+West Bengal,120,Deganga,2011,Dr. M. Nuruzzaman,All India Trinamool Congress,78395,17300,Dr. Mortoza Hossain
+West Bengal,121,Haroa,2026,Abdul Matin Muhammad,All India Trinamool Congress,117591,49341,Piyarul Islam
+West Bengal,121,Haroa,2021,Islam Sk Nurul (Haji),All India Trinamool Congress,130398,80978,Kutubuddin Fathe
+West Bengal,121,Haroa,2016,Islam Sk. Nurul (Haji),All India Trinamool Congress,113001,42407,Imtiaz Hossain
+West Bengal,121,Haroa,2011,Julfikar Molla,All India Trinamool Congress,76627,1124,Imtiaz Hossain
+West Bengal,122,Minakhan,2026,Usha Rani Mondal,All India Trinamool Congress,92079,32292,Rudrendra Patra
+West Bengal,122,Minakhan,2021,Usha Rani Mondal,All India Trinamool Congress,109818,55830,Jayanta Mondal
+West Bengal,122,Minakhan,2016,Usha Rani Mondal,All India Trinamool Congress,103210,42598,Dinabandhu Mondal
+West Bengal,122,Minakhan,2011,Usha Rani Mondal,All India Trinamool Congress,73533,7136,Dilip Roy
+West Bengal,123,Sandeshkhali,2026,Sanat Sardar,Bharatiya Janata Party,107189,17510,Jharna Sardar
+West Bengal,123,Sandeshkhali,2021,Sukumar Mahata,All India Trinamool Congress,112450,39685,Dr. Bhaskar Sardar
+West Bengal,123,Sandeshkhali,2016,Sukumar Mahata,All India Trinamool Congress,96556,38190,Nirapada Sardar
+West Bengal,123,Sandeshkhali,2011,Nirapada Sardar,Communist Party of India (Marxist),66815,4232,Srimati Padma Mahato
+West Bengal,124,Basirhat Dakshin,2026,Surajit Mitra (Badal),All India Trinamool Congress,112965,9544,Dr. Sourya Banerjee
+West Bengal,124,Basirhat Dakshin,2021,Dr. Saptarshi Banerjee,All India Trinamool Congress,115873,24468,Tarak Nath Ghosh
+West Bengal,124,Basirhat Dakshin,2016,Dipendu Biswas (Mithu),All India Trinamool Congress,88085,24058,Samik Bhattacharya
+West Bengal,124,Basirhat Dakshin,2011,Narayan Mukherjee,Communist Party of India (Marxist),66914,12400,Narayan Goswami
+West Bengal,125,Basirhat Uttar,2026,Md. Tauseffur Rahman,All India Trinamool Congress,115503,57270,Md. Musa Karemulla
+West Bengal,125,Basirhat Uttar,2021,Rafikul Islam Mondal,All India Trinamool Congress,137216,89351,Md Baijid Amin
+West Bengal,125,Basirhat Uttar,2016,Rafikul Islam Mondal,Communist Party of India (Marxist),97828,492,A.T.M. Abdullah (Rony)
+West Bengal,125,Basirhat Uttar,2011,Mostafa Bin Quasem,Communist Party of India (Marxist),75575,3943,Sardar Amjad Ali
+West Bengal,126,Hingalganj,2026,Rekha Patra,Bharatiya Janata Party,100207,5421,Ananda Sarkar
+West Bengal,126,Hingalganj,2021,Debes Mandal,All India Trinamool Congress,104706,24916,Nemai Das
+West Bengal,126,Hingalganj,2016,Debes Mandal,All India Trinamool Congress,94753,30304,Anandamay Mandal
+West Bengal,126,Hingalganj,2011,Anandamay Mandal,Communist Party of India,72741,1015,Debes Mandal
+West Bengal,127,Gosaba,2026,Bikarna Naskar,Bharatiya Janata Party,108492,16100,Subrata Mondal
+West Bengal,127,Gosaba,2021,Jayanta Naskar,All India Trinamool Congress,105723,23709,Barun Pramanik (Chitta)
+West Bengal,127,Gosaba,2016,Jayanta Naskar,All India Trinamool Congress,90716,19671,Uttam Kumar Saha
+West Bengal,127,Gosaba,2011,Jayanta Naskar,All India Trinamool Congress,78840,10682,Samarendra Nath Mondal
+West Bengal,128,Basanti,2026,Nilima Mistry Bishal,All India Trinamool Congress,127495,56181,Bikash Sardar
+West Bengal,128,Basanti,2021,Shyamal Mondal,All India Trinamool Congress,111453,50642,Ramesh Majhi
+West Bengal,128,Basanti,2016,Gobinda Chandra Naskar,All India Trinamool Congress,90522,16607,Subhas Naskar
+West Bengal,128,Basanti,2011,Subhas Naskar,Revolutionary Socialist Party,72871,6235,Arnab Ray
+West Bengal,129,Kultali,2026,Ganesh Chandra Mondal,All India Trinamool Congress,146435,59276,Madhabi Mahalder
+West Bengal,129,Kultali,2021,Ganesh Chandra Mondal,All India Trinamool Congress,117238,47177,Mintu Halder
+West Bengal,129,Kultali,2016,Ram Sankar Halder,Communist Party of India (Marxist),73932,11720,Gopal Majhi
+West Bengal,129,Kultali,2011,Ramsankar Halder,Communist Party of India (Marxist),81297,4813,Joy Krishna Halder
+West Bengal,130,Patharpratima,2026,Samir Kumar Jana,All India Trinamool Congress,117164,4873,Asit Kumar Haldar
+West Bengal,130,Patharpratima,2021,Samir Kumar Jana,All India Trinamool Congress,120181,22134,Asit Kumar Haldar
+West Bengal,130,Patharpratima,2016,Samir Kumar Jana,All India Trinamool Congress,107595,13793,Phanibhushan Giri
+West Bengal,130,Patharpratima,2011,Samir Kumar Jana,All India Trinamool Congress,95422,14773,Jajneswar Das
+West Bengal,131,Kakdwip,2026,Dipankar Jana,Bharatiya Janata Party,109373,4760,Manturam Pakhira
+West Bengal,131,Kakdwip,2021,Manturam Pakhira,All India Trinamool Congress,114493,25302,Dipankar Jana
+West Bengal,131,Kakdwip,2016,Manturam Pakhira,All India Trinamool Congress,104750,24919,Rafik Uddin Molla
+West Bengal,131,Kakdwip,2011,Manturam Pakhira,All India Trinamool Congress,84483,10503,Milan Bhattacharyya
+West Bengal,132,Sagar,2026,Sumanta Mandal,Bharatiya Janata Party,127802,7881,Bankim Chandra Hazra
+West Bengal,132,Sagar,2021,Bankim Chandra Hazra,All India Trinamool Congress,129000,29846,Kamila Bikash
+West Bengal,132,Sagar,2016,Bankim Chandra Hazra,All India Trinamool Congress,112812,18071,Asim Kumar Mandal
+West Bengal,132,Sagar,2011,Bankim Chandra Hazra,All India Trinamool Congress,94264,8149,Milan Parua
+West Bengal,133,Kulpi,2026,Barnali Dhara,All India Trinamool Congress,91266,10383,Abani Naskar
+West Bengal,133,Kulpi,2021,Jogaranjan Halder,All India Trinamool Congress,96577,33818,Pranab Kumar Mallik
+West Bengal,133,Kulpi,2016,Jogaranjan Halder,All India Trinamool Congress,84036,11455,Rejaul Haque Khan
+West Bengal,133,Kulpi,2011,Jogoranjan Halder,All India Trinamool Congress,76693,18279,Sakuntala Paik
+West Bengal,134,Raidighi,2026,Tapas Mondal,All India Trinamool Congress,118991,5957,Palash Rana
+West Bengal,134,Raidighi,2021,Aloke Jaldata,All India Trinamool Congress,115707,35568,Santanu Bapuli
+West Bengal,134,Raidighi,2016,Debasree Roy,All India Trinamool Congress,101161,1229,Kanti Ganguly
+West Bengal,134,Raidighi,2011,Debasree Roy,All India Trinamool Congress,93236,5553,Kanti Ganguly
+West Bengal,135,Mandirbazar,2026,Joydeb Halder,All India Trinamool Congress,93686,1995,Mallika Paik
+West Bengal,135,Mandirbazar,2021,Joydeb Halder,All India Trinamool Congress,95834,23492,Dilip Kumar Jatua
+West Bengal,135,Mandirbazar,2016,Halder Joydeb,All India Trinamool Congress,94339,24939,Dr. Sarat Chandra Haldar
+West Bengal,135,Mandirbazar,2011,Joydeb Halder,All India Trinamool Congress,83524,18641,Dr. Sarat Chandra Halder
+West Bengal,136,Jaynagar,2026,Biswanath Das,All India Trinamool Congress,108194,26350,Aloke Halder
+West Bengal,136,Jaynagar,2021,Biswanath Das,All India Trinamool Congress,104952,38683,Rabin Sardar
+West Bengal,136,Jaynagar,2016,Biswanath Das,All India Trinamool Congress,64582,15051,Sujit Patwari
+West Bengal,136,Jaynagar,2011,Tarun Kanti Naskar,Socialist Unity Centre of India (Communist),71566,26590,Shyamali Halder
+West Bengal,137,Baruipur Purba,2026,Bivas Sardar,All India Trinamool Congress,120987,31815,Tumpa Sardar
+West Bengal,137,Baruipur Purba,2021,Bivas Sardar (Vobo),All India Trinamool Congress,123243,49641,Chandan Mondal
+West Bengal,137,Baruipur Purba,2016,Nirmal Chandra Mondal,All India Trinamool Congress,92313,20362,Sujoy Mistry
+West Bengal,137,Baruipur Purba,2011,Nirmal Chandra Mandal,All India Trinamool Congress,83636,18479,Bimal Mistry
+West Bengal,138,Canning Paschim,2026,Paresh Ram Das,All India Trinamool Congress,120548,40665,Prasanta Bayen
+West Bengal,138,Canning Paschim,2021,Paresh Ram Das,All India Trinamool Congress,111059,35243,Arnab Roy
+West Bengal,138,Canning Paschim,2016,Shyamal Mondal,All India Trinamool Congress,93498,18726,Arnab Roy
+West Bengal,138,Canning Paschim,2011,Shyamal Mondal,All India Trinamool Congress,81736,19614,Jaydeb Purkait
+West Bengal,139,Canning Purba,2026,Md Baharul Islam,All India Trinamool Congress,148687,91954,Arabul Islam
+West Bengal,139,Canning Purba,2021,Saokat Molla,All India Trinamool Congress,122301,53007,Gazi Shahabuddin Siraji
+West Bengal,139,Canning Purba,2016,Saokat Molla,All India Trinamool Congress,115264,55034,Ajijer Rahaman Molla
+West Bengal,139,Canning Purba,2011,Abdur Razzak Molla,Communist Party of India (Marxist),85105,21113,Ibrahim Molya
+West Bengal,140,Baruipur Paschim,2026,Biman Banerjee,All India Trinamool Congress,104781,17862,Biswajit Paul
+West Bengal,140,Baruipur Paschim,2021,Biman Banerjee,All India Trinamool Congress,121006,61910,Debopam Chattopadhyaya(Babu)
+West Bengal,140,Baruipur Paschim,2016,Biman Banerjee,All India Trinamool Congress,99945,36532,Safiuddin Khan
+West Bengal,140,Baruipur Paschim,2011,Biman Banerjee,All India Trinamool Congress,88187,31888,Kanak Kanti Paria
+West Bengal,141,Magrahat Purba,2026,Sarmistha Purkait,All India Trinamool Congress,108412,31607,Uttam Kumar Banik
+West Bengal,141,Magrahat Purba,2021,Namita Saha,All India Trinamool Congress,110945,54079,Chandan Kumar Naskar
+West Bengal,141,Magrahat Purba,2016,Namita Saha .,All India Trinamool Congress,89486,9560,Chandan Saha
+West Bengal,141,Magrahat Purba,2011,Namita Saha,All India Trinamool Congress,75217,8803,Chandan Saha
+West Bengal,142,Magrahat Paschim,2026,Md. Samim Ahamed Molla,All India Trinamool Congress,113834,58503,Goursundar Ghosh
+West Bengal,142,Magrahat Paschim,2021,Gias Uddin Molla,All India Trinamool Congress,97006,46941,Dhurjati Saha (Manas)
+West Bengal,142,Magrahat Paschim,2016,Gias Uddin Molla,All India Trinamool Congress,87482,15889,Khalid Ebadullah
+West Bengal,142,Magrahat Paschim,2011,Giasuddin Molla,All India Trinamool Congress,66878,11970,Dr. Abul Hasnat
+West Bengal,143,Diamond Harbour,2026,Panna Lal Halder,All India Trinamool Congress,119320,31266,Dipak Kumar Halder
+West Bengal,143,Diamond Harbour,2021,Pannalal Halder,All India Trinamool Congress,98478,16996,Dipak Kumar Halder
+West Bengal,143,Diamond Harbour,2016,Dipak Kumar Halder,All India Trinamool Congress,96833,15037,Dr. Abul Hasnat
+West Bengal,143,Diamond Harbour,2011,Dipak Kumar Halder,All India Trinamool Congress,87645,20774,Subhra Sau
+West Bengal,144,Falta,2026,Debangshu Panda,Bharatiya Janata Party,149666,109021,Sambhu Nath Kurmi
+West Bengal,144,Falta,2021,Sankar Kumar Naskar,All India Trinamool Congress,117179,40774,Bidhan Parui
+West Bengal,144,Falta,2016,Tamonash Ghosh,All India Trinamool Congress,94381,23580,Bidhan Parui
+West Bengal,144,Falta,2011,Tamonash Ghosh,All India Trinamool Congress,86966,27671,Ardhendu Sekhar Bindu
+West Bengal,145,Satgachhia,2026,Agniswar Naskar,Bharatiya Janata Party,111023,401,Somashree Betal
+West Bengal,145,Satgachhia,2021,Mohan Chandra Naskar,All India Trinamool Congress,118635,23318,Chandan Pal
+West Bengal,145,Satgachhia,2016,Sonali Guha (Bose),All India Trinamool Congress,100171,17272,Paramita Ghosh
+West Bengal,145,Satgachhia,2011,Sonali Guha (Bose),All India Trinamool Congress,93902,18110,Barun Naskar
+West Bengal,146,Bishnupur (South 24 Parganas),2026,Dilip Mondal,All India Trinamool Congress,132647,36925,Abhijit Sardar
+West Bengal,146,Bishnupur (South 24 Parganas),2021,Dilip Mondal,All India Trinamool Congress,136509,58832,Agniswar Naskar
+West Bengal,146,Bishnupur (South 24 Parganas),2016,Dilip Mondal,All India Trinamool Congress,107129,30630,Aloke Sardar
+West Bengal,146,Bishnupur (South 24 Parganas),2011,Dilip Mondal,All India Trinamool Congress,95912,25050,Sudhin Sinha
+West Bengal,147,Sonarpur Dakshin,2026,Rupa Ganguly,Bharatiya Janata Party,128970,35782,Arundhuti Maitra(Lovely)
+West Bengal,147,Sonarpur Dakshin,2021,Arundhuti Maitra (Lovely),All India Trinamool Congress,109222,26181,Anjana Basu
+West Bengal,147,Sonarpur Dakshin,2016,Jiban Mukhopadhyay,All India Trinamool Congress,97455,15029,Tarit Chakraborty
+West Bengal,147,Sonarpur Dakshin,2011,Jiban Mukhopadhyay,All India Trinamool Congress,100243,37774,Tarit Chakraborty(Saheb)
+West Bengal,148,Bhangar,2026,Md Nawsad Siddique,All India Secular Front,126555,32088,Saokat Molla
+West Bengal,148,Bhangar,2021,Md. Nawsad Siddique,Rashtriya Secular Majlis Party,109237,26151,Karim Rezaul
+West Bengal,148,Bhangar,2016,Abdur Razzak Molla,All India Trinamool Congress,102087,18124,Abdur Rasid Gazi
+West Bengal,148,Bhangar,2011,Badal Jamadar,Communist Party of India (Marxist),81965,5106,Arabul Islam
+West Bengal,149,Kasba,2026,Ahmed Javed Khan,All India Trinamool Congress,117893,20974,Banerjee Sandip
+West Bengal,149,Kasba,2021,Ahmed Javed Khan,All India Trinamool Congress,121372,63622,Dr. Indranil Khan
+West Bengal,149,Kasba,2016,"Ahmed Javed Khan-Ë""",All India Trinamool Congress,91679,11884,Shatarup Ghosh
+West Bengal,149,Kasba,2011,Ahmed Javed Khan,All India Trinamool Congress,92460,19889,Shatarup Ghosh
+West Bengal,150,Jadavpur,2026,Sarbori Mukherjee,Bharatiya Janata Party,106199,27716,Debabrata Majumdar (Malay)
+West Bengal,150,Jadavpur,2021,Debabrata Majumdar (Malay),All India Trinamool Congress,98100,38869,Dr. SUJAN CHAKRABORTY
+West Bengal,150,Jadavpur,2016,Sujan Chakraborty,Communist Party of India (Marxist),98977,14942,Manish Gupta
+West Bengal,150,Jadavpur,2011,Manish Gupta,All India Trinamool Congress,103972,16684,Buddhadeb Bhattacharjee
+West Bengal,151,Sonarpur Uttar,2026,Debasish Dhar,Bharatiya Janata Party,119824,9807,Firdousi Begam
+West Bengal,151,Sonarpur Uttar,2021,Firdousi Begum,All India Trinamool Congress,119957,36090,Ranjan Baidya
+West Bengal,151,Sonarpur Uttar,2016,Firdousi Begum,All India Trinamool Congress,101939,24880,Jyotirmoyee Sikdar
+West Bengal,151,Sonarpur Uttar,2011,Firdousi Begum,All India Trinamool Congress,89841,26024,Shyamal Naskar
+West Bengal,152,Tollyganj,2026,Papia Adhikary,Bharatiya Janata Party,88407,6013,Aroop Biswas
+West Bengal,152,Tollyganj,2021,Aroop Biswas,All India Trinamool Congress,101440,50080,Babul Supriyo
+West Bengal,152,Tollyganj,2016,Aroop Biswas,All India Trinamool Congress,90603,9896,Madhuja Sen Roy
+West Bengal,152,Tollyganj,2011,Aroop Biswas,All India Trinamool Congress,102743,27680,Partha Pratim Biswas
+West Bengal,153,Behala Purba,2026,Sankar Sikder,Bharatiya Janata Party,115502,25137,Subhasish Chakraborty
+West Bengal,153,Behala Purba,2021,Ratna Chatterjee,All India Trinamool Congress,110968,37428,Payel Sarkar
+West Bengal,153,Behala Purba,2016,Sovan Chatterjee,All India Trinamool Congress,96621,24294,Professor Ambikesh Mahapatra
+West Bengal,153,Behala Purba,2011,Sovan Chatterjee,All India Trinamool Congress,116709,48173,Kumkum Chakraborti
+West Bengal,154,Behala Paschim,2026,Dr. Indranil Khan,Bharatiya Janata Party,113171,24699,Ratna Chatterjee
+West Bengal,154,Behala Paschim,2021,Partha Chatterjee,All India Trinamool Congress,114778,50884,Srabanti Chatterjee
+West Bengal,154,Behala Paschim,2016,Partha Chatterjee,All India Trinamool Congress,102114,8896,Kaustav Chatterjee
+West Bengal,154,Behala Paschim,2011,Partha Chatterjee,All India Trinamool Congress,127870,59021,Anupam Debsarkar
+West Bengal,155,Maheshtala,2026,Subhasis Das,All India Trinamool Congress,116811,32913,Tamanath Bhowmick
+West Bengal,155,Maheshtala,2021,Dulal Chandra Das,All India Trinamool Congress,124008,57949,Umesh Das
+West Bengal,155,Maheshtala,2016,Kasturi Das,All India Trinamool Congress,93675,12452,Samik Lahiri
+West Bengal,155,Maheshtala,2011,Kasturi Das,All India Trinamool Congress,92211,24283,Sk. Md. Israil
+West Bengal,156,Budge Budge,2026,Ashok Kumar Deb,All India Trinamool Congress,127091,46850,Dr Tarun Kumar Adak
+West Bengal,156,Budge Budge,2021,Ashok Kumar Deb,All India Trinamool Congress,122357,44714,Dr. Tarun Kumar Adak
+West Bengal,156,Budge Budge,2016,Ashok Kumar Deb,All India Trinamool Congress,84058,7159,Sk. Mujibar Rahaman
+West Bengal,156,Budge Budge,2011,Ashok Kumar Deb,All India Trinamool Congress,99915,46489,Hrishikesh Podder
+West Bengal,157,Metiaburuz,2026,Abdul Khaleque Molla,All India Trinamool Congress,124230,87879,Bir Bahadur Singh
+West Bengal,157,Metiaburuz,2021,Abdul Khaleque Molla,All India Trinamool Congress,151066,119604,Ramjit Prasad
+West Bengal,157,Metiaburuz,2016,Abdul Khaleque Molla,All India Trinamool Congress,79749,17976,Monirul Islam
+West Bengal,157,Metiaburuz,2011,Mamtaj Begam,All India Trinamool Congress,55003,6594,Badruddoza Molla
+West Bengal,158,Kolkata Port,2026,Firhad Hakim,All India Trinamool Congress,101226,56080,Rakesh Singh
+West Bengal,158,Kolkata Port,2021,Firhad Hakim,All India Trinamool Congress,105543,68554,Awadh Kishore Gupta
+West Bengal,158,Kolkata Port,2016,Firhad Hakim,All India Trinamool Congress,73459,26548,Rakesh Singh
+West Bengal,158,Kolkata Port,2011,Firhad Hakim,All India Trinamool Congress,63866,25033,Moinuddin Shams
+West Bengal,159,Bhabanipur,2026,Adhikari Suvendu,Bharatiya Janata Party,73917,15105,Mamata Banerjee
+West Bengal,159,Bhabanipur,2021,Sobhandeb Chattopadhyay,All India Trinamool Congress,73505,28719,Rudranil Ghosh
+West Bengal,159,Bhabanipur,2016,Mamata Banerjee,All India Trinamool Congress,65520,25301,Deepa Dasmunshi
+West Bengal,159,Bhabanipur,2011,Subrata Bakshi,All India Trinamool Congress,87903,49936,Narayan Prasad Jain
+West Bengal,160,Rashbehari,2026,Dasgupta Swapan,Bharatiya Janata Party,74123,20865,Debasish Kumar (Deba)
+West Bengal,160,Rashbehari,2021,Debasish Kumar,All India Trinamool Congress,65704,21414,Lt. Gen. (Dr.) Subrata Saha
+West Bengal,160,Rashbehari,2016,Sobhandeb Chattopadhyay,All India Trinamool Congress,60857,14553,Ashutosh Chatterjee
+West Bengal,160,Rashbehari,2011,Sobhandeb Chattopadhyay,All India Trinamool Congress,88892,49894,Shantanu Basu
+West Bengal,161,Ballygunge,2026,Sobhandeb Chattopadhyay,All India Trinamool Congress,108481,61476,Shatorupa
+West Bengal,161,Ballygunge,2021,Subrata Mukherjee,All India Trinamool Congress,106585,75359,Lokenath Chatterjee
+West Bengal,161,Ballygunge,2016,Subrata Mukherjee,All India Trinamool Congress,70083,15225,Krishna Debnath
+West Bengal,161,Ballygunge,2011,Subrata Mukherjee,All India Trinamool Congress,88194,41185,Dr. Fuad Halim
+West Bengal,162,Chowrangee,2026,Bandyopadhyay Nayna,All India Trinamool Congress,62938,22002,Santosh Kumar Pathak
+West Bengal,162,Chowrangee,2021,Bandyopadhyay Nayna,All India Trinamool Congress,70101,45344,Devdutta Maji
+West Bengal,162,Chowrangee,2016,Nayna Bandyopadhyay,All India Trinamool Congress,55119,13216,Somendranath Mitra
+West Bengal,162,Chowrangee,2011,Sikha Chowdhury(Mitra),All India Trinamool Congress,79450,57739,Bimal Singh
+West Bengal,163,Entally,2026,Sandipan Saha,All India Trinamool Congress,94427,34006,Dr. Priyanka Tibrewal
+West Bengal,163,Entally,2021,Swarna Kamal Saha,All India Trinamool Congress,101709,58257,Priyanka Tibrewal
+West Bengal,163,Entally,2016,Swarna Kamal Saha,All India Trinamool Congress,75841,27988,Debesh Das
+West Bengal,163,Entally,2011,Swarna Kamal Saha,All India Trinamool Congress,75891,24996,Debesh Das
+West Bengal,164,Beleghata,2026,Kunal Kumar Ghosh,All India Trinamool Congress,93757,28576,Partha Chaudhury
+West Bengal,164,Beleghata,2021,Paresh Paul,All India Trinamool Congress,103182,67140,Kashinath Biswas
+West Bengal,164,Beleghata,2016,Paresh Paul,All India Trinamool Congress,84843,26179,Rajib Biswas
+West Bengal,164,Beleghata,2011,Paresh Paul,All India Trinamool Congress,93185,31688,Anadi Kumar Sahu
+West Bengal,165,Jorasanko,2026,Vijay Ojha,Bharatiya Janata Party,52868,5797,Vijay Upadhyay
+West Bengal,165,Jorasanko,2021,Vivek Gupta,All India Trinamool Congress,52123,12743,Meena Devi Purohit
+West Bengal,165,Jorasanko,2016,Smita Bakshi,All India Trinamool Congress,44766,6290,Rahul(Biswajit)Sinha
+West Bengal,165,Jorasanko,2011,Smita Bakshi,All India Trinamool Congress,57970,31509,Janki Singh
+West Bengal,166,Shyampukur,2026,Purnima Chakraborty,Bharatiya Janata Party,60248,14633,Shashi Panja
+West Bengal,166,Shyampukur,2021,Dr. SHASHI PANJA,All India Trinamool Congress,55785,22520,Sandipan Biswas
+West Bengal,166,Shyampukur,2016,Shashi Panja,All India Trinamool Congress,53507,13155,Piyali Pal
+West Bengal,166,Shyampukur,2011,Dr. Shashi Panja,All India Trinamool Congress,72904,27036,Jiban Prakash Saha
+West Bengal,167,Maniktala,2026,Tapas Roy,Bharatiya Janata Party,76370,15644,Shrreya Pande
+West Bengal,167,Maniktala,2021,Sadhan Pande,All India Trinamool Congress,67577,20238,Kalyan Chaubey
+West Bengal,167,Maniktala,2016,Sadhan Pande,All India Trinamool Congress,73157,25311,Rajib Majumder
+West Bengal,167,Maniktala,2011,Sadhan Pande,All India Trinamool Congress,89039,36550,Rupa Bagchi
+West Bengal,168,Kashipur-Belgachhia,2026,Ritesh Tiwari,Bharatiya Janata Party,68368,1651,Atin Ghosh
+West Bengal,168,Kashipur-Belgachhia,2021,Atin Ghosh,All India Trinamool Congress,76182,35390,Sibaji Sinha Roy
+West Bengal,168,Kashipur-Belgachhia,2016,Mala Saha,All India Trinamool Congress,72264,25810,Kaninika Bose (Ghosh)
+West Bengal,168,Kashipur-Belgachhia,2011,Mala Saha,All India Trinamool Congress,87408,40284,Kaninika Ghosh (Bose)
+West Bengal,169,Bally,2026,Sanjay Kumar Singh,Bharatiya Janata Party,57639,11997,Kailash Kumar Mishra
+West Bengal,169,Bally,2021,Rana Chatterjee,All India Trinamool Congress,53347,6237,Baishali Dalmiya
+West Bengal,169,Bally,2016,Baishali Dalmiya,All India Trinamool Congress,52702,15403,Saumendranath Bera
+West Bengal,169,Bally,2011,Sultan Singh,All India Trinamool Congress,52770,6600,Kanika Ganguly
+West Bengal,170,Howrah Uttar,2026,Umesh Rai,Bharatiya Janata Party,67539,11250,Gautam Chowdhury
+West Bengal,170,Howrah Uttar,2021,Gautam Chowdhuri,All India Trinamool Congress,71575,5522,Umesh Rai
+West Bengal,170,Howrah Uttar,2016,Laxmi Ratan Shukla,All India Trinamool Congress,61917,26959,Santosh Kumar Pathak
+West Bengal,170,Howrah Uttar,2011,Asok Ghosh,All India Trinamool Congress,61466,19608,Nimai Samanta
+West Bengal,171,Howrah Madhya,2026,Arup Roy,All India Trinamool Congress,95948,16083,Biplab Kumar Mandal
+West Bengal,171,Howrah Madhya,2021,Arup Roy,All India Trinamool Congress,111554,46547,Sanjay Singh
+West Bengal,171,Howrah Madhya,2016,Arup Roy (Apu),All India Trinamool Congress,91800,52994,Amitabha Dutta
+West Bengal,171,Howrah Madhya,2011,Arup Roy(Apu),All India Trinamool Congress,103184,50670,Arup Ray(Tukun)
+West Bengal,172,Shibpur,2026,Rudranil Ghosh,Bharatiya Janata Party,89615,16058,Dr. Rana Chatterjee
+West Bengal,172,Shibpur,2021,Manoj Tiwary,All India Trinamool Congress,92372,32603,Rathin Chakrabarty
+West Bengal,172,Shibpur,2016,Jatu Lahiri,All India Trinamool Congress,88076,27014,Jagannath Bhattacharyya
+West Bengal,172,Shibpur,2011,Jatu Lahiri,All India Trinamool Congress,100739,46404,Jagannath Bhattacharyya
+West Bengal,173,Howrah Dakshin,2026,Nandita Chowdhury,All India Trinamool Congress,100540,7828,Shyamal Kumar Hati
+West Bengal,173,Howrah Dakshin,2021,Nandita Chowdhury,All India Trinamool Congress,116839,50569,Rantidev Sengupta
+West Bengal,173,Howrah Dakshin,2016,Brajamohan Majumder,All India Trinamool Congress,93689,16194,Arindam Basu (Babu)
+West Bengal,173,Howrah Dakshin,2011,Brajamohan Majumder,All India Trinamool Congress,101066,31422,Krishna Kisor Ray(K.K. Ray)
+West Bengal,174,Sankrail,2026,Priya Paul,All India Trinamool Congress,105412,16740,Barnali Dhali Naskar
+West Bengal,174,Sankrail,2021,Priya Paul,All India Trinamool Congress,111888,40427,Probhakar Pandit
+West Bengal,174,Sankrail,2016,Sital Kumar Sardar,All India Trinamool Congress,86212,14757,Samir Malick
+West Bengal,174,Sankrail,2011,Sital Kumar Sardar,All India Trinamool Congress,88029,17857,Dr. Anirban Hazra
+West Bengal,175,Panchla,2026,Gulsan Mullick,All India Trinamool Congress,123967,38320,Ranjan Paul
+West Bengal,175,Panchla,2021,Gulsan Mullick,All India Trinamool Congress,104572,32751,Mohit Lal Ghanti
+West Bengal,175,Panchla,2016,Gulsan Mullick,All India Trinamool Congress,101126,31927,Doli Roy
+West Bengal,175,Panchla,2011,Gulsan Mullick,All India Trinamool Congress,76628,12118,Doli Roy
+West Bengal,176,Uluberia Purba,2026,Ritabrata Banerjee,All India Trinamool Congress,95633,11838,Rudra Prosad Banerjee
+West Bengal,176,Uluberia Purba,2021,Bidesh Ranjan Bose,All India Trinamool Congress,86526,17126,Pratyush Mandal
+West Bengal,176,Uluberia Purba,2016,Haider Aziz Safwi,All India Trinamool Congress,72192,16269,Sabiruddin Molla
+West Bengal,176,Uluberia Purba,2011,Haider Aziz Safwi,All India Trinamool Congress,68975,19584,Mohan Mondal
+West Bengal,177,Uluberia Uttar,2026,Chiran Bera,Bharatiya Janata Party,93320,4177,Bimal Kumar Das
+West Bengal,177,Uluberia Uttar,2021,Dr. Nirmal Maji,All India Trinamool Congress,91501,21003,Chiran Bera
+West Bengal,177,Uluberia Uttar,2016,Dr. Nirmal Maji,All India Trinamool Congress,79390,14182,Amiya Kumar Mondal
+West Bengal,177,Uluberia Uttar,2011,Dr. Nirmal Maji,All India Trinamool Congress,76469,18448,Ghuku Bhim
+West Bengal,178,Uluberia Dakshin,2026,Pulak Roy,All India Trinamool Congress,109649,17187,Swami Mangalananda Puri
+West Bengal,178,Uluberia Dakshin,2021,Pulak Roy,All India Trinamool Congress,101880,28438,Papia Dey (Adhikary)
+West Bengal,178,Uluberia Dakshin,2016,Pulak Roy,All India Trinamool Congress,95902,35344,Md. Nasiruddin
+West Bengal,178,Uluberia Dakshin,2011,Pulak Roy,All India Trinamool Congress,73734,11832,Ahmed Kutubuddin Sk.
+West Bengal,179,Shyampur,2026,Dr. Hiranmoy Chattopadhyaya (Hiraan),Bharatiya Janata Party,125651,22260,Nadebasi Jana
+West Bengal,179,Shyampur,2021,Kalipada Mandal,All India Trinamool Congress,114804,31511,Tnusree Chakraborty
+West Bengal,179,Shyampur,2016,Kalipada Mandal,All India Trinamool Congress,108619,26586,Amitabha Chakraborty
+West Bengal,179,Shyampur,2011,Kalipada Mandal,All India Trinamool Congress,99501,34619,Minati Pramanik
+West Bengal,180,Bagnan,2026,Arunava Sen,All India Trinamool Congress,105060,11316,Pramanshu Rana
+West Bengal,180,Bagnan,2021,Arunava Sen (Raja),All India Trinamool Congress,106042,30120,Anupam Mallik
+West Bengal,180,Bagnan,2016,Arunava Sen(Raja),All India Trinamool Congress,97834,30197,Mina Mukherjee Ghosh
+West Bengal,180,Bagnan,2011,Arunava Sen (Raja),All India Trinamool Congress,82730,19270,Akkel Ali Khan
+West Bengal,181,Amta,2026,Amit Samanta,Bharatiya Janata Party,104649,4454,Sukanta Kumar Paul
+West Bengal,181,Amta,2021,Sukanta Kumar Paul,All India Trinamool Congress,102445,26205,Debtanu Bhattacharya
+West Bengal,181,Amta,2016,Asit Mitra,Indian National Congress,89149,4504,Tushar Kanti Sil
+West Bengal,181,Amta,2011,Asit Mitra,Indian National Congress,88264,13719,Rabindranath Mitra
+West Bengal,182,Udaynarayanpur,2026,Samir Kumar Panja,All India Trinamool Congress,105802,12227,Probhakar Pandit
+West Bengal,182,Udaynarayanpur,2021,Samir Kumar Panja,All India Trinamool Congress,101510,13998,Sumit Ranjan Karar
+West Bengal,182,Udaynarayanpur,2016,Samir Kumar Panja,All India Trinamool Congress,94828,23758,Karar Saroj Ranjan
+West Bengal,182,Udaynarayanpur,2011,Samir Kumar Panja,All India Trinamool Congress,91879,23891,Chandralekha Bag
+West Bengal,183,Jagatballavpur,2026,Anupam Ghosh,Bharatiya Janata Party,115608,6671,Subir Chatterjee (Tinkai)
+West Bengal,183,Jagatballavpur,2021,Sitanath Ghosh,All India Trinamool Congress,116562,29196,Anupam Ghosh
+West Bengal,183,Jagatballavpur,2016,Md. Abdul Ghani,All India Trinamool Congress,103348,24681,Baidyanath Basu
+West Bengal,183,Jagatballavpur,2011,Abul Kasem Molla,All India Trinamool Congress,102580,27780,Kazi Jafar Ahmed
+West Bengal,184,Domjur,2026,Tapas Maity,All India Trinamool Congress,134036,42177,Gobinda Hazra
+West Bengal,184,Domjur,2021,Kalyan Ghosh,All India Trinamool Congress,130499,42620,Rajib Banerjee
+West Bengal,184,Domjur,2016,Rajib Banerjee,All India Trinamool Congress,148768,107701,Protima Dutta
+West Bengal,184,Domjur,2011,Rajib Banerjee,All India Trinamool Congress,101042,24986,Mohanta Chatterjee
+West Bengal,185,Uttarpara,2026,Dipanjan Chakraborty,Bharatiya Janata Party,80612,10415,Sirsanya Bandopadhyay
+West Bengal,185,Uttarpara,2021,Kanchan Mullick,All India Trinamool Congress,93878,35989,Prabir Kumar Ghosal
+West Bengal,185,Uttarpara,2016,Prabir Kumar Ghosal,All India Trinamool Congress,84918,12000,Prof. Dr. Srutinath Praharaj
+West Bengal,185,Uttarpara,2011,Anup Ghosal,All India Trinamool Congress,104753,43193,Prof. Dr. Srutinath Praharaj
+West Bengal,186,Sreerampur,2026,Bhaskar Bhattacharya,Bharatiya Janata Party,85644,8685,Tanmoy Ghosh
+West Bengal,186,Sreerampur,2021,Dr. Sudipto Roy,All India Trinamool Congress,93021,23433,Kabir Shankar Bose
+West Bengal,186,Sreerampur,2016,Dr. Sudipta Roy,All India Trinamool Congress,74995,9907,Subhankar Sarkar
+West Bengal,186,Sreerampur,2011,Dr. Sudipto Roy,All India Trinamool Congress,97540,51691,Partha Sarathi Rej
+West Bengal,187,Champdani,2026,Dilip Singh,Bharatiya Janata Party,93704,3026,Arindam Guin (Bubai)
+West Bengal,187,Champdani,2021,Arindam Guin (Bubai),All India Trinamool Congress,100972,30078,Dilip Singh
+West Bengal,187,Champdani,2016,Abdul Mannan,Indian National Congress,81330,7282,Muzaffar Khan
+West Bengal,187,Champdani,2011,Muzaffar Khan,All India Trinamool Congress,92476,36313,Jibesh Chakraborty
+West Bengal,188,Singur,2026,Arup Kumar Das,Bharatiya Janata Party,113008,21438,Becharam Manna
+West Bengal,188,Singur,2021,Becharam Manna,All India Trinamool Congress,101077,25923,Rabindranath Bhattacharya
+West Bengal,188,Singur,2016,Rabindranath Bhattacharya E,All India Trinamool Congress,96212,20327,Rabin Deb
+West Bengal,188,Singur,2011,Rabindranath Bhattacharya,All India Trinamool Congress,100869,34811,Dr. Asit Das
+West Bengal,189,Chandannagar,2026,Deepanjan Kumar Guha,Bharatiya Janata Party,86273,13441,Indranil Sen
+West Bengal,189,Chandannagar,2021,Indranil Sen,All India Trinamool Congress,86778,31029,Deepanjan Kumar Guha
+West Bengal,189,Chandannagar,2016,Indranil Sen E,All India Trinamool Congress,75727,2114,Gautam Sarkar Son Of Kartick Chandra Sarkar
+West Bengal,189,Chandannagar,2011,Ashok Kumar Shaw,All India Trinamool Congress,96430,43039,Siba Prosad Bandyopadhyay
+West Bengal,190,Chunchura,2026,Subir Nag,Bharatiya Janata Party,137704,43435,Debangshu Bhattacharya
+West Bengal,190,Chunchura,2021,Asit Mazumder (Tapan),All India Trinamool Congress,117104,18417,Locket Chatterjee
+West Bengal,190,Chunchura,2016,Asit Mazumder (Tapan),All India Trinamool Congress,118501,29684,Dr. Pranab Kumar Ghosh
+West Bengal,190,Chunchura,2011,Asit Mazumder (Tapan),All India Trinamool Congress,127206,44592,Naren Dey
+West Bengal,191,Balagarh,2026,Sumana Sarkar,Bharatiya Janata Party,125624,41914,Ranjan Dhara
+West Bengal,191,Balagarh,2021,Manoranjan Bapari,All India Trinamool Congress,100364,5784,Subhas Chandra Haldar
+West Bengal,191,Balagarh,2016,Ashim Kumar Majhi,All India Trinamool Congress,96472,17837,Panchu Gopal Mondal
+West Bengal,191,Balagarh,2011,Asim Kumar Majhi,All India Trinamool Congress,96254,21583,Bhuban Pramanick
+West Bengal,192,Pandua,2026,Tusar Kumar Majumdar,Bharatiya Janata Party,101349,5228,Samir Chakraborty
+West Bengal,192,Pandua,2021,Dr. Ratna De Nag,All India Trinamool Congress,102874,31858,Partha Sharma
+West Bengal,192,Pandua,2016,Amjad Hossain Sk.,Communist Party of India (Marxist),91489,1392,Saiyad Rahim Nabi
+West Bengal,192,Pandua,2011,Amjad Hossain Sk.,Communist Party of India (Marxist),84830,397,Nargis Begum
+West Bengal,193,Saptagram,2026,Swaraj Ghosh,Bharatiya Janata Party,102414,23289,Bidesh Ranjan Bose
+West Bengal,193,Saptagram,2021,Tapan Dasgupta,All India Trinamool Congress,93328,9772,Debabrata Biswas
+West Bengal,193,Saptagram,2016,Tapan Dasgupta,All India Trinamool Congress,88208,18567,Dilip Nath
+West Bengal,193,Saptagram,2011,Tapan Dasgupta,All India Trinamool Congress,90289,30868,Ashutosh Mukhopadhyay
+West Bengal,194,Chanditala,2026,Swati Khandoker,All India Trinamool Congress,107143,19663,Debasish Mukherjee
+West Bengal,194,Chanditala,2021,Swati Khandoker,All India Trinamool Congress,103118,41347,Debashish Dasgupta(Yash D Guptaa)
+West Bengal,194,Chanditala,2016,Swati Khandoker,All India Trinamool Congress,91874,14176,Azim Ali Md. Sk.
+West Bengal,194,Chanditala,2011,Swati Khandoker,All India Trinamool Congress,86394,16920,Azim Ali Md Sk
+West Bengal,195,Jangipara,2026,Prosenjit Bag,Bharatiya Janata Party,102409,862,Snehasis Chakraborty
+West Bengal,195,Jangipara,2021,Snehasis Chakraborty,All India Trinamool Congress,101885,17926,Debjit Sarkar
+West Bengal,195,Jangipara,2016,Snehasis Chakraborty,All India Trinamool Congress,99324,23605,Pobitra Singha Roy
+West Bengal,195,Jangipara,2011,Snehasis Chakraborty,All India Trinamool Congress,87133,13076,Sudarsan Raychaudhuri
+West Bengal,196,Haripal,2026,Madhumita Ghosh,Bharatiya Janata Party,113332,3488,Karabi Manna
+West Bengal,196,Haripal,2021,Dr. Karabi Manna,All India Trinamool Congress,110215,23072,Samiran Mitra
+West Bengal,196,Haripal,2016,Becharam Manna E,All India Trinamool Congress,110899,31475,Jogiyananda Mishra
+West Bengal,196,Haripal,2011,Becharam Manna,All India Trinamool Congress,98146,22073,Bharati Mukherjee
+West Bengal,197,Dhanekhali,2026,Asima Patra,All India Trinamool Congress,123462,13057,Barnali Das
+West Bengal,197,Dhanekhali,2021,Asima Patra,All India Trinamool Congress,124776,30159,Tusar Kumar Majumdar
+West Bengal,197,Dhanekhali,2016,Asima Patra,All India Trinamool Congress,125298,58644,Pradip Majumdar
+West Bengal,197,Dhanekhali,2011,Asima Patra,All India Trinamool Congress,100529,16277,Shrabani Sarkar
+West Bengal,198,Tarakeswar,2026,Santu Pan,Bharatiya Janata Party,116901,30999,Ramendu Sinharay
+West Bengal,198,Tarakeswar,2021,Ramendu Sinharay,All India Trinamool Congress,96698,7484,Dr. Swapan Dasgupta
+West Bengal,198,Tarakeswar,2016,Rachhpal Singh E,All India Trinamool Congress,97588,27690,Surajit Ghosh
+West Bengal,198,Tarakeswar,2011,Rachhpal Singh,All India Trinamool Congress,97022,25472,Pratim Chatterjee
+West Bengal,199,Pursurah,2026,Biman Ghosh,Bharatiya Janata Party,138821,53453,Partha Hazari
+West Bengal,199,Pursurah,2021,Biman Ghosh,Bharatiya Janata Party,119334,28178,Dilip Yadav
+West Bengal,199,Pursurah,2016,Dr. M. Nuruzzaman,All India Trinamool Congress,105275,29127,Pratim Singha Roy
+West Bengal,199,Pursurah,2011,Parvez Rahman,All India Trinamool Congress,107794,31690,Saumendranath Bera
+West Bengal,200,Arambag,2026,Bag Hemanta,Bharatiya Janata Party,123000,28959,Bag Mita
+West Bengal,200,Arambag,2021,Madhusudan Bag,Bharatiya Janata Party,103108,7172,Sujata Mondal
+West Bengal,200,Arambag,2016,Krishna Chandra Santra,All India Trinamool Congress,107579,36457,Asit Malik
+West Bengal,200,Arambag,2011,Krishna Chandra Santra,All India Trinamool Congress,98011,19563,Asit Kumar Malik
+West Bengal,201,Goghat,2026,Prasanta Digar,Bharatiya Janata Party,134498,49582,Dr. Nirmal Maji
+West Bengal,201,Goghat,2021,Biswanath Karak,Bharatiya Janata Party,102227,4147,Manas Majumdar
+West Bengal,201,Goghat,2016,Manas Majumdar,All India Trinamool Congress,102958,30886,Biswanath Karak
+West Bengal,201,Goghat,2011,Karak Biswanath,All India Forward Bloc,86514,4265,Debasish Medda
+West Bengal,202,Khanakul,2026,Susanta Ghosh,Bharatiya Janata Party,126729,34483,Palash Kumar Roy
+West Bengal,202,Khanakul,2021,Susanta Ghosh,Bharatiya Janata Party,107403,12884,Munsi Nazbul Karim
+West Bengal,202,Khanakul,2016,Iqbal Ahmed,All India Trinamool Congress,106878,43487,Islam Ali Khan
+West Bengal,202,Khanakul,2011,Iqbal Ahmed,All India Trinamool Congress,102450,27879,Subhra Parui
+West Bengal,203,Tamluk,2026,Hare Krishna Bera,Bharatiya Janata Party,136566,34729,Dipendra Narayan Roy
+West Bengal,203,Tamluk,2021,Saumen Kumar Mahapatra,All India Trinamool Congress,108243,793,Hare Krishna Bera
+West Bengal,203,Tamluk,2016,Ashok Dinda,Communist Party of India,95432,520,Nirbed Ray
+West Bengal,203,Tamluk,2011,Saumen Kumar Mahapatra,All India Trinamool Congress,99765,20676,Jagannath Mitra
+West Bengal,204,Panskura Purba,2026,Subrata Maity(Rana),Bharatiya Janata Party,109264,17903,Ashim Kumar Maji
+West Bengal,204,Panskura Purba,2021,Biplab Roy Chowdhury,All India Trinamool Congress,91213,9660,Debabrata Pattanayek
+West Bengal,204,Panskura Purba,2016,Sk Ibrahim Ali,Communist Party of India (Marxist),85334,4767,Biplab Roy Chowdhury
+West Bengal,204,Panskura Purba,2011,Biplab Roy Chowdhury,All India Trinamool Congress,82957,13167,Amiya Kumar Sahoo
+West Bengal,205,Panskura Paschim,2026,Sintu Senapati,Bharatiya Janata Party,137919,32567,Siraj Khan
+West Bengal,205,Panskura Paschim,2021,Phiroja Bibi,All India Trinamool Congress,111705,8889,Sintu Senapati
+West Bengal,205,Panskura Paschim,2016,Phiroja Bibi,All India Trinamool Congress,92427,3145,Chittaranjan Dasthakur
+West Bengal,205,Panskura Paschim,2011,Omar Ali,All India Trinamool Congress,93349,9140,Nirmal Kumar Bera
+West Bengal,206,Moyna,2026,Ashoke Dinda,Bharatiya Janata Party,127166,16241,Chandan Mondal
+West Bengal,206,Moyna,2021,Ashoke Dinda,Bharatiya Janata Party,108109,1260,Sangram Kumar Dolai
+West Bengal,206,Moyna,2016,Sangram Kumar Dolai,All India Trinamool Congress,100980,12124,Manik Bhowmik
+West Bengal,206,Moyna,2011,Bhushan Chandra Dolai,All India Trinamool Congress,91038,9957,Sk. Mujibur Rahaman
+West Bengal,207,Nandakumar,2026,Khanra Nirmal,Bharatiya Janata Party,131476,30603,Sukumar De
+West Bengal,207,Nandakumar,2021,Sukumar De,All India Trinamool Congress,108181,5406,Adhikary Nilanjan
+West Bengal,207,Nandakumar,2016,Sukumar De,All India Trinamool Congress,98549,10866,Siraj Khan
+West Bengal,207,Nandakumar,2011,Sukumar De,All India Trinamool Congress,89717,11867,Brahmamay Nanda
+West Bengal,208,Mahisadal,2026,Subhas Chandra Panja,Bharatiya Janata Party,121584,26238,Tilak Kumar Chakraborty
+West Bengal,208,Mahisadal,2021,Tilak Kumar Chakraborty,All India Trinamool Congress,101986,2386,Biswanath Banerjee
+West Bengal,208,Mahisadal,2016,Dr. Sudarsan Ghosh Dastidar,All India Trinamool Congress,94827,16709,Dr. Subrata Maiti
+West Bengal,208,Mahisadal,2011,Sudarsan Ghosh Dastidar,All India Trinamool Congress,95640,28162,Tamalika Ponda Seth.
+West Bengal,209,Haldia,2026,Pradip Kumar Bijali,Bharatiya Janata Party,132183,49062,Tapasi Mondal
+West Bengal,209,Haldia,2021,Tapasi Mondal,Bharatiya Janata Party,104126,15008,Swapan Naskar
+West Bengal,209,Haldia,2016,Tapasi Mondal,Communist Party of India (Marxist),101330,21493,Madhurima Mandal
+West Bengal,209,Haldia,2011,Seuli Saha,All India Trinamool Congress,89573,11924,Nityananda Bera.
+West Bengal,210,Nandigram,2026,Hasirani Rath,Bharatiya Janata Party (by-election),,,
+West Bengal,210,Nandigram,2026,Adhikari Suvendu,Bharatiya Janata Party,127301,9665,Pabitra Kar
+West Bengal,210,Nandigram,2021,Adhikari Suvendu,Bharatiya Janata Party,110764,1956,Mamata Banerjee
+West Bengal,210,Nandigram,2016,Adhikari Suvendu,All India Trinamool Congress,134623,81230,Abdul Kabir Sekh
+West Bengal,210,Nandigram,2011,Phiroja Bibi,All India Trinamool Congress,103300,43640,Paramananda Bharati
+West Bengal,211,Chandipur,2026,Pijush Kanti Das,Bharatiya Janata Party,126047,20270,Uttam Barik
+West Bengal,211,Chandipur,2021,Soham Chakraborty,All India Trinamool Congress,109770,13472,Pulak Kanti Guria
+West Bengal,211,Chandipur,2016,Amiyakanti Bhattacharjee,All India Trinamool Congress,95982,9654,Mangal Chand Pradhan
+West Bengal,211,Chandipur,2011,Amiya Kanti Bhattacharjee (Kablu),All India Trinamool Congress,88010,11709,Bidyut Guchhait
+West Bengal,212,Patashpur,2026,Tapan Maity,Bharatiya Janata Party,116589,9051,Pijus Kanti Panda
+West Bengal,212,Patashpur,2021,Uttam Barik,All India Trinamool Congress,105299,9994,Ambujaksha Mahanti
+West Bengal,212,Patashpur,2016,Jyotirmoy Kar,All India Trinamool Congress,103567,29888,Makhanlal Nayak
+West Bengal,212,Patashpur,2011,Jyotirmoy Kar,All India Trinamool Congress,84452,6650,Makhan Lal Nayak
+West Bengal,213,Kanthi Uttar,2026,Sumita Sinha,Bharatiya Janata Party,130088,20055,Debasis Bhunya
+West Bengal,213,Kanthi Uttar,2021,Sumita Sinha,Bharatiya Janata Party,113524,9330,Tarun Kumar Jana
+West Bengal,213,Kanthi Uttar,2016,Banasri Maity,All India Trinamool Congress,103783,18576,Chakradhar Maikap
+West Bengal,213,Kanthi Uttar,2011,Banasri Maity,All India Trinamool Congress,91528,7955,Chakradhar Maikap
+West Bengal,214,Bhagabanpur,2026,Santanu Pramanik,Bharatiya Janata Party,130586,20878,Manab Kumar Parua
+West Bengal,214,Bhagabanpur,2021,Rabindranath Maity,Bharatiya Janata Party,121480,27549,Ardhendu Maity
+West Bengal,214,Bhagabanpur,2016,Ardhendu Maity,All India Trinamool Congress,111201,31943,Hemangshu Shekhar Mahapatra
+West Bengal,214,Bhagabanpur,2011,Ardhendu Maity,All India Trinamool Congress,93945,8997,Ranajit Manna
+West Bengal,215,Khejuri,2026,Subrata Paik,Bharatiya Janata Party,129875,32690,Rabin Chandra Mandal
+West Bengal,215,Khejuri,2021,Santanu Pramanik,Bharatiya Janata Party,110407,17965,Partha Pratim Das
+West Bengal,215,Khejuri,2016,Ranajit Mondal,All India Trinamool Congress,103699,42485,Asim Kumar Mandal
+West Bengal,215,Khejuri,2011,Ranajit Mondal,All India Trinamool Congress,87833,16160,Asim Kumar Mandal
+West Bengal,216,Kanthi Dakshin,2026,Arup Kumar Das,Bharatiya Janata Party,118219,31472,Tarun Kumar Jana
+West Bengal,216,Kanthi Dakshin,2021,Arup Kumar Das,Bharatiya Janata Party,98477,10293,Jyotirmoy Kar
+West Bengal,216,Kanthi Dakshin,2016,Adhikari Dibyendu,All India Trinamool Congress,93359,33890,Uttam Pradhan
+West Bengal,216,Kanthi Dakshin,2011,Dibyendu Adhikari,All India Trinamool Congress,86933,28637,Uttam Pradhan
+West Bengal,217,Ramnagar,2026,Dr. Chandra Sekhar Mondal,Bharatiya Janata Party,131808,26939,Akhil Giri
+West Bengal,217,Ramnagar,2021,Akhil Giri,All India Trinamool Congress,112622,12517,Swadesh Ranjan Nayak
+West Bengal,217,Ramnagar,2016,Akhil Giri,All India Trinamool Congress,107081,28253,Tapas Sinha
+West Bengal,217,Ramnagar,2011,Akhil Giri,All India Trinamool Congress,93801,16559,Swadesh Ranjan Nayak
+West Bengal,218,Egra,2026,Adhikari Dibyendu,Bharatiya Janata Party,142670,25692,Tarun Kumar Maity
+West Bengal,218,Egra,2021,Tarun Kumar Maity,All India Trinamool Congress,125763,18491,Arup Dash
+West Bengal,218,Egra,2016,Das Samares,All India Trinamool Congress,113334,25956,Shaikh Mahmud Hossain
+West Bengal,218,Egra,2011,Das Samares,All India Trinamool Congress,99178,15953,Hrishikesh Paria
+West Bengal,219,Dantan,2026,Ajit Kumar Jana,Bharatiya Janata Party,110259,10376,Manik Maiti
+West Bengal,219,Dantan,2021,Bikram Chandra Pradhan,All India Trinamool Congress,95209,623,Saktipada Nayak
+West Bengal,219,Dantan,2016,Bikram Chandra Pradhan,All India Trinamool Congress,95641,29260,Sisir Kumar Patra
+West Bengal,219,Dantan,2011,Arun Mohapatra,Communist Party of India,79118,4650,Shaibal Giri
+West Bengal,220,Nayagram,2026,Amiya Kisku,Bharatiya Janata Party,100857,6424,Dulal Murmu
+West Bengal,220,Nayagram,2021,Dulal Murmu,All India Trinamool Congress,100903,22754,Bakul Murmu
+West Bengal,220,Nayagram,2016,Dulal Murmu,All India Trinamool Congress,98395,43255,Bakul Murmu
+West Bengal,220,Nayagram,2011,Dulal Murmu,All India Trinamool Congress,75656,16274,Bhutnath Saren
+West Bengal,221,Gopiballavpur,2026,Rajesh Mahata,Bharatiya Janata Party,114683,26675,Ajit Mahata
+West Bengal,221,Gopiballavpur,2021,Dr. Khagendra Nath Mahata,All India Trinamool Congress,104115,23768,Sanjit Mahata
+West Bengal,221,Gopiballavpur,2016,Churamani Mahata,All India Trinamool Congress,100323,49558,Pulin Bihari Baske
+West Bengal,221,Gopiballavpur,2011,Chudamani Mahato,All India Trinamool Congress,90070,32020,Rabi Lal Maitra
+West Bengal,222,Jhargram,2026,Lakshmi Kanta Sau,Bharatiya Janata Party,120877,38147,Mongal Saren
+West Bengal,222,Jhargram,2021,Birbaha Hansda,All India Trinamool Congress,109493,38240,Sukhamay Satpathy (Jahar)
+West Bengal,222,Jhargram,2016,Sukumar Hansda,All India Trinamool Congress,99233,55228,Chunibala Hansda
+West Bengal,222,Jhargram,2011,Sukumar Hansda,All India Trinamool Congress,69464,15273,Amar Basu
+West Bengal,223,Keshiary,2026,Bhadra Hemram,Bharatiya Janata Party,113713,15887,Ramjiban Mandi
+West Bengal,223,Keshiary,2021,Paresh Murmu,All India Trinamool Congress,106366,15330,Sonali Murmu Soren
+West Bengal,223,Keshiary,2016,Paresh Murmu,All India Trinamool Congress,104890,40749,Biram Mandi
+West Bengal,223,Keshiary,2011,Biram Mandi,Communist Party of India (Marxist),76976,1037,Shyam Charan Mandi
+West Bengal,224,Kharagpur Sadar,2026,Dilip Ghosh,Bharatiya Janata Party,89885,30506,Pradip Sarkar
+West Bengal,224,Kharagpur Sadar,2021,Hiranmoy Chattopadhyaya,Bharatiya Janata Party,79607,3771,Pradip Sarkar
+West Bengal,224,Kharagpur Sadar,2016,Dilip Kumar Ghosh,Bharatiya Janata Party,61446,6309,Gyan Singh Sohanpal
+West Bengal,224,Kharagpur Sadar,2011,Gyan Singh Sohanpal,Indian National Congress,75425,32369,Anil Kumar Das
+West Bengal,225,Narayangarh,2026,Giri Ramaprasad,Bharatiya Janata Party,116050,20367,Pratibha Maiti
+West Bengal,225,Narayangarh,2021,Atta Surja Kanta,All India Trinamool Congress,100894,2416,Rama Prasad Giri
+West Bengal,225,Narayangarh,2016,Prodyut Kumar Ghosh,All India Trinamool Congress,99311,13589,Surjyakanta Mishra
+West Bengal,225,Narayangarh,2011,Surjya Kanta Mishra,Communist Party of India (Marxist),89804,7109,Atta Surja Kanta
+West Bengal,226,Sabang,2026,Amal Kumar Panda,Bharatiya Janata Party,127783,11136,Manas Ranjan Bhunia
+West Bengal,226,Sabang,2021,Manas Ranjan Bhunia,All India Trinamool Congress,112098,9864,Amulya Maity
+West Bengal,226,Sabang,2016,Manas Ranjan Bhunia,Indian National Congress,126987,49167,Nirmal Ghosh
+West Bengal,226,Sabang,2011,Manas Ranjan Bhunia,Indian National Congress,98755,13184,Rampada Sahoo
+West Bengal,227,Pingla,2026,Swagata Manna,Bharatiya Janata Party,124189,18480,Ajit Maity
+West Bengal,227,Pingla,2021,Ajit Maity,All India Trinamool Congress,112435,6656,Antara Bhattacharyya
+West Bengal,227,Pingla,2016,Saumen Kumar Mahapatra,All India Trinamool Congress,104416,24218,Prabodh Chandra Sinha
+West Bengal,227,Pingla,2011,Prabodh Chandra Sinha,Democratic Socialist Party (Prabodh Chandra),84738,1234,Ajit Maity
+West Bengal,228,Kharagpur,2026,Dinen Roy,All India Trinamool Congress,98320,2872,Tapan Bhuya
+West Bengal,228,Kharagpur,2021,Dinen Roy,All India Trinamool Congress,109727,36230,Tapan Bhuya
+West Bengal,228,Kharagpur,2016,Dinen Roy,All India Trinamool Congress,85630,19099,Sk Sajahan Ali
+West Bengal,228,Kharagpur,2011,Haque Nazmul,Communist Party of India (Marxist),70178,2504,Bilkis Khanam
+West Bengal,229,Debra,2026,Subhashis Om,Bharatiya Janata Party,114463,28801,Rajib Banerjee
+West Bengal,229,Debra,2021,Humayun Kabir,All India Trinamool Congress,95850,11226,Bharati Ghosh
+West Bengal,229,Debra,2016,Selima Khatun (Bibi),All India Trinamool Congress,90773,11908,Jahangir Karim Sk
+West Bengal,229,Debra,2011,Radhakanta Maiti,All India Trinamool Congress,86215,8813,Sk. Sorab Hossein
+West Bengal,230,Daspur,2026,Tapan Kumar Dutta,Bharatiya Janata Party,133071,32134,Ashis Hudait
+West Bengal,230,Daspur,2021,Mamata Bhunia,All India Trinamool Congress,114753,26842,Prasanta Bera
+West Bengal,230,Daspur,2016,Mamata Bhunia,All India Trinamool Congress,113603,28739,Swapan Santra
+West Bengal,230,Daspur,2011,Ajit Bhunia,All India Trinamool Congress,109048,24927,Sunil Adhikari
+West Bengal,231,Ghatal,2026,Sital Kapat,Bharatiya Janata Party,131550,37657,Shyamali Sardar
+West Bengal,231,Ghatal,2021,Sital Kapat,Bharatiya Janata Party,105812,966,Shankar Dolai
+West Bengal,231,Ghatal,2016,Shankar Dolai,All India Trinamool Congress,107682,19479,Kamal Chandra Dolui
+West Bengal,231,Ghatal,2011,Shankar Dolai,All India Trinamool Congress,101355,16277,Chhabi Pakhira
+West Bengal,232,Chandrakona,2026,Sukanta Dolui,Bharatiya Janata Party,140517,33481,Doloi Surjya Kanta
+West Bengal,232,Chandrakona,2021,Arup Dhara,All India Trinamool Congress,121846,11281,Sibaram Das
+West Bengal,232,Chandrakona,2016,Chhaya Dolai,All India Trinamool Congress,117172,38381,Santinath Bodhuk
+West Bengal,232,Chandrakona,2011,Chhaya Dolai,Communist Party of India (Marxist),97280,1296,Sibaram Das
+West Bengal,233,Garbeta,2026,Pradip Lodha,Bharatiya Janata Party,113752,26225,Uttara Singha (Hazra)
+West Bengal,233,Garbeta,2021,Uttara Singha (Hazra),All India Trinamool Congress,94928,10572,Madan Ruidas
+West Bengal,233,Garbeta,2016,Ashis Chakraborty (Nanti),All India Trinamool Congress,110501,61157,Sorforaj Khan
+West Bengal,233,Garbeta,2011,Ghosh Susanta,Communist Party of India (Marxist),86047,15070,Hema Choubey
+West Bengal,234,Salboni,2026,Biman Mahata,Bharatiya Janata Party,132856,15243,Srikanta Mahata
+West Bengal,234,Salboni,2021,Srikanta Mahata,All India Trinamool Congress,126020,32644,Rajib Kundu
+West Bengal,234,Salboni,2016,Srikanta Mahata,All India Trinamool Congress,120485,52902,Shyam Sundar Pandey
+West Bengal,234,Salboni,2011,Srikanta Mahata,All India Trinamool Congress,92082,4355,Abhiram Mahata
+West Bengal,235,Keshpur,2026,Seuli Saha,All India Trinamool Congress,143123,50105,Suvendu Samanta
+West Bengal,235,Keshpur,2021,Seuli Saha,All India Trinamool Congress,116992,20720,Pritish Ranjan Kuar
+West Bengal,235,Keshpur,2016,Seuli Saha,All India Trinamool Congress,146579,101151,Rameswar Doloi
+West Bengal,235,Keshpur,2011,Rameswar Doloi,Communist Party of India (Marxist),103901,33842,Rajani Kanta Doloi
+West Bengal,236,Medinipur,2026,Sankar Kumar Guchhait,Bharatiya Janata Party,133041,38747,Sujoy Hazra
+West Bengal,236,Medinipur,2021,June Maliah,All India Trinamool Congress,121175,24397,Samit Kumar Dash
+West Bengal,236,Medinipur,2016,Mrigendra Nath Maiti,All India Trinamool Congress,106774,32987,Santosh Rana
+West Bengal,236,Medinipur,2011,Mrigendra Nath Maiti,All India Trinamool Congress,103060,28220,Santosh Rana
+West Bengal,237,Binpur,2026,Dr. Pranat Tudu,Bharatiya Janata Party,107238,22977,Birbaha Hansda
+West Bengal,237,Binpur,2021,Debnath Hansda,All India Trinamool Congress,100277,39494,Palan Saren
+West Bengal,237,Binpur,2016,Khagendranath Hembram,All India Trinamool Congress,95804,49323,Dibakar Hansda
+West Bengal,237,Binpur,2011,Dibakar Hansda,Communist Party of India (Marxist),60728,7610,Chunibala Hansda
+West Bengal,238,Bandwan,2026,Labsen Baskey,Bharatiya Janata Party,134080,29577,Rajib Lochan Saren
+West Bengal,238,Bandwan,2021,Rajib Lochan Saren,All India Trinamool Congress,113337,18831,Parcy Murmu
+West Bengal,238,Bandwan,2016,Rajib Lochan Saren,All India Trinamool Congress,104323,20307,Besra Susanta
+West Bengal,238,Bandwan,2011,Besra Susanta,Communist Party of India (Marxist),87183,22020,Sital Chandra Hembram
+West Bengal,239,Balarampur,2026,Jaladhar Mahato,Bharatiya Janata Party,118421,35051,Shantiram Mahato
+West Bengal,239,Balarampur,2021,Baneswar Mahato,Bharatiya Janata Party,89521,423,Shantiram Mahato
+West Bengal,239,Balarampur,2016,Shantiram Mahato,All India Trinamool Congress,82086,10204,Jagadish Mahato
+West Bengal,239,Balarampur,2011,Shantiram Mahato,All India Trinamool Congress,65244,10528,Gope Manindra
+West Bengal,240,Baghmundi,2026,Rahidas Mahato,Bharatiya Janata Party,112663,40817,Sushanta Mahato
+West Bengal,240,Baghmundi,2021,Sushanta Mahato,All India Trinamool Congress,75905,13969,Ashutosh Mahato
+West Bengal,240,Baghmundi,2016,Nepal Mahata,Indian National Congress,88707,8587,Samir Mahato
+West Bengal,240,Baghmundi,2011,Nepal Mahata,Indian National Congress,77458,17644,Mangal Mahato
+West Bengal,241,Joypur,2026,Biswajit Mahato,Bharatiya Janata Party,104668,22218,Arjun Mahato
+West Bengal,241,Joypur,2021,Nara Hari Mahato,Bharatiya Janata Party,74380,12200,Phanibhushan Kumar
+West Bengal,241,Joypur,2016,Shaktipada Mahato,All India Trinamool Congress,85026,8763,Dhirendra Nath Mahato
+West Bengal,241,Joypur,2011,Dhirendra Nath Mahato,All India Forward Bloc,62060,10611,Shakti Pada Mahato
+West Bengal,242,Purulia,2026,Sudip Kumar Mukherjee,Bharatiya Janata Party,128454,49253,Sujoy Banerjee
+West Bengal,242,Purulia,2021,Sudip Kumar Mukherjee,Bharatiya Janata Party,89733,7018,Sujoy Banerjee
+West Bengal,242,Purulia,2016,Sudip Kumar Mukherjee,Indian National Congress,81365,4911,Dibyajyoti Prasad Singh Deo
+West Bengal,242,Purulia,2011,K.P. Singh Deo,All India Trinamool Congress,83396,26487,Kaushik Mazumdar
+West Bengal,243,Manbazar,2026,Mayna Murmu,Bharatiya Janata Party,120487,27283,Sandhya Rani Tudu
+West Bengal,243,Manbazar,2021,Sandhyarani Tudu,All India Trinamool Congress,103298,15516,Gouri Singh Sardar
+West Bengal,243,Manbazar,2016,Sandhya Rani Tudu,All India Trinamool Congress,93642,9675,Ipil Murmu
+West Bengal,243,Manbazar,2011,Sandhyarani Tudu,All India Trinamool Congress,78520,5166,Himani Hansda
+West Bengal,244,Kashipur,2026,Kamala Kanta Hansda,Bharatiya Janata Party,106571,21276,Soumen Beltharia
+West Bengal,244,Kashipur,2021,Kamalakanta Hansda,Bharatiya Janata Party,92938,7387,Swapan Kumar Beltharia
+West Bengal,244,Kashipur,2016,Swapan Kumar Beltharia,All India Trinamool Congress,87483,19578,Sudin Kisku
+West Bengal,244,Kashipur,2011,Swapan Kumar Belthariya,All India Trinamool Congress,69492,3721,Subhas Chandra Mahata
+West Bengal,245,Para,2026,Nadiar Chand Bouri,Bharatiya Janata Party,113488,33721,Manik Chandra Bauri
+West Bengal,245,Para,2021,Nadiar Chand Bouri,Bharatiya Janata Party,87347,4007,Umapada Bauri
+West Bengal,245,Para,2016,Umapada Bauri,All India Trinamool Congress,84337,13878,Dinanath Bauri
+West Bengal,245,Para,2011,Umapada Bauri,Indian National Congress,62208,586,Dipak Bauri
+West Bengal,246,Raghunathpur,2026,Mamoni Bauri,Bharatiya Janata Party,127628,44059,Hazari Bouri
+West Bengal,246,Raghunathpur,2021,Vivekananda Bauri,Bharatiya Janata Party,95770,5438,Bouri Hazari
+West Bengal,246,Raghunathpur,2016,Purna Chandra Bauri,All India Trinamool Congress,83688,16142,Satyanarayan Bauri
+West Bengal,246,Raghunathpur,2011,Purna Chandra Bauri,All India Trinamool Congress,78096,12743,Dipali Bauri
+West Bengal,247,Saltora,2026,Chandana Bauri,Bharatiya Janata Party,115180,32135,Uttam Bauri
+West Bengal,247,Saltora,2021,Bauri Chandana,Bharatiya Janata Party,91648,4145,Sontosh Kumar Mondal
+West Bengal,247,Saltora,2016,Swapan Bouri,All India Trinamool Congress,84979,12523,Sasthi Charan Bouri
+West Bengal,247,Saltora,2011,Swapan Bouri,All India Trinamool Congress,82597,12697,Sasthi Charan Bauri
+West Bengal,248,Chhatna,2026,Satyanarayan Mukhopadhyay,Bharatiya Janata Party,125972,47174,Swapan Kumar Mondal
+West Bengal,248,Chhatna,2021,Satyanarayan Mukhopadhyay,Bharatiya Janata Party,90233,7164,Subasish Batabyal
+West Bengal,248,Chhatna,2016,Dhirendra Nath Layek,Revolutionary Socialist Party,73648,2417,Subhasis Batabyal
+West Bengal,248,Chhatna,2011,Subhasis Batabyal,All India Trinamool Congress,70340,7764,Anath Bandhu Mondal
+West Bengal,249,Ranibandh,2026,Kshudiram Tudu,Bharatiya Janata Party,131145,52269,Tanushree Hansda
+West Bengal,249,Ranibandh,2021,Jyotsna Mandi,All India Trinamool Congress,90928,3939,Kshudiram Tudu
+West Bengal,249,Ranibandh,2016,Jyotsna Mandi,All India Trinamool Congress,92181,23313,Deblina Hembram
+West Bengal,249,Ranibandh,2011,Debalina Hembram,Communist Party of India (Marxist),75388,6859,Falguni Hembram
+West Bengal,250,Raipur,2026,Kshetramohan Hansda,Bharatiya Janata Party,111443,28742,Thakurmani Saren
+West Bengal,250,Raipur,2021,Mrityunjoy Murmu,All India Trinamool Congress,101043,19398,Sudhanshu Hansda
+West Bengal,250,Raipur,2016,Birendra Nath Tudu,All India Trinamool Congress,89841,26722,Dilip Kumar Hansda
+West Bengal,250,Raipur,2011,Upen Kisku,Communist Party of India (Marxist),69008,182,Pramila Murmu
+West Bengal,251,Taldangra,2026,Souvik Patra,Bharatiya Janata Party,124537,50073,Falguni Singhababu
+West Bengal,251,Taldangra,2021,Arup Chakraborty,All India Trinamool Congress,92026,12377,Shyamal Kumar Sarkar (Benu)
+West Bengal,251,Taldangra,2016,Samir Chakraborty,All India Trinamool Congress,87236,13669,Amiya Patra
+West Bengal,251,Taldangra,2011,Manoranjan Patra,Communist Party of India (Marxist),74779,7165,Arun Kumar Pathak
+West Bengal,252,Bankura,2026,Niladri Sekhar Dana,Bharatiya Janata Party,136992,54177,Dr. Anup Mandal
+West Bengal,252,Bankura,2021,Niladri Sekhar Dana,Bharatiya Janata Party,95466,1468,Sayantika Banerjee
+West Bengal,252,Bankura,2016,Daripa Shampa,Indian National Congress,83486,1029,Minati Misra
+West Bengal,252,Bankura,2011,Kashinath Mishra,All India Trinamool Congress,92835,29090,Pratip Mukherjee
+West Bengal,253,Barjora,2026,Billeswar Sinha,Bharatiya Janata Party,125419,41310,Goutam Mishra (Shyam)
+West Bengal,253,Barjora,2021,Alok Mukherjee,All India Trinamool Congress,93290,3269,Supriti Chatterjee
+West Bengal,253,Barjora,2016,Sujit Chakraborty,Communist Party of India (Marxist),86873,616,Soham Chakraborty
+West Bengal,253,Barjora,2011,Asutosh Mukherjee,All India Trinamool Congress,84457,8491,Susmita Biswas
+West Bengal,254,Onda,2026,Amarnath Shakha,Bharatiya Janata Party,128296,31723,Subrata Dutta (Gopi)
+West Bengal,254,Onda,2021,Amarnath Shakha,Bharatiya Janata Party,104940,11551,Arup Kumar Khan
+West Bengal,254,Onda,2016,Arup Kumar Khan,All India Trinamool Congress,80603,10848,Manik Mukherjee
+West Bengal,254,Onda,2011,Arup Kumar Khan,All India Trinamool Congress,75699,596,Tarapada Chakrabarti
+West Bengal,255,Bishnupur (Bankura),2026,Shukla Chatterjee,Bharatiya Janata Party,111082,30605,Tanmay Ghosh (Bumba)
+West Bengal,255,Bishnupur (Bankura),2021,Tanmay Ghosh (Bumba),Bharatiya Janata Party,89689,11420,Archita Bid
+West Bengal,255,Bishnupur (Bankura),2016,Tushar Kanti Bhattacharya,Indian National Congress,76641,891,Shyamaprasad Mukherjee
+West Bengal,255,Bishnupur (Bankura),2011,Shyama Prasad Mukherjee,All India Trinamool Congress,77662,9857,Ghosh Swapan
+West Bengal,256,Katulpur,2026,Lakshmi Kanta Majumdar,Bharatiya Janata Party,126241,34367,Harakali Protiher
+West Bengal,256,Katulpur,2021,Harakali Protiher,Bharatiya Janata Party,106022,11785,Sangeeta Malik
+West Bengal,256,Katulpur,2016,Shyamal Santra,All India Trinamool Congress,98901,21248,Akshay Santra
+West Bengal,256,Katulpur,2011,Khan Saumitra,Indian National Congress,83355,1433,Purnima Bagdi
+West Bengal,257,Indus,2026,Nirmal Kumar Dhara,Bharatiya Janata Party,108733,900,Shyamali Roy Bagdi
+West Bengal,257,Indus,2021,Nirmal Kumar Dhara,Bharatiya Janata Party,104936,7220,Runu Mete
+West Bengal,257,Indus,2016,Gurupada Mete,All India Trinamool Congress,94940,18837,Dilip Kumar Malik
+West Bengal,257,Indus,2011,Gurupada Mete,All India Trinamool Congress,85589,4005,Santanu Kumar Bora
+West Bengal,258,Sonamukhi,2026,Dibakar Gharami,Bharatiya Janata Party,115549,29410,Kallol Saha
+West Bengal,258,Sonamukhi,2021,Dibakar Gharami,Bharatiya Janata Party,98161,10888,Dr. Shyamal Santra
+West Bengal,258,Sonamukhi,2016,Ajit Ray,Communist Party of India (Marxist),86125,8719,Dipali Saha
+West Bengal,258,Sonamukhi,2011,Dipali Saha,All India Trinamool Congress,82199,7289,Chongre Manoranjan
+West Bengal,259,Khandaghosh,2026,Nabin Chandra Bag,All India Trinamool Congress,104183,8284,Goutam Dhara
+West Bengal,259,Khandaghosh,2021,Nabin Chandra Bag,All India Trinamool Congress,104264,20886,Bijan Mandal
+West Bengal,259,Khandaghosh,2016,Nabin Chandra Bag,All India Trinamool Congress,90151,3202,Asima Roy
+West Bengal,259,Khandaghosh,2011,Nabin Chandra Bag,Communist Party of India (Marxist),94284,13147,Alok Kumar Majhi
+West Bengal,260,Bardhaman Dakshin,2026,Moumita Biswas Misra,Bharatiya Janata Party,107754,30470,Khokan Das
+West Bengal,260,Bardhaman Dakshin,2021,Khokan Das,All India Trinamool Congress,91015,8105,Sandip Nandi
+West Bengal,260,Bardhaman Dakshin,2016,Rabiranjan Chattopadhyay,All India Trinamool Congress,91882,29438,Ainul Haque
+West Bengal,260,Bardhaman Dakshin,2011,Rabiranjan Chattopadhyay,All India Trinamool Congress,107520,36916,Nirupam Sen
+West Bengal,261,Raina,2026,Subhash Patra,Bharatiya Janata Party,103487,834,Mandira Dalui
+West Bengal,261,Raina,2021,Shampa Dhara,All India Trinamool Congress,108752,18205,Manik Roy
+West Bengal,261,Raina,2016,Nepal Ghorui,All India Trinamool Congress,94323,448,Khan Basudeb
+West Bengal,261,Raina,2011,Khan Basudeb,Communist Party of India (Marxist),98897,12221,Nepal Ghorui
+West Bengal,262,Jamalpur,2026,Arun Halder,Bharatiya Janata Party,99936,11178,Bhutnath Malik
+West Bengal,262,Jamalpur,2021,Alok Kumar Majhi,All India Trinamool Congress,96999,17971,Balaram Bapari
+West Bengal,262,Jamalpur,2016,Samar Hazra,Communist Party of India (Marxist),85491,1423,Ujjal Pramanick
+West Bengal,262,Jamalpur,2011,Ujjal Pramanick,All India Trinamool Congress,84434,2543,Samar Hazra
+West Bengal,263,Monteswar,2026,Saikat Panja,Bharatiya Janata Party,96559,14798,Chowdhuri Siddiqullah
+West Bengal,263,Monteswar,2021,Chowdhury Siddiqullah,All India Trinamool Congress,105460,31805,Saikat Panja
+West Bengal,263,Monteswar,2016,Sajal Panja,All India Trinamool Congress,84134,706,Chaudhuri Md. Hedayatullah
+West Bengal,263,Monteswar,2011,Chowdhury Md Hedayatullah,Communist Party of India (Marxist),81822,3298,Abu Ayesh Mondal
+West Bengal,264,Kalna,2026,Siddhartha Majumdar,Bharatiya Janata Party,110790,28630,Debo Prasad Bag (Poltu)
+West Bengal,264,Kalna,2021,Deboprasad Bag (Poltu),All India Trinamool Congress,96073,7478,Biswajit Kundu
+West Bengal,264,Kalna,2016,Kundu Biswajit,All India Trinamool Congress,97430,25261,Sukul Chandra Sikdar
+West Bengal,264,Kalna,2011,Kundu Biswajit,All India Trinamool Congress,85096,12637,Sukul Chandra Sikdar
+West Bengal,265,Memari,2026,Manab Guha,Bharatiya Janata Party,106428,7106,Rash Bihari Halder
+West Bengal,265,Memari,2021,Madhusudan Bhattacharya,All India Trinamool Congress,104851,23078,Bhismadeb Bhattacharya
+West Bengal,265,Memari,2016,Begum Nargis,All India Trinamool Congress,94406,8883,Debashis Ghosh
+West Bengal,265,Memari,2011,Abul Hasem Mondal,All India Trinamool Congress,89083,3178,Debashis Ghosh
+West Bengal,266,Bardhaman Uttar,2026,Nisith Kumar Malik,All India Trinamool Congress,112688,6460,Sanjoy Das
+West Bengal,266,Bardhaman Uttar,2021,Nisith Kumar Malik,All India Trinamool Congress,111211,17268,Radha Kanta Roy
+West Bengal,266,Bardhaman Uttar,2016,Nisith Kumar Malik,All India Trinamool Congress,102886,11505,Aparna Saha
+West Bengal,266,Bardhaman Uttar,2011,Aparna Saha,Communist Party of India (Marxist),98182,14233,Nisith Kumar Malik
+West Bengal,267,Bhatar,2026,Karfa Soumen,Bharatiya Janata Party,98820,6528,Koner Shantanu
+West Bengal,267,Bhatar,2021,Adhikari Mangobinda,All India Trinamool Congress,108028,31741,Mahendranath Kowar
+West Bengal,267,Bhatar,2016,Subhash Mondal,All India Trinamool Congress,92544,6280,Bamacharan Banerjee
+West Bengal,267,Bhatar,2011,Banamali Hazra,All India Trinamool Congress,83883,298,Konar Srijit
+West Bengal,268,Purbasthali Dakshin,2026,Pran Krishna Tapadar,Bharatiya Janata Party,111004,16662,Swapan Debnath
+West Bengal,268,Purbasthali Dakshin,2021,Swapan Debnath,All India Trinamool Congress,105698,17410,Rajib Kumar Bhowmick
+West Bengal,268,Purbasthali Dakshin,2016,Swapan Debnath,All India Trinamool Congress,104398,37666,Abhijit Bhattacharyya
+West Bengal,268,Purbasthali Dakshin,2011,Swapan Debnath,All India Trinamool Congress,86039,15858,Aleya Begam Sekh
+West Bengal,269,Purbasthali Uttar,2026,Gopal Chattopadhyay,Bharatiya Janata Party,111379,30226,Vasundhara Goswami
+West Bengal,269,Purbasthali Uttar,2021,Tapan Chatterjee,All India Trinamool Congress,92421,6706,Gobardhan Das
+West Bengal,269,Purbasthali Uttar,2016,Pradip Kumar Saha,Communist Party of India (Marxist),84549,2828,Tapan Chatterjee
+West Bengal,269,Purbasthali Uttar,2011,Tapan Chatterjee,All India Trinamool Congress,71107,2140,Pradip Kumar Saha
+West Bengal,270,Katwa,2026,Krishna Ghosh,Bharatiya Janata Party,122020,35066,Rabindranath Chatterjee
+West Bengal,270,Katwa,2021,Rabindranath Chatterjee,All India Trinamool Congress,107894,9155,Shyama Majumdar
+West Bengal,270,Katwa,2016,Rabindranath Chatterjee,All India Trinamool Congress,91489,911,Shyama Majumdar
+West Bengal,270,Katwa,2011,Rabindranath Chatterjee,Indian National Congress,97951,27525,Sudipta Bagchi
+West Bengal,271,Ketugram,2026,Anadi Ghosh,Bharatiya Janata Party,111104,27610,Sekh Sahonawez
+West Bengal,271,Ketugram,2021,Sekh Sahonawez,All India Trinamool Congress,100226,12683,Anadi Ghosh (Mathura)
+West Bengal,271,Ketugram,2016,Sekh Sahonawez,All India Trinamool Congress,89441,8729,Abul Kadar Syed
+West Bengal,271,Ketugram,2011,Sekh Sahonawez,All India Trinamool Congress,77323,1599,Abul Kadar Syed
+West Bengal,272,Mangalkot,2026,Shishir Ghosh,Bharatiya Janata Party,104020,12723,Apurba Chowdhury (Achal)
+West Bengal,272,Mangalkot,2021,Apurba Chowdhury (Achal),All India Trinamool Congress,107596,22337,Rana Protap Goswami
+West Bengal,272,Mangalkot,2016,Chowdhury Siddiqullah,All India Trinamool Congress,89812,11874,Choudhury Sahajahan
+West Bengal,272,Mangalkot,2011,Sahajahan Choudhury,Communist Party of India (Marxist),81316,126,Apurba Chaudhuri
+West Bengal,273,Ausgram,2026,Kalita Maji,Bharatiya Janata Party,107692,12535,Shyama Prasanna Lohar
+West Bengal,273,Ausgram,2021,Abhedananda Thander,All India Trinamool Congress,100392,11815,Kalita Maji
+West Bengal,273,Ausgram,2016,Abhedananda Thander,All India Trinamool Congress,90450,6252,Basudev Mete
+West Bengal,273,Ausgram,2011,Basudev Mete,Communist Party of India (Marxist),90863,23096,Chanchal Kumar Mondal
+West Bengal,274,Galsi,2026,Raju Patra,Bharatiya Janata Party,110640,10494,Alok Kumar Majhi
+West Bengal,274,Galsi,2021,Nepal Ghorui,All India Trinamool Congress,109504,19262,Bikash Biswas
+West Bengal,274,Galsi,2016,Alok Kumar Majhi,All India Trinamool Congress,95203,10771,Nandalal Pondit
+West Bengal,274,Galsi,2011,Sunil Kumar Mondal,All India Forward Bloc,92126,10854,Joydeb Saha
+West Bengal,275,Pandabeswar,2026,Jitendra Kumar Tewari,Bharatiya Janata Party,80501,1398,Narendranath Chakraborty
+West Bengal,275,Pandabeswar,2021,Narendranath Chakraborty,All India Trinamool Congress,73922,3803,Kumar Jitendra Tewari
+West Bengal,275,Pandabeswar,2016,Kumar Jitendra Tewari,All India Trinamool Congress,68600,5470,Gouranga Chatterjee
+West Bengal,275,Pandabeswar,2011,Gauranga Chatterjee,Communist Party of India (Marxist),67240,7811,Zahir Alam
+West Bengal,276,Durgapur Purba,2026,Chandra Sekhar Banerjee,Bharatiya Janata Party,108888,30934,Pradip Mazumdar
+West Bengal,276,Durgapur Purba,2021,Pradip Mazumdar,All India Trinamool Congress,79303,3746,Colonel Diptansu Chaudhury
+West Bengal,276,Durgapur Purba,2016,Santosh Debray,Communist Party of India (Marxist),84200,9131,Pradip Mazumdar
+West Bengal,276,Durgapur Purba,2011,Dr. Nikhil Kumar Banerjee,All India Trinamool Congress,87050,8566,Alpana Chowdhury
+West Bengal,277,Durgapur Paschim,2026,Lakshman Chandra Ghorui,Bharatiya Janata Party,114729,37598,Kabi Dutta
+West Bengal,277,Durgapur Paschim,2021,Lakshman Chandra Ghorui,Bharatiya Janata Party,91186,14664,Biswanath Parial
+West Bengal,277,Durgapur Paschim,2016,Bishwanath Parial,Indian National Congress,108533,44824,Apurba Mukherjee
+West Bengal,277,Durgapur Paschim,2011,Apurba Mukherjee,All India Trinamool Congress,92454,17006,Biprendu Chakraborty
+West Bengal,278,Raniganj,2026,Partha Ghosh,Bharatiya Janata Party,97416,17786,Kalobaran Mondal
+West Bengal,278,Raniganj,2021,Tapas Banerjee,All India Trinamool Congress,78164,3556,Dr. Bijan Mukherjee
+West Bengal,278,Raniganj,2016,Runu Dutta,Communist Party of India (Marxist),74995,12385,Bano Nargis
+West Bengal,278,Raniganj,2011,Ali Sohrab,All India Trinamool Congress,73810,1751,Runu Dutta
+West Bengal,279,Jamuria,2026,Dr. Bijan Mukherjee,Bharatiya Janata Party,90150,22514,Hareram Singh
+West Bengal,279,Jamuria,2021,Hareram Singh,All India Trinamool Congress,71002,8051,Tapas Kumar Roy
+West Bengal,279,Jamuria,2016,Jahanara Khan,Communist Party of India (Marxist),67214,7757,V. Sivadasan (Dasu)
+West Bengal,279,Jamuria,2011,Jahanara Khan,Communist Party of India (Marxist),72411,13873,Prabhat Kumar Chatterjee
+West Bengal,280,Asansol Dakshin,2026,Agnimitra Paul,Bharatiya Janata Party,119582,40839,Tapas Banerjee
+West Bengal,280,Asansol Dakshin,2021,Agnimitra Paul,Bharatiya Janata Party,87881,4487,Sayani Ghosh
+West Bengal,280,Asansol Dakshin,2016,Tapas Banerjee,All India Trinamool Congress,71515,14283,Hemant Prabhakar
+West Bengal,280,Asansol Dakshin,2011,Tapas Banerjee,All India Trinamool Congress,89645,28541,Ashok Kumar Mukherjee
+West Bengal,281,Asansol Uttar,2026,Krishnendu Mukherjee,Bharatiya Janata Party,104516,11615,Moloy Ghatak
+West Bengal,281,Asansol Uttar,2021,Ghatak Moloy,All India Trinamool Congress,100931,21110,Krishnendu Mukherjee
+West Bengal,281,Asansol Uttar,2016,Moloy Ghatak,All India Trinamool Congress,84715,23897,Nirmal Karmakar
+West Bengal,281,Asansol Uttar,2011,Ghatak Moloy,All India Trinamool Congress,96011,47793,Ranu Roychowdhury
+West Bengal,282,Kulti,2026,Ajay Kumar Poddar,Bharatiya Janata Party,103570,26498,Abhijit Ghatak
+West Bengal,282,Kulti,2021,Ajay Kumar Poddar,Bharatiya Janata Party,81112,679,Ujjal Chatterjee
+West Bengal,282,Kulti,2016,Ujjal Chatterjee,All India Trinamool Congress,68952,19488,Ajay Kumar Poddar
+West Bengal,282,Kulti,2011,Ujjal Chatterjee,All India Trinamool Congress,77610,28566,Acharya Maniklal
+West Bengal,283,Barabani,2026,Arijit Roy,Bharatiya Janata Party,91777,11722,Bidhan Upadhyay
+West Bengal,283,Barabani,2021,Bidhan Upadhyay,All India Trinamool Congress,88430,23457,Arijit Roy
+West Bengal,283,Barabani,2016,Bidhan Upadhyay,All India Trinamool Congress,77464,24049,Shipra Mukherjee
+West Bengal,283,Barabani,2011,Bidhan Upadhyay,All India Trinamool Congress,78628,20577,Abhas Raychaudhuri
+West Bengal,284,Dubrajpur,2026,Anup Kumar Saha,Bharatiya Janata Party,117437,27647,Naresh Chandra Bauri
+West Bengal,284,Dubrajpur,2021,Anup Kumar Saha,Bharatiya Janata Party,98083,3863,Debabrata Saha
+West Bengal,284,Dubrajpur,2016,Chandra Naresh Bauri,All India Trinamool Congress,94309,39894,Bijoy Bagdi
+West Bengal,284,Dubrajpur,2011,Bijoy Bagdi,All India Forward Bloc,75347,2713,Santoshi Saha
+West Bengal,285,Suri,2026,Jagannath Chattopadhyay,Bharatiya Janata Party,124243,28686,Ujjal Chatterjee
+West Bengal,285,Suri,2021,Bikash Roychoudhury,All India Trinamool Congress,105871,7320,Chattopadhyay Jagannath
+West Bengal,285,Suri,2016,Asok Kumar Chattopadhyay,All India Trinamool Congress,94036,31808,Dr. Ram Chandra Dome
+West Bengal,285,Suri,2011,Swapan Kanti Ghosh,All India Trinamool Congress,88244,19117,Abdul Gaffar
+West Bengal,286,Bolpur,2026,Chandranath Sinha,All India Trinamool Congress,114915,13188,Dilip Ghosh
+West Bengal,286,Bolpur,2021,Sinha Chandranath,All India Trinamool Congress,116443,22280,Anirban Ganguly
+West Bengal,286,Bolpur,2016,Chandranath Sinha,All India Trinamool Congress,113258,50027,Tapan Hore
+West Bengal,286,Bolpur,2011,Chandra Nath Sinha,All India Trinamool Congress,89394,16627,Tapan Hore
+West Bengal,287,Nanoor,2026,Bidhan Chandra Majhi,All India Trinamool Congress,119910,8122,Khokan Das
+West Bengal,287,Nanoor,2021,Bidhan Chandra Majhi,All India Trinamool Congress,112116,6670,Tarakeswar Saha
+West Bengal,287,Nanoor,2016,Shyamali Pradhan,Communist Party of India (Marxist),104374,25730,Gadadhar Hazra
+West Bengal,287,Nanoor,2011,Gadadhar Hazra,All India Trinamool Congress,91818,5863,Shyamali Pradhan
+West Bengal,288,Labpur,2026,Debasis Ojha (Haku Da),Bharatiya Janata Party,106402,3550,Abhijit Sinha (Rana)
+West Bengal,288,Labpur,2021,Abhijit Sinha (Rana),All India Trinamool Congress,108423,17975,Biswajit Mondal
+West Bengal,288,Labpur,2016,Islam Monirul,All India Trinamool Congress,101138,30313,Syed Mahfuzul Karim (Mahfuz)
+West Bengal,288,Labpur,2011,Islam Monirul,All India Trinamool Congress,78697,3006,Nabanita Mukherjee
+West Bengal,289,Sainthia,2026,Krishna Kanta Saha,Bharatiya Janata Party,115054,10306,Nilabati Saha
+West Bengal,289,Sainthia,2021,Nilabati Saha,All India Trinamool Congress,110572,15243,Piya Saha
+West Bengal,289,Sainthia,2016,Nilabati Saha,All India Trinamool Congress,103376,38611,Dhiren Bagdi
+West Bengal,289,Sainthia,2011,Dhiren Bagdi,Communist Party of India (Marxist),77512,4318,Parikshit Bala
+West Bengal,290,Mayureswar,2026,Dudh Kumar Mondal,Bharatiya Janata Party,107056,21002,Abhijit Roy
+West Bengal,290,Mayureswar,2021,Abhijit Roy,All India Trinamool Congress,100425,12075,Shyamapada Mondal
+West Bengal,290,Mayureswar,2016,Abhijit Roy,All India Trinamool Congress,89210,38770,Arup Bag
+West Bengal,290,Mayureswar,2011,Asok Ray,Communist Party of India (Marxist),67478,6520,Jatil Mondal
+West Bengal,291,Rampurhat,2026,Dhruba Saha,Bharatiya Janata Party,111920,24233,Asish Banerjee
+West Bengal,291,Rampurhat,2021,Asish Banerjee,All India Trinamool Congress,103276,8472,Subhasis Choudhury (Khokan)
+West Bengal,291,Rampurhat,2016,Asish Banerjee,All India Trinamool Congress,85435,21199,Syed Siraj Jimmi
+West Bengal,291,Rampurhat,2011,Asish Banerjee,All India Trinamool Congress,75066,10238,Rebati Bhattacharya
+West Bengal,292,Hansan,2026,Fayezul Haque (Kajal Sk),All India Trinamool Congress,103223,28298,Nikhil Banerjee
+West Bengal,292,Hansan,2021,Dr. ASOK KUMAR CHATTOPADHYAY,All India Trinamool Congress,108289,50613,Nikhil Banerjee
+West Bengal,292,Hansan,2016,Miltan Rasid,Indian National Congress,92619,16154,Asit Kumar Mal
+West Bengal,292,Hansan,2011,Asit Mal,Indian National Congress,73370,26452,Kamal Hasan
+West Bengal,293,Nalhati,2026,Rajendra Prasad Singh(Raju Singh),All India Trinamool Congress,87744,13446,Anil Kumar Singh
+West Bengal,293,Nalhati,2021,Rajendra Prasad Singh (Raju Singh),All India Trinamool Congress,117438,56905,Tapas Kumar Yadav(Ananda Yadav)
+West Bengal,293,Nalhati,2016,Moinuddin Shams,All India Trinamool Congress,83412,10328,Dipak Chatterjee
+West Bengal,293,Nalhati,2011,Abhijit Mukherjee,Indian National Congress,76047,15160,Dipak Chatterjee
+West Bengal,294,Murarai,2026,Dr. Mosarraf Hossain,All India Trinamool Congress,96902,37705,Sanjibur Rahaman (Bappa)
+West Bengal,294,Murarai,2021,Dr Mosarraf Hossain,All India Trinamool Congress,146496,98246,Debasish Roy
+West Bengal,294,Murarai,2016,Abdur Rahaman (Liton),All India Trinamool Congress,94661,280,Ali Mortuza Khan
+West Bengal,294,Murarai,2011,Nure Alam Chowdhury,All India Trinamool Congress,77817,4403,Elahi Kamre Dr

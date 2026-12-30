@@ -1,0 +1,351 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Delhi,1,Narela,2025,Raj Karan Khatri,Bharatiya Janata Party,87215,8596,Sharad Kumar
+Delhi,1,Narela,2020,Sharad Kumar,Aam Aadmi Party,86262,17429,Neel Daman Khatri
+Delhi,1,Narela,2015,Sharad Kumar,Aam Aadmi Party,96143,40292,Neel Daman Khatri
+Delhi,1,Narela,2013,Neel Daman Khatri,Bharatiya Janata Party,54622,23545,Virender
+Delhi,1,Narela,2008,Jaswant Singh,Indian National Congress,34662,832,Sharad Kumar
+Delhi,2,Burari,2025,Sanjeev Jha,Aam Aadmi Party,121181,20601,Shailendra Kumar
+Delhi,2,Burari,2020,Sanjeev Jha,Aam Aadmi Party,139598,88158,Shailendra Kumar
+Delhi,2,Burari,2015,Sanjeev Jha,Aam Aadmi Party,124724,67950,Gopal Jha
+Delhi,2,Burari,2013,Sanjeev Jha,Aam Aadmi Party,60164,10351,Shri Krishan
+Delhi,2,Burari,2008,Shri Krishan,Bharatiya Janata Party,32006,4990,Deepak Tyagi
+Delhi,3,Timarpur,2025,Surya Prakash Khatri,Bharatiya Janata Party,55941,1168,Surinder Pal Singh (Bittoo)
+Delhi,3,Timarpur,2020,Dilip Pandey,Aam Aadmi Party,71432,24144,Surinder Pal Singh (Bittoo)
+Delhi,3,Timarpur,2015,Pankaj Pushkar,Aam Aadmi Party,64477,20647,Rajni Abbi
+Delhi,3,Timarpur,2013,Harish Khanna,Aam Aadmi Party,39650,3383,Rajni Abbi
+Delhi,3,Timarpur,2008,Surinder Pal Singh,Indian National Congress,39997,2413,Surya Prakash Khatri
+Delhi,4,Adarsh Nagar,2025,Raj Kumar Bhatia,Bharatiya Janata Party,52510,11482,Mukesh Kumar Goel
+Delhi,4,Adarsh Nagar,2020,Pawan Sharma,Aam Aadmi Party,46892,1589,Raj Kumar Bhatia
+Delhi,4,Adarsh Nagar,2015,Pawan Kumar Sharma,Aam Aadmi Party,54026,20741,Ram Kishan Singhal
+Delhi,4,Adarsh Nagar,2013,Ram Kishan Singhal,Bharatiya Janata Party,36765,9923,Jagdeep Rana
+Delhi,4,Adarsh Nagar,2008,Mangat Ram,Indian National Congress,36445,4512,Ravinder Singh (Khurana)
+Delhi,5,Badli,2025,Aahir Deepak Chaudharyy,Bharatiya Janata Party,61192,15163,Ajesh Yadav
+Delhi,5,Badli,2020,Ajesh Yadav,Aam Aadmi Party,69427,29094,Vijay Kumar Bhagat
+Delhi,5,Badli,2015,Ajesh Yadav,Aam Aadmi Party,72795,35376,Devender Yadav
+Delhi,5,Badli,2013,Devender Yadav,Indian National Congress,54372,23109,Vijay Kumar Bhagat
+Delhi,5,Badli,2008,Devender Yadav,Indian National Congress,39215,13604,Ajesh Yadav
+Delhi,6,Rithala,2025,Kulwant Rana,Bharatiya Janata Party,104371,29616,Mohinder Goyal
+Delhi,6,Rithala,2020,Mohinder Goyal,Aam Aadmi Party,87940,13873,Manish Chaudhary
+Delhi,6,Rithala,2015,Mohinder Goyal,Aam Aadmi Party,93470,29251,Kulwant Rana
+Delhi,6,Rithala,2013,Kulwant Rana,Bharatiya Janata Party,73961,25826,Harish Awasthi
+Delhi,6,Rithala,2008,Kulwant Rana,Bharatiya Janata Party,64474,26346,Shambhu Dayal Sharma
+Delhi,7,Bawana,2025,Ravinder Indraj Singh,Bharatiya Janata Party,119515,31475,Jai Bhagwan Upkar
+Delhi,7,Bawana,2020,Jai Bhagwan,Aam Aadmi Party,95715,11526,Ravinder Kumar
+Delhi,7,Bawana,2015,Ved Parkash,Aam Aadmi Party,108928,50557,Gugan Singh
+Delhi,7,Bawana,2013,Gugan Singh,Bharatiya Janata Party,68407,25639,Manoj
+Delhi,7,Bawana,2008,Surender Kumar,Indian National Congress,60544,17142,Chand Ram
+Delhi,8,Mundka,2025,Gajender Drall,Bharatiya Janata Party,89839,10550,Jasbir Karala
+Delhi,8,Mundka,2020,Dharampal Lakra,Aam Aadmi Party,90293,19158,Azad Singh
+Delhi,8,Mundka,2015,Sukhvir Singh,Aam Aadmi Party,94206,40826,Azad Singh
+Delhi,8,Mundka,2013,Rambir Shokeen,Independent,52564,7134,Azad Singh
+Delhi,8,Mundka,2008,Manoj Kumar,Bharatiya Janata Party,47355,14897,Prem Chander Kaushik
+Delhi,9,Kirari,2025,Anil Jha,Aam Aadmi Party,105780,21871,Bajrang Shukla
+Delhi,9,Kirari,2020,Rituraj Govind,Aam Aadmi Party,86312,5654,Anil Jha
+Delhi,9,Kirari,2015,Rituraj Govind,Aam Aadmi Party,97727,45172,Anil Jha
+Delhi,9,Kirari,2013,Anil Jha,Bharatiya Janata Party,72283,48526,Rajan Prakash
+Delhi,9,Kirari,2008,Anil Jha,Bharatiya Janata Party,30005,9524,Pushpraj
+Delhi,10,Sultanpur Majra,2025,Mukesh Kumar Ahlawat,Aam Aadmi Party,58767,17126,Karam Singh Karma
+Delhi,10,Sultanpur Majra,2020,Mukesh Kumar Ahlawat,Aam Aadmi Party,74573,48052,Ram Chander Chawriya
+Delhi,10,Sultanpur Majra,2015,Sandeep Kumar,Aam Aadmi Party,80269,64439,Parbhu Dayal
+Delhi,10,Sultanpur Majra,2013,Jai Kishan,Indian National Congress,31458,1112,Sandeep Kumar
+Delhi,10,Sultanpur Majra,2008,Jai Kishan,Indian National Congress,39542,18675,Nand Ram Bagri
+Delhi,11,Nangloi Jat,2025,Manoj Kumar Shokeen,Bharatiya Janata Party,75272,26251,Raghuvinder Shokeen
+Delhi,11,Nangloi Jat,2020,Raghuvinder Shokeen,Aam Aadmi Party,74444,11624,Suman Lata
+Delhi,11,Nangloi Jat,2015,Raghuvinder Shokeen,Aam Aadmi Party,83259,37024,Manoj Kumar Shokeen
+Delhi,11,Nangloi Jat,2013,Manoj Kumar Shokeen,Bharatiya Janata Party,57449,11015,Dr. Bijender Singh
+Delhi,11,Nangloi Jat,2008,Bijender Singh,Indian National Congress,48009,17560,Raj Singh
+Delhi,12,Mangol Puri,2025,Raj Kumar Chauhan,Bharatiya Janata Party,62007,6255,Dharam Rakshak alias Rakesh Jatav
+Delhi,12,Mangol Puri,2020,Rakhi Birla,Aam Aadmi Party,74154,30116,Karam Singh Karma
+Delhi,12,Mangol Puri,2015,Rakhi Birla,Aam Aadmi Party,60534,22699,Raj Kumar Chauhan
+Delhi,12,Mangol Puri,2013,Rakhi Birla,Aam Aadmi Party,44383,10585,Raj Kumar Chauhan
+Delhi,12,Mangol Puri,2008,Raj Kumar Chauhan,Indian National Congress,50448,29863,Yogesh Aatray
+Delhi,13,Rohini,2025,Vijender Gupta,Bharatiya Janata Party,70365,37816,Pardeep Mittal
+Delhi,13,Rohini,2020,Vijender Gupta,Bharatiya Janata Party,62174,12648,Rajesh Nama Bansiwala
+Delhi,13,Rohini,2015,Vijender Gupta,Bharatiya Janata Party,59866,5367,C.L. Gupta Advocate
+Delhi,13,Rohini,2013,Rajesh Garg,Aam Aadmi Party,47890,1872,Jai Bhagwan Aggarwal
+Delhi,13,Rohini,2008,Jai Bhagwan Aggarwal,Bharatiya Janata Party,55793,25774,Vijender Jindal
+Delhi,14,Shalimar Bagh,2025,Rekha Gupta,Bharatiya Janata Party,68200,29595,Bandana Kumari
+Delhi,14,Shalimar Bagh,2020,Bandana Kumari,Aam Aadmi Party,57707,3440,Rekha Gupta
+Delhi,14,Shalimar Bagh,2015,Bandana Kumari,Aam Aadmi Party,62656,10978,Rekha Gupta
+Delhi,14,Shalimar Bagh,2013,Bandana Kumari,Aam Aadmi Party,47235,10651,Ravinder Nath Bansal
+Delhi,14,Shalimar Bagh,2008,Ravinder Nath Bansal,Bharatiya Janata Party,49976,19932,Ram Kailash Gupta
+Delhi,15,Shakur Basti,2025,Karnail Singh,Bharatiya Janata Party,56869,20998,Satyendar Jain
+Delhi,15,Shakur Basti,2020,Satyendar Jain,Aam Aadmi Party,51165,7592,Dr. S. C. Vats
+Delhi,15,Shakur Basti,2015,Satyendar Jain,Aam Aadmi Party,51530,3133,S C Vats
+Delhi,15,Shakur Basti,2013,Satyender Kumar Jain,Aam Aadmi Party,40232,7062,Shyam Lal Garg
+Delhi,15,Shakur Basti,2008,Shyam Lal Garg,Bharatiya Janata Party,40444,4000,S. C. Vats
+Delhi,16,Tri Nagar,2025,Tilak Ram Gupta,Bharatiya Janata Party,59073,15896,Preeti Jitender Tomar
+Delhi,16,Tri Nagar,2020,Preeti Tomar,Aam Aadmi Party,58504,10710,Tilak Ram Gupta
+Delhi,16,Tri Nagar,2015,Jitender Singh Tomar,Aam Aadmi Party,63012,22311,Nand Kishore Garg
+Delhi,16,Tri Nagar,2013,Nand Kishore Garg,Bharatiya Janata Party,36970,2809,Jitender Singh Tomar
+Delhi,16,Tri Nagar,2008,Anil Bhardwaj,Indian National Congress,41891,1969,Nand Kishore Garg
+Delhi,17,Wazirpur,2025,Poonam Sharma,Bharatiya Janata Party,54721,11425,Rajesh Gupta
+Delhi,17,Wazirpur,2020,Rajesh Gupta,Aam Aadmi Party,57331,11690,Dr. Mahender Nagpal
+Delhi,17,Wazirpur,2015,Rajesh Gupta,Aam Aadmi Party,61208,22044,Dr. Mahander Nagpal
+Delhi,17,Wazirpur,2013,Dr Mahander Nagpal,Bharatiya Janata Party,37306,5574,Praveen Kumar
+Delhi,17,Wazirpur,2008,Hari Shanker Gupta,Indian National Congress,39977,3140,Mange Ram Garg
+Delhi,18,Model Town,2025,Ashok Goel,Bharatiya Janata Party,52108,13415,Akhilesh Pati Tripathi
+Delhi,18,Model Town,2020,Akhilesh Pati Tripathi,Aam Aadmi Party,52665,11133,Kapil Mishra
+Delhi,18,Model Town,2015,Akhilesh Pati Tripathi,Aam Aadmi Party,54628,16706,Vivek Garg
+Delhi,18,Model Town,2013,Akhilesh Pati Tripathi,Aam Aadmi Party,38492,7875,Ashok Goel
+Delhi,18,Model Town,2008,Kanwar Karan Singh,Indian National Congress,39935,2997,Bhola Nath Vij
+Delhi,19,Sadar Bazar,2025,Som Dutt,Aam Aadmi Party,56177,6307,Manoj Kumar Jindal
+Delhi,19,Sadar Bazar,2020,Som Dutt,Aam Aadmi Party,68790,25644,Jai Parkash (J.P)
+Delhi,19,Sadar Bazar,2015,Som Dutt,Aam Aadmi Party,67507,34315,Parveen Kumar Jain
+Delhi,19,Sadar Bazar,2013,Som Dutt,Aam Aadmi Party,34079,796,Jai Parkash
+Delhi,19,Sadar Bazar,2008,Rajesh Jain,Indian National Congress,47508,14089,Jai Prakash
+Delhi,20,Chandni Chowk,2025,Punardeep Singh Sawhney (Sabby),Aam Aadmi Party,38993,16572,Satish Jain
+Delhi,20,Chandni Chowk,2020,Parlad Singh Sawhney,Aam Aadmi Party,50891,29584,Suman Kumar Gupta
+Delhi,20,Chandni Chowk,2015,Alka Lamba,Aam Aadmi Party,36756,18287,Suman Kumar Gupta
+Delhi,20,Chandni Chowk,2013,Parlad Singh Sawhney,Indian National Congress,26335,8243,Suman Kumar Gupta
+Delhi,20,Chandni Chowk,2008,Parlad Singh Sawhney,Indian National Congress,28207,8019,Praveen Khandelwal
+Delhi,21,Matia Mahal,2025,Aaley Mohammed Iqbal,Aam Aadmi Party,58120,42724,Deepti Indora
+Delhi,21,Matia Mahal,2020,Shoaib Iqbal,Aam Aadmi Party,67282,50241,Ravinder Gupta
+Delhi,21,Matia Mahal,2015,Asim Ahmed Khan,Aam Aadmi Party,47584,26096,Shoaib Iqbal
+Delhi,21,Matia Mahal,2013,Shoaib Iqbal,Janata Dal (United),22732,2891,Mirza Javed Ali
+Delhi,21,Matia Mahal,2008,Shoaib Iqbal,Lok Jan Shakti Party,25474,7604,Mehmood Zia
+Delhi,22,Ballimaran,2025,Imran Hussain,Aam Aadmi Party,57004,29823,Kamal Bagri
+Delhi,22,Ballimaran,2020,Imran Hussain,Aam Aadmi Party,65644,36172,Lata
+Delhi,22,Ballimaran,2015,Imran Hussain,Aam Aadmi Party,57118,33877,Shayam Lal Morwal
+Delhi,22,Ballimaran,2013,Haroon Yusuf,Indian National Congress,32105,8093,Moti Lal Sodhi
+Delhi,22,Ballimaran,2008,Haroon Yasuf,Indian National Congress,34660,6237,Moti Lal Sodhi
+Delhi,23,Karol Bagh,2025,Vishesh Ravi,Aam Aadmi Party,52297,7430,Dushyant Gautam
+Delhi,23,Karol Bagh,2020,Vishesh Ravi,Aam Aadmi Party,67494,31760,Yogender Chandoliya
+Delhi,23,Karol Bagh,2015,Vishesh Ravi,Aam Aadmi Party,67429,32880,Yogender Chandoliya
+Delhi,23,Karol Bagh,2013,Vishesh Ravi,Aam Aadmi Party,35818,1750,Surender Pal Ratawal
+Delhi,23,Karol Bagh,2008,Surender Pal Ratawal,Bharatiya Janata Party,38746,3408,Madan Khorwal
+Delhi,24,Patel Nagar,2025,Pravesh Ratn,Aam Aadmi Party,57512,4049,Raaj Kumar Anand
+Delhi,24,Patel Nagar,2020,Raaj Kumar Anand,Aam Aadmi Party,73463,30935,Pravesh Ratn
+Delhi,24,Patel Nagar,2015,Hazari Lal Chauhan,Aam Aadmi Party,68868,34638,Krishna Tirath
+Delhi,24,Patel Nagar,2013,Veena Anand,Aam Aadmi Party,38899,6262,Poornima Vidyarthi
+Delhi,24,Patel Nagar,2008,Rajesh Lilothia,Indian National Congress,44022,9506,Anita Arya
+Delhi,25,Moti Nagar,2025,Harish Khurana,Bharatiya Janata Party,57565,11657,Shivcharan Goel
+Delhi,25,Moti Nagar,2020,Shiv Charan Goel,Aam Aadmi Party,60622,14072,Subhash Sachdeva
+Delhi,25,Moti Nagar,2015,Shiv Charan Goel,Aam Aadmi Party,60223,15221,Subhash Sachdeva
+Delhi,25,Moti Nagar,2013,Subhash Sachdeva,Bharatiya Janata Party,42599,16021,Kuldeep Singh Channa
+Delhi,25,Moti Nagar,2008,Subhash Sachdeva,Bharatiya Janata Party,46616,14997,Anjali Rai
+Delhi,26,Madipur,2025,Kailash Gangwal,Bharatiya Janata Party,52019,10899,Rakhi Birla
+Delhi,26,Madipur,2020,Girish Soni,Aam Aadmi Party,64440,22719,Kailash Sankla
+Delhi,26,Madipur,2015,Girish Soni,Aam Aadmi Party,66571,29387,Raj Kumar
+Delhi,26,Madipur,2013,Girish Soni,Aam Aadmi Party,36393,1103,Kailash Sankla
+Delhi,26,Madipur,2008,Mala Ram Gangwal,Indian National Congress,40698,8532,Kailash Sankla
+Delhi,27,Rajouri Garden,2025,Manjinder Singh Sirsa,Bharatiya Janata Party,64132,18190,A Dhanwati Chandela A
+Delhi,27,Rajouri Garden,2020,A Dhanwati Chandela A,Aam Aadmi Party,62212,22972,Ramesh Khanna
+Delhi,27,Rajouri Garden,2015,Jarnail Singh,Aam Aadmi Party,54916,10036,Manjinder Singh Sirsa
+Delhi,27,Rajouri Garden,2013,Manjinder Singh Sirsa,Shiromani Akali Dal,41721,11008,A Dhanwati Chandela A
+Delhi,27,Rajouri Garden,2008,A Daya Nand Chandela A,Indian National Congress,31130,46,Avtar Singh Hit
+Delhi,28,Hari Nagar,2025,Shyam Sharma,Bharatiya Janata Party,50179,6632,Surinder Kumar Setia
+Delhi,28,Hari Nagar,2020,Raj Kumari Dhillon,Aam Aadmi Party,58087,20131,Tajinder Pal Singh Bagga
+Delhi,28,Hari Nagar,2015,Jagdeep Singh,Aam Aadmi Party,65398,26444,Avtar Singh Hit
+Delhi,28,Hari Nagar,2013,Jagdeep Singh,Aam Aadmi Party,38912,8876,Shyam Sharma
+Delhi,28,Hari Nagar,2008,Harsharan Singh Balli,Bharatiya Janata Party,51364,28758,Ramesh Lamba
+Delhi,29,Tilak Nagar,2025,Jarnail Singh,Aam Aadmi Party,52134,11656,Shveta Saini
+Delhi,29,Tilak Nagar,2020,Jarnail Singh,Aam Aadmi Party,62436,28029,Rajiv Babbar
+Delhi,29,Tilak Nagar,2015,Jarnail Singh,Aam Aadmi Party,57180,19890,Rajiv Babbar
+Delhi,29,Tilak Nagar,2013,Jarnail Singh,Aam Aadmi Party,34493,2088,Rajiv Babbar
+Delhi,29,Tilak Nagar,2008,O P Babbar,Bharatiya Janata Party,38320,12118,Dr. Anita Babbar
+Delhi,30,Janakpuri,2025,Ashish Sood,Bharatiya Janata Party,68986,18766,Parveen Kumar
+Delhi,30,Janakpuri,2020,Rajesh Rishi,Aam Aadmi Party,67968,14917,Ashish Sood
+Delhi,30,Janakpuri,2015,Rajesh Rishi,Aam Aadmi Party,71802,25580,Prof. Jagdish Mukhi
+Delhi,30,Janakpuri,2013,Prof. Jagdish Mukhi,Bharatiya Janata Party,42886,2644,Rajesh Rishi
+Delhi,30,Janakpuri,2008,Prof Jagdish Mukhi,Bharatiya Janata Party,50655,17452,Deepak Arora
+Delhi,31,Vikaspuri,2025,Pankaj Kumar Singh,Bharatiya Janata Party,135564,12876,Mahinder Yadav
+Delhi,31,Vikaspuri,2020,Mahinder Yadav,Aam Aadmi Party,133898,42058,Sanjay Singh
+Delhi,31,Vikaspuri,2015,Mahinder Yadav,Aam Aadmi Party,132437,77665,Sanjay Singh
+Delhi,31,Vikaspuri,2013,Mahinder Yadav,Aam Aadmi Party,62032,405,Krishan Gahlot
+Delhi,31,Vikaspuri,2008,Nand Kishore,Indian National Congress,47819,943,Krishan Gahlot
+Delhi,32,Uttam Nagar,2025,Pawan Sharma,Bharatiya Janata Party,103613,29740,Posh Balyan
+Delhi,32,Uttam Nagar,2020,Naresh Balyan,Aam Aadmi Party,99622,19759,Krishan Gahlot
+Delhi,32,Uttam Nagar,2015,Naresh Balyan,Aam Aadmi Party,85881,30419,Pawan Sharma
+Delhi,32,Uttam Nagar,2013,Pawan Sharma,Bharatiya Janata Party,48377,6346,Mukesh Sharma
+Delhi,32,Uttam Nagar,2008,Mukesh Sharma,Indian National Congress,46765,7183,Pawan Sharma
+Delhi,33,Dwarka,2025,Parduymn Singh Rajput,Bharatiya Janata Party,69137,7829,Vinay Mishra
+Delhi,33,Dwarka,2020,Vinay Mishra,Aam Aadmi Party,71003,14387,Parduymn Rajput
+Delhi,33,Dwarka,2015,Adarsh Shastri,Aam Aadmi Party,79729,39366,Parduymn Rajput
+Delhi,33,Dwarka,2013,Parduymn Rajput,Bharatiya Janata Party,42734,5197,Ravi Kumar Suryan
+Delhi,33,Dwarka,2008,Mahabal Mishra,Indian National Congress,43608,13981,Parduymn Rajput
+Delhi,34,Matiala,2025,Sandeep Sehrawat,Bharatiya Janata Party,146295,28723,Sumesh Shokeen
+Delhi,34,Matiala,2020,Gulab Singh,Aam Aadmi Party,139010,28075,Rajesh Gahlot
+Delhi,34,Matiala,2015,Gulab Singh,Aam Aadmi Party,127665,47004,Rajesh Gahlot
+Delhi,34,Matiala,2013,Rajesh Gahlot,Bharatiya Janata Party,70053,4002,Gulab Singh
+Delhi,34,Matiala,2008,Sumesh,Indian National Congress,52411,6629,Kamal Jeet
+Delhi,35,Najafgarh,2025,Neelam Pahalwan,Bharatiya Janata Party,101708,29009,Tarun Kumar
+Delhi,35,Najafgarh,2020,Kailash Gahlot,Aam Aadmi Party,81507,6231,Ajeet Singh Kharkhari
+Delhi,35,Najafgarh,2015,Kailash Gahlot,Aam Aadmi Party,55598,1555,Bharat Singh
+Delhi,35,Najafgarh,2013,Ajeet Singh Kharkhari,Bharatiya Janata Party,54358,9768,Bharat Singh
+Delhi,35,Najafgarh,2008,Bharat Singh,Independent,34028,11453,Kanwal Singh Yadav
+Delhi,36,Bijwasan,2025,Kailash Gahlot,Bharatiya Janata Party,64951,11276,Surender Bhardwaj
+Delhi,36,Bijwasan,2020,Bhupinder Singh Joon,Aam Aadmi Party,57271,753,Sat Prakash Rana
+Delhi,36,Bijwasan,2015,Col Devinder Sehrawat,Aam Aadmi Party,65006,19536,Sat Prakash Rana
+Delhi,36,Bijwasan,2013,Sat Prakash Rana,Bharatiya Janata Party,35988,2414,Colonel Devinder Sehrawat
+Delhi,36,Bijwasan,2008,Sat Prakash Rana,Bharatiya Janata Party,27427,2005,Vijay Singh Lochav
+Delhi,37,Palam,2025,Kuldeep Solanki,Bharatiya Janata Party,82046,8952,Joginder Solanki
+Delhi,37,Palam,2020,Bhavna Gaur,Aam Aadmi Party,92775,32765,Vijay Pandit
+Delhi,37,Palam,2015,Bhavna Gaur,Aam Aadmi Party,82637,30849,Dharm Dev Solanki
+Delhi,37,Palam,2013,Dharm Dev Solanki,Bharatiya Janata Party,42833,8372,Bhawna Gaur
+Delhi,37,Palam,2008,Dharam Dev Solanki,Bharatiya Janata Party,40712,12593,Mahender Yadav
+Delhi,38,Delhi Cantt,2025,Virender Singh Kadian,Aam Aadmi Party,22191,2029,Bhuvan Tanwar
+Delhi,38,Delhi Cantt,2020,Virender Singh Kadian,Aam Aadmi Party,28971,10590,Manish Singh
+Delhi,38,Delhi Cantt,2015,Surender Singh,Aam Aadmi Party,40133,11198,Karan Singh Tanwar
+Delhi,38,Delhi Cantt,2013,Surender Singh,Aam Aadmi Party,26124,355,Karan Singh Tanwar
+Delhi,38,Delhi Cantt,2008,Karan Singh Tanwar,Bharatiya Janata Party,23696,7261,Ashok Ahuja
+Delhi,39,Rajinder Nagar,2025,Umang Bajaj,Bharatiya Janata Party,46671,1231,Durgesh Pathak
+Delhi,39,Rajinder Nagar,2020,Raghav Chadha,Aam Aadmi Party,59135,20058,Sardar R P Singh
+Delhi,39,Rajinder Nagar,2015,Vijender Garg Vijay,Aam Aadmi Party,61354,20051,R. P. Singh
+Delhi,39,Rajinder Nagar,2013,R.P. Singh,Bharatiya Janata Party,35713,1796,Vijender Garg Vijay
+Delhi,39,Rajinder Nagar,2008,Rama Kant Goswami,Indian National Congress,29394,5406,Asha Yogi
+Delhi,40,New Delhi,2025,Parvesh Sahib Singh,Bharatiya Janata Party,30088,4089,Arvind Kejriwal
+Delhi,40,New Delhi,2020,Arvind Kejriwal,Aam Aadmi Party,46758,21697,Sunil Kumar Yadav
+Delhi,40,New Delhi,2015,Arvind Kejriwal,Aam Aadmi Party,57213,31583,Nupur Sharma
+Delhi,40,New Delhi,2013,Arvind Kejriwal,Aam Aadmi Party,44269,25864,Sheila Dikshit
+Delhi,40,New Delhi,2008,Sheila Dikshit,Indian National Congress,39778,13982,Vijay Jolly
+Delhi,41,Jangpura,2025,Tarvinder Singh Marwah,Bharatiya Janata Party,38859,675,Manish Sisodia
+Delhi,41,Jangpura,2020,Praveen Kumar,Aam Aadmi Party,45133,16063,Impreet Singh Bakshi
+Delhi,41,Jangpura,2015,Praveen Kumar,Aam Aadmi Party,43927,20450,Maninder Singh Dhir
+Delhi,41,Jangpura,2013,Maninder Singh Dhir,Aam Aadmi Party,29701,1744,Tarvinder Singh Marwah
+Delhi,41,Jangpura,2008,Tarvinder Singh Marwah,Indian National Congress,37261,13951,Manjinder Singh Sirsa
+Delhi,42,Kasturba Nagar,2025,Neeraj Basoya,Bharatiya Janata Party,38067,11048,Abhishek Dutt
+Delhi,42,Kasturba Nagar,2020,Madan Lal,Aam Aadmi Party,37100,3165,Ravinder Choudhry
+Delhi,42,Kasturba Nagar,2015,Madan Lal,Aam Aadmi Party,50766,15896,Ravinder Choudhry
+Delhi,42,Kasturba Nagar,2013,Madan Lal,Aam Aadmi Party,33609,4674,Shikha Roy
+Delhi,42,Kasturba Nagar,2008,Neeraj Basoya,Indian National Congress,33807,2484,Sushil Choudhary
+Delhi,43,Malviya Nagar,2025,Satish Upadhyay,Bharatiya Janata Party,39564,2131,Somnath Bharti
+Delhi,43,Malviya Nagar,2020,Somnath Bharti,Aam Aadmi Party,52043,18144,Shailender Singh
+Delhi,43,Malviya Nagar,2015,Somnath Bharti,Aam Aadmi Party,51196,15897,Dr. Nandani Sharma
+Delhi,43,Malviya Nagar,2013,Shri Somnath Bharti,Aam Aadmi Party,32258,7772,Ms. Arti Mehra
+Delhi,43,Malviya Nagar,2008,Kiran Walia,Indian National Congress,31283,3732,Ram Bhaj
+Delhi,44,R. K. Puram,2025,Anil Kumar Sharma,Bharatiya Janata Party,43260,14453,Pramila Tokas
+Delhi,44,R. K. Puram,2020,Pramila Tokas,Aam Aadmi Party,47208,10369,Anil Kumar Sharma
+Delhi,44,R. K. Puram,2015,Parmila Tokas,Aam Aadmi Party,54645,19068,Anil Kumar Sharma
+Delhi,44,R. K. Puram,2013,Anil Kumar Sharma,Bharatiya Janata Party,28017,326,Shazia Ilmi Malik
+Delhi,44,R. K. Puram,2008,Barkha Singh,Indian National Congress,35878,9317,Radhey Shyam Sharma
+Delhi,45,Mehrauli,2025,Gajender Singh Yadav,Bharatiya Janata Party,48349,1782,Mahender Chaudhary
+Delhi,45,Mehrauli,2020,Naresh Yadav,Aam Aadmi Party,62417,18161,Kusum Khatri
+Delhi,45,Mehrauli,2015,Naresh Yadav,Aam Aadmi Party,58125,16951,Sarita Chaudhary
+Delhi,45,Mehrauli,2013,Parvesh Sahib Singh,Bharatiya Janata Party,37481,4564,Narinder Singh Sejwal
+Delhi,45,Mehrauli,2008,Dr. Yoganand Shastri,Indian National Congress,21740,1108,Sher Singh Dagar
+Delhi,46,Chhatarpur,2025,Kartar Singh Tanwar,Bharatiya Janata Party,80469,6239,Brahm Singh Tanwar
+Delhi,46,Chhatarpur,2020,Kartar Singh Tanwar,Aam Aadmi Party,69411,3720,Brahm Singh Tanwar
+Delhi,46,Chhatarpur,2015,Kartar Singh Tanwar,Aam Aadmi Party,67645,22240,Brahm Singh Tanwar
+Delhi,46,Chhatarpur,2013,Brahm Singh Tanwar,Bharatiya Janata Party,49975,16124,Balram Tanwar
+Delhi,46,Chhatarpur,2008,Balram Tanwar,Indian National Congress,32406,5030,Brahm Singh Tanwar
+Delhi,47,Deoli,2025,Prem Chauhan,Aam Aadmi Party,86889,36680,Deepak Tanwar
+Delhi,47,Deoli,2020,Prakash @ Prakash Jarwal,Aam Aadmi Party,92575,40173,Arvind Kumar
+Delhi,47,Deoli,2015,Prakash,Aam Aadmi Party,96530,63937,Arvind Kumar
+Delhi,47,Deoli,2013,Prakash,Aam Aadmi Party,51646,17108,Gagan Rana @ Gagan Shri Lal Pradhan
+Delhi,47,Deoli,2008,Arvinder Singh,Indian National Congress,41497,16628,Shri Lal
+Delhi,48,Ambedkar Nagar,2025,Dr. Ajay Dutt,Aam Aadmi Party,46285,4230,Khushi Ram Chunar
+Delhi,48,Ambedkar Nagar,2020,Ajay Dutt,Aam Aadmi Party,62871,28327,Khushiram Chunar
+Delhi,48,Ambedkar Nagar,2015,Ajay Dutt,Aam Aadmi Party,66632,42460,Ashok Kumar
+Delhi,48,Ambedkar Nagar,2013,Ashok Kumar,Aam Aadmi Party,36239,11670,Khushi Ram Chunar
+Delhi,48,Ambedkar Nagar,2008,Ch. Prem Singh,Indian National Congress,30467,4837,Suresh Chand
+Delhi,49,Sangam Vihar,2025,Chandan Kumar Choudhary,Bharatiya Janata Party,54049,344,Dinesh Mohaniya
+Delhi,49,Sangam Vihar,2020,Dinesh Mohaniya,Aam Aadmi Party,75345,42522,Shiv Charan Lal Gupta
+Delhi,49,Sangam Vihar,2015,Dinesh Mohaniya,Aam Aadmi Party,72131,43988,Shiv Charan Lal Gupta
+Delhi,49,Sangam Vihar,2013,Dinesh Mohaniya,Aam Aadmi Party,24851,777,Shiv Charan Lal Gupta
+Delhi,49,Sangam Vihar,2008,Dr. S.C.L. Gupta,Bharatiya Janata Party,20332,3589,Amod Kumar Kanth
+Delhi,50,Greater Kailash,2025,Shikha Roy,Bharatiya Janata Party,49594,3188,Saurabh Bharadwaj
+Delhi,50,Greater Kailash,2020,Saurabh Bharadwaj,Aam Aadmi Party,60372,16809,Shikha Roy
+Delhi,50,Greater Kailash,2015,Saurabh Bharadwaj,Aam Aadmi Party,57589,14583,Rakesh Kumar Gullaiya
+Delhi,50,Greater Kailash,2013,Saurabh Bharadwaj,Aam Aadmi Party,43097,13092,Ajay Kumar Malhotra
+Delhi,50,Greater Kailash,2008,Vijay Kumar Malhotra,Bharatiya Janata Party,42206,11219,Jitender Kumar Kocher
+Delhi,51,Kalkaji,2025,Atishi,Aam Aadmi Party,52154,3521,Ramesh Bidhuri
+Delhi,51,Kalkaji,2020,Atishi,Aam Aadmi Party,55897,11393,Dharambir Singh
+Delhi,51,Kalkaji,2015,Avtar Singh Kalkaji,Aam Aadmi Party,55104,19769,Harmeet Singh Kalka
+Delhi,51,Kalkaji,2013,Harmeet Singh,Bharatiya Janata Party,30683,2044,Dharambir Singh
+Delhi,51,Kalkaji,2008,Subhash Chopra,Indian National Congress,38360,13389,Jai Gopal Abrol
+Delhi,52,Tughlakabad,2025,Sahi Ram,Aam Aadmi Party,62155,14711,Rohtash Kumar
+Delhi,52,Tughlakabad,2020,Sahiram,Aam Aadmi Party,58905,13758,Vikram Bidhuri
+Delhi,52,Tughlakabad,2015,Sahi Ram,Aam Aadmi Party,64311,33701,Vikram Bidhuri
+Delhi,52,Tughlakabad,2013,Ramesh Bidhuri,Bharatiya Janata Party,34009,5946,Sahi Ram
+Delhi,52,Tughlakabad,2008,Ramesh Bidhuri,Bharatiya Janata Party,32633,8234,Sahi Ram
+Delhi,53,Badarpur,2025,Ram Singh Netaji,Aam Aadmi Party,112991,25888,Narayan Dutt Sharma
+Delhi,53,Badarpur,2020,Ramvir Singh Bidhuri,Bharatiya Janata Party,90082,3719,Ram Singh Netaji
+Delhi,53,Badarpur,2015,Narayan Dutt Sharma,Aam Aadmi Party,94242,47583,Ramvir Singh Bidhuri
+Delhi,53,Badarpur,2013,Rambir Singh Bidhuri,Bharatiya Janata Party,45344,13854,Ram Singh Netaji
+Delhi,53,Badarpur,2008,Ram Singh Netaji,Bahujan Samaj Party,53416,13305,Rambir Singh Bidhuri
+Delhi,54,Okhla,2025,Amanatullah Khan,Aam Aadmi Party,88943,23639,Manish Chaudhary
+Delhi,54,Okhla,2020,Amanatullah Khan,Aam Aadmi Party,130367,71827,Braham Singh
+Delhi,54,Okhla,2015,Amanatullah Khan,Aam Aadmi Party,104271,64532,Braham Singh
+Delhi,54,Okhla,2013,Asif Mohd Khan,Indian National Congress,50004,26545,Irfanullah Khan
+Delhi,54,Okhla,2008,Parvez Hashmi,Indian National Congress,29303,541,Asif Mohd. Khan
+Delhi,55,Trilokpuri,2025,Ravi Kant,Bharatiya Janata Party,58217,392,Anjana Parcha
+Delhi,55,Trilokpuri,2020,Rohit Kumar,Aam Aadmi Party,69947,12486,Kiran
+Delhi,55,Trilokpuri,2015,Raju Dhingan,Aam Aadmi Party,74907,29754,Kiran Vaidya
+Delhi,55,Trilokpuri,2013,Raju,Aam Aadmi Party,44082,17685,Sunil Kumar
+Delhi,55,Trilokpuri,2008,Sunil Kumar,Bharatiya Janata Party,30781,634,Anjana
+Delhi,56,Kondli,2025,Kuldeep Kumar (Monu),Aam Aadmi Party,61792,6293,Priyanka Gautam
+Delhi,56,Kondli,2020,Kuldeep Kumar,Aam Aadmi Party,68348,17907,Raj Kumar
+Delhi,56,Kondli,2015,Manoj Kumar,Aam Aadmi Party,63185,24759,Hukam Singh
+Delhi,56,Kondli,2013,Manoj Kumar,Aam Aadmi Party,36863,7490,Dushyant Kumar Gautam
+Delhi,56,Kondli,2008,Amrish Singh Gautam,Indian National Congress,36580,14986,Dushyant Gautam
+Delhi,57,Patparganj,2025,Ravinder Singh Negi (Ravi Negi),Bharatiya Janata Party,74060,28072,Avadh Ojha
+Delhi,57,Patparganj,2020,Manish Sisodia,Aam Aadmi Party,70163,3207,Ravinder Singh Negi
+Delhi,57,Patparganj,2015,Manish Sisodia,Aam Aadmi Party,75243,28791,Vinod Kumar Binny
+Delhi,57,Patparganj,2013,Manish Sisodia,Aam Aadmi Party,50211,11476,Nakul Bhardwaj
+Delhi,57,Patparganj,2008,Anil Kumar,Indian National Congress,36999,663,Nakul Bhardwaj
+Delhi,58,Laxmi Nagar,2025,Abhay Verma,Bharatiya Janata Party,65858,11542,B B Tyagi
+Delhi,58,Laxmi Nagar,2020,Abhay Verma,Bharatiya Janata Party,65735,880,Nitin Tyagi
+Delhi,58,Laxmi Nagar,2015,Nitin Tyagi,Aam Aadmi Party,58229,4846,B. B. Tyagi
+Delhi,58,Laxmi Nagar,2013,Vinod Kumar Binny,Aam Aadmi Party,43052,7752,Ashok Kumar Walia
+Delhi,58,Laxmi Nagar,2008,Dr. Ashok Kumar Walia,Indian National Congress,54252,22397,Murari Singh Panwar
+Delhi,59,Vishwas Nagar,2025,Om Prakash Sharma,Bharatiya Janata Party,72141,25042,Deepak Singhal
+Delhi,59,Vishwas Nagar,2020,Om Prakash Sharma,Bharatiya Janata Party,65830,16457,Deepak Singla
+Delhi,59,Vishwas Nagar,2015,Om Prakash Sharma,Bharatiya Janata Party,58124,10158,Dr. Atul Gupta
+Delhi,59,Vishwas Nagar,2013,Om Prakash Sharma,Bharatiya Janata Party,44801,7799,Naseeb Singh
+Delhi,59,Vishwas Nagar,2008,Naseeb Singh,Indian National Congress,48805,9629,Om Prakash Sharma
+Delhi,60,Krishna Nagar,2025,Dr Anil Goyal,Bharatiya Janata Party,75922,19498,Vikas Bagga Ca
+Delhi,60,Krishna Nagar,2020,S. K. Bagga (Advocate),Aam Aadmi Party,72111,3995,Dr. Anil Goyal
+Delhi,60,Krishna Nagar,2015,Advocate S K Bagga,Aam Aadmi Party,65919,2277,Kiran Bedi
+Delhi,60,Krishna Nagar,2013,Dr. Harsh Vardhan,Bharatiya Janata Party,69222,43150,Dr Vinod Kumar Monga
+Delhi,60,Krishna Nagar,2008,Harsh Vardhan,Bharatiya Janata Party,47852,3204,Deepika Khullar
+Delhi,61,Gandhi Nagar,2025,Arvinder Singh Lovely,Bharatiya Janata Party,56858,12748,Naveen Chaudhary (Deepu)
+Delhi,61,Gandhi Nagar,2020,Anil Kumar Bajpai,Bharatiya Janata Party,48824,6079,Naveen Chaudhary
+Delhi,61,Gandhi Nagar,2015,Anil Kumar Bajpai,Aam Aadmi Party,50946,7482,Jitender
+Delhi,61,Gandhi Nagar,2013,Arvinder Singh Lovely,Indian National Congress,48897,16961,Ramesh Chand Jain
+Delhi,61,Gandhi Nagar,2008,Arvinder Singh Lovely,Indian National Congress,59795,31925,Kamal Kumar Jain
+Delhi,62,Shahdara,2025,Sanjay Goyal,Bharatiya Janata Party,62788,5178,Jitender Singh Shunty
+Delhi,62,Shahdara,2020,Ram Niwas Goel,Aam Aadmi Party,62103,5294,Sanjay Goyal
+Delhi,62,Shahdara,2015,Ram Niwas Goel,Aam Aadmi Party,58523,11731,Jitender Singh Shunty
+Delhi,62,Shahdara,2013,Jitender Singh Shunty,Bharatiya Janata Party,45364,15117,Narender Nath
+Delhi,62,Shahdara,2008,Dr. Narender Nath,Indian National Congress,39194,1536,Jitender Singh Shunty
+Delhi,63,Seemapuri,2025,Veer Singh Dhingan,Aam Aadmi Party,66353,10368,Ku. Rinku
+Delhi,63,Seemapuri,2020,Rajendra Pal Gautam,Aam Aadmi Party,88392,56108,Sant Lal
+Delhi,63,Seemapuri,2015,Rajendra Pal Gautam,Aam Aadmi Party,79777,48821,Karamvir
+Delhi,63,Seemapuri,2013,Dharmender Singh,Aam Aadmi Party,43199,11976,Veer Singh Dhingan
+Delhi,63,Seemapuri,2008,Veer Singh Dhingan,Indian National Congress,43864,19260,Chandra Pal Singh
+Delhi,64,Rohtas Nagar,2025,Jitender Mahajan,Bharatiya Janata Party,82896,27902,Sarita Singh
+Delhi,64,Rohtas Nagar,2020,Jitender Mahajan,Bharatiya Janata Party,73873,13241,Sarita Singh
+Delhi,64,Rohtas Nagar,2015,Sarita Singh,Aam Aadmi Party,62209,7874,Jitender Mahajan
+Delhi,64,Rohtas Nagar,2013,Jitender Kumar,Bharatiya Janata Party,49916,14943,Mukesh Hooda
+Delhi,64,Rohtas Nagar,2008,Ram Babu Sharma,Indian National Congress,45802,13243,Alok Kumar
+Delhi,65,Seelam Pur,2025,Chaudhary Zubair Ahmad,Aam Aadmi Party,79009,42477,Anil Kumar Sharma (Gaur)
+Delhi,65,Seelam Pur,2020,Abdul Rehman,Aam Aadmi Party,72694,36920,Kaushal Kumar Mishra
+Delhi,65,Seelam Pur,2015,Mohd. Ishraque,Aam Aadmi Party,57302,27887,Sanjay Jain
+Delhi,65,Seelam Pur,2013,Chaudhary Mateen Ahmad,Indian National Congress,46452,21728,Kaushal Kumar Mishra
+Delhi,65,Seelam Pur,2008,Chaudhary Mateen Ahmad,Indian National Congress,47820,26274,Sita Ram Gupta
+Delhi,66,Ghonda,2025,Ajay Mahawar,Bharatiya Janata Party,79987,26058,Gaurav Sharma
+Delhi,66,Ghonda,2020,Ajay Mahawar,Bharatiya Janata Party,81797,28370,Shridutt Sharma
+Delhi,66,Ghonda,2015,Shri Dutt Sharma,Aam Aadmi Party,60906,8093,Sahab Singh Chauhan
+Delhi,66,Ghonda,2013,Sahab Singh Chauhan,Bharatiya Janata Party,47531,11932,Bhisham Sharma
+Delhi,66,Ghonda,2008,Sahab Singh Chauhan,Bharatiya Janata Party,35226,580,Bheeshma Sharma
+Delhi,67,Babarpur,2025,Gopal Rai,Aam Aadmi Party,76192,18994,Anil Kumar Vashisht
+Delhi,67,Babarpur,2020,Gopal Rai,Aam Aadmi Party,84776,33062,Naresh Gaur
+Delhi,67,Babarpur,2015,Gopal Rai,Aam Aadmi Party,76179,35271,Naresh Gaur
+Delhi,67,Babarpur,2013,Naresh Gaur,Bharatiya Janata Party,34180,4507,Zakir Khan
+Delhi,67,Babarpur,2008,Naresh Gaur,Bharatiya Janata Party,31954,3826,Hazi Dilshad Ali
+Delhi,68,Gokalpur,2025,Surendra Kumar,Aam Aadmi Party,80504,8207,Praveen Nimesh
+Delhi,68,Gokalpur,2020,Surendra Kumar,Aam Aadmi Party,88452,19488,Ranjeet Singh
+Delhi,68,Gokalpur,2015,Fateh Singh,Aam Aadmi Party,71240,31968,Ranjeet Singh
+Delhi,68,Gokalpur,2013,Ranjeet Singh,Bharatiya Janata Party,34888,1922,Surendra Kumar
+Delhi,68,Gokalpur,2008,Surendra Kumar,Bahujan Samaj Party,27499,3057,Balzor Singh
+Delhi,69,Mustafabad,2025,Mohan Singh Bisht,Bharatiya Janata Party,85215,17578,Adeel Ahmad Khan
+Delhi,69,Mustafabad,2020,Haji Yunus,Aam Aadmi Party,98850,20704,Jagdish Pradhan
+Delhi,69,Mustafabad,2015,Jagdish Pradhan,Bharatiya Janata Party,58388,6031,Hasan Ahmed
+Delhi,69,Mustafabad,2013,Hasan Ahmed,Indian National Congress,56250,1896,Jagdish Pradhan
+Delhi,69,Mustafabad,2008,Hasan Ahmed,Indian National Congress,39838,979,Yogender Kumar Sharma
+Delhi,70,Karawal Nagar,2025,Kapil Mishra,Bharatiya Janata Party,107367,23355,Manoj Kumar Tyagi
+Delhi,70,Karawal Nagar,2020,Mohan Singh Bisht,Bharatiya Janata Party,96721,8223,Durgesh Pathak
+Delhi,70,Karawal Nagar,2015,Kapil Mishra,Aam Aadmi Party,101865,44431,Mohan Singh Bisht
+Delhi,70,Karawal Nagar,2013,Mohan Singh Bisht,Bharatiya Janata Party,49262,3083,Kapil Mishra
+Delhi,70,Karawal Nagar,2008,Mohan Singh Bisht,Bharatiya Janata Party,43980,21128,Satan Pal Dayma

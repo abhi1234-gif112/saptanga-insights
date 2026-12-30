@@ -1,97 +1,896 @@
 {
-"note": "Common spelling of MPs' names, keyed by seat number. names = who won in the 2024 general election. changes = anything after it, keyed by seat number: {mp, party, elected, margin, note} for a by-election winner; {party, note} for a member who changed party; {vacant: 'date', note} for an empty seat. verified = the day this state's sitting MPs were last checked.",
-"Uttar Pradesh": {
-"names": {
-"1": "Imran Masood",
-"2": "Iqra Choudhary",
-"3": "Harendra Singh Malik",
-"4": "Chandan Chauhan",
-"5": "Chandrashekhar Azad",
-"6": "Ruchi Veera",
-"7": "Mohibbullah Nadvi",
-"8": "Zia ur Rahman Barq",
-"9": "Kanwar Singh Tanwar",
-"10": "Arun Govil",
-"11": "Rajkumar Sangwan",
-"12": "Atul Garg",
-"13": "Mahesh Sharma",
-"14": "Bhola Singh",
-"15": "Satish Kumar Gautam",
-"16": "Anoop Pradhan",
-"17": "Hema Malini",
-"18": "S. P. Singh Baghel",
-"19": "Rajkumar Chahar",
-"20": "Akshay Yadav",
-"21": "Dimple Yadav",
-"22": "Devesh Shakya",
-"23": "Aditya Yadav",
-"24": "Neeraj Kushwaha Maurya",
-"25": "Chhatrapal Singh Gangwar",
-"26": "Jitin Prasada",
-"27": "Arun Kumar Sagar",
-"28": "Utkarsh Verma",
-"29": "Anand Bhadauriya",
-"30": "Rakesh Rathore",
-"31": "Jai Prakash",
-"32": "Ashok Kumar Rawat",
-"33": "Sakshi Maharaj",
-"34": "R. K. Chaudhary",
-"35": "Rajnath Singh",
-"36": "Rahul Gandhi",
-"37": "Kishori Lal Sharma",
-"38": "Rambhual Nishad",
-"39": "S. P. Singh Patel",
-"40": "Mukesh Rajput",
-"41": "Jitendra Kumar Dohare",
-"42": "Akhilesh Yadav",
-"43": "Ramesh Awasthi",
-"44": "Devendra Singh Bhole",
-"45": "Narayan Das Ahirwar",
-"46": "Anurag Sharma",
-"47": "Ajendra Singh Lodhi",
-"48": "Krishna Devi Patel",
-"49": "Naresh Uttam Patel",
-"50": "Pushpendra Saroj",
-"51": "Praveen Patel",
-"52": "Ujjwal Raman Singh",
-"53": "Tanuj Punia",
-"54": "Awadhesh Prasad",
-"55": "Lalji Verma",
-"56": "Anand Kumar",
-"57": "Karan Bhushan Singh",
-"58": "Ram Shiromani Verma",
-"59": "Kirti Vardhan Singh",
-"60": "Jagdambika Pal",
-"61": "Ram Prasad Chaudhary",
-"62": "Laxmikant Nishad",
-"63": "Pankaj Chaudhary",
-"64": "Ravi Kishan",
-"65": "Vijay Kumar Dubey",
-"66": "Shashank Mani",
-"67": "Kamlesh Paswan",
-"68": "Daroga Saroj",
-"69": "Dharmendra Yadav",
-"70": "Rajeev Kumar Rai",
-"71": "Ramashankar Rajbhar",
-"72": "Sanatan Pandey",
-"73": "Babu Singh Kushwaha",
-"74": "Priya Saroj",
-"75": "Afzal Ansari",
-"76": "Birendra Singh",
-"77": "Narendra Modi",
-"78": "Vinod Kumar Bind",
-"79": "Anupriya Patel",
-"80": "Chhotelal Kharwar"
-},
-"changes": {},
-"verified": "2026-12-28"
-},
-"Manipur": {
-"names": {
-"1": "Angomcha Bimol Akoijam",
-"2": "Alfred Kan-Ngam Arthur"
-},
-"changes": {},
-"verified": "2026-12-29"
-}
+ "note": "Common spelling of MPs' names, keyed by seat number. names = who won in the 2024 general election. changes = anything after it, keyed by seat number: {mp, party, elected, margin, note} for a by-election winner; {party, note} for a member who changed party; {vacant: 'date', note} for an empty seat. verified = the day this state's sitting MPs were last checked.",
+ "Uttar Pradesh": {
+  "names": {
+   "1": "Imran Masood",
+   "2": "Iqra Choudhary",
+   "3": "Harendra Singh Malik",
+   "4": "Chandan Chauhan",
+   "5": "Chandrashekhar Azad",
+   "6": "Ruchi Veera",
+   "7": "Mohibbullah Nadvi",
+   "8": "Zia ur Rahman Barq",
+   "9": "Kanwar Singh Tanwar",
+   "10": "Arun Govil",
+   "11": "Rajkumar Sangwan",
+   "12": "Atul Garg",
+   "13": "Mahesh Sharma",
+   "14": "Bhola Singh",
+   "15": "Satish Kumar Gautam",
+   "16": "Anoop Pradhan",
+   "17": "Hema Malini",
+   "18": "S. P. Singh Baghel",
+   "19": "Rajkumar Chahar",
+   "20": "Akshay Yadav",
+   "21": "Dimple Yadav",
+   "22": "Devesh Shakya",
+   "23": "Aditya Yadav",
+   "24": "Neeraj Kushwaha Maurya",
+   "25": "Chhatrapal Singh Gangwar",
+   "26": "Jitin Prasada",
+   "27": "Arun Kumar Sagar",
+   "28": "Utkarsh Verma",
+   "29": "Anand Bhadauriya",
+   "30": "Rakesh Rathore",
+   "31": "Jai Prakash",
+   "32": "Ashok Kumar Rawat",
+   "33": "Sakshi Maharaj",
+   "34": "R. K. Chaudhary",
+   "35": "Rajnath Singh",
+   "36": "Rahul Gandhi",
+   "37": "Kishori Lal Sharma",
+   "38": "Rambhual Nishad",
+   "39": "S. P. Singh Patel",
+   "40": "Mukesh Rajput",
+   "41": "Jitendra Kumar Dohare",
+   "42": "Akhilesh Yadav",
+   "43": "Ramesh Awasthi",
+   "44": "Devendra Singh Bhole",
+   "45": "Narayan Das Ahirwar",
+   "46": "Anurag Sharma",
+   "47": "Ajendra Singh Lodhi",
+   "48": "Krishna Devi Patel",
+   "49": "Naresh Uttam Patel",
+   "50": "Pushpendra Saroj",
+   "51": "Praveen Patel",
+   "52": "Ujjwal Raman Singh",
+   "53": "Tanuj Punia",
+   "54": "Awadhesh Prasad",
+   "55": "Lalji Verma",
+   "56": "Anand Kumar",
+   "57": "Karan Bhushan Singh",
+   "58": "Ram Shiromani Verma",
+   "59": "Kirti Vardhan Singh",
+   "60": "Jagdambika Pal",
+   "61": "Ram Prasad Chaudhary",
+   "62": "Laxmikant Nishad",
+   "63": "Pankaj Chaudhary",
+   "64": "Ravi Kishan",
+   "65": "Vijay Kumar Dubey",
+   "66": "Shashank Mani",
+   "67": "Kamlesh Paswan",
+   "68": "Daroga Saroj",
+   "69": "Dharmendra Yadav",
+   "70": "Rajeev Kumar Rai",
+   "71": "Ramashankar Rajbhar",
+   "72": "Sanatan Pandey",
+   "73": "Babu Singh Kushwaha",
+   "74": "Priya Saroj",
+   "75": "Afzal Ansari",
+   "76": "Birendra Singh",
+   "77": "Narendra Modi",
+   "78": "Vinod Kumar Bind",
+   "79": "Anupriya Patel",
+   "80": "Chhotelal Kharwar"
+  },
+  "changes": {},
+  "verified": "2026-12-28"
+ },
+ "Manipur": {
+  "names": {
+   "1": "Angomcha Bimol Akoijam",
+   "2": "Alfred Kan-Ngam Arthur"
+  },
+  "changes": {},
+  "verified": "2026-12-29"
+ },
+ "Andaman and Nicobar Islands": {
+  "names": {
+   "1": "Bishnu Pada Ray"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Andhra Pradesh": {
+  "names": {
+   "1": "Gumma Thanuja Rani",
+   "2": "Kinjarapu Ram Mohan Naidu",
+   "3": "Appalanaidu Kalisetti",
+   "4": "Mathukumilli Bharat",
+   "5": "C. M. Ramesh",
+   "6": "Tangella Uday Srinivas",
+   "7": "Ganti Harish Madhur",
+   "8": "Daggubati Purandeswari",
+   "9": "Bhupathi Raju Srinivasa Varma",
+   "10": "Putta Mahesh Kumar",
+   "11": "Vallabhaneni Balashowry",
+   "12": "Kesineni Sivanath",
+   "13": "Chandra Sekhar Pemmasani",
+   "14": "Lavu Sri Krishna Devarayalu",
+   "15": "Krishna Prasad Tenneti",
+   "16": "Magunta Sreenivasulu Reddy",
+   "17": "Byreddy Shabari",
+   "18": "B. Nagaraju Panchalingala",
+   "19": "G. Lakshminarayana",
+   "20": "B. K. Parthasarathi",
+   "21": "Y. S. Avinash Reddy",
+   "22": "Vemireddy Prabhakar Reddy",
+   "23": "Maddila Gurumoorthy",
+   "24": "P. V. Midhun Reddy",
+   "25": "Daggumalla Prasada Rao"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Arunachal Pradesh": {
+  "names": {
+   "1": "Kiren Rijiju",
+   "2": "Tapir Gao"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Assam": {
+  "names": {
+   "1": "Joyanta Basumatary",
+   "2": "Rakibul Hussain",
+   "3": "Phani Bhusan Choudhury",
+   "4": "Dilip Saikia",
+   "5": "Bijuli Kalita Medhi",
+   "6": "Amarsing Tisso",
+   "7": "Kripanath Mallah",
+   "8": "Parimal Suklabaidya",
+   "9": "Pradyut Bordoloi",
+   "10": "Kamakhya Prasad Tasa",
+   "11": "Ranjit Dutta",
+   "12": "Pradan Baruah",
+   "13": "Sarbananda Sonowal",
+   "14": "Gaurav Gogoi"
+  },
+  "changes": {
+   "9": {
+    "mp": "Devasish Sharma",
+    "party": "BJP",
+    "elected": "9 October 2026",
+    "margin": 142224,
+    "note": "Devasish Sharma of the BJP won a by-election in October 2026, after Pradyut Bordoloi of the Congress resigned in March 2026."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Bihar": {
+  "names": {
+   "1": "Sunil Kushwaha",
+   "2": "Sanjay Jaiswal",
+   "3": "Radha Mohan Singh",
+   "4": "Lovely Anand",
+   "5": "Devesh Chandra Thakur",
+   "6": "Ashok Kumar Yadav",
+   "7": "Ramprit Mandal",
+   "8": "Dileshwar Kamait",
+   "9": "Pradeep Kumar Singh",
+   "10": "Mohammad Jawed",
+   "11": "Tariq Anwar",
+   "12": "Pappu Yadav",
+   "13": "Dinesh Chandra Yadav",
+   "14": "Gopal Jee Thakur",
+   "15": "Raj Bhushan Choudhary",
+   "16": "Veena Devi",
+   "17": "Alok Kumar Suman",
+   "18": "Vijay Lakshmi Kushwaha",
+   "19": "Janardan Singh Sigriwal",
+   "20": "Rajiv Pratap Rudy",
+   "21": "Chirag Paswan",
+   "22": "Nityanand Rai",
+   "23": "Shambhavi Choudhary",
+   "24": "Giriraj Singh",
+   "25": "Rajesh Verma",
+   "26": "Ajay Kumar Mandal",
+   "27": "Giridhari Yadav",
+   "28": "Rajiv Ranjan Singh",
+   "29": "Kaushalendra Kumar",
+   "30": "Ravi Shankar Prasad",
+   "31": "Misa Bharti",
+   "32": "Sudama Prasad",
+   "33": "Sudhakar Singh",
+   "34": "Manoj Kumar",
+   "35": "Raja Ram Kushwaha",
+   "36": "Surendra Prasad Yadav",
+   "37": "Abhay Kushwaha",
+   "38": "Jitan Ram Manjhi",
+   "39": "Vivek Thakur",
+   "40": "Arun Bharti"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Chandigarh": {
+  "names": {
+   "1": "Manish Tewari"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Chhattisgarh": {
+  "names": {
+   "1": "Chintamani Maharaj",
+   "2": "Radheshyam Rathiya",
+   "3": "Kamlesh Jangde",
+   "4": "Jyotsna Mahant",
+   "5": "Tokhan Sahu",
+   "6": "Santosh Pandey",
+   "7": "Vijay Baghel",
+   "8": "Brijmohan Agrawal",
+   "9": "Rupkumari Choudhary",
+   "10": "Mahesh Kashyap",
+   "11": "Bhojraj Nag"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "The Dadra and Nagar Haveli and Daman and Diu": {
+  "names": {
+   "1": "Umeshbhai Patel",
+   "2": "Kalaben Delkar"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Delhi": {
+  "names": {
+   "1": "Praveen Khandelwal",
+   "2": "Manoj Tiwari",
+   "3": "Harsh Malhotra",
+   "4": "Bansuri Swaraj",
+   "5": "Yogender Chandoliya",
+   "6": "Kamaljeet Sehrawat",
+   "7": "Ramvir Singh Bidhuri"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Goa": {
+  "names": {
+   "1": "Shripad Naik",
+   "2": "Viriato Fernandes"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Gujarat": {
+  "names": {
+   "1": "Vinodbhai Chavda",
+   "2": "Geniben Thakor",
+   "3": "Bharatsinhji Dabhi",
+   "4": "Haribhai Patel",
+   "5": "Shobhanaben Baraiya",
+   "6": "Amit Shah",
+   "7": "Hasmukh Patel",
+   "8": "Dineshbhai Makwana",
+   "9": "Chandubhai Shihora",
+   "10": "Parshottam Rupala",
+   "11": "Mansukh Mandaviya",
+   "12": "Poonamben Maadam",
+   "13": "Rajesh Chudasama",
+   "14": "Bharatbhai Sutariya",
+   "15": "Nimuben Bambhaniya",
+   "16": "Mitesh Patel",
+   "17": "Devusinh Chauhan",
+   "18": "Rajpalsinh Jadav",
+   "19": "Jasvantsinh Bhabhor",
+   "20": "Hemang Joshi",
+   "21": "Jashubhai Rathva",
+   "22": "Mansukhbhai Vasava",
+   "23": "Parbhubhai Vasava",
+   "24": "Mukesh Dalal",
+   "25": "C. R. Patil",
+   "26": "Dhavalbhai Patel"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Haryana": {
+  "names": {
+   "1": "Varun Chaudhary",
+   "2": "Naveen Jindal",
+   "3": "Selja Kumari",
+   "4": "Jai Parkash",
+   "5": "Manohar Lal Khattar",
+   "6": "Satpal Brahamchari",
+   "7": "Deepender Singh Hooda",
+   "8": "Dharambir Singh Chaudhary",
+   "9": "Rao Inderjit Singh",
+   "10": "Krishan Pal Gurjar"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Himachal Pradesh": {
+  "names": {
+   "1": "Rajeev Bhardwaj",
+   "2": "Kangana Ranaut",
+   "3": "Anurag Thakur",
+   "4": "Suresh Kumar Kashyap"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Jammu and Kashmir": {
+  "names": {
+   "1": "Sheikh Abdul Rashid",
+   "2": "Aga Syed Ruhullah Mehdi",
+   "3": "Mian Altaf Ahmed Larvi",
+   "4": "Jitendra Singh",
+   "5": "Jugal Kishore Sharma"
+  },
+  "changes": {
+   "2": {
+    "vacant": "3 November 2026",
+    "note": "Aga Syed Ruhullah Mehdi of the National Conference, elected in 2024, resigned on 3 November 2026. No by-election had been held when we last checked."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Jharkhand": {
+  "names": {
+   "1": "Vijay Hansda",
+   "2": "Nalin Soren",
+   "3": "Nishikant Dubey",
+   "4": "Kalicharan Singh",
+   "5": "Annpurna Devi",
+   "6": "Chandra Prakash Choudhary",
+   "7": "Dulu Mahato",
+   "8": "Sanjay Seth",
+   "9": "Bidyut Baran Mahato",
+   "10": "Joba Majhi",
+   "11": "Kali Charan Munda",
+   "12": "Sukhdeo Bhagat",
+   "13": "Vishnu Dayal Ram",
+   "14": "Manish Jaiswal"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Karnataka": {
+  "names": {
+   "1": "Priyanka Jarkiholi",
+   "2": "Jagadish Shettar",
+   "3": "P. C. Gaddigoudar",
+   "4": "Ramesh Jigajinagi",
+   "5": "Radhakrishna",
+   "6": "G. Kumar Naik",
+   "7": "Sagar Khandre",
+   "8": "K. Rajashekar Basavaraj Hitnal",
+   "9": "E. Tukaram",
+   "10": "Basavaraj Bommai",
+   "11": "Pralhad Joshi",
+   "12": "Vishweshwar Hegde Kageri",
+   "13": "Prabha Mallikarjun",
+   "14": "B. Y. Raghavendra",
+   "15": "Kota Srinivas Poojary",
+   "16": "Shreyas M. Patel",
+   "17": "Brijesh Chowta",
+   "18": "Govind Karjol",
+   "19": "V. Somanna",
+   "20": "H. D. Kumaraswamy",
+   "21": "Yaduveer Wadiyar",
+   "22": "Sunil Bose",
+   "23": "C. N. Manjunath",
+   "24": "Shobha Karandlaje",
+   "25": "P. C. Mohan",
+   "26": "Tejasvi Surya",
+   "27": "K. Sudhakar",
+   "28": "M. Mallesh Babu"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Kerala": {
+  "names": {
+   "1": "Rajmohan Unnithan",
+   "2": "K. Sudhakaran",
+   "3": "Shafi Parambil",
+   "4": "Rahul Gandhi",
+   "5": "M. K. Raghavan",
+   "6": "E. T. Muhammed Basheer",
+   "7": "M. P. Abdussamad Samadani",
+   "8": "V. K. Sreekandan",
+   "9": "K. Radhakrishnan",
+   "10": "Suresh Gopi",
+   "11": "Benny Behanan",
+   "12": "Hibi Eden",
+   "13": "Dean Kuriakose",
+   "14": "Francis George",
+   "15": "K. C. Venugopal",
+   "16": "Kodikkunnil Suresh",
+   "17": "Anto Antony",
+   "18": "N. K. Premachandran",
+   "19": "Adoor Prakash",
+   "20": "Shashi Tharoor"
+  },
+  "changes": {
+   "4": {
+    "mp": "Priyanka Gandhi Vadra",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "margin": 410931,
+    "note": "Priyanka Gandhi Vadra of the Congress won a by-election in November 2024, after Rahul Gandhi, who had won two seats, kept Rae Bareli."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Ladakh": {
+  "names": {
+   "1": "Mohmad Haneefa"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Lakshadweep": {
+  "names": {
+   "1": "Muhammed Hamdulla Sayeed"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Madhya Pradesh": {
+  "names": {
+   "1": "Shivmangal Singh Tomar",
+   "2": "Sandhya Ray",
+   "3": "Bharat Singh Kushwah",
+   "4": "Jyotiraditya Scindia",
+   "5": "Lata Wankhede",
+   "6": "Virendra Kumar Khatik",
+   "7": "Rahul Lodhi",
+   "8": "V. D. Sharma",
+   "9": "Ganesh Singh",
+   "10": "Janardan Mishra",
+   "11": "Rajesh Mishra",
+   "12": "Himadri Singh",
+   "13": "Ashish Dubey",
+   "14": "Faggan Singh Kulaste",
+   "15": "Bharti Pardhi",
+   "16": "Vivek Kumar Sahu",
+   "17": "Darshan Singh Choudhary",
+   "18": "Shivraj Singh Chauhan",
+   "19": "Alok Sharma",
+   "20": "Rodmal Nagar",
+   "21": "Mahendra Solanki",
+   "22": "Anil Firojiya",
+   "23": "Sudhir Gupta",
+   "24": "Anita Nagar Singh Chouhan",
+   "25": "Savitri Thakur",
+   "26": "Shankar Lalwani",
+   "27": "Gajendra Patel",
+   "28": "Gyaneswar Patil",
+   "29": "Durga Das Uikey"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Maharashtra": {
+  "names": {
+   "1": "Gowaal Kagada Padavi",
+   "2": "Bachhav Shobha Dinesh",
+   "3": "Smita Wagh",
+   "4": "Raksha Khadse",
+   "5": "Prataprao Jadhav",
+   "6": "Anup Dhotre",
+   "7": "Balwant Wankhade",
+   "8": "Amar Kale",
+   "9": "Shyamkumar Barve",
+   "10": "Nitin Gadkari",
+   "11": "Prashant Padole",
+   "12": "Namdeo Kirsan",
+   "13": "Pratibha Dhanorkar",
+   "14": "Sanjay Deshmukh",
+   "15": "Nagesh Aashtikar Patil",
+   "16": "Vasantrao Chavan",
+   "17": "Sanjay Jadhav",
+   "18": "Kalyan Kale",
+   "19": "Sandipanrao Bhumre",
+   "20": "Bhaskar Bhagare",
+   "21": "Rajabhau Waje",
+   "22": "Hemant Savara",
+   "23": "Suresh Mhatre",
+   "24": "Shrikant Shinde",
+   "25": "Naresh Mhaske",
+   "26": "Piyush Goyal",
+   "27": "Ravindra Waikar",
+   "28": "Sanjay Dina Patil",
+   "29": "Varsha Gaikwad",
+   "30": "Anil Desai",
+   "31": "Arvind Sawant",
+   "32": "Sunil Tatkare",
+   "33": "Shrirang Barne",
+   "34": "Murlidhar Mohol",
+   "35": "Supriya Sule",
+   "36": "Amol Kolhe",
+   "37": "Nilesh Lanke",
+   "38": "Bhausaheb Wakchaure",
+   "39": "Bajrang Sonwane",
+   "40": "Omprakash Rajenimbalkar",
+   "41": "Shivaji Kalge",
+   "42": "Praniti Shinde",
+   "43": "Dhairyasheel Mohite Patil",
+   "44": "Vishal Patil",
+   "45": "Udayanraje Bhosale",
+   "46": "Narayan Rane",
+   "47": "Chhatrapati Shahu Maharaj",
+   "48": "Dhairyasheel Mane"
+  },
+  "changes": {
+   "16": {
+    "mp": "Ravindra Vasantrao Chavan",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "margin": 1457,
+    "note": "Ravindra Vasantrao Chavan of the Congress won a by-election in November 2024, after his father Vasantrao Chavan died on 26 August 2024."
+   },
+   "14": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   },
+   "15": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   },
+   "17": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   },
+   "28": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   },
+   "38": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   },
+   "40": {
+    "party": "SHS",
+    "note": "Elected in 2024 for the Shiv Sena (UBT). The Lok Sabha Speaker approved the merger of six of its MPs with the Shiv Sena in July 2026."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Meghalaya": {
+  "names": {
+   "1": "Ricky A. J. Syngkon",
+   "2": "Saleng A. Sangma"
+  },
+  "changes": {
+   "1": {
+    "vacant": "February 2026",
+    "note": "Ricky A. J. Syngkon of the Voice of the People Party, elected in 2024, died in February 2026. No by-election had been held when we last checked."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Mizoram": {
+  "names": {
+   "1": "Richard Vanlalhmangaiha"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Nagaland": {
+  "names": {
+   "1": "S. Supongmeren Jamir"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Odisha": {
+  "names": {
+   "1": "Pradip Purohit",
+   "2": "Jual Oram",
+   "3": "Dharmendra Pradhan",
+   "4": "Ananta Nayak",
+   "5": "Naba Charan Majhi",
+   "6": "Pratap Chandra Sarangi",
+   "7": "Avimanyu Sethi",
+   "8": "Rabindra Narayan Behera",
+   "9": "Rudra Narayan Pany",
+   "10": "Sangeeta Kumari Singh Deo",
+   "11": "Malvika Devi",
+   "12": "Balabhadra Majhi",
+   "13": "Sukanta Kumar Panigrahi",
+   "14": "Bhartruhari Mahtab",
+   "15": "Baijayant Panda",
+   "16": "Bibhu Prasad Tarai",
+   "17": "Sambit Patra",
+   "18": "Aparajita Sarangi",
+   "19": "Anita Subhadarshini",
+   "20": "Pradeep Kumar Panigrahy",
+   "21": "Saptagiri Sankar Ulaka"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Puducherry": {
+  "names": {
+   "1": "V. Vaithilingam"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Punjab": {
+  "names": {
+   "1": "Sukhjinder Singh Randhawa",
+   "2": "Gurjeet Singh Aujla",
+   "3": "Amritpal Singh",
+   "4": "Charanjit Singh Channi",
+   "5": "Raj Kumar Chabbewal",
+   "6": "Malwinder Singh Kang",
+   "7": "Amrinder Singh Raja Warring",
+   "8": "Amar Singh",
+   "9": "Sarabjeet Singh Khalsa",
+   "10": "Sher Singh Ghubaya",
+   "11": "Harsimrat Kaur Badal",
+   "12": "Gurmeet Singh Meet Hayer",
+   "13": "Dharamvir Gandhi"
+  },
+  "changes": {
+   "6": {
+    "note": "Elected in 2024 for the Aam Aadmi Party, which suspended him on 3 December 2026. We show the party that won the seat."
+   },
+   "3": {
+    "note": "Elected in 2024 as an independent. Some lists now show him under the Akali Dal (Waris Punjab De). We show him as he was elected."
+   }
+  },
+  "verified": "2026-12-30"
+ },
+ "Rajasthan": {
+  "names": {
+   "1": "Kuldeep Indora",
+   "2": "Arjun Ram Meghwal",
+   "3": "Rahul Kaswan",
+   "4": "Brijendra Singh Ola",
+   "5": "Amra Ram",
+   "6": "Rao Rajendra Singh",
+   "7": "Manju Sharma",
+   "8": "Bhupender Yadav",
+   "9": "Sanjana Jatav",
+   "10": "Bhajan Lal Jatav",
+   "11": "Murari Lal Meena",
+   "12": "Harish Meena",
+   "13": "Bhagirath Chaudhary",
+   "14": "Hanuman Beniwal",
+   "15": "P. P. Chaudhary",
+   "16": "Gajendra Singh Shekhawat",
+   "17": "Ummeda Ram Beniwal",
+   "18": "Lumbaram Choudhary",
+   "19": "Manna Lal Rawat",
+   "20": "Rajkumar Roat",
+   "21": "Chandra Prakash Joshi",
+   "22": "Mahima Kumari Mewar",
+   "23": "Damodar Agarwal",
+   "24": "Om Birla",
+   "25": "Dushyant Singh"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Sikkim": {
+  "names": {
+   "1": "Indra Hang Subba"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Tamil Nadu": {
+  "names": {
+   "1": "Sasikanth Senthil",
+   "2": "Kalanidhi Veeraswamy",
+   "3": "Tamizhachi Thangapandian",
+   "4": "Dayanidhi Maran",
+   "5": "T. R. Baalu",
+   "6": "G. Selvam",
+   "7": "S. Jagathrakshakan",
+   "8": "D. M. K. Anand",
+   "9": "K. Gopinath",
+   "10": "A. Mani",
+   "11": "C. N. Annadurai",
+   "12": "M. S. Tharanivendhan",
+   "13": "Durai Ravikumar",
+   "14": "D. Malaiyarasan",
+   "15": "T. M. Selvaganapathi",
+   "16": "V. S. Matheswaran",
+   "17": "K. E. Prakash",
+   "18": "K. Subbarayan",
+   "19": "A. Raja",
+   "20": "Ganapathi P. Raj Kumar",
+   "21": "Eswarasamy",
+   "22": "R. Sachidanandam",
+   "23": "Jothimani",
+   "24": "Durai Vaiyapuri",
+   "25": "Arun Nehru",
+   "26": "M. K. Vishnu Prasad",
+   "27": "Thol. Thirumavalavan",
+   "28": "Sudha Ramakrishnan",
+   "29": "V. Selvaraj",
+   "30": "S. Murasoli",
+   "31": "Karti Chidambaram",
+   "32": "S. Venkatesan",
+   "33": "Thanga Tamil Selvan",
+   "34": "Manickam Tagore",
+   "35": "Navas Kani",
+   "36": "Kanimozhi Karunanidhi",
+   "37": "Rani Srikumar",
+   "38": "Robert Bruce",
+   "39": "Vijay Vasanth"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Telangana": {
+  "names": {
+   "1": "Godam Nagesh",
+   "2": "Vamsi Krishna Gaddam",
+   "3": "Bandi Sanjay Kumar",
+   "4": "Dharmapuri Arvind",
+   "5": "Suresh Shetkar",
+   "6": "Raghunandan Rao",
+   "7": "Etela Rajender",
+   "8": "G. Kishan Reddy",
+   "9": "Asaduddin Owaisi",
+   "10": "Konda Vishweshwar Reddy",
+   "11": "D. K. Aruna",
+   "12": "Mallu Ravi",
+   "13": "Raghuveer Reddy Kunduru",
+   "14": "Chamala Kiran Kumar Reddy",
+   "15": "Kadiyam Kavya",
+   "16": "Balram Naik",
+   "17": "R. Raghuram Reddy"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Tripura": {
+  "names": {
+   "1": "Biplab Kumar Deb",
+   "2": "Kriti Devi Debbarman"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "Uttarakhand": {
+  "names": {
+   "1": "Mala Rajya Laxmi Shah",
+   "2": "Anil Baluni",
+   "3": "Ajay Tamta",
+   "4": "Ajay Bhatt",
+   "5": "Trivendra Singh Rawat"
+  },
+  "changes": {},
+  "verified": "2026-12-30"
+ },
+ "West Bengal": {
+  "names": {
+   "1": "Jagadish Basunia",
+   "2": "Manoj Tigga",
+   "3": "Jayanta Kumar Roy",
+   "4": "Raju Bista",
+   "5": "Kartick Chandra Paul",
+   "6": "Sukanta Majumdar",
+   "7": "Khagen Murmu",
+   "8": "Isha Khan Choudhury",
+   "9": "Khalilur Rahaman",
+   "10": "Yusuf Pathan",
+   "11": "Abu Taher Khan",
+   "12": "Mahua Moitra",
+   "13": "Jagannath Sarkar",
+   "14": "Shantanu Thakur",
+   "15": "Partha Bhowmick",
+   "16": "Saugata Roy",
+   "17": "Kakoli Ghosh Dastidar",
+   "18": "Haji Nurul Islam",
+   "19": "Pratima Mondal",
+   "20": "Bapi Halder",
+   "21": "Abhishek Banerjee",
+   "22": "Saayoni Ghosh",
+   "23": "Mala Roy",
+   "24": "Sudip Bandyopadhyay",
+   "25": "Prasun Banerjee",
+   "26": "Sajda Ahmed",
+   "27": "Kalyan Banerjee",
+   "28": "Rachana Banerjee",
+   "29": "Mitali Bag",
+   "30": "Abhijit Gangopadhyay",
+   "31": "Soumendu Adhikari",
+   "32": "Deepak Adhikari",
+   "33": "Kalipada Soren",
+   "34": "June Malia",
+   "35": "Jyotirmay Singh Mahato",
+   "36": "Arup Chakraborty",
+   "37": "Saumitra Khan",
+   "38": "Sharmila Sarkar",
+   "39": "Kirti Azad",
+   "40": "Shatrughan Sinha",
+   "41": "Asit Kumar Mal",
+   "42": "Satabdi Roy"
+  },
+  "changes": {
+   "18": {
+    "vacant": "25 September 2024",
+    "note": "Haji Nurul Islam of the All India Trinamool Congress, elected in 2024, died on 25 September 2024. No by-election had been held when we last checked."
+   },
+   "30": {
+    "vacant": "1 December 2026",
+    "note": "Abhijit Gangopadhyay of the BJP, elected in 2024, died on 1 December 2026. No by-election had been held when we last checked."
+   },
+   "1": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "9": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "10": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "11": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "15": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "17": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "20": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "22": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "23": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "24": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "25": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "28": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "29": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "32": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "33": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "34": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "36": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "38": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "41": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   },
+   "42": {
+    "note": "Elected in 2024 for the All India Trinamool Congress. One of 20 of its MPs who said in June 2026 that they had merged with the Nationalist Citizens Party of India. The Speaker gave the group separate seats in July 2026. We found no decision by him on the merger, so we show the party that won the seat."
+   }
+  },
+  "verified": "2026-12-30"
+ }
 }

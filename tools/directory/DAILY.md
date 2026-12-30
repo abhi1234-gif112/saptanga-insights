@@ -1,6 +1,17 @@
-# Daily run: publish the next state
+# Daily run
 
-One state a day, in the order of `data/queue.json`. Work unattended. Accuracy beats speed: a state that is not right waits, and the live site is never left broken.
+**Since 30 Dec 2026 every state and union territory is live** (543 Lok Sabha seats, all districts, 4,123 assembly seats). There is no next state to add. The daily job is part 5, "Keep live states true", then one item from `open_points` in `data/queue.json`. Parts 1 to 4 stay here for rebuilding a state, for example after a new delimitation.
+
+Order of scripts when a state is rebuilt: `prepare_data.py` (one or two states at a time: it needs about 2 GB each) -> `prepare_names.py` -> `prepare_assembly.py` -> `prepare_municipal.py` -> `build.py` -> `covers.py` -> `build.py` -> `verify.py`.
+
+What to check each day, in this order: sitting MPs and MLAs who died, resigned, were disqualified, won a by-election or whose merger a Speaker accepted (search news, then Wikipedia's "2027 elections in India" list of vacant seats and "By-elections to the 18th Lok Sabha"). Change `current_mps.json` / `current_mlas.json`. A party change counts only when the Speaker or the assembly has accepted it; otherwise keep the party that won the seat and add a neutral `note`. The number of sitting members per state on netakaun.com/en/india is a quick cross-check.
+
+## Party symbols
+`data/party_symbols.json` + `symbols/`. Pictures are from Wikimedia Commons: keep author and licence for each. Shown only next to current members. Leave a symbol out while the ECI has frozen it, or when it is not confirmed.
+
+## First set-up of a state (older notes)
+
+Work unattended. Accuracy beats speed: a state that is not right waits, and the live site is never left broken.
 
 ## 0. Start
 1. Clone or update the repo, check out `main`, `git pull`.

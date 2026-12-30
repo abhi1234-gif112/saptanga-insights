@@ -966,5 +966,2381 @@
    "SC": 84,
    "ST": 2
   }
+ },
+ "Goa": {
+  "assembly": "8th Goa Legislative Assembly",
+  "result_day": "10 March 2022",
+  "changes": {
+   "6": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "7": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "8": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "13": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "15": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "24": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "28": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "31": {
+    "party": "BJP",
+    "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
+   },
+   "21": {
+    "vacant": "October 2025",
+    "note": "Ravi Naik of the BJP, elected in 2022, died in October 2025. A by-election set for April 2026 was cancelled by the Bombay High Court."
+   },
+   "12": {
+    "vacant": "19 July 2026",
+    "note": "Jennifer Monserrate of the BJP, elected in 2022, died on 19 July 2026."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 8th Goa Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/8th_Goa_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 1
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "MAG": 2,
+   "BJP": 20,
+   "IND": 3,
+   "INC": 11,
+   "RVLTGONP": 1,
+   "GFP": 1,
+   "AAP": 2
+  }
+ },
+ "Punjab": {
+  "assembly": "16th Punjab Legislative Assembly",
+  "result_day": "10 March 2022",
+  "changes": {
+   "10": {
+    "mla": "Gurdeep Singh Randhawa",
+    "party": "AAP",
+    "elected": "23 November 2024",
+    "note": "Gurdeep Singh Randhawa of the Aam Aadmi Party won a by-election in November 2024, after Sukhjinder Singh Randhawa of the Congress was elected to the Lok Sabha."
+   },
+   "64": {
+    "mla": "Sanjeev Arora",
+    "party": "AAP",
+    "elected": "23 June 2025",
+    "note": "Sanjeev Arora of the Aam Aadmi Party won a by-election in June 2025, after Gurpreet Gogi died in January 2025."
+   },
+   "34": {
+    "mla": "Mohinder Bhagat",
+    "party": "AAP",
+    "elected": "13 July 2024",
+    "note": "Mohinder Bhagat of the Aam Aadmi Party won a by-election in July 2024, after Sheetal Angural resigned in March 2024."
+   },
+   "44": {
+    "mla": "Ishank Kumar",
+    "party": "AAP",
+    "elected": "23 November 2024",
+    "note": "Ishank Kumar of the Aam Aadmi Party won a by-election in November 2024, after Raj Kumar Chabbewal, who resigned in March 2024, was elected to the Lok Sabha."
+   },
+   "84": {
+    "mla": "Hardeep Singh Dimpy Dhillon",
+    "party": "AAP",
+    "elected": "23 November 2024",
+    "note": "Hardeep Singh Dimpy Dhillon of the Aam Aadmi Party won a by-election in November 2024, after Amrinder Singh Raja Warring of the Congress was elected to the Lok Sabha."
+   },
+   "103": {
+    "mla": "Kuldeep Singh Dhillon",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "Kuldeep Singh Dhillon of the Congress won a by-election in November 2024, after Gurmeet Singh Meet Hayer of the Aam Aadmi Party was elected to the Lok Sabha."
+   },
+   "46": {
+    "note": "Elected in 2022 for the Shiromani Akali Dal. Later joined the Aam Aadmi Party. The assembly's party count still includes him with the party that won the seat, so that is what we show."
+   },
+   "68": {
+    "note": "Elected in 2022 for the Shiromani Akali Dal. Some lists now show him with the Akali Dal (Waris Punjab De). We show the party that won the seat."
+   },
+   "30": {
+    "note": "Elected in 2022 for the Congress, which suspended him in April 2024. We show the party that won the seat."
+   },
+   "81": {
+    "note": "Elected in 2022 for the Congress, which suspended him in August 2023. We show the party that won the seat."
+   },
+   "15": {
+    "vacant": "2 November 2026",
+    "note": "Kunwar Vijay Pratap Singh, elected in 2022 for the Aam Aadmi Party, resigned as MLA on 2 November 2026 and joined the BJP."
+   },
+   "114": {
+    "vacant": "2 November 2026",
+    "note": "Harmeet Singh Pathanmajra, elected in 2022 for the Aam Aadmi Party, resigned as MLA on 2 November 2026 and joined the BJP."
+   },
+   "116": {
+    "vacant": "3 November 2026",
+    "note": "Chetan Singh Jouramajra, elected in 2022 for the Aam Aadmi Party, resigned as MLA on 3 November 2026 and joined the BJP."
+   },
+   "51": {
+    "vacant": "30 November 2026",
+    "note": "Charanjit Singh, elected in 2022 for the Aam Aadmi Party, resigned as MLA on 30 November 2026 and joined the Shiromani Akali Dal."
+   },
+   "87": {
+    "vacant": "4 December 2026",
+    "note": "Gurdit Singh Sekhon, elected in 2022 for the Aam Aadmi Party, resigned as MLA on 4 December 2026 and joined the Shiromani Akali Dal."
+   },
+   "92": {
+    "vacant": "December 2026",
+    "note": "Jagroop Singh Gill, elected in 2022 for the Aam Aadmi Party, resigned as MLA in December 2026 and joined the BJP."
+   },
+   "117": {
+    "vacant": "December 2026",
+    "note": "Kulwant Singh Bazigar, elected in 2022 for the Aam Aadmi Party, resigned as MLA in December 2026 and joined the BJP."
+   },
+   "16": {
+    "vacant": "15 December 2026",
+    "note": "Jasbir Singh Sandhu, elected in 2022 for the Aam Aadmi Party, moved to the BJP. The Speaker ended his membership on 15 December 2026."
+   },
+   "25": {
+    "vacant": "15 December 2026",
+    "note": "Dalbir Singh Tong, elected in 2022 for the Aam Aadmi Party, moved to the Shiromani Akali Dal. The Speaker ended his membership on 15 December 2026."
+   },
+   "21": {
+    "vacant": "22 December 2026",
+    "note": "Harmeet Singh Sandhu of the Aam Aadmi Party won a by-election in November 2025, after Kashmir Singh Sohal died. He resigned in December 2026 and joined the Congress."
+   }
+  },
+  "byes": {
+   "21": [
+    [
+     "2025",
+     "Harmeet Singh Sandhu",
+     "AAP",
+     "",
+     "",
+     null
+    ]
+   ]
+  },
+  "sources": [
+   [
+    "Wikipedia: 16th Punjab Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Punjab_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 34
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "INC": 18,
+   "AAP": 92,
+   "BJP": 2,
+   "SAD": 3,
+   "IND": 1,
+   "BSP": 1
+  }
+ },
+ "Uttarakhand": {
+  "assembly": "5th Uttarakhand Legislative Assembly",
+  "result_day": "10 March 2022",
+  "changes": {
+   "4": {
+    "mla": "Lakhpat Singh Butola",
+    "party": "INC",
+    "elected": "13 July 2024",
+    "note": "Lakhpat Singh Butola of the Congress won a by-election in July 2024, after Rajendra Singh Bhandari resigned in March 2024."
+   },
+   "7": {
+    "mla": "Asha Nautiyal",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Asha Nautiyal of the BJP won a by-election in November 2024, after Shaila Rani Rawat died in July 2024."
+   },
+   "33": {
+    "mla": "Muhammad Nizamuddin",
+    "party": "INC",
+    "elected": "13 July 2024",
+    "note": "Muhammad Nizamuddin of the Congress won a by-election in July 2024, after Sarwat Karim Ansari of the Bahujan Samaj Party died in October 2023."
+   },
+   "47": {
+    "mla": "Parwati Das",
+    "party": "BJP",
+    "elected": "8 September 2023",
+    "note": "Parwati Das of the BJP won a by-election in September 2023, after Chandan Ram Das died in April 2023."
+   },
+   "55": {
+    "mla": "Pushkar Singh Dhami",
+    "party": "BJP",
+    "elected": "3 June 2022",
+    "note": "Pushkar Singh Dhami of the BJP won a by-election in June 2022, after Kailash Chandra Gahtori resigned in April 2022."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 5th Uttarakhand Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/5th_Uttarakhand_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 13,
+   "ST": 2
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 47,
+   "IND": 2,
+   "INC": 19,
+   "BSP": 2
+  }
+ },
+ "Himachal Pradesh": {
+  "assembly": "14th Himachal Pradesh Legislative Assembly",
+  "result_day": "8 December 2022",
+  "changes": {
+   "18": {
+    "mla": "Sudhir Sharma",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Sudhir Sharma of the BJP won a by-election in June 2024, after he, elected in 2022 for the Congress, was disqualified in February 2024."
+   },
+   "39": {
+    "mla": "Inder Dutt Lakhanpal",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Inder Dutt Lakhanpal of the BJP won a by-election in June 2024, after he, elected in 2022 for the Congress, was disqualified in February 2024."
+   },
+   "21": {
+    "mla": "Anuradha Rana",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Anuradha Rana of the Congress won a by-election in June 2024, after Ravi Thakur of the Congress was disqualified in February 2024."
+   },
+   "37": {
+    "mla": "Ranjit Singh",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Ranjit Singh of the Congress won a by-election in June 2024, after Rajinder Singh Rana of the Congress was disqualified in February 2024."
+   },
+   "42": {
+    "mla": "Rakesh Kalia",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Rakesh Kalia of the Congress won a by-election in June 2024, after Chaitanya Sharma of the Congress was disqualified in February 2024."
+   },
+   "45": {
+    "mla": "Vivek Sharma",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Vivek Sharma of the Congress won a by-election in June 2024, after Devender Kumar Bhutto of the Congress was disqualified in February 2024."
+   },
+   "10": {
+    "mla": "Kamlesh Thakur",
+    "party": "INC",
+    "elected": "13 July 2024",
+    "note": "Kamlesh Thakur of the Congress won a by-election in July 2024, after Hoshyar Singh, an independent, resigned in March 2024."
+   },
+   "38": {
+    "mla": "Ashish Sharma",
+    "party": "BJP",
+    "elected": "13 July 2024",
+    "note": "Ashish Sharma of the BJP won a by-election in July 2024, after he resigned in March 2024 as an independent member."
+   },
+   "51": {
+    "mla": "Hardeep Singh Bawa",
+    "party": "INC",
+    "elected": "13 July 2024",
+    "note": "Hardeep Singh Bawa of the Congress won a by-election in July 2024, after K. L. Thakur, an independent, resigned in March 2024."
+   },
+   "66": {
+    "vacant": "3 November 2026",
+    "note": "Nand Lal of the Congress, elected in 2022, died on 3 November 2026."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 14th Himachal Pradesh Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/14th_Himachal_Pradesh_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 17,
+   "ST": 3
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 25,
+   "INC": 40,
+   "IND": 3
+  }
+ },
+ "Gujarat": {
+  "assembly": "15th Gujarat Legislative Assembly",
+  "result_day": "8 December 2022",
+  "changes": {
+   "7": {
+    "mla": "Swarupji Thakor",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Swarupji Thakor of the BJP won a by-election in November 2024, after Geniben Thakor of the Congress was elected to the Lok Sabha."
+   },
+   "24": {
+    "mla": "Rajendra Chavda",
+    "party": "BJP",
+    "elected": "23 June 2025",
+    "note": "Rajendra Chavda of the BJP won a by-election in June 2025, after Karshan Solanki died in February 2025."
+   },
+   "26": {
+    "mla": "C. J. Chavda",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "C. J. Chavda of the BJP won a by-election in June 2024, after he resigned in January 2024 as a Congress member."
+   },
+   "83": {
+    "mla": "Arjun Modhwadia",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Arjun Modhwadia of the BJP won a by-election in June 2024, after he resigned in March 2024 as a Congress member."
+   },
+   "85": {
+    "mla": "Arvindbhai Ladani",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Arvindbhai Ladani of the BJP won a by-election in June 2024, after he resigned in March 2024 as a Congress member."
+   },
+   "108": {
+    "mla": "Chirag Patel",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Chirag Patel of the BJP won a by-election in June 2024, after he resigned in December 2023 as a Congress member."
+   },
+   "136": {
+    "mla": "Dharmendrasinh Vaghela",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Dharmendrasinh Vaghela of the BJP won a by-election in June 2024, after he resigned in January 2024 as an independent member."
+   },
+   "87": {
+    "mla": "Gopal Italia",
+    "party": "AAP",
+    "elected": "23 June 2025",
+    "note": "Gopal Italia of the Aam Aadmi Party won a by-election in June 2025, after Bhupendra Bhayani resigned in December 2023."
+   },
+   "111": {
+    "mla": "Harshad Parmar",
+    "party": "BJP",
+    "elected": "4 May 2026",
+    "note": "Harshad Parmar of the BJP won a by-election in May 2026, after Govindbhai Parmar died in March 2026."
+   },
+   "145": {
+    "mla": "Satish Patel",
+    "party": "BJP",
+    "elected": "3 August 2026",
+    "note": "Satish Patel of the BJP won a by-election in August 2026, after Yogesh Patel died in June 2026."
+   },
+   "107": {
+    "note": "Elected in 2022 for the Aam Aadmi Party, which has since suspended him. We show the party that won the seat."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 15th Gujarat Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/15th_Gujarat_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 13,
+   "ST": 27
+  },
+  "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 156,
+   "INC": 17,
+   "IND": 3,
+   "AAP": 5,
+   "SP": 1
+  }
+ },
+ "Meghalaya": {
+  "assembly": "11th Meghalaya Legislative Assembly",
+  "result_day": "2 March 2023",
+  "changes": {
+   "56": {
+    "mla": "Mehtab Chandee Agitok Sangma",
+    "party": "NPEP",
+    "elected": "23 November 2024",
+    "note": "Mehtab Chandee Agitok Sangma of the National People's Party won a by-election in November 2024, after Saleng A. Sangma of the Congress was elected to the Lok Sabha."
+   },
+   "6": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "7": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "9": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "24": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "25": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "26": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "35": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of eight of its members with the BJP on 16 October 2026."
+   },
+   "23": {
+    "party": "BJP",
+    "note": "Elected on 13 May 2023 for the United Democratic Party, because the poll here was put off after a candidate died. The Speaker recognised the merger of eight of the party's members with the BJP on 16 October 2026."
+   },
+   "4": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of three of its members with the National People's Party on 23 October 2026."
+   },
+   "18": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of three of its members with the National People's Party on 23 October 2026."
+   },
+   "36": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the United Democratic Party. The Speaker recognised the merger of three of its members with the National People's Party on 23 October 2026."
+   },
+   "8": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the Congress. Joined the National People's Party in August 2024 with two other Congress members."
+   },
+   "11": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the Congress. Joined the National People's Party in August 2024 with two other Congress members."
+   },
+   "32": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the Congress. Joined the National People's Party in August 2024 with two other Congress members."
+   },
+   "20": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the Congress. Later moved to the National People's Party."
+   },
+   "28": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the People's Democratic Front, which merged with the National People's Party in May 2023."
+   },
+   "29": {
+    "party": "NPEP",
+    "note": "Elected in 2023 for the People's Democratic Front, which merged with the National People's Party in May 2023."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 11th Meghalaya Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/11th_Meghalaya_Assembly"
+   ],
+   [
+    "ANI, 23 October 2026: Speaker recognises merger of three UDP members with the NPP",
+    "https://www.aninews.in/news/national/politics/meghalaya-speaker-recognises-merger-of-3-udp-mlas-with-npp20261023204241/"
+   ],
+   [
+    "ThePrint, 17 October 2026: Speaker recognises merger of eight UDP members with the BJP",
+    "https://theprint.in/india/bjps-mla-count-rises-to-10-in-meghalaya-as-assembly-as-speaker-recognises-merger-of-8-udp-mlas/3074858/"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 55
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "NPEP": 26,
+   "UDP": 12,
+   "INC": 5,
+   "VOTPP": 4,
+   "BJP": 2,
+   "AITC": 5,
+   "PDF": 2,
+   "HSPDP": 2,
+   "IND": 2
+  }
+ },
+ "Nagaland": {
+  "assembly": "14th Nagaland Legislative Assembly",
+  "result_day": "2 March 2023",
+  "changes": {
+   "2": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "3": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "5": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "6": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "7": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "8": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "9": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the National People's Party. The Speaker recognised the merger of its five members with the Naga People's Front in October 2026."
+   },
+   "10": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "11": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "17": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "18": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "20": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "22": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the National People's Party. The Speaker recognised the merger of its five members with the Naga People's Front in October 2026."
+   },
+   "23": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "24": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "25": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "26": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "27": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "29": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "32": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "33": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "34": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "35": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "36": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "38": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "39": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "42": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "43": {
+    "mla": "Wangpang Konyak",
+    "party": "NPF",
+    "elected": "3 December 2023",
+    "note": "Wangpang Konyak of the Nationalist Democratic Progressive Party won a by-election in 2023, after Noke Wangnao died. The party merged with the Naga People's Front in October 2025."
+   },
+   "45": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "46": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "48": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the National People's Party. The Speaker recognised the merger of its five members with the Naga People's Front in October 2026."
+   },
+   "50": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "56": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Congress Party. All seven of its members moved to the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "57": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the National People's Party. The Speaker recognised the merger of its five members with the Naga People's Front in October 2026."
+   },
+   "58": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "59": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the National People's Party. The Speaker recognised the merger of its five members with the Naga People's Front in October 2026."
+   },
+   "60": {
+    "party": "NPF",
+    "note": "Elected in 2023 for the Nationalist Democratic Progressive Party, which merged with the Naga People's Front in October 2025."
+   },
+   "28": {
+    "mla": "Daochier L. Imchen",
+    "party": "BJP",
+    "elected": "4 May 2026",
+    "note": "Daochier L. Imchen of the BJP won a by-election in May 2026, after Imkong L. Imchen died in November 2025."
+   },
+   "12": {
+    "note": "Elected in 2023 for the Janata Dal (United), whose Nagaland unit was later closed down by the party. We show the party that won the seat."
+   }
+  },
+  "byes": {
+   "43": [
+    [
+     "2023",
+     "Wangpang Konyak",
+     "NDPP",
+     "",
+     "",
+     null
+    ]
+   ]
+  },
+  "sources": [
+   [
+    "Wikipedia: 14th Nagaland Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/14th_Nagaland_Assembly"
+   ],
+   [
+    "The Hans India, October 2026: Speaker recognises merger of five NPP members with the NPF",
+    "https://www.thehansindia.com/news/national/nagaland-assembly-speaker-formally-recognises-merger-of-5-npp-mlas-with-npf-1128093"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 59
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 12,
+   "NDPP": 25,
+   "NCP": 7,
+   "NPEP": 5,
+   "JD(U)": 1,
+   "LJPRV": 2,
+   "IND": 4,
+   "NPF": 2,
+   "RPPRINAT": 2
+  }
+ },
+ "Tripura": {
+  "assembly": "13th Tripura Legislative Assembly",
+  "result_day": "2 March 2023",
+  "changes": {
+   "7": {
+    "mla": "Dipak Majumder",
+    "party": "BJP",
+    "elected": "4 June 2024",
+    "note": "Dipak Majumder of the BJP won a by-election in June 2024, after Surajit Datta died in December 2023."
+   },
+   "20": {
+    "mla": "Tafajjal Hossain",
+    "party": "BJP",
+    "elected": "8 September 2023",
+    "note": "Tafajjal Hossain of the BJP won a by-election in September 2023, after Samsul Haque of the Communist Party of India (Marxist) died in July 2023."
+   },
+   "23": {
+    "mla": "Bindu Debnath",
+    "party": "BJP",
+    "elected": "8 September 2023",
+    "note": "Bindu Debnath of the BJP won a by-election in September 2023, after Pratima Bhoumik gave up the seat in March 2023."
+   },
+   "56": {
+    "mla": "Jahar Chakraborti",
+    "party": "BJP",
+    "elected": "4 May 2026",
+    "note": "Jahar Chakraborti of the BJP won a by-election in May 2026, after Biswa Bandhu Sen died in December 2025."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 13th Tripura Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/13th_Tripura_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 20,
+   "SC": 10
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "TMP": 13,
+   "BJP": 32,
+   "CPM": 11,
+   "INC": 3,
+   "IPFT": 1
+  }
+ },
+ "Karnataka": {
+  "assembly": "16th Karnataka Legislative Assembly",
+  "result_day": "13 May 2023",
+  "changes": {
+   "24": {
+    "mla": "Umesh Hullappa Meti",
+    "party": "INC",
+    "elected": "4 May 2026",
+    "note": "Umesh Hullappa Meti of the Congress won a by-election in May 2026, after his father H. Y. Meti died in November 2025."
+   },
+   "107": {
+    "mla": "Samarth Shamanur Mallikarjun",
+    "party": "INC",
+    "elected": "4 May 2026",
+    "note": "Samarth Shamanur Mallikarjun of the Congress won a by-election in May 2026, after Shamanur Shivashankarappa died in December 2025."
+   },
+   "36": {
+    "mla": "Raja Venugopal Naik",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Raja Venugopal Naik of the Congress won a by-election in June 2024, after Raja Venkatappa Naik died in February 2024."
+   },
+   "83": {
+    "mla": "Yasir Ahmed Khan Pathan",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "Yasir Ahmed Khan Pathan of the Congress won a by-election in November 2024, after Basavaraj Bommai of the BJP was elected to the Lok Sabha."
+   },
+   "95": {
+    "mla": "E. Annapoorna Tukaram",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "E. Annapoorna Tukaram of the Congress won a by-election in November 2024, after E. Tukaram was elected to the Lok Sabha."
+   },
+   "185": {
+    "mla": "C. P. Yogeshwar",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "C. P. Yogeshwar of the Congress won a by-election in November 2024, after H. D. Kumaraswamy of the Janata Dal (Secular) was elected to the Lok Sabha."
+   },
+   "100": {
+    "vacant": "10 May 2026",
+    "note": "D. Sudhakar of the Congress, elected in 2023, died on 10 May 2026."
+   },
+   "71": {
+    "vacant": "November 2026",
+    "note": "Vinay Kulkarni of the Congress, elected in 2023, is no longer a member. A by-election is due."
+   },
+   "62": {
+    "party": "BJP",
+    "note": "Elected in 2023 for the Kalyana Rajya Pragathi Paksha, which he later merged with the BJP."
+   },
+   "30": {
+    "note": "Elected in 2023 for the BJP, which expelled him in March 2025. We show the party that won the seat."
+   },
+   "81": {
+    "note": "Elected in 2023 for the BJP, which expelled him in May 2025. We show the party that won the seat."
+   },
+   "153": {
+    "note": "Elected in 2023 for the BJP, which expelled him in May 2025. We show the party that won the seat."
+   }
+  },
+  "names": {
+   "26": "Appaji Nadagouda"
+  },
+  "sources": [
+   [
+    "Wikipedia: 16th Karnataka Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Karnataka_Assembly"
+   ],
+   [
+    "Deccan Herald: Dharwad by-election",
+    "https://www.deccanherald.com/india/karnataka/dharwad-rural-gears-up-for-bypoll-as-cm-shivakumar-signals-february-poll-4271758"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 36,
+   "ST": 15
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 66,
+   "INC": 135,
+   "JD(S)": 19,
+   "KRPP": 1,
+   "IND": 2,
+   "SKP": 1
+  }
+ },
+ "Mizoram": {
+  "assembly": "9th Mizoram Legislative Assembly",
+  "result_day": "4 December 2023",
+  "changes": {
+   "2": {
+    "mla": "R. Lalthangliana",
+    "party": "MNF",
+    "elected": "14 November 2025",
+    "note": "R. Lalthangliana of the MNF won a by-election in November 2025, after Lalrintluanga Sailo died in July 2025."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 9th Mizoram Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/9th_Mizoram_Legislative_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 39
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "MNF": 10,
+   "ZPM": 27,
+   "INC": 1,
+   "BJP": 2
+  }
+ },
+ "Chhattisgarh": {
+  "assembly": "6th Chhattisgarh Legislative Assembly",
+  "result_day": "3 December 2023",
+  "changes": {
+   "51": {
+    "mla": "Sunil Kumar Soni",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Sunil Kumar Soni of the BJP won a by-election in November 2024, after Brijmohan Agrawal was elected to the Lok Sabha."
+   },
+   "67": {
+    "vacant": "30 October 2026",
+    "note": "Domanlal Korsewada of the BJP, elected in 2023, died on 30 October 2026."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 6th Chhattisgarh Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/6th_Chhattisgarh_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 29,
+   "SC": 10
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 54,
+   "INC": 35,
+   "GGP": 1
+  }
+ },
+ "Madhya Pradesh": {
+  "assembly": "16th Madhya Pradesh Legislative Assembly",
+  "result_day": "3 December 2023",
+  "changes": {
+   "2": {
+    "mla": "Mukesh Malhotra",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "Mukesh Malhotra of the Congress won a by-election in November 2024, after Ramnivas Rawat of the Congress resigned in July 2024."
+   },
+   "22": {
+    "mla": "Ghanshyam Singh",
+    "party": "INC",
+    "elected": "3 August 2026",
+    "note": "Ghanshyam Singh of the Congress won a by-election in August 2026, after the seat fell vacant in April 2026, when Rajendra Bharti was disqualified."
+   },
+   "123": {
+    "mla": "Kamlesh Shah",
+    "party": "BJP",
+    "elected": "13 July 2024",
+    "note": "Kamlesh Shah of the BJP won a by-election in July 2024, after he resigned in March 2024 as a Congress member."
+   },
+   "156": {
+    "mla": "Ramakant Bhargava",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Ramakant Bhargava of the BJP won a by-election in November 2024, after Shivraj Singh Chouhan was elected to the Lok Sabha."
+   },
+   "35": {
+    "note": "Elected in 2023 for the Congress. Reported to have moved to the BJP in May 2024. We found no Speaker's decision on this, so we show the party that won the seat."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 16th Madhya Pradesh Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Madhya_Pradesh_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 35,
+   "ST": 47
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "INC": 66,
+   "BJP": 163,
+   "BHRTADVSIP": 1
+  }
+ },
+ "Rajasthan": {
+  "assembly": "16th Rajasthan Legislative Assembly",
+  "result_day": "3 December 2023",
+  "changes": {
+   "27": {
+    "mla": "Rajendra Bhamboo",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Rajendra Bhamboo of the BJP won a by-election in November 2024, after Brijendra Singh Ola of the Congress was elected to the Lok Sabha."
+   },
+   "67": {
+    "mla": "Sukhavant Singh",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Sukhavant Singh of the BJP won a by-election in November 2024, after Zubair Khan of the Congress died in September 2024."
+   },
+   "88": {
+    "mla": "Deen Dayal Bairwa",
+    "party": "INC",
+    "elected": "23 November 2024",
+    "note": "Deen Dayal Bairwa of the Congress won a by-election in November 2024, after Murari Lal Meena was elected to the Lok Sabha."
+   },
+   "97": {
+    "mla": "Rajendra Gurjar",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Rajendra Gurjar of the BJP won a by-election in November 2024, after Harish Chandra Meena of the Congress was elected to the Lok Sabha."
+   },
+   "110": {
+    "mla": "Rewant Ram Danga",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Rewant Ram Danga of the BJP won a by-election in November 2024, after Hanuman Beniwal of the Rashtriya Loktantrik Party was elected to the Lok Sabha."
+   },
+   "156": {
+    "mla": "Shanta Amrit Lal Meena",
+    "party": "BJP",
+    "elected": "23 November 2024",
+    "note": "Shanta Amrit Lal Meena of the BJP won a by-election in November 2024, after Amrit Lal Meena died in August 2024."
+   },
+   "161": {
+    "mla": "Anil Kumar Katara",
+    "party": "BHRTADVSIP",
+    "elected": "23 November 2024",
+    "note": "Anil Kumar Katara of the BHRTADVSIP won a by-election in November 2024, after Rajkumar Roat was elected to the Lok Sabha."
+   },
+   "165": {
+    "mla": "Jaikrishn Patel",
+    "party": "BHRTADVSIP",
+    "elected": "4 June 2024",
+    "note": "Jaikrishn Patel of the BHRTADVSIP won a by-election in June 2024, after Mahendra Jeet Singh Malviya of the Congress resigned in February 2024."
+   },
+   "193": {
+    "mla": "Pramod Jain Bhaya",
+    "party": "INC",
+    "elected": "14 November 2025",
+    "note": "Pramod Jain Bhaya of the Congress won a by-election in November 2025, after the seat fell vacant in May 2025, when Kanwar Lal Meena of the BJP was disqualified."
+   },
+   "62": {
+    "vacant": "8 November 2026",
+    "note": "Jaswant Singh Yadav of the BJP, elected in 2023, died on 8 November 2026."
+   },
+   "19": {
+    "party": "SHS",
+    "note": "Elected in 2023 for the Bahujan Samaj Party. Its two members moved to the Shiv Sena in 2024."
+   },
+   "78": {
+    "party": "SHS",
+    "note": "Elected in 2023 for the Bahujan Samaj Party. Its two members moved to the Shiv Sena in 2024."
+   },
+   "76": {
+    "note": "Elected in 2023 as an independent. Some lists now show her with the Shiv Sena. We show the seat as it was won."
+   }
+  },
+  "seat_days": {
+   "3": "8 January 2024"
+  },
+  "sources": [
+   [
+    "Wikipedia: 16th Rajasthan Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Rajasthan_Assembly"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Netakaun: Rajasthan MLA list, 21 December 2026 (cross-check)",
+    "https://netakaun.com/en/rajasthan/vidhayak-list"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 34,
+   "ST": 25
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 115,
+   "INC": 70,
+   "IND": 8,
+   "BSP": 2,
+   "RLD": 1,
+   "RLTP": 1,
+   "BHRTADVSIP": 3
+  }
+ },
+ "Telangana": {
+  "assembly": "3rd Telangana Legislative Assembly",
+  "result_day": "3 December 2023",
+  "changes": {
+   "61": {
+    "mla": "Naveen Yadav Vallala",
+    "party": "INC",
+    "elected": "14 November 2025",
+    "note": "Naveen Yadav Vallala of the Congress won a by-election in November 2025, after Maganti Gopinath of the Bharat Rashtra Samithi died in June 2025."
+   },
+   "71": {
+    "mla": "Narayanan Sri Ganesh",
+    "party": "INC",
+    "elected": "4 June 2024",
+    "note": "Narayanan Sri Ganesh of the Congress won a by-election in June 2024, after G. Lasya Nanditha of the Bharat Rashtra Samithi died in February 2024."
+   },
+   "60": {
+    "vacant": "18 September 2026",
+    "note": "The Telangana High Court ended the membership of Danam Nagender on 18 September 2026. He was elected in 2023 for the Bharat Rashtra Samithi and stood for the Congress in the 2024 Lok Sabha election."
+   },
+   "14": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "21": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "40": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "51": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "52": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "53": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "99": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "119": {
+    "note": "Elected in 2023 for the Bharat Rashtra Samithi. Reported to have moved to the Congress in 2024. The Speaker rejected the petitions to disqualify members on this ground, so we show the party that won the seat."
+   },
+   "65": {
+    "note": "Elected in 2023 for the BJP. He resigned from the party in 2025. We show the party that won the seat."
+   }
+  },
+  "start_note": "The list starts in 2009 because that was the first assembly election on today's seat boundaries. Results for 2009 and 2014 are from undivided Andhra Pradesh, when this seat had the same number.",
+  "sources": [
+   [
+    "Wikipedia: 3rd Telangana Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/3rd_Telangana_Assembly"
+   ],
+   [
+    "The News Minute: Speaker rejects disqualification petitions",
+    "https://www.thenewsminute.com/telangana/no-proof-of-defection-telangana-speaker-rejects-disqualification-pleas-on-5-brs-mlas"
+   ],
+   [
+    "LiveLaw, September 2026: High Court on the Khairatabad seat",
+    "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-disqualifies-khairatabad-mla-danam-nagender-over-defection-from-brs-to-congress-550730"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 19,
+   "ST": 12
+  },
+  "bye_note": "By-elections since 2023 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 8,
+   "INC": 64,
+   "BHRS": 39,
+   "AIMIM": 7,
+   "CPI": 1
+  }
+ },
+ "Sikkim": {
+  "assembly": "11th Sikkim Legislative Assembly",
+  "result_day": "2 June 2024",
+  "changes": {
+   "7": {
+    "mla": "Aditya Tamang",
+    "party": "SKM",
+    "elected": "23 November 2024",
+    "note": "Aditya Tamang of the SKM won a by-election in November 2024, after Prem Singh Tamang, who had won two seats, gave this one up."
+   },
+   "11": {
+    "mla": "Satish Chandra Rai",
+    "party": "SKM",
+    "elected": "23 November 2024",
+    "note": "Satish Chandra Rai of the SKM won a by-election in November 2024, after Krishna Kumari Rai resigned in June 2024."
+   },
+   "23": {
+    "party": "SKM",
+    "note": "Elected in 2024 for the Sikkim Democratic Front. Later moved to the Sikkim Krantikari Morcha."
+   }
+  },
+  "no_district": "is kept for the monasteries of Sikkim, so it covers the whole state and no single district.",
+  "extra": "Twelve more seats are kept for the Bhutia and Lepcha communities, and one, Sangha, for the monasteries.",
+  "sources": [
+   [
+    "Wikipedia: 11th Sikkim Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/11th_Sikkim_Assembly"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 2
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "SKM": 31,
+   "SDF": 1
+  }
+ },
+ "Arunachal Pradesh": {
+  "assembly": "11th Arunachal Pradesh Legislative Assembly",
+  "result_day": "2 June 2024",
+  "changes": {
+   "2": {
+    "party": "PPA",
+    "note": "Elected in 2024 for the National People's Party. Four of its members moved to the People's Party of Arunachal in June 2025."
+   },
+   "27": {
+    "party": "PPA",
+    "note": "Elected in 2024 for the National People's Party. Four of its members moved to the People's Party of Arunachal in June 2025."
+   },
+   "38": {
+    "party": "PPA",
+    "note": "Elected in 2024 for the National People's Party. Four of its members moved to the People's Party of Arunachal in June 2025."
+   },
+   "40": {
+    "party": "PPA",
+    "note": "Elected in 2024 for the National People's Party. Four of its members moved to the People's Party of Arunachal in June 2025."
+   }
+  },
+  "start_note": "The list starts in 1990, the first election with 60 seats. The Election Commission's file for 2014 could not be read, so that election is missing.",
+  "sources": [
+   [
+    "Wikipedia: 11th Arunachal Pradesh Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/11th_Arunachal_Pradesh_Assembly"
+   ],
+   [
+    "Wikipedia: 2024 Arunachal Pradesh election (ten seats won without a contest)",
+    "https://en.wikipedia.org/wiki/2024_Arunachal_Pradesh_Legislative_Assembly_election"
+   ],
+   [
+    "Association for Democratic Reforms, September 2026: sitting MPs and MLAs who changed party",
+    "https://adrindia.org/sites/default/files/Analysis_of_MPs_%26_MLAs_Who_Changed_Parties_After_Winning_Elections_English.pdf"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 59
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 46,
+   "NPEP": 5,
+   "IND": 3,
+   "INC": 1,
+   "PPA": 2,
+   "NCP": 3
+  }
+ },
+ "Andhra Pradesh": {
+  "assembly": "16th Andhra Pradesh Legislative Assembly",
+  "result_day": "4 June 2024",
+  "changes": {},
+  "start_note": "The list starts in 2009 because that was the first assembly election on today's seat boundaries. Until 2014 the seats were numbered with those of Telangana.",
+  "sources": [
+   [
+    "Wikipedia: 16th Andhra Pradesh Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Andhra_Pradesh_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 29,
+   "ST": 7
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "TDP": 135,
+   "BJP": 8,
+   "JSP": 21,
+   "YSRCP": 11
+  }
+ },
+ "Odisha": {
+  "assembly": "17th Odisha Legislative Assembly",
+  "result_day": "4 June 2024",
+  "changes": {
+   "71": {
+    "mla": "Jay Dholakia",
+    "party": "BJP",
+    "elected": "14 November 2025",
+    "note": "Jay Dholakia of the BJP won a by-election in November 2025, after his father Rajendra Dholakia of the Biju Janata Dal died in September 2025."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 17th Odisha Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/17th_Odisha_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 24,
+   "ST": 33
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJD": 51,
+   "BJP": 78,
+   "INC": 14,
+   "CPM": 1,
+   "IND": 3
+  }
+ },
+ "Jammu and Kashmir": {
+  "assembly": "Legislative Assembly of Jammu and Kashmir",
+  "result_day": "8 October 2024",
+  "changes": {
+   "27": {
+    "mla": "Aga Syed Muntazir Mehdi",
+    "party": "JKPDP",
+    "elected": "14 November 2025",
+    "note": "Aga Syed Muntazir Mehdi of the Jammu and Kashmir People's Democratic Party won a by-election in November 2025, after Omar Abdullah, who had won two seats, gave this one up."
+   },
+   "77": {
+    "mla": "Devyani Singh Rana",
+    "party": "BJP",
+    "elected": "14 November 2025",
+    "note": "Devyani Singh Rana of the BJP won a by-election in November 2025, after her father Devender Singh Rana died in October 2024."
+   },
+   "44": {
+    "vacant": "27 November 2026",
+    "note": "Peerzada Mohammad Syed of the Congress, elected in 2024, died on 27 November 2026."
+   }
+  },
+  "start_note": "There is only one result so far, because these seats were drawn in 2022 and first used in 2024.",
+  "sources": [
+   [
+    "Wikipedia: Legislative Assembly of Jammu and Kashmir (members and changes)",
+    "https://en.wikipedia.org/wiki/13th_Jammu_and_Kashmir_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 9,
+   "SC": 7
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "JKN": 42,
+   "JKPDP": 3,
+   "JPC": 1,
+   "IND": 7,
+   "INC": 6,
+   "CPM": 1,
+   "BJP": 29,
+   "AAP": 1
+  }
+ },
+ "Haryana": {
+  "assembly": "15th Haryana Legislative Assembly",
+  "result_day": "8 October 2024",
+  "changes": {},
+  "sources": [
+   [
+    "Wikipedia: 15th Haryana Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/15th_Haryana_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 17
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 48,
+   "INC": 37,
+   "IND": 3,
+   "INLD": 2
+  }
+ },
+ "Maharashtra": {
+  "assembly": "15th Maharashtra Legislative Assembly",
+  "result_day": "23 November 2024",
+  "changes": {
+   "201": {
+    "mla": "Sunetra Ajit Pawar",
+    "party": "NCP",
+    "elected": "4 May 2026",
+    "note": "Sunetra Ajit Pawar of the Nationalist Congress Party won a by-election in May 2026, after her husband Ajit Pawar died in January 2026."
+   },
+   "223": {
+    "mla": "Akshay Shivajirao Kardile",
+    "party": "BJP",
+    "elected": "4 May 2026",
+    "note": "Akshay Shivajirao Kardile of the BJP won a by-election in May 2026, after his father Shivaji Kardile died in October 2025."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 15th Maharashtra Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/15th_Maharashtra_Assembly"
+   ],
+   [
+    "IndiaVotes: Maharashtra seats and current MLAs, 29 December 2026 (cross-check)",
+    "https://www.indiavotes.com/seat/vidhan-sabha/maharashtra/"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 25,
+   "SC": 29
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "SHS": 57,
+   "BJP": 132,
+   "INC": 16,
+   "NCP": 41,
+   "SHSUBT": 20,
+   "RSHYVSWBHM": 1,
+   "RSPS": 1,
+   "AIMIM": 1,
+   "CPM": 1,
+   "SP": 2,
+   "NCPSP": 10,
+   "IND": 2,
+   "PWPI": 1,
+   "JSS": 2,
+   "RSVA": 1
+  }
+ },
+ "Jharkhand": {
+  "assembly": "6th Jharkhand Legislative Assembly",
+  "result_day": "23 November 2024",
+  "changes": {
+   "45": {
+    "mla": "Somesh Chandra Soren",
+    "party": "JMM",
+    "elected": "14 November 2025",
+    "note": "Somesh Chandra Soren of the JMM won a by-election in November 2025, after his father Ramdas Soren died in August 2025."
+   },
+   "32": {
+    "vacant": "6 September 2026",
+    "note": "Sudivya Kumar of the JMM, elected in 2024, died on 6 September 2026."
+   },
+   "52": {
+    "vacant": "18 December 2026",
+    "note": "Deepak Birua of the JMM, elected in 2024, died on 18 December 2026."
+   }
+  },
+  "start_note": "Jharkhand's seat boundaries have not changed since the state was formed. The list starts in 2009, because the Election Commission's 2005 report is a scanned image we could not read.",
+  "sources": [
+   [
+    "Wikipedia: 6th Jharkhand Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/6th_Jharkhand_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 28,
+   "SC": 9
+  },
+  "bye_note": "By-elections since 2024 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "JMM": 34,
+   "INC": 16,
+   "BJP": 21,
+   "RJD": 4,
+   "AJSUP": 1,
+   "LJPRV": 1,
+   "JLKM": 1,
+   "CPI(ML)(L)": 2,
+   "JD(U)": 1
+  }
+ },
+ "Delhi": {
+  "assembly": "8th Delhi Legislative Assembly",
+  "result_day": "8 February 2025",
+  "changes": {},
+  "no_district": "is in Delhi, whose districts were redrawn on 1 January 2026. We have not yet confirmed which of the 13 new districts this seat falls in.",
+  "sources": [
+   [
+    "Wikipedia: 8th Delhi Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/8th_Delhi_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 12
+  },
+  "bye_note": "By-elections since 2025 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 48,
+   "AAP": 22
+  }
+ },
+ "Bihar": {
+  "assembly": "18th Bihar Legislative Assembly",
+  "result_day": "14 November 2025",
+  "changes": {
+   "182": {
+    "mla": "Prashant Kishor",
+    "party": "JSUP",
+    "elected": "3 August 2026",
+    "note": "Prashant Kishor of the Jan Suraaj Party won a by-election in August 2026, after Nitin Nabin of the BJP was elected to the Rajya Sabha."
+   },
+   "178": {
+    "note": "Elected in 2025 for the Janata Dal (United), which expelled him in October 2026. We show the party that won the seat."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 18th Bihar Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/18th_Bihar_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 38,
+   "ST": 2
+  },
+  "bye_note": "By-elections since 2025 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "INC": 6,
+   "BJP": 89,
+   "JD(U)": 85,
+   "LJPRV": 19,
+   "RJD": 25,
+   "RSHTLKM": 4,
+   "AIMIM": 5,
+   "IIP": 1,
+   "CPM": 1,
+   "CPI(ML)(L)": 2,
+   "BSP": 1,
+   "HAMS": 5
+  }
+ },
+ "West Bengal": {
+  "assembly": "18th West Bengal Legislative Assembly",
+  "result_day": "4 May 2026",
+  "changes": {
+   "6": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "28": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "29": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "30": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "31": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "36": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "38": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "42": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "45": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "46": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "47": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "48": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "52": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "53": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "56": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "57": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "59": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "60": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "61": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "62": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "69": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "73": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "76": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "79": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "80": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "82": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "98": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "99": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "102": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "112": {
+    "vacant": "4 December 2026",
+    "note": "Madan Mitra of the All India Trinamool Congress, elected in 2026, died on 4 December 2026."
+   },
+   "118": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "120": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "121": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "122": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "124": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "125": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "128": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "129": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "130": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "133": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "134": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "135": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "136": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "137": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "138": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "139": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "140": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "141": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "142": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "143": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "146": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "149": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "155": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "156": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "157": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "158": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "161": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "162": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "163": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "164": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "171": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "173": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "174": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "175": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "176": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "178": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "180": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "182": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "184": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "194": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "197": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "228": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "235": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "259": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "266": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "286": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "287": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "292": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "293": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "294": {
+    "note": "Elected in 2026 for the All India Trinamool Congress. The party has since split into two groups. The Election Commission froze its name and symbol on 17 September 2026 until it decides between them, so we show the party that won the seat."
+   },
+   "70": {
+    "mla": "Shankharav Sarkar",
+    "party": "BJP",
+    "elected": "9 October 2026",
+    "note": "Shankharav Sarkar of the BJP won a by-election in October 2026, after Humayun Kabir, who had won two seats, gave this one up."
+   },
+   "210": {
+    "mla": "Hasirani Rath",
+    "party": "BJP",
+    "elected": "9 October 2026",
+    "note": "Hasirani Rath of the BJP won a by-election in October 2026, after Suvendu Adhikari, who had won two seats, gave this one up."
+   }
+  },
+  "seat_days": {
+   "144": "24 May 2026"
+  },
+  "sources": [
+   [
+    "Wikipedia: 18th West Bengal Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/18th_West_Bengal_Assembly"
+   ],
+   [
+    "Wikipedia: 2026 Trinamool Congress split (Election Commission orders of September 2026)",
+    "https://en.wikipedia.org/wiki/2026_Trinamool_Congress_split"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 68,
+   "ST": 16
+  },
+  "bye_note": "By-elections since 2026 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 208,
+   "AITC": 80,
+   "INC": 2,
+   "AJUP": 2,
+   "CPM": 1,
+   "AISF": 1
+  }
+ },
+ "Assam": {
+  "assembly": "16th Assam Legislative Assembly",
+  "result_day": "4 May 2026",
+  "changes": {},
+  "start_note": "There is only one result so far, because these seats were drawn in 2023 and first used in 2026.",
+  "sources": [
+   [
+    "Wikipedia: 16th Assam Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Assam_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 19,
+   "SC": 9
+  },
+  "bye_note": "By-elections since 2026 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BOPF": 10,
+   "INC": 19,
+   "BJP": 82,
+   "AGP": 10,
+   "AITC": 1,
+   "AIUDF": 2,
+   "RJRD": 2
+  }
+ },
+ "Tamil Nadu": {
+  "assembly": "17th Tamil Nadu Legislative Assembly",
+  "result_day": "4 May 2026",
+  "changes": {
+   "35": {
+    "mla": "Maragatham Kumaravel",
+    "party": "TVK",
+    "elected": "9 October 2026",
+    "note": "Maragatham Kumaravel of the Tamilaga Vettri Kazhagam won a by-election in October 2026, after she resigned in May 2026 as a member of the All India Anna Dravida Munnetra Kazhagam."
+   },
+   "101": {
+    "mla": "P. Sathyabama",
+    "party": "TVK",
+    "elected": "9 October 2026",
+    "note": "P. Sathyabama of the Tamilaga Vettri Kazhagam won a by-election in October 2026, after she resigned in May 2026 as a member of the All India Anna Dravida Munnetra Kazhagam."
+   },
+   "103": {
+    "vacant": "25 May 2026",
+    "note": "S. Jayakumar of the All India Anna Dravida Munnetra Kazhagam, elected in 2026, resigned on 25 May 2026."
+   },
+   "135": {
+    "vacant": "29 June 2026",
+    "note": "M. R. Vijayabhaskar of the All India Anna Dravida Munnetra Kazhagam, elected in 2026, resigned on 29 June 2026."
+   },
+   "141": {
+    "vacant": "10 May 2026",
+    "note": "C. Joseph Vijay of the Tamilaga Vettri Kazhagam, who had won two seats in 2026, kept Perambur and gave this one up on 10 May 2026."
+   },
+   "179": {
+    "vacant": "16 June 2026",
+    "note": "C. Vijayabaskar of the All India Anna Dravida Munnetra Kazhagam, elected in 2026, resigned on 16 June 2026."
+   },
+   "225": {
+    "vacant": "26 May 2026",
+    "note": "Esakki Subaya of the All India Anna Dravida Munnetra Kazhagam, elected in 2026, resigned on 26 May 2026."
+   },
+   "13": {
+    "vacant": "19 November 2026",
+    "note": "V. S. Babu of the Tamilaga Vettri Kazhagam, elected in 2026, died on 19 November 2026."
+   },
+   "167": {
+    "note": "Elected in 2026 for the Amma Makkal Munnettra Kazhagam, which later expelled him. We show the party that won the seat."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 17th Tamil Nadu Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/17th_Tamil_Nadu_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 44,
+   "ST": 2
+  },
+  "bye_note": "By-elections since 2026 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "TVK": 108,
+   "ADMK": 47,
+   "DMK": 59,
+   "IUML": 2,
+   "CPI": 2,
+   "PMK": 4,
+   "VCK": 2,
+   "BJP": 1,
+   "DMDK": 1,
+   "INC": 5,
+   "CPM": 2,
+   "AMMKMNKZ": 1
+  }
+ },
+ "Kerala": {
+  "assembly": "16th Kerala Legislative Assembly",
+  "result_day": "4 May 2026",
+  "changes": {},
+  "sources": [
+   [
+    "Wikipedia: 16th Kerala Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Kerala_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "ST": 2,
+   "SC": 14
+  },
+  "bye_note": "By-elections since 2026 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "IUML": 22,
+   "INC": 63,
+   "CPI": 8,
+   "IND": 4,
+   "CPM": 26,
+   "RJD": 1,
+   "RMPOI": 1,
+   "KEC": 7,
+   "KEC(J)": 1,
+   "RSP": 3,
+   "BJP": 3,
+   "CMPKSC": 1
+  }
+ },
+ "Puducherry": {
+  "assembly": "16th Puducherry Legislative Assembly",
+  "result_day": "4 May 2026",
+  "changes": {
+   "9": {
+    "mla": "Ashok Anand",
+    "party": "AINRC",
+    "elected": "9 October 2026",
+    "note": "Ashok Anand of the AINRC won a by-election in October 2026, after N. Rangaswamy, who had won two seats, gave this one up."
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: 16th Puducherry Assembly (members and changes)",
+    "https://en.wikipedia.org/wiki/16th_Puducherry_Assembly"
+   ],
+   [
+    "Wikipedia: by-elections to state assemblies, 2023 to 2026",
+    "https://en.wikipedia.org/wiki/2026_elections_in_India"
+   ],
+   [
+    "Wikipedia: by-elections due (vacant seats)",
+    "https://en.wikipedia.org/wiki/2027_elections_in_India"
+   ],
+   [
+    "Netakaun: number of sitting MLAs in every state (cross-check)",
+    "https://netakaun.com/en/india"
+   ]
+  ],
+  "verified": "2026-12-30",
+  "party_fix": {},
+  "reserved": {
+   "SC": 5
+  },
+  "bye_note": "By-elections since 2026 are listed. Earlier ones are not listed yet.",
+  "expect": {
+   "BJP": 4,
+   "TVK": 2,
+   "INC": 1,
+   "AINRC": 12,
+   "IND": 3,
+   "LJK": 1,
+   "DMK": 5,
+   "ADMK": 1,
+   "NYMK": 1
+  }
  }
 }

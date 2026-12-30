@@ -1,52 +1,3038 @@
 {
  "note": "Lok Sabha by-elections. ECI general-election reports do not cover these. src iv = IndiaVotes bye-election list; wp = Wikipedia constituency/election page; news = press report of the count. margin is null where the source does not give one or reports disagree.",
  "sources": {
-  "Manipur": [ [ "IndiaVotes: list of bye-elections", "https://www.indiavotes.com/bye-elections/" ]],
-  "Uttar Pradesh": [ [  "IndiaVotes: list of bye-elections",  "https://www.indiavotes.com/bye-elections/" ], [  "Wikipedia: 2019 general election in Uttar Pradesh (by-election table) and constituency pages",  "https://en.wikipedia.org/wiki/2019_Indian_general_election_in_Uttar_Pradesh" ]]
+  "Manipur": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ],
+  "Uttar Pradesh": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: 2019 general election in Uttar Pradesh (by-election table) and constituency pages",
+    "https://en.wikipedia.org/wiki/2019_Indian_general_election_in_Uttar_Pradesh"
+   ]
+  ],
+  "Telangana": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Himachal Pradesh": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Madhya Pradesh": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Maharashtra": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Chhattisgarh": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Jharkhand": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Punjab": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Bihar": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Meghalaya": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Haryana": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Karnataka": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Kerala": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "West Bengal": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Andhra Pradesh": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Tripura": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ],
+  "Gujarat": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Odisha": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Rajasthan": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Delhi": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ],
+  "Jammu and Kashmir": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "The Dadra and Nagar Haveli and Daman and Diu": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Sikkim": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ],
+  "Uttarakhand": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Tamil Nadu": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Assam": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ],
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Mizoram": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ],
+  "Nagaland": [
+   [
+    "Wikipedia: members of the 15th to 18th Lok Sabha (by-elections since 2009)",
+    "https://en.wikipedia.org/wiki/List_of_members_of_the_17th_Lok_Sabha"
+   ]
+  ],
+  "Puducherry": [
+   [
+    "IndiaVotes: list of bye-elections",
+    "https://www.indiavotes.com/bye-elections/"
+   ]
+  ]
  },
  "Manipur": [
-  [ "Outer Manipur", "1978", "Kaiho", "JNP", "", "", null, "iv"]
+  [
+   "Outer Manipur",
+   "1978",
+   "Kaiho",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ]
  ],
  "Uttar Pradesh": [
-  [ "Azamgarh", "2022", "Dinesh Lal Yadav", "BJP", "Dharmendra Yadav", "SP", 8679, "wp"],
-  [ "Rampur", "2022", "Ghanshyam Singh Lodhi", "BJP", "Mohammad Asim Raza", "SP", 42192, "wp"],
-  [ "Mainpuri", "2022", "Dimple Yadav", "SP", "Raghuraj Singh Shakya", "BJP", 288461, "wp"],
-  [ "Gorakhpur", "2018", "Praveen Kumar Nishad", "SP", "Upendra Dutt Shukla", "BJP", null, "news"],
-  [ "Phulpur", "2018", "Nagendra Pratap Singh Patel", "SP", "Kaushalendra Singh Patel", "BJP", 59460, "wp"],
-  [ "Kairana", "2018", "Tabassum Hasan", "RLD", "Mriganka Singh", "BJP", null, "news"],
-  [ "Mainpuri", "2014", "Tej Pratap Singh Yadav", "SP", "Prem Singh Shakya", "BJP", 321249, "wp"],
-  [ "Kannauj", "2012", "Dimple Yadav", "SP", "", "", null, "iv", "Elected unopposed"],
-  [ "Firozabad", "2009", "Raj Babbar", "INC", "Dimple Yadav", "SP", 85343, "wp"],
-  [ "Azamgarh", "2008", "Akbar Ahmad Dumpy", "BSP", "", "", null, "iv"],
-  [ "Ballia", "2007", "Neeraj Shekhar", "SP", "", "", null, "iv"],
-  [ "Mirzapur", "2007", "Ramesh Dubey", "BSP", "", "", null, "iv"],
-  [ "Robertsganj", "2007", "Bhai Lal", "BSP", "", "", null, "iv"],
-  [ "Rae Bareli", "2006", "Sonia Gandhi", "INC", "", "", null, "iv"],
-  [ "Mainpuri", "2004", "Dharmendra Yadav", "SP", "", "", null, "iv"],
-  [ "Mirzapur", "2002", "Ram Rati Bind", "SP", "", "", null, "iv"],
-  [ "Shahjahanpur", "2001", "Ram Murti Singh Verma", "SP", "", "", null, "iv"],
-  [ "Baghpat", "1997", "Ajit Singh", "BKKP", "", "", null, "iv"],
-  [ "Amethi", "1991", "Satish Sharma", "INC", "", "", null, "iv"],
-  [ "Allahabad", "1988", "V. P. Singh", "IND", "", "", null, "iv"],
-  [ "Bijnor", "1985", "Meira Kumar", "INC", "", "", null, "iv"],
-  [ "Allahabad", "1981", "K. P. Tiwari", "INC(I)", "", "", null, "iv"],
-  [ "Mirzapur", "1981", "Umakant", "INC(I)", "", "", null, "iv"],
-  [ "Amethi", "1981", "Rajiv Gandhi", "INC(I)", "", "", null, "iv"],
-  [ "Bareilly", "1981", "Abida Ahmed", "INC(I)", "", "", null, "iv"],
-  [ "Rae Bareli", "1980", "Arun Kumar Nehru", "INC(I)", "", "", null, "iv"],
-  [ "Kheri", "1980", "Usha Verma", "INC(I)", "", "", null, "iv"],
-  [ "Sultanpur", "1970", "K. N. Singh", "NCJ", "", "", null, "iv"],
-  [ "Mathura", "1970", "D. S. Chaudhary", "BKD", "", "", null, "iv"],
-  [ "Gorakhpur", "1970", "Avaidyanath", "IND", "", "", null, "iv"],
-  [ "Sultanpur", "1969", "S. Misra", "BKD", "", "", null, "iv"],
-  [ "Phulpur", "1969", "Janeshwar Mishra", "SSP", "", "", null, "iv"],
-  [ "Ghosi", "1968", "Jharkhande Rai", "CPI", "", "", null, "iv"],
-  [ "Hathras", "1965", "N. Deo", "INC", "", "", null, "iv"],
-  [ "Phulpur", "1964", "Vijaya Lakshmi Pandit", "INC", "", "", null, "iv"],
-  [ "Sultanpur", "1961", "G. Sahai", "IND", "", "", null, "iv"],
-  [ "Rae Bareli", "1960", "R. P. Singh", "INC", "", "", null, "iv"],
-  [ "Sitapur", "1960", "B. Prasad", "INC", "", "", null, "iv"],
-  [ "Unnao", "1960", "Lila Dhar", "INC", "", "", null, "iv"],
-  [ "Chandauli", "1959", "P. N. Singh", "SOC", "", "", null, "iv"]
+  [
+   "Azamgarh",
+   "2022",
+   "Dinesh Lal Yadav",
+   "BJP",
+   "Dharmendra Yadav",
+   "SP",
+   8679,
+   "wp"
+  ],
+  [
+   "Rampur",
+   "2022",
+   "Ghanshyam Singh Lodhi",
+   "BJP",
+   "Mohammad Asim Raza",
+   "SP",
+   42192,
+   "wp"
+  ],
+  [
+   "Mainpuri",
+   "2022",
+   "Dimple Yadav",
+   "SP",
+   "Raghuraj Singh Shakya",
+   "BJP",
+   288461,
+   "wp"
+  ],
+  [
+   "Gorakhpur",
+   "2018",
+   "Praveen Kumar Nishad",
+   "SP",
+   "Upendra Dutt Shukla",
+   "BJP",
+   null,
+   "news"
+  ],
+  [
+   "Phulpur",
+   "2018",
+   "Nagendra Pratap Singh Patel",
+   "SP",
+   "Kaushalendra Singh Patel",
+   "BJP",
+   59460,
+   "wp"
+  ],
+  [
+   "Kairana",
+   "2018",
+   "Tabassum Hasan",
+   "RLD",
+   "Mriganka Singh",
+   "BJP",
+   null,
+   "news"
+  ],
+  [
+   "Mainpuri",
+   "2014",
+   "Tej Pratap Singh Yadav",
+   "SP",
+   "Prem Singh Shakya",
+   "BJP",
+   321249,
+   "wp"
+  ],
+  [
+   "Kannauj",
+   "2012",
+   "Dimple Yadav",
+   "SP",
+   "",
+   "",
+   null,
+   "iv",
+   "Elected unopposed"
+  ],
+  [
+   "Firozabad",
+   "2009",
+   "Raj Babbar",
+   "INC",
+   "Dimple Yadav",
+   "SP",
+   85343,
+   "wp"
+  ],
+  [
+   "Azamgarh",
+   "2008",
+   "Akbar Ahmad Dumpy",
+   "BSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Ballia",
+   "2007",
+   "Neeraj Shekhar",
+   "SP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mirzapur",
+   "2007",
+   "Ramesh Dubey",
+   "BSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Robertsganj",
+   "2007",
+   "Bhai Lal",
+   "BSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Rae Bareli",
+   "2006",
+   "Sonia Gandhi",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mainpuri",
+   "2004",
+   "Dharmendra Yadav",
+   "SP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mirzapur",
+   "2002",
+   "Ram Rati Bind",
+   "SP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Shahjahanpur",
+   "2001",
+   "Ram Murti Singh Verma",
+   "SP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Baghpat",
+   "1997",
+   "Ajit Singh",
+   "BKKP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Amethi",
+   "1991",
+   "Satish Sharma",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Allahabad",
+   "1988",
+   "V. P. Singh",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bijnor",
+   "1985",
+   "Meira Kumar",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Allahabad",
+   "1981",
+   "K. P. Tiwari",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mirzapur",
+   "1981",
+   "Umakant",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Amethi",
+   "1981",
+   "Rajiv Gandhi",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bareilly",
+   "1981",
+   "Abida Ahmed",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Rae Bareli",
+   "1980",
+   "Arun Kumar Nehru",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kheri",
+   "1980",
+   "Usha Verma",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sultanpur",
+   "1970",
+   "K. N. Singh",
+   "NCJ",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mathura",
+   "1970",
+   "D. S. Chaudhary",
+   "BKD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Gorakhpur",
+   "1970",
+   "Avaidyanath",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sultanpur",
+   "1969",
+   "S. Misra",
+   "BKD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Phulpur",
+   "1969",
+   "Janeshwar Mishra",
+   "SSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Ghosi",
+   "1968",
+   "Jharkhande Rai",
+   "CPI",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Hathras",
+   "1965",
+   "N. Deo",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Phulpur",
+   "1964",
+   "Vijaya Lakshmi Pandit",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sultanpur",
+   "1961",
+   "G. Sahai",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Rae Bareli",
+   "1960",
+   "R. P. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sitapur",
+   "1960",
+   "B. Prasad",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Unnao",
+   "1960",
+   "Lila Dhar",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Chandauli",
+   "1959",
+   "P. N. Singh",
+   "SOC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Telangana": [
+  [
+   "Warangal",
+   "2015",
+   "Pasunuri Dayakar",
+   "TRS",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Medak",
+   "2014",
+   "Kotha Prabhakar Reddy",
+   "TRS",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Warangal",
+   "2008",
+   "Errabelli Dayakar Rao",
+   "TDP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Karimnagar",
+   "2008",
+   "K. Chandra Shekhar Rao",
+   "TRS",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Adilabad",
+   "2008",
+   "Allola Indrakaran Reddy",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Karimnagar",
+   "2006",
+   "K. Chandra Shakher Rao",
+   "TRS",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Secunderabad",
+   "1987",
+   "T. Manemmhja",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Secunderabad",
+   "1979",
+   "P. S. Shanker",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Warangal",
+   "1978",
+   "G. M. Rao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mahabubabad",
+   "1965",
+   "R. S. Reddy",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nalgonda",
+   "1960",
+   "V. Kasiram",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Himachal Pradesh": [
+  [
+   "MANDI",
+   "2021",
+   "Pratibha Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "MANDI",
+   "2013",
+   "Pratibha Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "HAMIRPUR",
+   "2008",
+   "Anurag Singh Thakur",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "HAMIRPUR",
+   "2007",
+   "Prem Kumar Dhumal",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Madhya Pradesh": [
+  [
+   "KHANDWA",
+   "2021",
+   "Gyaneswar Patil",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "SHAHDOL",
+   "2016",
+   "Gyan Singh",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "RATLAM",
+   "2015",
+   "Kantilal Bhuria",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "BETUL",
+   "2008",
+   "Khandelwal Hemant Vijay Kumar",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "GWALIOR",
+   "2007",
+   "Yashodhara Raje Scindia",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "GUNA",
+   "2002",
+   "Jyotiraditya Madhavrao Scindia",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "CHHINDWARA",
+   "1997",
+   "Sunderlal Patwa",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "RAJGARH",
+   "1994",
+   "Laxman Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "VIDISHA",
+   "1991",
+   "S. Singh",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "JABALPUR",
+   "1982",
+   "B. Pananjpe",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "SAGAR",
+   "1981",
+   "R. P. Ahirwar",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "KHANDWA",
+   "1979",
+   "K. Thakre",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "INDORE",
+   "1972",
+   "R. Bhai",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "GUNA",
+   "1967",
+   "J. B. Kripalani",
+   "SWA",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "HOSHANGABAD",
+   "1958",
+   "R. S. Kiledar",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Maharashtra": [
+  [
+   "Nanded",
+   "2024",
+   "Ravindra Vasantrao Chavan",
+   "INC",
+   "Santukrao Hambarde",
+   "BJP",
+   1457,
+   "wp"
+  ],
+  [
+   "Satara",
+   "2019",
+   "Shriniwas Patil",
+   "NCP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Bhandara-Gondiya",
+   "2018",
+   "Madhukar Kukde",
+   "NCP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Palghar",
+   "2018",
+   "Rajendra Gavit",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Beed",
+   "2014",
+   "Pritam Munde",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Thane",
+   "2008",
+   "Anand Prakash Paranjpe",
+   "SHS",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Ramtek",
+   "2007",
+   "Jadhav Prakash Bhagwantrao",
+   "SHS",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Jalgaon",
+   "2007",
+   "Jawale Haribhau Madhav",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sangli",
+   "2006",
+   "Patil Pratik Prakashbapu",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mumbai North West",
+   "2005",
+   "Priya Sunil Dutt",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Solapur",
+   "2003",
+   "Mohite P. P. Shankarrao",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Baramati",
+   "1991",
+   "P. S. C. Govindrao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nanded",
+   "1987",
+   "C. A. Shankarrao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Baramati",
+   "1985",
+   "K. S. Sahebrao",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Thane",
+   "1982",
+   "P. J. Shiavram",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nandurbar",
+   "1981",
+   "G. M. Hodlya",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Akola",
+   "1972",
+   "S. V. Purushottam",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Buldhana",
+   "1970",
+   "Y. S. Mahajan",
+   "NCJ",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mumbai North East",
+   "1967",
+   "S. T. Govind",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Amravati",
+   "1965",
+   "D. V. Panjabrao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Chandrapur",
+   "1964",
+   "G. M. Kannamwar",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nashik",
+   "1963",
+   "Y. B. R. Chavan",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Baramati",
+   "1960",
+   "G. K. Jedhe",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Akola",
+   "1960",
+   "T. S. Patil",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Jalna",
+   "1960",
+   "R. N. Rao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nagpur",
+   "1959",
+   "M. S. Aney",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Chhattisgarh": [
+  [
+   "BASTAR",
+   "2011",
+   "Dinesh Kashyap",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "RAJNANDGAON",
+   "2007",
+   "Dev Wrat Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "DURG",
+   "1994",
+   "Duttaraya Rao",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "DURG",
+   "1970",
+   "C. Chandrakar",
+   "NCJ",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "MAHASAMUND",
+   "1964",
+   "V. C. Shukla",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "BILASPUR",
+   "1963",
+   "C. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Jharkhand": [
+  [
+   "Jamshedpur",
+   "2011",
+   "Ajoy Kumar",
+   "JVM",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Palamu",
+   "2007",
+   "Dhuran Ram",
+   "RJD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Jamshedpur",
+   "2007",
+   "Suman Mahato",
+   "JMM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kodarma",
+   "2006",
+   "Babu Lal Marandi",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Dumka",
+   "2002",
+   "Shibu Soren",
+   "JMM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Godda",
+   "2002",
+   "Pradeep Yadav",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Giridih",
+   "1992",
+   "R. K. Mahte",
+   "JMM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Godda",
+   "1985",
+   "Salauddin",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Lohardaga",
+   "1982",
+   "S. Oraon",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Khunti",
+   "1970",
+   "N. E. Horo",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Dhanbad",
+   "1959",
+   "D. C. Mallick",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Punjab": [
+  [
+   "Jalandhar",
+   "2023",
+   "Sushil Kumar Rinku",
+   "AAP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Sangrur",
+   "2022",
+   "Simranjit Singh Mann",
+   "SADM",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Amritsar",
+   "2017",
+   "Gurjeet Singh Aujla",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Gurdaspur",
+   "2017",
+   "Sunil Jakhar",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Amritsar",
+   "2007",
+   "Navjot Singh Sidhu",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Jalandhar",
+   "1993",
+   "Umrao Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Amritsar",
+   "1972",
+   "R. L. Bhatia",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Gurdaspur",
+   "1970",
+   "P. Chandra",
+   "NCJ",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Firozpur",
+   "1969",
+   "G. Singh",
+   "SAD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Hoshiarpur",
+   "1969",
+   "J. Singh",
+   "JS",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Bihar": [
+  [
+   "Valmiki Nagar",
+   "2020",
+   "Sunil Kumar",
+   "JD(U)",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Samastipur",
+   "2019",
+   "Prince Raj",
+   "LJNSP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Araria",
+   "2018",
+   "Sarfaraz Alam",
+   "RJD",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Maharajganj",
+   "2013",
+   "Prabhunath Singh",
+   "RJD",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Banka",
+   "2010",
+   "Putul Kumari",
+   "IND",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Bhagalpur",
+   "2006",
+   "Syed Shahnawaz Husain",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nalanda",
+   "2006",
+   "Ramswaroop Prasad",
+   "JD(U)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Madhepura",
+   "2004",
+   "Rajesh Ranjan Alias Pappu Yadav",
+   "RJD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Banka",
+   "1986",
+   "M. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Banka",
+   "1985",
+   "C. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kishanganj",
+   "1985",
+   "S. Shahabuddin",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Madhubani",
+   "1980",
+   "B. Jha",
+   "CPI",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Samastipur",
+   "1978",
+   "A. K. Mehta",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Darbhanga",
+   "1972",
+   "L. N. Misra",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Madhepura",
+   "1968",
+   "B. P. Mandal",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Munger",
+   "1964",
+   "L. M. Ramchandra",
+   "SSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Aurangabad",
+   "1961",
+   "R. P. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Katihar",
+   "1958",
+   "B. Biswas",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Muzaffarpur",
+   "1957",
+   "A. Mehta",
+   "PSP",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Meghalaya": [
+  [
+   "Tura",
+   "2016",
+   "Conrad Sangma",
+   "NPEP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Tura",
+   "2006",
+   "Purno Agitok Sangma",
+   "NCP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Tura",
+   "1988",
+   "W. A. Sangma",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Tura",
+   "1972",
+   "K. Marak",
+   "AHL",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Haryana": [
+  [
+   "HISAR",
+   "2011",
+   "Kuldeep Bishnoi",
+   "HJCBL",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "ROHTAK",
+   "2005",
+   "Deependra Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "SIRSA",
+   "1988",
+   "H. Ram",
+   "LKD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "FARIDABAD",
+   "1988",
+   "K. A. Chaudhry",
+   "LKD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "ROHTAK",
+   "1987",
+   "H. Lal",
+   "LKD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "KARNAL",
+   "1978",
+   "M. Singh",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "GURGAON",
+   "1958",
+   "Prakash Vir",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Karnataka": [
+  [
+   "Belgaum",
+   "2021",
+   "Mangala Suresh Angadi",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Bellary",
+   "2018",
+   "V. S. Ugrappa",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Shimoga",
+   "2018",
+   "B. Y. Raghavendra",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Mandya",
+   "2018",
+   "L. R. Shivarame Gowda",
+   "JD(S)",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Mandya",
+   "2013",
+   "Ramya Divya Spandana",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Bangalore Rural",
+   "2013",
+   "D. K. Suresh",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Udupi-Chikmagalur",
+   "2012",
+   "K. Jayaprakash Hegde",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Shimoga",
+   "2005",
+   "S. Bangarappa",
+   "SP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bidar",
+   "2004",
+   "Narsing Halla Suryawanshi",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bellary",
+   "2000",
+   "Kolur Basavanagoud",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Raichur",
+   "1986",
+   "M. Y. Chorpade",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Gulbarga",
+   "1980",
+   "C. M. Stephen",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mandya",
+   "1972",
+   "Chikklingaiah. K",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bijapur",
+   "1968",
+   "G. B. D. Kadappa",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mandya",
+   "1968",
+   "S. M. Krishna",
+   "PSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Tumkur",
+   "1965",
+   "Malimariyappa",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Chikkballapur",
+   "1965",
+   "H. C. L. Reddy",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Kerala": [
+  [
+   "Wayanad",
+   "2024",
+   "Priyanka Gandhi Vadra",
+   "INC",
+   "Sathyan Mokeri",
+   "CPI",
+   410931,
+   "wp"
+  ],
+  [
+   "Malappuram",
+   "2021",
+   "M. P. Abdussamad Samadani",
+   "IUML",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Malappuram",
+   "2017",
+   "P. K. Kunhalikutty",
+   "IUML",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Thiruvananthapuram",
+   "2005",
+   "Pannyan Raveendran",
+   "CPI",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Ernakulam",
+   "2003",
+   "Sebastian Paul",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Ernakulam",
+   "1997",
+   "Sebastian Paul",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "West Bengal": [
+  [
+   "Asansol",
+   "2022",
+   "Shatrughan Sinha",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Uluberia",
+   "2018",
+   "Sajda Ahmed",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Cooch Behar",
+   "2016",
+   "Parthapratim Roy",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Tamluk",
+   "2016",
+   "Dibyendu Adhikari",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Bangaon",
+   "2015",
+   "Mamata Thakur",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Howrah",
+   "2013",
+   "Prasun Banerjee",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Jangipur",
+   "2012",
+   "Abhijit Mukherjee",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Kolkata Dakshin",
+   "2011",
+   "Subrata Bakshi",
+   "AITC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Asansol",
+   "2005",
+   "Bansagopal Choudhury",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Medinipur",
+   "2001",
+   "Probodh Panda",
+   "CPI",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Baharampur",
+   "1995",
+   "P. Mukherjee",
+   "RSP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Purulia",
+   "1991",
+   "B. Mahato",
+   "FBL",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bolpur",
+   "1985",
+   "S. Chatterjee",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Diamond harbour",
+   "1982",
+   "A. Datta",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mathurapur",
+   "1982",
+   "N. Sinha",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sreerampur",
+   "1981",
+   "Ajit Beg",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Murshidabad",
+   "1972",
+   "S. Badrudduja",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Raiganj",
+   "1972",
+   "M. Ray",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Basirhat",
+   "1970",
+   "S. A. Ali",
+   "BAC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Medinipur",
+   "1969",
+   "V. K. K. Menon",
+   "BAC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Krishnanagar",
+   "1968",
+   "I. P. Chaoudhuri",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Cooch Behar",
+   "1963",
+   "P. C. Barman",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Cooch Behar",
+   "1958",
+   "N. R. Ghosh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Andhra Pradesh": [
+  [
+   "Tirupati",
+   "2021",
+   "Maddila Gurumoorthy",
+   "YSRCP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Nellore",
+   "2012",
+   "Mekapati Rajamohan Reddy",
+   "YSRCP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Kadapa",
+   "2011",
+   "Y. S. Jagan Mohan Reddy",
+   "YSRCP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Amalapuram",
+   "2002",
+   "Ganti Vijayakumari",
+   "TDP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nandyal",
+   "1996",
+   "Bhuma Nagi Reddy",
+   "TDP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kurnool",
+   "1994",
+   "S. V. S. Reddy",
+   "TDP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nandyal",
+   "1991",
+   "P. V. N. Rao",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Nandyal",
+   "1978",
+   "P. V. Subbaiah",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Srikakulam",
+   "1967",
+   "G. Ranga",
+   "SWA",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Visakhapatnam",
+   "1960",
+   "M. K. V. Anand",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Tripura": [
+  [
+   "Tripura West",
+   "2002",
+   "Khagen Das",
+   "CPM",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Gujarat": [
+  [
+   "Vadodara",
+   "2014",
+   "Ranjanben Bhatt",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Banaskantha",
+   "2013",
+   "Haribhai Parthibhai Chaudhary",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Porbandar",
+   "2013",
+   "Vitthal Radadiya",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Mahesana",
+   "2002",
+   "Thakor Punjaji Sadaji",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Sabarkantha",
+   "2001",
+   "Mistry Madhusudan Devram",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bharuch",
+   "1998",
+   "Mansukhbhai Vasava",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Gandhinagar",
+   "1996",
+   "Patel Vijay Harischandra",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Rajkot",
+   "1972",
+   "P. A. K. Mohanlal",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Banaskantha",
+   "1969",
+   "S. K. Patil",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Bhavnagar",
+   "1967",
+   "P. M. Mehta",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Odisha": [
+  [
+   "Kandhamal",
+   "2014",
+   "Pratyusha Rajeshwari Singh",
+   "BJD",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Aska",
+   "2000",
+   "Kumudini Patnaik",
+   "BJD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Aska",
+   "1997",
+   "Nabeen Patnaik",
+   "JD",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mayurbhanj",
+   "1994",
+   "Sushila Tiriya",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kendrapara",
+   "1985",
+   "S. K. Deb",
+   "JNP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Cuttack",
+   "1981",
+   "J. Patnaik",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Koraput",
+   "1972",
+   "G. Gomango",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Mayurbhanj",
+   "1972",
+   "C. Sinha",
+   "UTC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Rajasthan": [
+  [
+   "ALWAR",
+   "2018",
+   "Karan Singh Yadav",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "AJMER",
+   "2018",
+   "Raghu Sharma",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "DAUSA",
+   "2000",
+   "Rama Pilot",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "NAGAUR",
+   "1997",
+   "Bhanuprakash Mirdha",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "PALI",
+   "1988",
+   "S. S/O Sohanlal",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "CHURU",
+   "1985",
+   "N. Budnia",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "UDAIPUR",
+   "1982",
+   "D. Verma",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "DAUSA",
+   "1968",
+   "N. Kishore",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "BHILWARA",
+   "1964",
+   "S. Charan",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "NAGAUR",
+   "1960",
+   "N. Kumar",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Delhi": [
+  [
+   "East Delhi",
+   "1997",
+   "Lal Bihari Tiwari",
+   "BJP",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "New Delhi",
+   "1992",
+   "R. Khanna",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "South Delhi",
+   "1985",
+   "A. Singh",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "New Delhi",
+   "1961",
+   "B. Madhok",
+   "JS",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Jammu and Kashmir": [
+  [
+   "SRINAGAR",
+   "2017",
+   "Farooq Abdullah",
+   "JKN",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "UDHAMPUR",
+   "1988",
+   "Mohd. A. Khan",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "UDHAMPUR",
+   "1967",
+   "K. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "The Dadra and Nagar Haveli and Daman and Diu": [
+  [
+   "Dadra and Nagar Haveli",
+   "2021",
+   "Kalaben Delkar",
+   "SHS",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Daman and Diu",
+   "1987",
+   "T. G. Kalanbhai",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Sikkim": [
+  [
+   "Sikkim",
+   "1985",
+   "D. K. Bhandari",
+   "SKSP",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Uttarakhand": [
+  [
+   "Tehri Garhwal",
+   "2012",
+   "Mala Rajya Laxmi Shah",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Tehri Garhwal",
+   "2007",
+   "Vijay Bahuguna",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Haridwar",
+   "1987",
+   "R. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Garhwal",
+   "1982",
+   "H. N. Bahuguna",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Almora",
+   "1957",
+   "J. B. Singh",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Tamil Nadu": [
+  [
+   "KANNIYAKUMARI",
+   "2021",
+   "Vijay Vasanth",
+   "INC",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "TIRUCHIRAPPALLI",
+   "2001",
+   "Elumalai @ Dalit Ezhimalai R.",
+   "ADMK",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "THANJAVUR",
+   "1980",
+   "Singaravadivel. S",
+   "INC(I)",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "NAGAPATTINAM",
+   "1980",
+   "Murugaiyan. K",
+   "CPI",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "POLLACHI",
+   "1971",
+   "M. Kalingarayar",
+   "DMK",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "KRISHNAGIRI",
+   "1971",
+   "C. Subramaniam",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "CHENNAI SOUTH",
+   "1967",
+   "M. Maran",
+   "DMK",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "THANJAVUR",
+   "1957",
+   "A. V. Servai",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Assam": [
+  [
+   "Nagaon",
+   "2026",
+   "Devasish Sharma",
+   "BJP",
+   "Badruddin Ajmal",
+   "AIUDF",
+   142224,
+   "wp"
+  ],
+  [
+   "Lakhimpur",
+   "2016",
+   "Pradan Baruah",
+   "BJP",
+   "",
+   "",
+   null,
+   "wp"
+  ],
+  [
+   "Diphu",
+   "1972",
+   "B. Ssingner",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kokrajhar",
+   "1968",
+   "D. B. Matary",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ],
+  [
+   "Kokrajhar",
+   "1967",
+   "R. Brahma",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Mizoram": [
+  [
+   "MIZORAM",
+   "1972",
+   "Sangliana",
+   "IND",
+   "",
+   "",
+   null,
+   "iv"
+  ]
+ ],
+ "Nagaland": [
+  [
+   "Nagaland",
+   "2018",
+   "Tokheho Yepthomi",
+   "NDPP",
+   "",
+   "",
+   null,
+   "wp"
+  ]
+ ],
+ "Puducherry": [
+  [
+   "PUDUCHERRY",
+   "1963",
+   "K. U. Sivappraghassan",
+   "INC",
+   "",
+   "",
+   null,
+   "iv"
+  ]
  ]
 }

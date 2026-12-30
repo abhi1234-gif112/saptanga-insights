@@ -1,0 +1,561 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Kerala,1,Manjeshwar,2026,A K M Ashraf,Indian Union Muslim League,96948,29252,K Surendran
+Kerala,1,Manjeshwar,2021,A K M Ashraf,Indian Union Muslim League,65758,745,K Surendran
+Kerala,1,Manjeshwar,2016,P B Abdul Razak,Indian Union Muslim League,56870,89,K Surendran
+Kerala,1,Manjeshwar,2011,P B Abdul Razak,Muslim League Kerala State Committee,49817,5828,K Surendran
+Kerala,2,Kasaragod,2026,Kallatra Mahin,Indian Union Muslim League,76396,22698,Ashwini M L
+Kerala,2,Kasaragod,2021,N A Nellikkunnu,Indian Union Muslim League,63296,12901,Adv K Shreekanth
+Kerala,2,Kasaragod,2016,N A Nellikkunnu,Indian Union Muslim League,64727,8607,Ravisha Thantri Kuntar
+Kerala,2,Kasaragod,2011,N.A. Nellikkunnu,Muslim League Kerala State Committee,53068,9738,Jayalakshmi N Bhat
+Kerala,3,Udma,2026,Neelakandan,Indian National Congress,78910,4847,C H Kunhambu
+Kerala,3,Udma,2021,C H Kunhambu,Communist Party of India (Marxist),78664,13322,Balakrishnan Periye
+Kerala,3,Udma,2016,K Kunhiraman,Communist Party of India (Marxist),70679,3832,K Sudhakaran
+Kerala,3,Udma,2011,K. Kunhiraman,Communist Party of India (Marxist),61646,11380,Adv. C K Sreedharan
+Kerala,4,Kanhangad,2026,Adv. Govindan Pallikappil,Communist Party of India,79920,15316,Shaiji Ottapalli
+Kerala,4,Kanhangad,2021,E Chandrashekaran,Communist Party of India,84615,27139,P V Suresh
+Kerala,4,Kanhangad,2016,E. Chandrashekaran,Communist Party of India,80558,26011,Dhanya Suresh
+Kerala,4,Kanhangad,2011,E. Chandrashekharan,Communist Party of India,66640,12178,Adv.M C Jose
+Kerala,5,Trikaripur,2026,Sandeep Varier,Indian National Congress,83109,4431,Dr. V P P Mustafa
+Kerala,5,Trikaripur,2021,M Rajagopalan,Communist Party of India (Marxist),86151,26137,M P Joseph
+Kerala,5,Trikaripur,2016,M. Rajagopalan,Communist Party of India (Marxist),79286,16959,K P Kunhikannan
+Kerala,5,Trikaripur,2011,K Kunhiraman,Communist Party of India (Marxist),67871,8765,K.V. Gangadharan
+Kerala,6,Payyannur,2026,V. Kunhikrishnan,Independent,76640,7487,T. I. Madhusoodanan
+Kerala,6,Payyannur,2021,T I Madhusoodanan,Communist Party of India (Marxist),93695,49780,M Pradeep Kumar
+Kerala,6,Payyannur,2016,C Krishnan,Communist Party of India (Marxist),83226,40263,Sajid Mavval
+Kerala,6,Payyannur,2011,C. Krishnan,Communist Party of India (Marxist),78116,32124,Adv. K. Brijesh Kumar
+Kerala,7,Kalliasseri,2026,M. Vijin,Communist Party of India (Marxist),81428,18433,Adv. Rajeevan Kappacheri
+Kerala,7,Kalliasseri,2021,M Vijin,Communist Party of India (Marxist),88252,44393,Adv. Brijesh Kumar
+Kerala,7,Kalliasseri,2016,T V Rajesh,Communist Party of India (Marxist),83006,42891,Amritha Ramakrishnan
+Kerala,7,Kalliasseri,2011,T.V. Rajesh,Communist Party of India (Marxist),73190,29946,Adv. P. Indira
+Kerala,8,Taliparamba,2026,T K Govindan Master,Independent,91339,12551,P K Shyamala Teacher
+Kerala,8,Taliparamba,2021,M V Govindan Master,Communist Party of India (Marxist),92870,22689,Adv. V P Abdul Rasheed
+Kerala,8,Taliparamba,2016,James Mathew,Communist Party of India (Marxist),91106,40617,Rajesh Nambiar
+Kerala,8,Taliparamba,2011,James Mathew,Communist Party of India (Marxist),81031,27861,Adv Job Michel
+Kerala,9,Irikkur,2026,Adv. Sajeev Joseph,Indian National Congress,90895,42426,Adv. Mathew Kunnappally
+Kerala,9,Irikkur,2021,Adv. Sajeev Joseph,Indian National Congress,76764,10010,Saji Kuttiyanimattam
+Kerala,9,Irikkur,2016,K C Joseph,Indian National Congress,72548,9647,K T Jose
+Kerala,9,Irikkur,2011,K. C. Joseph,Indian National Congress,68503,11757,Adv. P. Santhosh Kumar
+Kerala,10,Azhikode,2026,K. V. Sumesh,Communist Party of India (Marxist),64951,349,Adv. Kareem Cheleri
+Kerala,10,Azhikode,2021,K V Sumesh,Communist Party of India (Marxist),65794,6141,K M Shaji
+Kerala,10,Azhikode,2016,K M Shaji,Indian Union Muslim League,63082,2287,M V Nikesh Kumar
+Kerala,10,Azhikode,2011,K.M. Shaji,Muslim League Kerala State Committee,55077,493,M. Prakashan Master
+Kerala,11,Kannur,2026,Adv.T.O. Mohanan,Indian National Congress,70620,18551,Ramachandran Kadannappalli
+Kerala,11,Kannur,2021,Ramachandran Kadannappalli,Congress (Secular),60313,1745,Satheeshan Pacheni
+Kerala,11,Kannur,2016,Ramachandran Kadannappalli,Congress (Secular),54347,1196,Satheesan Pacheni
+Kerala,11,Kannur,2011,A.P Abdullakutty,Indian National Congress,55427,6443,Ramachandran Kadannappalli
+Kerala,12,Dharmadam,2026,Pinarayi Vijayan,Communist Party of India (Marxist),85614,19247,Adv. V.P Abdul Rasheed
+Kerala,12,Dharmadam,2021,Pinarayi Vijayan,Communist Party of India (Marxist),95522,50123,C. Raghunathan
+Kerala,12,Dharmadam,2016,Pinarayi Vijayan,Communist Party of India (Marxist),87329,36905,Mambaram Divakaran
+Kerala,12,Dharmadam,2011,K.K. Narayanan,Communist Party of India (Marxist),72354,15162,Mambaram Divakaran
+Kerala,13,Thalassery,2026,Karayi Rajan,Communist Party of India (Marxist),69743,20523,Saju K P
+Kerala,13,Thalassery,2021,Adv. A. N. Shamseer,Communist Party of India (Marxist),81810,36801,M. P. Aravindakshan
+Kerala,13,Thalassery,2016,Adv. A N Shamseer,Communist Party of India (Marxist),70741,34117,A P Abdullakutty
+Kerala,13,Thalassery,2011,Kodiyeri Balakrishnan,Communist Party of India (Marxist),66870,26509,Rijil Makkutty
+Kerala,14,Kuthuparamba,2026,P K Praveen,Rashtriya Janata Dal,70448,1286,Jayanthi Rajan
+Kerala,14,Kuthuparamba,2021,K.P. Mohanan,Loktantrik Janta Dal,70626,9541,Pottankandi Abdulla
+Kerala,14,Kuthuparamba,2016,K K Shailaja Teacher,Communist Party of India (Marxist),67013,12291,K P Mohanan
+Kerala,14,Kuthuparamba,2011,K.P. Mohanan,Socialist Janta (Democratic),57164,3303,S A Puthiya Valappil
+Kerala,15,Mattannur,2026,V K Sanoj,Communist Party of India (Marxist),81456,14168,Chandran Thillankeri
+Kerala,15,Mattannur,2021,K K Shailaja Teacher,Communist Party of India (Marxist),96129,60963,Illikkal Augusthy
+Kerala,15,Mattannur,2016,E. P. Jayarajan,Communist Party of India (Marxist),84030,43381,K. P. Prasanth
+Kerala,15,Mattannur,2011,E.P. Jayarajan,Communist Party of India (Marxist),75177,30512,Joseph Chaavara
+Kerala,16,Peravoor,2026,Adv. Sunny Joseph,Indian National Congress,76140,14453,K K Shailaja Teacher
+Kerala,16,Peravoor,2021,Adv. Sunny Joseph,Indian National Congress,66706,3172,K V Sakkeer Hussain
+Kerala,16,Peravoor,2016,Adv. Sunny Joseph,Indian National Congress,65659,7989,Adv. Binoy Kurian
+Kerala,16,Peravoor,2011,Adv. Sunny Joseph,Indian National Congress,56151,3440,K.K. Shailaja Teacher
+Kerala,17,Mananthavady,2026,Usha Vijayan,Indian National Congress,77425,10543,O R Kelu
+Kerala,17,Mananthavady,2021,O.R. Kelu,Communist Party of India (Marxist),72536,9282,P.K. Jayalakshmi
+Kerala,17,Mananthavady,2016,O R Kelu,Communist Party of India (Marxist),62436,1307,P K Jayalakshmi
+Kerala,17,Mananthavady,2011,P.K. Jayalakshmi,Indian National Congress,62996,12734,K.C. Kunhiraman
+Kerala,18,Sulthanbathery,2026,I C Balakrishnan,Indian National Congress,78936,16597,M S Viswanathan
+Kerala,18,Sulthanbathery,2021,I.C Balakrishnan,Indian National Congress,81077,11822,M.S Viswanathan
+Kerala,18,Sulthanbathery,2016,I C Balakrishnan,Indian National Congress,75747,11198,Rugmini Subrahmanian
+Kerala,18,Sulthanbathery,2011,I.C Balakrishnan,Indian National Congress,71509,7583,E.A . Sankaran
+Kerala,19,Kalpetta,2026,Adv. T Siddique,Indian National Congress,97379,45031,P K Anil Kumar
+Kerala,19,Kalpetta,2021,Adv.T Siddiqu,Indian National Congress,70252,5470,M.V. Shreyamskumar
+Kerala,19,Kalpetta,2016,C K Saseendran,Communist Party of India (Marxist),72959,13083,M.V Shreyams Kumar
+Kerala,19,Kalpetta,2011,M.V Sreyamskumar,Socialist Janta (Democratic),67018,18169,P.A Muhammed
+Kerala,20,Vadakara,2026,K K Rema,Revolutionary Marxist Party of India,70117,14862,M K Bhaskaran
+Kerala,20,Vadakara,2021,K.K. Rema,Revolutionary Marxist Party of India,65093,7491,Manayath Chandran
+Kerala,20,Vadakara,2016,C.K. Nanu,Janata Dal (Secular),49211,9511,Manayath Chandran
+Kerala,20,Vadakara,2011,C.K. Nanu,Janata Dal (Secular),46912,847,Adv.M.K. Premnath
+Kerala,21,Kuttiadi,2026,Parakkal Abdulla,Indian Union Muslim League,88197,10922,K. P. Kunhammedkutty Master
+Kerala,21,Kuttiadi,2021,K P Kunhammed Kutti Master,Communist Party of India (Marxist),80143,333,Parakkal Abdulla
+Kerala,21,Kuttiadi,2016,Parakkal Abdulla,Indian Union Muslim League,71809,1157,K.K. Lathika
+Kerala,21,Kuttiadi,2011,K.K. Lathika,Communist Party of India (Marxist),70258,6972,Soopi Narikkatteri
+Kerala,22,Nadapuram,2026,K.M. Abhijith,Indian National Congress,99763,23600,Adv.P. Vasantham
+Kerala,22,Nadapuram,2021,E. K. Vijayan,Communist Party of India,83293,4036,Adv. K. Praveen Kumar
+Kerala,22,Nadapuram,2016,E. K. Vijayan,Communist Party of India,74742,4759,Adv. Praveenkumar
+Kerala,22,Nadapuram,2011,E.K. Vijayan,Communist Party of India,72078,7546,V.M. Chandran
+Kerala,23,Quilandy,2026,Adv. K. Praveen Kumar,Indian National Congress,79913,12070,K. Dasan
+Kerala,23,Quilandy,2021,Kanathil Jameela,Communist Party of India (Marxist),75628,8472,N. Subramaniyan
+Kerala,23,Quilandy,2016,K. Dasan,Communist Party of India (Marxist),70593,13369,N. Subramanian
+Kerala,23,Quilandy,2011,K. Dasan,Communist Party of India (Marxist),64374,4139,Ad.K.P. Anil Kumar
+Kerala,24,Perambra,2026,Adv. Fathima Thahiliya,Indian Union Muslim League,81429,5087,T. P. Ramakrishnan
+Kerala,24,Perambra,2021,T.P. Ramakrishnan,Communist Party of India (Marxist),86023,22592,C H Ebrahimkutty
+Kerala,24,Perambra,2016,T.P. Ramakrishnan,Communist Party of India (Marxist),72359,4101,Adv. Mohammed Ikbal
+Kerala,24,Perambra,2011,K. Kunhammad Master,Communist Party of India (Marxist),70248,15269,Adv. Mohammed Ikbal
+Kerala,25,Balusseri,2026,V.T. Sooraj,Indian National Congress,94804,16980,Adv. K.M. Sachindev
+Kerala,25,Balusseri,2021,Adv. K.M. Sachindev,Communist Party of India (Marxist),91839,20372,Dharmajan Bolgatty
+Kerala,25,Balusseri,2016,Purushuan Kadalundi,Communist Party of India (Marxist),82914,15464,U.C Raman Padanilam
+Kerala,25,Balusseri,2011,Purushan Kadalundi,Communist Party of India (Marxist),74259,8882,A. Balaram
+Kerala,26,Elathur,2026,Adv. Vidya Balakrishnan,Indian National Congress,77662,12162,A.K. Saseendran
+Kerala,26,Elathur,2021,A .K Saseendran,Nationalist Congress Party,83639,38502,Zulphikar Mayoori
+Kerala,26,Elathur,2016,A K Saseendran,Nationalist Congress Party,76387,29057,Kishen Chand
+Kerala,26,Elathur,2011,A.K. Saseendran,Nationalist Congress Party,67143,14654,Shaik P Harriz
+Kerala,27,Kozhikode North,2026,Adv.K Jayanth,Indian National Congress,50636,1483,Thottathil Ravindran
+Kerala,27,Kozhikode North,2021,Thottathil Ravindran,Communist Party of India (Marxist),59124,12928,K M Abhijith
+Kerala,27,Kozhikode North,2016,A Pradeep Kumar,Communist Party of India (Marxist),64192,27873,Adv. P M Suresh Babu
+Kerala,27,Kozhikode North,2011,A. Pradeep Kumar,Communist Party of India (Marxist),57123,8998,P.V Gangadharan
+Kerala,28,Kozhikode South,2026,Adv. Fyzal Babu,Indian Union Muslim League,52680,10795,Ahammad Devarkovil
+Kerala,28,Kozhikode South,2021,Ahammad Devarkovil,Indian National League,52557,12459,Adv. Noorbeena Rasheed
+Kerala,28,Kozhikode South,2016,Dr. M.K. Muneer,Indian Union Muslim League,49863,6327,Prof.A. P. Abdul Vahab
+Kerala,28,Kozhikode South,2011,Dr. M.K. Muneer,Muslim League Kerala State Committee,47771,1376,C.P. Musafer Ahammed
+Kerala,29,Beypore,2026,P.A Mohamed Riyas,Communist Party of India (Marxist),81849,7487,P V Anvar
+Kerala,29,Beypore,2021,Adv. P. A Mohamed Riyas,Communist Party of India (Marxist),82165,28747,Adv. P. M Niyas
+Kerala,29,Beypore,2016,Mammed Koya V K C,Communist Party of India (Marxist),69114,14363,Adam Mulsi M P
+Kerala,29,Beypore,2011,Elamaram Kareem,Communist Party of India (Marxist),60550,5316,Adam Mulsi .M.P.
+Kerala,30,Kunnamangalam,2026,M.A. Razak Master,Indian Union Muslim League,91598,13313,Adv. P T A Rahim
+Kerala,30,Kunnamangalam,2021,Adv. P. T. A Rahim,Independent,85138,10276,Dinesh Perumanna
+Kerala,30,Kunnamangalam,2016,Adv. P.T.A. Rahim,Independent,77410,11205,Adv.T. Siddiqu
+Kerala,30,Kunnamangalam,2011,Adv.P.T.A. Rahim,Independent,66169,3269,U.C. Raman
+Kerala,31,Koduvally,2026,P K Firos,Indian Union Muslim League,95164,36682,Saleem Madavoor
+Kerala,31,Koduvally,2021,Dr. M.K Muneer,Indian Union Muslim League,72336,6344,Karat Razack
+Kerala,31,Koduvally,2016,Karat Razack,Independent,61033,573,M A Razak Master
+Kerala,31,Koduvally,2011,V.M. Ummer Master,Muslim League Kerala State Committee,60365,16552,M. Mehaboob
+Kerala,32,Thiruvambadi,2026,C K Kasim,Indian Union Muslim League,77140,6741,Linto Joseph
+Kerala,32,Thiruvambadi,2021,Linto Joseph,Communist Party of India (Marxist),67867,4643,C. P. Cheriya Muhammed
+Kerala,32,Thiruvambadi,2016,George M. Thomas,Communist Party of India (Marxist),62324,3008,V M Ummer Master
+Kerala,32,Thiruvambadi,2011,C Moyinkutty,Muslim League Kerala State Committee,56386,3833,George M Thomas
+Kerala,33,Kondotty,2026,T.P. Ashrafali,Indian Union Muslim League,114997,56017,Dr. P. Jiji
+Kerala,33,Kondotty,2021,T V Ibrahim,Indian Union Muslim League,82759,17666,Kattuparuthy Sulaiman Haji
+Kerala,33,Kondotty,2016,T.V. Ibrahim,Indian Union Muslim League,69668,10654,K.P. Beerankutty
+Kerala,33,Kondotty,2011,K Muhammedunni Haji,Muslim League Kerala State Committee,67998,28149,P C Naushad
+Kerala,34,Ernad,2026,P.K. Basheer,Indian Union Muslim League,98547,41289,Adv. Shafeer Kizhisseri
+Kerala,34,Ernad,2021,P.K. Basheer,Indian Union Muslim League,78076,22546,K.T. Abdurahiman
+Kerala,34,Ernad,2016,P.K Basheer,Indian Union Muslim League,69048,12893,K.T. Abdurahiman
+Kerala,34,Ernad,2011,P.K. Basheer,Muslim League Kerala State Committee,58698,11246,Anver.P.V
+Kerala,35,Nilambur,2026,Aryadan Shoukath,Indian National Congress,113586,54851,U Sharafali
+Kerala,35,Nilambur,2021,P.V. Anvar,Independent,81227,2700,Adv: V.V. Prakash
+Kerala,35,Nilambur,2016,P V Anvar,Independent,77858,11504,Aryadan Shoukath
+Kerala,35,Nilambur,2011,Aryadan Mohammed,Indian National Congress,66331,5598,Professor.M. Thomas Mathew
+Kerala,36,Wandoor,2026,A.P Anilkumar,Indian National Congress,121074,47939,Dr.K.K Damodaran
+Kerala,36,Wandoor,2021,A P Anilkumar,Indian National Congress,87415,15563,Midhuna P
+Kerala,36,Wandoor,2016,A.P. Anil Kumar,Indian National Congress,81964,23864,K. Nishanth
+Kerala,36,Wandoor,2011,A.P. Anilkumar,Indian National Congress,77580,28919,V. Ramesan
+Kerala,37,Manjeri,2026,Adv. M. Rahmathulla,Indian Union Muslim League,113622,57887,V.M. Musthafa
+Kerala,37,Manjeri,2021,Adv. U.A. Latheef,Indian Union Muslim League,78836,14573,Nazar Debona
+Kerala,37,Manjeri,2016,Adv. M Ummer,Indian Union Muslim League,69779,19616,Adv. K. Mohandas
+Kerala,37,Manjeri,2011,Adv.M. Ummer,Muslim League Kerala State Committee,67594,29079,Prof:P. Gouri
+Kerala,38,Perinthalmanna,2026,Najeeb Kanthapuram,Indian Union Muslim League,104888,32431,V.P Mohammed Haneefa
+Kerala,38,Perinthalmanna,2021,Najeeb Kanthapuram,Indian Union Muslim League,76530,38,K P M Musthafa
+Kerala,38,Perinthalmanna,2016,Manjalamkuzhi Ali,Indian Union Muslim League,70990,579,V. Sasikumar
+Kerala,38,Perinthalmanna,2011,Manjalamkuzhi Ali,Muslim League Kerala State Committee,69730,9589,Sasikumar
+Kerala,39,Mankada,2026,Manjalamkuzhi Ali,Indian Union Muslim League,110692,45609,Kunnath Mohamed
+Kerala,39,Mankada,2021,Manjalamkuzhi Ali,Indian Union Muslim League,83231,6246,Adv. T.K. Rasheedali
+Kerala,39,Mankada,2016,T A Ahammed Kabeer,Indian Union Muslim League,69165,1508,Adv. T K Rasheed Ali
+Kerala,39,Mankada,2011,T.A. Ahmed Kabeer,Muslim League Kerala State Committee,67756,23593,Kadeeja Sathar
+Kerala,40,Malappuram,2026,P.K Kunhalikutty,Indian Union Muslim League,131632,85327,K.T. Mujeeb Rahman
+Kerala,40,Malappuram,2021,P. Ubaidulla,Indian Union Muslim League,93166,35208,Paloli Abdurahiman
+Kerala,40,Malappuram,2016,P Ubaidulla,Indian Union Muslim League,81072,35672,Adv. K P Sumathi
+Kerala,40,Malappuram,2011,P. Ubaidulla,Muslim League Kerala State Committee,77928,44508,Madathil Sadikali
+Kerala,41,Vengara,2026,K.M. Shaji,Indian Union Muslim League,95863,30325,Sabah Kundupuzhakkal
+Kerala,41,Vengara,2021,P.K Kunjhalikutty,Indian Union Muslim League,70381,30596,P. Jiji
+Kerala,41,Vengara,2016,P.K. Kunhalikkutty,Indian Union Muslim League,72181,38057,Adv. P.P. Basheer
+Kerala,41,Vengara,2011,P.K. Kunhalikutty,Muslim League Kerala State Committee,63138,38237,K.P. Ismayil
+Kerala,42,Vallikunnu,2026,T V Ibrahim,Indian Union Muslim League,100718,51289,Adv. Musthafa
+Kerala,42,Vallikunnu,2021,Abdul Hameed Master,Indian Union Muslim League,71823,14116,Prof. A.P. Abdul Vahab
+Kerala,42,Vallikunnu,2016,Abdul Hameed Master,Indian Union Muslim League,59720,12610,Adv. O.K. Thangal
+Kerala,42,Vallikunnu,2011,Adv.K.N.A. Khader,Muslim League Kerala State Committee,57250,18122,K.V. Sankaranarayanan
+Kerala,43,Tirurangadi,2026,P M A Sameer,Indian Union Muslim League,111869,63387,Ajith Koladi
+Kerala,43,Tirurangadi,2021,K P A Majeed,Indian Union Muslim League,73499,9578,Niyas Pulikkalakath
+Kerala,43,Tirurangadi,2016,P.K Abdu Rabb,Indian Union Muslim League,62927,6043,Niyas Pulikkalakath
+Kerala,43,Tirurangadi,2011,P.K. Abdu Rabb,Muslim League Kerala State Committee,58666,30208,Adv.K.K. Abdu Samad
+Kerala,44,Tanur,2026,P K Navas,Indian Union Muslim League,91992,27131,Mohamed Sameer T Thiruthiyil House
+Kerala,44,Tanur,2021,V. Abdurahiman,National Secular Conference,70704,985,P.K. Firos
+Kerala,44,Tanur,2016,V Abdurahiman,National Secular Conference,64472,4918,Abdurahiman Randathani
+Kerala,44,Tanur,2011,Abdurahiman Randathani,Muslim League Kerala State Committee,51549,9433,E. Jayan
+Kerala,45,Tirur,2026,Kurukkoli Moideen,Indian Union Muslim League,106108,24137,V. Abdurahiman
+Kerala,45,Tirur,2021,Kurukkoli Moideen,Indian Union Muslim League,82314,7214,Adv. Gafoor P Lillis
+Kerala,45,Tirur,2016,C. Mammutty (E),Indian Union Muslim League,73432,7061,Gafoor P Lillis
+Kerala,45,Tirur,2011,C Mammootty,Muslim League Kerala State Committee,69305,23566,P P Abdullakutty
+Kerala,46,Kottakkal,2026,Prof. Abid Hussain Thangal,Indian Union Muslim League,118111,62638,Preethi Konchath
+Kerala,46,Kottakkal,2021,Prof. Abid Hussain Thangal,Indian Union Muslim League,81700,16588,N. A. Muhammed Kutty (Mammuty)
+Kerala,46,Kottakkal,2016,Abid Hussain Thangal,Indian Union Muslim League,71768,15042,N.A. Muhammed Kutty (Mammooty)
+Kerala,46,Kottakkal,2011,Abdussamad Samadani,Muslim League Kerala State Committee,69717,35902,Dr.C.P.K. Gurukkal
+Kerala,47,Thavanur,2026,Adv. V S Joy,Indian National Congress,79661,14647,Dr. K T Jaleel
+Kerala,47,Thavanur,2021,Dr.K.T. Jaleel,Independent,70358,2564,Firos Kunnamparambil
+Kerala,47,Thavanur,2016,Dr. K.T. Jaleel,Independent,68179,17064,Ifthiquarudheen. Master
+Kerala,47,Thavanur,2011,Dr.K.T. Jaleel,Independent,57729,6854,Adv. V.V. Prakash
+Kerala,48,Ponnani,2026,K.P Noushad Ali,Indian National Congress,80674,13267,Adv.M.K Sakkeer
+Kerala,48,Ponnani,2021,P Nandakumar,Communist Party of India (Marxist),74668,17043,Adv. A.M. Rohith
+Kerala,48,Ponnani,2016,P. Sreeramakrishnan,Communist Party of India (Marxist),69332,15640,P.T. Ajai Mohan
+Kerala,48,Ponnani,2011,P. Sreeramakrishnan,Communist Party of India (Marxist),57615,4101,P.T. Ajay Mohan
+Kerala,49,Thrithala,2026,V T Balram,Indian National Congress,76427,8385,M B Rajesh
+Kerala,49,Thrithala,2021,M. B Rajesh,Communist Party of India (Marxist),69814,3016,V .T Balram
+Kerala,49,Thrithala,2016,V.T. Balram,Indian National Congress,66505,10547,Subaida Ishac
+Kerala,49,Thrithala,2011,Adv.V.T. Balram,Indian National Congress,57848,3197,Mammikutty. P
+Kerala,50,Pattambi,2026,Muhammed Muhassin,Communist Party of India,80062,9442,T. P. Shaji
+Kerala,50,Pattambi,2021,Muhammed Muhassin,Communist Party of India,75311,17974,Riyas Mukkoli
+Kerala,50,Pattambi,2016,Muhammed Muhassin,Communist Party of India,64025,7404,C P Mohammed
+Kerala,50,Pattambi,2011,C.P. Mohammed,Indian National Congress,57728,12475,K.P. Suresh Raj
+Kerala,51,Shornur,2026,P. Mammikutty,Communist Party of India (Marxist),70583,16517,P. Harigovindan
+Kerala,51,Shornur,2021,P. Mammikutty,Communist Party of India (Marxist),74400,36674,Firoz Babu.T.H
+Kerala,51,Shornur,2016,P.K. Sasi,Communist Party of India (Marxist),66165,24547,C. Sangeetha
+Kerala,51,Shornur,2011,K.S. Saleekha,Communist Party of India (Marxist),59616,13493,Santha Jayaram
+Kerala,52,Ottappalam,2026,Adv. K. Premkumar,Communist Party of India (Marxist),75362,26777,P.K Sasi P.K.S
+Kerala,52,Ottappalam,2021,Adv. K. Premkumar,Communist Party of India (Marxist),74859,15152,Doctor P. Sarin
+Kerala,52,Ottappalam,2016,P Unni,Communist Party of India (Marxist),67161,16088,Adv. Shanimol Osman
+Kerala,52,Ottappalam,2011,M. Hamza,Communist Party of India (Marxist),65023,13203,V.K. Sreekandan
+Kerala,53,Kongad,2026,Thulasi Teacher,Indian National Congress,62734,3706,Adv. K. Santhakumari
+Kerala,53,Kongad,2021,Santhakumari K,Communist Party of India (Marxist),67881,27219,U C Raman
+Kerala,53,Kongad,2016,K.V. Vijayadas,Communist Party of India (Marxist),60790,13271,Pandalam Sudhakaran
+Kerala,53,Kongad,2011,K.V. Vijayadas,Communist Party of India (Marxist),52920,3565,P. Swaminathan
+Kerala,54,Mannarkkad,2026,Adv. N. Samsudheen,Indian Union Muslim League,90606,25903,Manzil Aboobacker
+Kerala,54,Mannarkkad,2021,Advocate. N. Samsudheen,Indian Union Muslim League,71657,5870,K. P. Suresh Raj
+Kerala,54,Mannarkkad,2016,Adv.N. Samsudheen,Indian Union Muslim League,73163,12325,K.P. Suresh Raj
+Kerala,54,Mannarkkad,2011,Advocate N. Samsudheen,Muslim League Kerala State Committee,60191,8270,V. Chamunni
+Kerala,55,Malampuzha,2026,A Prabhakaran,Communist Party of India (Marxist),68629,19721,C Krishnakumar
+Kerala,55,Malampuzha,2021,A. Prabhakaran,Communist Party of India (Marxist),75934,25734,Krishnakumar.C
+Kerala,55,Malampuzha,2016,V S Achuthanandan E,Communist Party of India (Marxist),73299,27142,C. Krishnakumar
+Kerala,55,Malampuzha,2011,V.S. Achuthanandan.,Communist Party of India (Marxist),77752,23440,Lathika Subhash
+Kerala,56,Palakkad,2026,Ramesh Pisharody,Indian National Congress,62199,13147,Sobha Surendran
+Kerala,56,Palakkad,2021,Shafi Parambil,Indian National Congress,54079,3859,E. Sreedharan
+Kerala,56,Palakkad,2016,Shafi Parambil,Indian National Congress,57559,17483,Sobha Surendran
+Kerala,56,Palakkad,2011,Shafi Parambil,Indian National Congress,47641,7403,K. K. Divakaran
+Kerala,57,Tarur,2026,P P Sumod,Communist Party of India (Marxist),60557,11910,Subramanian K C
+Kerala,57,Tarur,2021,P.P. Sumod,Communist Party of India (Marxist),67744,24531,K.A. Sheeba
+Kerala,57,Tarur,2016,A.K. Balan,Communist Party of India (Marxist),67047,23068,C. Prakash
+Kerala,57,Tarur,2011,A. K. Balan,Communist Party of India (Marxist),64175,25756,N. Vinesh
+Kerala,58,Chittur,2026,Adv. Sumesh Achuthan,Indian National Congress,65325,6510,Adv. V. Murugadas
+Kerala,58,Chittur,2021,K. Krishnankutty,Janata Dal (Secular),84672,33878,Adv. Sumesh Achuthan
+Kerala,58,Chittur,2016,K Krishnankutty,Janata Dal (Secular),69270,7285,K Achuthan
+Kerala,58,Chittur,2011,K. Achuthan,Indian National Congress,69916,12330,S. Subhash Chandrabose
+Kerala,59,Nemmara,2026,K Preman,Communist Party of India (Marxist),66521,3305,A. Thankappan
+Kerala,59,Nemmara,2021,K. Babu,Communist Party of India (Marxist),80145,28704,C.N. Vijayakrishnan
+Kerala,59,Nemmara,2016,K. Babu,Communist Party of India (Marxist),66316,7408,A.V. Gopinathan
+Kerala,59,Nemmara,2011,V. Chenthamarakshan,Communist Party of India (Marxist),64169,8694,M.V. Raghavan
+Kerala,60,Alathur,2026,T M Sasi,Communist Party of India (Marxist),61564,8553,K M Febin
+Kerala,60,Alathur,2021,K.D. Prasenan,Communist Party of India (Marxist),74653,34118,Palayam Pradeep
+Kerala,60,Alathur,2016,K.D. Prasenan,Communist Party of India (Marxist),71206,36060,Adv.K Kusalakumar
+Kerala,60,Alathur,2011,M. Chandran,Communist Party of India (Marxist),66977,24741,Adv. K. Kusala Kumar
+Kerala,61,Chelakkara,2026,U R Pradeep,Communist Party of India (Marxist),76073,29386,Sivadasan (Sivan Veettikunnu)
+Kerala,61,Chelakkara,2021,K Radhakrishnan,Communist Party of India (Marxist),83415,39400,C C Sreekumar
+Kerala,61,Chelakkara,2016,U R Pradeep,Communist Party of India (Marxist),67771,10200,Thulasi
+Kerala,61,Chelakkara,2011,K. Radhakrishnan,Communist Party of India (Marxist),73683,24676,K.B. Sasikumar
+Kerala,62,Kunnamkulam,2026,A C Moideen,Communist Party of India (Marxist),69522,4563,P T Ajay Mohan
+Kerala,62,Kunnamkulam,2021,A.C. Moideen,Communist Party of India (Marxist),75532,26631,K. Jayasankar
+Kerala,62,Kunnamkulam,2016,A C Moideen(E),Communist Party of India (Marxist),63274,7782,C P John
+Kerala,62,Kunnamkulam,2011,Babu.M. Palissery,Communist Party of India (Marxist),58244,481,C.P. John
+Kerala,63,Guruvayoor,2026,N. K. Akbar,Communist Party of India (Marxist),66069,1998,C. H. Rasheed
+Kerala,63,Guruvayoor,2021,N.K. Akbar,Communist Party of India (Marxist),77072,18268,Adv.K N A Khader
+Kerala,63,Guruvayoor,2016,K.V. Abdul Khader,Communist Party of India (Marxist),66088,15098,Adv. P.M. Sadiqali
+Kerala,63,Guruvayoor,2011,K.V. Abdul Khader,Communist Party of India (Marxist),62246,9968,Asharaf Kokkur
+Kerala,64,Manalur,2026,Prof C Ravindranath,Communist Party of India (Marxist),65337,126,T N Prathapan
+Kerala,64,Manalur,2021,Murali Perunelly,Communist Party of India (Marxist),78337,29876,Vijay Hari
+Kerala,64,Manalur,2016,Murali Perunelly,Communist Party of India (Marxist),70422,19325,O. Abdu Rahimankutty
+Kerala,64,Manalur,2011,P.A. Madhavan,Indian National Congress,63077,481,Baby John
+Kerala,65,Wadakkanchery,2026,Xavier Chittilappilly,Communist Party of India (Marxist),70725,5690,P.N. Vaisakh
+Kerala,65,Wadakkanchery,2021,Xavier Chittilappilly,Communist Party of India (Marxist),81026,15168,Anil Akkara
+Kerala,65,Wadakkanchery,2016,Anil Akkara,Indian National Congress,65535,43,Mary Thomas
+Kerala,65,Wadakkanchery,2011,C.N. Balakrishnan,Indian National Congress,67911,6685,N.R. Balan
+Kerala,66,Ollur,2026,K Rajan,Communist Party of India,69703,8884,Adv. Shaji J Kodankandath
+Kerala,66,Ollur,2021,K Rajan,Communist Party of India,76657,21506,Jose Valloor
+Kerala,66,Ollur,2016,Adv. K. Rajan,Communist Party of India,71666,13248,M P Vincent
+Kerala,66,Ollur,2011,M.P. Vincent,Indian National Congress,64823,6247,Rajaji Mathew Thomas
+Kerala,67,Thrissur,2026,Rajan. J. Pallan,Indian National Congress,60290,26803,Alankode Leelakrishnan
+Kerala,67,Thrissur,2021,P Balachandran,Communist Party of India,44263,946,Padmaja Venugopal
+Kerala,67,Thrissur,2016,Adv.V S Sunilkumar,Communist Party of India,53664,6987,Padmaja Venugopal
+Kerala,67,Thrissur,2011,Adv. Therambil Ramakrishnan,Indian National Congress,59991,16169,P. Balachandran
+Kerala,68,Nattika,2026,Geethagopi,Communist Party of India,58979,7093,Adv. Sunil Laloor
+Kerala,68,Nattika,2021,C C Mukundhan,Communist Party of India,72930,28431,Adv. Sunil Laloor
+Kerala,68,Nattika,2016,Geetha Gopi,Communist Party of India,70218,26777,K.V. Dasan
+Kerala,68,Nattika,2011,Geetha Gopi,Communist Party of India,64555,16054,Vikas Chakrapani
+Kerala,69,Kaipamangalam,2026,K.K. Valsaraj,Communist Party of India,65448,9944,T.M. Nazar
+Kerala,69,Kaipamangalam,2021,E T Taison Master,Communist Party of India,73161,22698,Sobha Subin
+Kerala,69,Kaipamangalam,2016,E T Taison Master,Communist Party of India,66824,33440,M T Muhammed Nahas
+Kerala,69,Kaipamangalam,2011,Adv.V S Sunilkumar,Communist Party of India,58789,13570,Umesh Challiyil
+Kerala,70,Irinjalakuda,2026,Adv. Thomas Unniyadan,Kerala Congress,66282,10212,Dr.R. Bindu
+Kerala,70,Irinjalakuda,2021,Prof. R Bindu,Communist Party of India (Marxist),62493,5949,Adv. Thomas Unniyadan
+Kerala,70,Irinjalakuda,2016,Prof. K.U. Arunan (E),Communist Party of India (Marxist),59730,2711,Adv. Thomas Unniyadan
+Kerala,70,Irinjalakuda,2011,Adv. Thomas Unniyadan,Kerala Congress (M),68445,12404,Adv. K.R. Vijaya
+Kerala,71,Pudukkad,2026,K K Ramachandran,Communist Party of India (Marxist),63136,2853,K M Baburajan
+Kerala,71,Pudukkad,2021,K.K. Ramachandran,Communist Party of India (Marxist),73365,27353,Sunil Anthikkad (Sunilkumar. P.V)
+Kerala,71,Pudukkad,2016,Prof.C. Raveendranath,Communist Party of India (Marxist),79464,38478,Sundaran Kunnathully
+Kerala,71,Pudukkad,2011,Prof: C. Raveendranath,Communist Party of India (Marxist),73047,26482, Adv. K. P. Viswanathan
+Kerala,72,Chalakudy,2026,Saneeshkumar Joseph,Indian National Congress,71202,23156,Adv. Biju S Chirayath
+Kerala,72,Chalakudy,2021,Saneeshkumar Joseph,Indian National Congress,61888,1057,Dennies K Antony
+Kerala,72,Chalakudy,2016,B. D. Devassy,Communist Party of India (Marxist),74251,26648,T. U. Radhakrishnan
+Kerala,72,Chalakudy,2011,Devassy.B.D.,Communist Party of India (Marxist),63610,2549,Benny.K.T.
+Kerala,73,Kodungallur,2026,Adv. O J Janeesh,Indian National Congress,65162,8308,Adv. V R Sunil Kumar
+Kerala,73,Kodungallur,2021,Adv. V. R. Sunilkumar,Communist Party of India,71457,23893,M. P. Jackson
+Kerala,73,Kodungallur,2016,V R Sunilkumar,Communist Party of India,67909,22791,K P Dhanapalan
+Kerala,73,Kodungallur,2011,T.N. Prathapan,Indian National Congress,64495,9432,K.G. Sivanandhan
+Kerala,74,Perumbavoor,2026,Manoj Moothedan,Indian National Congress,75088,28434,Basil Paul
+Kerala,74,Perumbavoor,2021,Adv Eldose P Kunnapillil,Indian National Congress,53484,2899,Babu Joseph Perumbavoor
+Kerala,74,Perumbavoor,2016,Adv. Eldhose Kunnappilly,Indian National Congress,64285,7088,Saju Paul
+Kerala,74,Perumbavoor,2011,Saju Paul,Communist Party of India (Marxist),59628,3382,Adv. Jaison Joseph
+Kerala,75,Angamaly,2026,Roji M John,Indian National Congress,78331,37008,Saju Paul
+Kerala,75,Angamaly,2021,Roji M John,Indian National Congress,71562,15929,Adv. Jose Thettayil
+Kerala,75,Angamaly,2016,Roji M John,Indian National Congress,66666,9186,Benny Moonjely
+Kerala,75,Angamaly,2011,Advocate Jose Thettayil,Janata Dal (Secular),61500,7170,Advocate Johny Nelloor
+Kerala,76,Aluva,2026,Anwar Sadath,Indian National Congress,83899,29143,Advocate A.M. Ariff
+Kerala,76,Aluva,2021,Anwar Sadath,Indian National Congress,73703,18886,Ar Shelna Nishad
+Kerala,76,Aluva,2016,Anwar Sadath,Indian National Congress,69568,18835,Adv V Saleem
+Kerala,76,Aluva,2011,Anwar Sadath,Indian National Congress,64244,13214,A.M. Yousaf
+Kerala,77,Kalamassery,2026,Adv. V E Abdul Gafoor,Indian Union Muslim League,80606,16312,P Rajeeve
+Kerala,77,Kalamassery,2021,P. Rajeeve,Communist Party of India (Marxist),77141,15336,Adv. V. E. Abdul Gafoor
+Kerala,77,Kalamassery,2016,V K Ebrahim Kunju,Indian Union Muslim League,68726,12118,A M Yousaf
+Kerala,77,Kalamassery,2011,V. K. Ebrahim Kunju,Muslim League Kerala State Committee,62843,7789,K. Chandran Pillai
+Kerala,78,Paravur,2026,Adv.V.D. Satheesan,Indian National Congress,78658,20600,E.T. Taison Master
+Kerala,78,Paravur,2021,V.D. Satheesan,Indian National Congress,82264,21301,M.T. Nixon
+Kerala,78,Paravur,2016,V D Satheesan,Indian National Congress,74985,20634,Sarada Mohan
+Kerala,78,Paravur,2011,Adv.V.D. Satheesan,Indian National Congress,74632,11349,Pannian Raveednran
+Kerala,79,Vypeen,2026,Tony Chammany,Indian National Congress,66112,15648,Adv. M. B. Shyni
+Kerala,79,Vypeen,2021,K.N. Unnikrishnan,Communist Party of India (Marxist),53858,8201,Deepak Joy
+Kerala,79,Vypeen,2016,S Sarma,Communist Party of India (Marxist),68526,19353,K R Subhash
+Kerala,79,Vypeen,2011,S. Sarma,Communist Party of India (Marxist),60814,5242,Ajay Tharayil
+Kerala,80,Kochi,2026,Mohammed Shiyas,Indian National Congress,64318,8188,K.J. Maxy
+Kerala,80,Kochi,2021,K.J. Maxy,Communist Party of India (Marxist),54632,14079,Tony Chammany
+Kerala,80,Kochi,2016,K J Maxy,Communist Party of India (Marxist),47967,1086,Dominic Presentation
+Kerala,80,Kochi,2011,Dominic Presentation,Indian National Congress,56352,16503,M.C. Josephine
+Kerala,81,Thripunithura,2026,Deepak Joy,Indian National Congress,70256,18468,K N Unnikrishnan
+Kerala,81,Thripunithura,2021,K. Babu,Indian National Congress,65875,992,Adv. M. Swaraj
+Kerala,81,Thripunithura,2016,Adv. M Swaraj,Communist Party of India (Marxist),62697,4467,K Babu
+Kerala,81,Thripunithura,2011,K. Babu,Indian National Congress,69886,15778,C.M. Dinesh Mani
+Kerala,82,Ernakulam,2026,T.J Vinod,Indian National Congress,61296,36163,Sabu George
+Kerala,82,Ernakulam,2021,T. J. Vinod,Indian National Congress,45930,10970,Shaji George Pranatha
+Kerala,82,Ernakulam,2016,Hibi Eden,Indian National Congress,57819,21949,M Anil Kumar
+Kerala,82,Ernakulam,2011,Hibi Eden,Indian National Congress,59919,32437,Dr. Sebastian Paul
+Kerala,83,Thrikkakara,2026,Uma Thomas,Indian National Congress,83375,50211,Adv. Pushpa Das
+Kerala,83,Thrikkakara,2021,Adv.P.T. Thomas,Indian National Congress,59839,14329,Dr.J. Jacob
+Kerala,83,Thrikkakara,2016,Adv.P T Thomas E,Indian National Congress,61451,11996,Dr. Sebastian Paul
+Kerala,83,Thrikkakara,2011,Benny Behanan,Indian National Congress,65854,22406,M.E. Hassainar
+Kerala,84,Kunnathunad,2026,V. P. Sajeendran,Indian National Congress,70292,21283,Adv. P. V. Sreenijin
+Kerala,84,Kunnathunad,2021,Adv. P.V. Sreenijin,Communist Party of India (Marxist),52351,2715,V.P. Sajeendran
+Kerala,84,Kunnathunad,2016,V P Sajeendran,Indian National Congress,65445,2679,Adv. Shiji Sivaji
+Kerala,84,Kunnathunad,2011,V.P. Sajeendran,Indian National Congress,63624,8732,M. A. Surendran
+Kerala,85,Piravom,2026,Anoop Jacob,Kerala Congress (Jacob),89551,44681,Sabu K Jacob
+Kerala,85,Piravom,2021,Anoop Jacob,Kerala Congress (Jacob),85056,25364,Dr. Sindhumol Jacob
+Kerala,85,Piravom,2016,Anoop Jacob,Kerala Congress (Jacob),73770,6195,M.J. Jacob
+Kerala,85,Piravom,2011,T. M. Jacob,Kerala Congress (Jacob),66503,157,M.J. Jacob
+Kerala,86,Muvattupuzha,2026,Dr. Mathew Kuzhalnadan,Indian National Congress,89914,42829,N Arun
+Kerala,86,Muvattupuzha,2021,Dr. Mathew Kuzhalnadan,Indian National Congress,64425,6161,Eldho Abraham
+Kerala,86,Muvattupuzha,2016,Eldho Abraham,Communist Party of India,70269,9375,Joseph Vazhackan
+Kerala,86,Muvattupuzha,2011,Joseph Vazhackkan,Indian National Congress,58012,5163,Babu Paul
+Kerala,87,Kothamangalam,2026,Shibu Theckumpuram,Kerala Congress,73479,16859,Antony John
+Kerala,87,Kothamangalam,2021,Antony John,Communist Party of India (Marxist),64234,6605,Shibu Thekkumpuram
+Kerala,87,Kothamangalam,2016,Antony John,Communist Party of India (Marxist),65467,19282,Chev. T.U. Kuruvilla
+Kerala,87,Kothamangalam,2011,Shev.T.U. Kuruvilla,Kerala Congress (M),52924,12222,Commander Skariah Thomas
+Kerala,88,Devikulam,2026,F. Raja,Indian National Congress,50590,5233,Adv. A. Raja
+Kerala,88,Devikulam,2021,Adv. A. Raja,Communist Party of India (Marxist),59049,7848,D. Kumar
+Kerala,88,Devikulam,2016,S Rajendran,Communist Party of India (Marxist),49510,5782,A K Mony
+Kerala,88,Devikulam,2011,S. Rajendran,Communist Party of India (Marxist),51849,4078,A.K. Moni
+Kerala,89,Udumbanchola,2026,Adv. Senapathy Venu,Indian National Congress,64916,20021,K.K. Jayachandran
+Kerala,89,Udumbanchola,2021,M. M. Mani,Communist Party of India (Marxist),77381,38305,Adv. E.M. Augusthy
+Kerala,89,Udumbanchola,2016,M.M. Mani,Communist Party of India (Marxist),50813,1109,Adv. Senapathy Venu
+Kerala,89,Udumbanchola,2011,K.K. Jayachandran,Communist Party of India (Marxist),56923,9833,Adv. Jossy Sebastian
+Kerala,90,Thodupuzha,2026,Apu John Joseph,Kerala Congress,84796,44291,Cyriac Chazhikadan
+Kerala,90,Thodupuzha,2021,P J Joseph,Kerala Congress,67495,20259,Prof. K I Antony
+Kerala,90,Thodupuzha,2016,P.J. Joseph,Kerala Congress (M),76564,45587,Adv. Roy Varicattu
+Kerala,90,Thodupuzha,2011,P.J. Joseph,Kerala Congress (M),66325,22868,Prof. Joseph Augustine
+Kerala,91,Idukki,2026,Roy K Paulose,Indian National Congress,70562,23822,Roshy Augustine
+Kerala,91,Idukki,2021,Roshy Augustine,Kerala Congress (M),62368,5573,Adv. K Francis George
+Kerala,91,Idukki,2016,Roshy Augustine,Kerala Congress (M),60556,9333,Adv. K Francis George
+Kerala,91,Idukki,2011, Roshy Augustine,Kerala Congress (M),65734,15806, C.V. Varghese
+Kerala,92,Peerumade,2026,Adv. Cyriac Thomas,Indian National Congress,69672,27634,K Salimkumar
+Kerala,92,Peerumade,2021,Vazhoor Soman,Communist Party of India,60141,1835,Adv. Syriac Thomas
+Kerala,92,Peerumade,2016,E S Bijimol,Communist Party of India,56584,314,Adv. Syriac Thomas
+Kerala,92,Peerumade,2011,E. S. Bijimol,Communist Party of India,56748,4777,Adv.E.M. Augusthy
+Kerala,93,Pala,2026,Mani C Kappen,Independent,50799,2991,Jose K Mani
+Kerala,93,Pala,2021,Mani C Kappen,Independent,69804,15378,Jose K. Mani
+Kerala,93,Pala,2016,K M Mani,Kerala Congress (M),58884,4703,Mani C Kappen
+Kerala,93,Pala,2011,K.M. Mani,Kerala Congress (M),61239,5259,Mani.C. Kappen
+Kerala,94,Kaduthuruthy,2026,Adv. Mons Joseph,Kerala Congress,70353,31300,Nirmala Jimmy
+Kerala,94,Kaduthuruthy,2021,Adv. Mons Joseph,Kerala Congress,59666,4256,Stephen George
+Kerala,94,Kaduthuruthy,2016,Adv. Mons Joseph,Kerala Congress (M),73793,42256,Scaria Thomas
+Kerala,94,Kaduthuruthy,2011,Adv. Mons Joseph,Kerala Congress (M),68787,23057,Stephen George
+Kerala,95,Vaikom,2026,K Binimon,Indian National Congress,52944,1360,P Pradeep
+Kerala,95,Vaikom,2021,C.K Asha,Communist Party of India,71388,29122,Dr.P.R Sona
+Kerala,95,Vaikom,2016,C K Asha,Communist Party of India,61997,24584,Adv. A Saneeshkumar
+Kerala,95,Vaikom,2011,K. Ajith,Communist Party of India,62603,10568,A Saneeshkumar
+Kerala,96,Ettumanoor,2026,Nattakom Suresh,Indian National Congress,64077,19752,V. N. Vasavan
+Kerala,96,Ettumanoor,2021,V N Vasavan,Communist Party of India (Marxist),58289,14303,Adv. Prince Lukose
+Kerala,96,Ettumanoor,2016,Suresh Kurup,Communist Party of India (Marxist),53805,8899,Thomas Chazhikadan
+Kerala,96,Ettumanoor,2011,Adv. K. Suresh Kurup,Communist Party of India (Marxist),57381,1801,Thomas Chazhikadan
+Kerala,97,Kottayam,2026,Thiruvanchoor Radhakrishnan,Indian National Congress,68893,35986,Adv.K. Anilkumar
+Kerala,97,Kottayam,2021,Thiruvanchoor Radhakrishnan,Indian National Congress,65401,18743,Adv.K. Anilkumar
+Kerala,97,Kottayam,2016,Thiruvanchoor Radhakrishnan,Indian National Congress,73894,33632,Adv. Reji Sakhariya
+Kerala,97,Kottayam,2011,Thiruvanchoor Radhakrishnan,Indian National Congress,53825,711,V.N. Vasavan
+Kerala,98,Puthuppally,2026,Adv. Chandy Oommen,Indian National Congress,84031,52907,K. M. Radhakrishnan
+Kerala,98,Puthuppally,2021,Oommen Chandy,Indian National Congress,63372,9044,Jaick C Thomas
+Kerala,98,Puthuppally,2016,Oommen Chandy,Indian National Congress,71597,27092,Jaick C Thomas
+Kerala,98,Puthuppally,2011,Oommen Chandy,Indian National Congress,69922,33255,Suja Susan George
+Kerala,99,Changanassery,2026,Vinu Job Kuzhimannil,Kerala Congress,55991,8368,Adv. Job Maichil
+Kerala,99,Changanassery,2021,Adv. Job Maichil,Kerala Congress (M),55425,6059,V. J. Laly
+Kerala,99,Changanassery,2016,C F Thomas,Kerala Congress (M),50371,1849,Dr. K C Joseph
+Kerala,99,Changanassery,2011,C.F Thomas,Kerala Congress (M),51019,2554,Dr.B. Ekbal
+Kerala,100,Kanjirappally,2026,Rony K Baby,Indian National Congress,56646,5772,Dr. N. Jayaraj
+Kerala,100,Kanjirappally,2021,Dr.N. Jayaraj,Kerala Congress (M),60299,13703,Joseph Vazhackan
+Kerala,100,Kanjirappally,2016,Dr. N Jayaraj,Kerala Congress (M),53126,3890,Adv. V B Binu
+Kerala,100,Kanjirappally,2011,Dr. N. Jayaraj,Kerala Congress (M),57021,12206,Adv. Suresh.T. Nair
+Kerala,101,Poonjar,2026,Adv. Sebastian M.J,Indian National Congress,56900,6693,Adv. Sebastian Kulathunkal
+Kerala,101,Poonjar,2021,Adv. Sebastian Kulathunkal,Kerala Congress (M),58668,16817,P.C. George Plathottam
+Kerala,101,Poonjar,2016,P C George Plathottam,Independent,63621,27821,Georgekutty Augusty
+Kerala,101,Poonjar,2011,Plathottam P C George,Kerala Congress (M),59809,15704,Adv Mohan Thomas
+Kerala,102,Aroor,2026,Adv. Shanimol Osman,Indian National Congress,74469,9324,Daleema
+Kerala,102,Aroor,2021,Daleema,Communist Party of India (Marxist),75617,7013,Adv. Shanimol Osman
+Kerala,102,Aroor,2016,Adv.A.M. Ariff,Communist Party of India (Marxist),84720,38519,Adv.C.R. Jayaprakash
+Kerala,102,Aroor,2011,Adv. Am. Ariff,Communist Party of India (Marxist),76675,16852,A.A. Shukoor
+Kerala,103,Cherthala,2026,P. Prasad,Communist Party of India,83216,14489,K.R. Rajendra Prasad
+Kerala,103,Cherthala,2021,P Prasad,Communist Party of India,83702,6148,Adv.S Sarath
+Kerala,103,Cherthala,2016,P. Thilothaman,Communist Party of India,81197,7196,Adv.S. Sarath
+Kerala,103,Cherthala,2011,P. Thilothaman,Communist Party of India,86193,18315,K.R. Gouriamma
+Kerala,104,Alappuzha,2026,A.D Thomas,Indian National Congress,81065,21015,P.P. Chitharanjan
+Kerala,104,Alappuzha,2021,P.P Chitharanjan,Communist Party of India (Marxist),73412,11644,Dr.K.S Manoj
+Kerala,104,Alappuzha,2016,Dr.T.M. Thomas Isaac,Communist Party of India (Marxist),83211,31032,Adv. Laly Vincent
+Kerala,104,Alappuzha,2011,Dr.T.M. Thomas Isaac,Communist Party of India (Marxist),75857,16342,Adv.P.J. Mathew
+Kerala,105,Ambalappuzha,2026,G. Sudhakaran,Independent,75184,27935,H. Salam
+Kerala,105,Ambalappuzha,2021,H. Salam,Communist Party of India (Marxist),61365,11125,Adv.M. Liju
+Kerala,105,Ambalappuzha,2016,G. Sudhakaran,Communist Party of India (Marxist),63069,22621,Shaik.P. Harriz
+Kerala,105,Ambalappuzha,2011,G. Sudhakaran,Communist Party of India (Marxist),63728,16580,Adv.M. Liju
+Kerala,106,Kuttanad,2026,Reji Cheriyan,Kerala Congress,56594,20600,Thomas K. Thomas
+Kerala,106,Kuttanad,2021,Thomas K Thomas,Nationalist Congress Party,57379,5516,Adv. Jacob Abraham
+Kerala,106,Kuttanad,2016,Thomas Chandy,Nationalist Congress Party,50114,4891,Adv. Jacob Abraham
+Kerala,106,Kuttanad,2011,Thomas Chandy,Nationalist Congress Party,60010,7971,Dr.K.C. Joseph
+Kerala,107,Haripad,2026,Ramesh Chennithala,Indian National Congress,68184,23377,T.T. Jismon
+Kerala,107,Haripad,2021,Ramesh Chennithala,Indian National Congress,72768,13666,Adv. R. Sajilal
+Kerala,107,Haripad,2016,Ramesh Chennithala,Indian National Congress,75980,18621,P. Prasad
+Kerala,107,Haripad,2011,Ramesh Chennithala,Indian National Congress,67378,5520,G. Krishnaprasad
+Kerala,108,Kayamkulam,2026,Adv.M. Liju,Indian National Congress,76651,15572,Adv.U. Prathibha
+Kerala,108,Kayamkulam,2021,Adv. U. Prathibha,Communist Party of India (Marxist),77348,6298,Aritha Babu
+Kerala,108,Kayamkulam,2016,Adv.U. Prathibha Hari,Communist Party of India (Marxist),72956,11857,Adv.M. Liju
+Kerala,108,Kayamkulam,2011,C.K. Sadasivan,Communist Party of India (Marxist),67409,1315,M. Murali
+Kerala,109,Mavelikkara,2026,M.S. Arun Kumar,Communist Party of India (Marxist),67180,15736,Adv. Muthara Raj
+Kerala,109,Mavelikkara,2021,M S Arun Kumar,Communist Party of India (Marxist),71743,24717,K K Shaju
+Kerala,109,Mavelikkara,2016,R. Rajesh,Communist Party of India (Marxist),74555,31542,Baiju Kalasala
+Kerala,109,Mavelikkara,2011,R. Rajesh,Communist Party of India (Marxist),65903,5149,K.K Shaju
+Kerala,110,Chengannur,2026,Saji Cherian,Communist Party of India (Marxist),57859,10292,Adv. Abi Kuriakose
+Kerala,110,Chengannur,2021,Saji Cherian,Communist Party of India (Marxist),71502,32093,M. Murali
+Kerala,110,Chengannur,2016,Adv.K.K. Ramachandran Nair,Communist Party of India (Marxist),52880,7983,P.C. Vishnunath
+Kerala,110,Chengannur,2011,P.C. Vishnunath,Indian National Congress,65156,12500,Adv.C.S. Sujatha
+Kerala,111,Thiruvalla,2026,Adv. Varghese Mammen,Kerala Congress,53224,10146,Anoop Antony
+Kerala,111,Thiruvalla,2021,Adv. Mathew T Thomas,Janata Dal (Secular),62178,11421,Kunju Koshy Paul
+Kerala,111,Thiruvalla,2016,Adv. Mathew T Thomas,Janata Dal (Secular),59660,8262,Joseph M Puthussery
+Kerala,111,Thiruvalla,2011,Adv Mathew T Thomas,Janata Dal (Secular),63289,10767,Victor T Thomas
+Kerala,112,Ranni,2026,Adv. Pazhakulam Madhu,Indian National Congress,54652,4344,Adv. Pramod Narayan
+Kerala,112,Ranni,2021,Adv. Pramod Narayan,Kerala Congress (M),52669,1285,Rinku Cherian
+Kerala,112,Ranni,2016,Raju Abraham,Communist Party of India (Marxist),58749,14596,Mariamma Cherian
+Kerala,112,Ranni,2011,Raju Abrham,Communist Party of India (Marxist),58391,6614,Peelipose Thomas
+Kerala,113,Aranmula,2026,Abin Varkey Kodiyattu,Indian National Congress,70083,18985,Veena George
+Kerala,113,Aranmula,2021,Veena George,Communist Party of India (Marxist),74950,19003,Adv. K. Sivadasan Nair
+Kerala,113,Aranmula,2016,Veena George,Communist Party of India (Marxist),64523,7646,Adv K Sivadasan Nair
+Kerala,113,Aranmula,2011,Adv.K. Sivadasan Nair,Indian National Congress,64845,6511,K.C. Rajagopalan
+Kerala,114,Konni,2026,Adv K U Jenish Kumar,Communist Party of India (Marxist),60380,1838,Prof Satheesh Kochuparambil
+Kerala,114,Konni,2021,Adv. K.U Jenish Kumar,Communist Party of India (Marxist),62318,8508,Robin Peter
+Kerala,114,Konni,2016,Adoor Prakash,Indian National Congress,72800,20748,Adv. R. Sanal Kumar
+Kerala,114,Konni,2011,Adv. Adoor Prakash,Indian National Congress,65724,7774,M. S. Rajendran
+Kerala,115,Adoor,2026,Advocate C V Santhakumar,Indian National Congress,66153,10332,Priji Kannan
+Kerala,115,Adoor,2021,Chittayam Gopakumar,Communist Party of India,66569,2919,M. G. Kannan
+Kerala,115,Adoor,2016,Chittayam Gopakumar,Communist Party of India,76034,25460,K K Shaju
+Kerala,115,Adoor,2011,Chittayam Gopakumar,Communist Party of India,63501,607,Pandalam Sudhakaran
+Kerala,116,Karunagappally,2026,C.R. Mahesh,Indian National Congress,82593,26618,Adv.M.S. Thara
+Kerala,116,Karunagappally,2021,C. R Mahesh,Indian National Congress,94225,29208,R. Ramachandran
+Kerala,116,Karunagappally,2016,R. Ramachandran,Communist Party of India,69902,1759,C.R. Mahesh
+Kerala,116,Karunagappally,2011,C. Divakaran,Communist Party of India,69086,14522,Adv. A. N. Rajanbabu
+Kerala,117,Chavara,2026,Shibu Baby John,Revolutionary Socialist Party,74308,18573,Dr. Sujith Vijayanpillai
+Kerala,117,Chavara,2021,Dr. Sujith Vijayanpillai,Independent,63282,1096,Shibu Baby John
+Kerala,117,Chavara,2016,N. Vijayan Pillai,Communist Marxist Party (Kerala State Committee),64666,6189,Shibu Babyjohn
+Kerala,117,Chavara,2011,Shibu Baby John,Kerala Revolutionary Socialist Party(Baby John),65002,6061,N.K. Premachandran
+Kerala,118,Kunnathur,2026,Ullas Kovur,Revolutionary Socialist Party,81488,25314,Kovoor Kunjumon
+Kerala,118,Kunnathur,2021,Kovoor Kunjumon,Independent,69531,3009,Ullas Kovoor
+Kerala,118,Kunnathur,2016,Kovoor Kunjumon,Independent,75725,20529,Ullas Kovur
+Kerala,118,Kunnathur,2011,Kovoor Kunjumon,Revolutionary Socialist Party,71923,12088,P.K. Ravi
+Kerala,119,Kottarakkara,2026,K.N. Balagopal,Communist Party of India (Marxist),63926,1012,Adv.P. Aisha Potty
+Kerala,119,Kottarakkara,2021,K N Balagopal,Communist Party of India (Marxist),68770,10814,R Resmi
+Kerala,119,Kottarakkara,2016,Adv. P. Aisha Potty,Communist Party of India (Marxist),83443,42632,Adv. Savin Sathyan
+Kerala,119,Kottarakkara,2011,Adv:P. Aisha Potty,Communist Party of India (Marxist),74069,20592,Dr:N.N. Murali
+Kerala,120,Pathanapuram,2026,Jyothi Kumar Chamakkala,Indian National Congress,68275,8310,K B Ganesh Kumar
+Kerala,120,Pathanapuram,2021,K.B. Ganesh Kumar,Kerala Congress (B),67276,14336,Jyothikumar Chamakkala
+Kerala,120,Pathanapuram,2016,K.B. Ganesh Kumar,Kerala Congress (B),74429,24562,P.V Jagadish Kumar
+Kerala,120,Pathanapuram,2011,K.B Ganesh Kumar,Kerala Congress (B),71421,20402,K. Rajagopal
+Kerala,121,Punalur,2026,C. Ajayaprasad,Communist Party of India,71944,21529,Noushad Younus
+Kerala,121,Punalur,2021,P S Supal,Communist Party of India,80428,37057,Abdurahiman Randathani
+Kerala,121,Punalur,2016,Adv.K. Raju,Communist Party of India,82136,33582,Dr.A. Younus Kunju
+Kerala,121,Punalur,2011,Adv.K. Raju,Communist Party of India,72648,18005,Adv. Johnson Abraham
+Kerala,122,Chadayamangalam,2026,M. M. Naseer,Indian National Congress,68281,7486,J. Chinchurani
+Kerala,122,Chadayamangalam,2021,J. Chinchurani,Communist Party of India,67252,13678,M.M. Naseer
+Kerala,122,Chadayamangalam,2016,Mullakkara Retnakaran,Communist Party of India,71262,21928,M.M. Hassan
+Kerala,122,Chadayamangalam,2011,Mullakkara Ratnakaran,Communist Party of India,71231,23624,Shahida Kamal
+Kerala,123,Kundara,2026,P. C. Vishnunadh,Indian National Congress,87862,32564,S. L. Sajikumar
+Kerala,123,Kundara,2021,P.C. Vishnunadh,Indian National Congress,76341,4454,J. Mercykutty Amma
+Kerala,123,Kundara,2016,J. Mercy Kutty Amma,Communist Party of India (Marxist),79047,30460,Rajmohan Unnithan
+Kerala,123,Kundara,2011,M.A. Baby,Communist Party of India (Marxist),67135,14793,Adv:P. Jermias
+Kerala,124,Kollam,2026,Adv. Bindhu Krishna,Indian National Congress,63416,16830,S. Jayamohan
+Kerala,124,Kollam,2021,M Mukesh,Communist Party of India (Marxist),58524,2072,Adv. Bindhu Krishna
+Kerala,124,Kollam,2016,M Mukesh,Communist Party of India (Marxist),63103,17611,Sooraj Ravi
+Kerala,124,Kollam,2011,P.K. Gurudasan,Communist Party of India (Marxist),57986,8540,K.C. Rajan
+Kerala,125,Eravipuram,2026,Adv. Vishnu Mohan,Revolutionary Socialist Party,64383,8803,M. Noushad
+Kerala,125,Eravipuram,2021,M. Noushad,Communist Party of India (Marxist),71573,28121,Babudivakaran
+Kerala,125,Eravipuram,2016,M. Noushad,Communist Party of India (Marxist),65392,28803,A.A. Azeez
+Kerala,125,Eravipuram,2011,A.A. Azeez,Revolutionary Socialist Party,51271,8012,P.K.K. Bava
+Kerala,126,Chathannoor,2026,B.B. Gopakumar,Bharatiya Janata Party,51923,4398,Adv.R. Rajendran
+Kerala,126,Chathannoor,2021,G.S. Jayalal,Communist Party of India,59296,17206,B. B. Gopakumar
+Kerala,126,Chathannoor,2016,G.S. Jayalal,Communist Party of India,67606,34407,B B Gopakumar
+Kerala,126,Chathannoor,2011,G.S. Jayalal,Communist Party of India,60187,12589,Adv: Bindu Krishna
+Kerala,127,Varkala,2026,Adv.V Joy,Communist Party of India (Marxist),55365,2050,Varkala Kahar
+Kerala,127,Varkala,2021,Adv. V Joy,Communist Party of India (Marxist),68816,17821,Adv. Brm Shafeer
+Kerala,127,Varkala,2016,Adv.V. Joy,Communist Party of India (Marxist),53102,2386,Varkala Kahar
+Kerala,127,Varkala,2011,Varkala Kahar,Indian National Congress,57755,10710,A.A. Rahim
+Kerala,128,Attingal,2026,O.S Ambika,Communist Party of India (Marxist),59163,13375,Adv. P Sudheer
+Kerala,128,Attingal,2021,O S Ambika,Communist Party of India (Marxist),69898,31636,Adv. P Sudheer
+Kerala,128,Attingal,2016,Adv.B. Satyan,Communist Party of India (Marxist),72808,40383,K. Chandrababu
+Kerala,128,Attingal,2011,Advocate. B. Satyan,Communist Party of India (Marxist),63558,30065,Thankamony Divakaran
+Kerala,129,Chirayinkeezhu,2026,Ramya Haridas,Indian National Congress,56833,1422,Manoj Edamana
+Kerala,129,Chirayinkeezhu,2021,V. Sasi,Communist Party of India,62634,14017,B. S. Anoop
+Kerala,129,Chirayinkeezhu,2016,V. Sasi,Communist Party of India,64692,14322,K.S. Ajith Kumar
+Kerala,129,Chirayinkeezhu,2011,V. Sasi,Communist Party of India,59601,12225,K. Vidyadharan
+Kerala,130,Nedumangad,2026,G R Anil,Communist Party of India,69206,21583,Meenankal Kumar
+Kerala,130,Nedumangad,2021,Adv. G. R. Anil,Communist Party of India,72742,23309,P. S. Prasanth
+Kerala,130,Nedumangad,2016,C. Divakaran,Communist Party of India,57745,3621,Palode Ravi
+Kerala,130,Nedumangad,2011,Palode Ravi,Indian National Congress,59789,5030,Adv.P. Ramachandran Nair
+Kerala,131,Vamanapuram,2026,Sudheersha Palode,Indian National Congress,73590,12185,Adv. D K Murali
+Kerala,131,Vamanapuram,2021,Adv. D. K. Murali,Communist Party of India (Marxist),73137,10242,Anad Jayan
+Kerala,131,Vamanapuram,2016,Adv. D.K. Murali,Communist Party of India (Marxist),65848,9596,Adv.T. Sarathchandra Prasad
+Kerala,131,Vamanapuram,2011,Koliakode.N. Krishnan Nair,Communist Party of India (Marxist),57381,2236,Adv.C. Mohanachandran
+Kerala,132,Kazhakoottam,2026,V. Muraleedharan,Bharatiya Janata Party,46564,428,Kadakampally Surendran
+Kerala,132,Kazhakoottam,2021,Kadakampally Surendran,Communist Party of India (Marxist),63690,23497,Sobha Surendran
+Kerala,132,Kazhakoottam,2016,Kadakampally Surendran,Communist Party of India (Marxist),50079,7347,V. Muraleedharan
+Kerala,132,Kazhakoottam,2011,Adv. M. A. Vaheed,Indian National Congress,50787,2196,C Ajayakumar
+Kerala,133,Vattiyoorkavu,2026,K. Muraleedharan,Indian National Congress,48338,5425,Adv. V.K Prasanth
+Kerala,133,Vattiyoorkavu,2021,Adv.V.K. Prasanth,Communist Party of India (Marxist),61111,21515,Adv.V.V. Rajesh
+Kerala,133,Vattiyoorkavu,2016,K Muraleedharan,Indian National Congress,51322,7622,Kummanam Rajasekharan
+Kerala,133,Vattiyoorkavu,2011,K. Muralidharan,Indian National Congress,56531,16167,Cheriyan Philip
+Kerala,134,Thiruvananthapuram,2026,C P John,Communist Marxist Party (Kerala State Committee),45586,9863,Sudhir Karamana
+Kerala,134,Thiruvananthapuram,2021,Adv. Antony Raju,Janadhipathiya Kerala Congress,48748,7089,V .S . Sivakumar
+Kerala,134,Thiruvananthapuram,2016,V.S. Sivakumar,Indian National Congress,46474,10905,Adv. Antony Raju
+Kerala,134,Thiruvananthapuram,2011,Adv.V.S. Sivakumar,Indian National Congress,49122,5352,V. Surendran Pillai
+Kerala,135,Nemom,2026,Rajeev Chandrasekhar,Bharatiya Janata Party,57192,4978,V Sivankutty
+Kerala,135,Nemom,2021,V. Sivankutty,Communist Party of India (Marxist),55837,3949,Kummanam Rajasekharan
+Kerala,135,Nemom,2016,O. Rajagopal,Bharatiya Janata Party,67813,8671,V. Sivankutty
+Kerala,135,Nemom,2011,V. Sivankutty,Communist Party of India (Marxist),50076,6415,O. Rajagopal
+Kerala,136,Aruvikkara,2026,Adv. G. Steephen,Communist Party of India (Marxist),61907,2843,V. S. Sivakumar
+Kerala,136,Aruvikkara,2021,Adv. G. Steephen,Communist Party of India (Marxist),66776,5046,K. S. Sabarinadhan
+Kerala,136,Aruvikkara,2016,K.S. Sabarinadhan,Indian National Congress,70910,21314,Adv. A.A. Rasheed
+Kerala,136,Aruvikkara,2011,G. Karthikeyen,Indian National Congress,56797,10674,Ambalathara Sreedharan Nair
+Kerala,137,Parassala,2026,C K Hareendran,Communist Party of India (Marxist),69149,15013,Neyyattinkara Sanal
+Kerala,137,Parassala,2021,C.K. Hareendran,Communist Party of India (Marxist),78548,25828,An Sajitha Ressal.R.K
+Kerala,137,Parassala,2016,C.K. Hareendrakumar (C.K. Hareendran),Communist Party of India (Marxist),70156,18566,A.T. George
+Kerala,137,Parassala,2011,A.T. George,Indian National Congress,60578,505,Anavoor Nagappan
+Kerala,138,Kattakkada,2026,M. R. Baiju,Indian National Congress,56846,7136,Adv. I. B. Satheesh
+Kerala,138,Kattakkada,2021,Adv I B Satheesh,Communist Party of India (Marxist),66293,23231,Malayinkeezhu Venugopal
+Kerala,138,Kattakkada,2016,Adv. I.B. Satheesh,Communist Party of India (Marxist),51614,849,N. Shakthan
+Kerala,138,Kattakkada,2011,N Sakthan,Indian National Congress,52368,12916,Adv. M.V. Jayadali
+Kerala,139,Kovalam,2026,Adv. M. Vincent,Indian National Congress,79661,32709,Bhagath Rufus
+Kerala,139,Kovalam,2021,Adv. M. Vincent,Indian National Congress,74868,11562,Neelalohithadasan Nadar
+Kerala,139,Kovalam,2016,Adv.M. Vincent,Indian National Congress,60268,2615,Jameela Prakasam
+Kerala,139,Kovalam,2011,Jameela Prakasam,Janata Dal (Secular),59510,7205,Adv. George Mercier
+Kerala,140,Neyyattinkara,2026,N. Shakthan,Indian National Congress,58760,6966,K. Ansalan
+Kerala,140,Neyyattinkara,2021,K. Ansalan,Communist Party of India (Marxist),65497,14262,Selvaraj. R
+Kerala,140,Neyyattinkara,2016,K. Ansalan,Communist Party of India (Marxist),63559,9543,R. Selvaraj
+Kerala,140,Neyyattinkara,2011,R Selvaraj,Communist Party of India (Marxist),54711,6702,Thampanoor Ravi

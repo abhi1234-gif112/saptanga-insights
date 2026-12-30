@@ -1,0 +1,937 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Tamil Nadu,1,Gummidipoondi,2026,S. Vijayakumar,Tamilaga Vettri Kazhagam,94320,27945,Sudhakar.V
+Tamil Nadu,1,Gummidipoondi,2021,Govindarajan T.J,Dravida Munnetra Kazhagam,126452,50938,Prakash M
+Tamil Nadu,1,Gummidipoondi,2016,Vijayakumar K S,All India Anna Dravida Munnetra Kazhagam,89332,23395,Sekar C H
+Tamil Nadu,1,Gummidipoondi,2011,Sekar C H,Desiya Murpokku Dravida Kazhagam,97708,29256,Sekar K N
+Tamil Nadu,2,Ponneri,2026,Dr. Ravi.M.S,Tamilaga Vettri Kazhagam,110439,55768,Durai Chandrasekar
+Tamil Nadu,2,Ponneri,2021,Durai. Chandrasekar,Indian National Congress,94528,9689,Balaraman. P
+Tamil Nadu,2,Ponneri,2016,Balaraman P,All India Anna Dravida Munnetra Kazhagam,95979,19336,Parimalam K Doctor
+Tamil Nadu,2,Ponneri,2011,Pon. Raja,All India Anna Dravida Munnetra Kazhagam,93624,31270,A. Manimekalai
+Tamil Nadu,3,Tiruttani,2026,G. Hari,All India Anna Dravida Munnetra Kazhagam,89169,5793,M. Sathya Kumar
+Tamil Nadu,3,Tiruttani,2021,S. Chandran,Dravida Munnetra Kazhagam,120314,29253,G. Hari
+Tamil Nadu,3,Tiruttani,2016,Narasimhan P M,All India Anna Dravida Munnetra Kazhagam,93045,23141,Chidambaram A G
+Tamil Nadu,3,Tiruttani,2011,Arunsubramanian. M,Desiya Murpokku Dravida Kazhagam,95918,23930,Raman.E.S.S.
+Tamil Nadu,4,Thiruvallur,2026,Dr. T. Arunkumar,Tamilaga Vettri Kazhagam,92190,24760,V.G. Raajendran
+Tamil Nadu,4,Thiruvallur,2021,V.G. Raajendran,Dravida Munnetra Kazhagam,107709,22701,Be Vee Ramanah
+Tamil Nadu,4,Thiruvallur,2016,Raajendran V G,Dravida Munnetra Kazhagam,80473,5138,Baskaran A
+Tamil Nadu,4,Thiruvallur,2011,Ramana B.V,All India Anna Dravida Munnetra Kazhagam,91337,23648,Shiaji E.A.P
+Tamil Nadu,5,Poonamallee,2026,Prakasam.R,Tamilaga Vettri Kazhagam,161309,72740,Krishnaswamy.A
+Tamil Nadu,5,Poonamallee,2021,Krishnaswamy A,Dravida Munnetra Kazhagam,149578,94110,Rajamannar S X
+Tamil Nadu,5,Poonamallee,2016,Elumalai T A,All India Anna Dravida Munnetra Kazhagam,103952,11763,Paranthamen I
+Tamil Nadu,5,Poonamallee,2011,Manimaran R,All India Anna Dravida Munnetra Kazhagam,99097,41419,Kanchi Gv Mathiazhagan
+Tamil Nadu,6,Avadi,2026,R. Ramesh Kumar,Tamilaga Vettri Kazhagam,180384,76311,S.M. Nasar
+Tamil Nadu,6,Avadi,2021,Nasar S M,Dravida Munnetra Kazhagam,150287,55275,Pandiarajan K
+Tamil Nadu,6,Avadi,2016,Pandia Rajan K,All India Anna Dravida Munnetra Kazhagam,108064,1395,Nasar S M
+Tamil Nadu,6,Avadi,2011,Abdul Rahim.S,All India Anna Dravida Munnetra Kazhagam,110102,43238,Dhamotharan.R
+Tamil Nadu,7,Maduravoyal,2026,Rhevanth Charan,Tamilaga Vettri Kazhagam,141725,61509,Ganapathy. K
+Tamil Nadu,7,Maduravoyal,2021,Ganapathy.K,Dravida Munnetra Kazhagam,121298,31721,Benjamin.P
+Tamil Nadu,7,Maduravoyal,2016,Benjamin P,All India Anna Dravida Munnetra Kazhagam,99739,8402,Rajesh R
+Tamil Nadu,7,Maduravoyal,2011,Beem Rao. G,Communist Party of India (Marxist),96844,24011,Selvam K
+Tamil Nadu,8,Ambattur,2026,Balamurugan.G,Tamilaga Vettri Kazhagam,133339,58781,Dr A.P. Poornima
+Tamil Nadu,8,Ambattur,2021,Joseph Samuel,Dravida Munnetra Kazhagam,114554,42146,V Alexander
+Tamil Nadu,8,Ambattur,2016,Alexander V,All India Anna Dravida Munnetra Kazhagam,94375,17498,Aassan Maulaana
+Tamil Nadu,8,Ambattur,2011,Vedhachalam. S,All India Anna Dravida Munnetra Kazhagam,99330,22717,Ranaganathan. B
+Tamil Nadu,9,Madavaram,2026,M.L. Vijayprabhu,Tamilaga Vettri Kazhagam,190462,94985,S. Sudharsanam
+Tamil Nadu,9,Madavaram,2021,Sudharsanam. S,Dravida Munnetra Kazhagam,151485,57071,Moorthy. V
+Tamil Nadu,9,Madavaram,2016,Sudharsanam S,Dravida Munnetra Kazhagam,122082,15253,Dhakshnamoorthy D
+Tamil Nadu,9,Madavaram,2011,Moorthy V,All India Anna Dravida Munnetra Kazhagam,115468,34765,Kanimozhi N S
+Tamil Nadu,10,Thiruvottiyur,2026,Senthil Kumar. N,Tamilaga Vettri Kazhagam,110067,53564,Sundararaj. L
+Tamil Nadu,10,Thiruvottiyur,2021,K.P. Shankar,Dravida Munnetra Kazhagam,88185,37661,K. Kuppan
+Tamil Nadu,10,Thiruvottiyur,2016,Samy.K.P.P,Dravida Munnetra Kazhagam,82205,4863,Balraj.B
+Tamil Nadu,10,Thiruvottiyur,2011,K. Kuppan,All India Anna Dravida Munnetra Kazhagam,93944,27291,K.P.P. Samy
+Tamil Nadu,11,Dr. Radhakrishnan Nagar,2026,N. Marie Wilson,Tamilaga Vettri Kazhagam,97800,49668,J. John Ebenezer
+Tamil Nadu,11,Dr. Radhakrishnan Nagar,2021,Ebenezer. J.J. (@) John Ebenezer.J,Dravida Munnetra Kazhagam,95763,42479,Raajesh.R.S.
+Tamil Nadu,11,Dr. Radhakrishnan Nagar,2016,Jayalalithaa J,All India Anna Dravida Munnetra Kazhagam,97218,39545,Shimla Muthuchozhan
+Tamil Nadu,11,Dr. Radhakrishnan Nagar,2011,Vetriivel P,All India Anna Dravida Munnetra Kazhagam,83777,31255,Sekarbabu P K
+Tamil Nadu,12,Perambur,2026,C. Joseph Vijay,Tamilaga Vettri Kazhagam,120365,53715,R.D. Shekar
+Tamil Nadu,12,Perambur,2021,Shekar. R.D,Dravida Munnetra Kazhagam,105267,54976,Dhanapalan N.R
+Tamil Nadu,12,Perambur,2016,P Vetrivel,All India Anna Dravida Munnetra Kazhagam,79974,519,N R Dhanapalan
+Tamil Nadu,12,Perambur,2011,Soundararajan A,Communist Party of India (Marxist),84668,17423,N.R. Dhanapalan
+Tamil Nadu,13,Kolathur,2026,V. S. Babu,Tamilaga Vettri Kazhagam,82997,8795,M. K. Stalin
+Tamil Nadu,13,Kolathur,2021,M.K. Stalin,Dravida Munnetra Kazhagam,105522,70384,Aadirajaram
+Tamil Nadu,13,Kolathur,2016,Stalin.M.K,Dravida Munnetra Kazhagam,91303,37730,Prabhakar.J.C.D
+Tamil Nadu,13,Kolathur,2011,Stalin M.K.,Dravida Munnetra Kazhagam,68677,2734,Sadai. Sa. Duraisamy
+Tamil Nadu,14,Villivakkam,2026,Aadhav Arjuna,Tamilaga Vettri Kazhagam,66445,17302,Karthik Mohan
+Tamil Nadu,14,Villivakkam,2021,A . Vetriazhagan,Dravida Munnetra Kazhagam,76127,37237,J.C.D. Prabhakar
+Tamil Nadu,14,Villivakkam,2016,B. Ranganathan,Dravida Munnetra Kazhagam,65972,9321,Thadi M. Raju
+Tamil Nadu,14,Villivakkam,2011,Prabhakar Jcd,All India Anna Dravida Munnetra Kazhagam,68612,10782,Anbazhagan K
+Tamil Nadu,15,Thiru-Vi-ka-Nagar,2026,M. R. Pallavi,Tamilaga Vettri Kazhagam,69125,22333,K. S. Ravichandran
+Tamil Nadu,15,Thiru-Vi-ka-Nagar,2021,Sivakumar.P alias Thayagamkavi,Dravida Munnetra Kazhagam,81727,55013,Kalyani.P.L
+Tamil Nadu,15,Thiru-Vi-ka-Nagar,2016,Sivakumar P @ Thayagam Kavi,Dravida Munnetra Kazhagam,61744,3322,Neelakandan V
+Tamil Nadu,15,Thiru-Vi-ka-Nagar,2011,Neelakandan. V,All India Anna Dravida Munnetra Kazhagam,72887,29341,Natesan .C. Dr.
+Tamil Nadu,16,Egmore,2026,Rajmohan,Tamilaga Vettri Kazhagam,53901,10804,Tamilan Prasanna
+Tamil Nadu,16,Egmore,2021,I. Paranthamen,Dravida Munnetra Kazhagam,68832,38768,B. John Pandian
+Tamil Nadu,16,Egmore,2016,Ravichandran K.S,Dravida Munnetra Kazhagam,55060,10679,Parithi Ellamvazhuthi E
+Tamil Nadu,16,Egmore,2011,Nallathambi K,Desiya Murpokku Dravida Kazhagam,51772,202,Parithi Ellamvzuthi
+Tamil Nadu,17,Royapuram,2026,K.V. Vijay Damu,Tamilaga Vettri Kazhagam,59091,14249,Dr. A. Subair Khan
+Tamil Nadu,17,Royapuram,2021,Murthy.R. Idream,Dravida Munnetra Kazhagam,64424,27779,Jayakumar.D
+Tamil Nadu,17,Royapuram,2016,Jayakumar D,All India Anna Dravida Munnetra Kazhagam,55205,8031,Manohar R
+Tamil Nadu,17,Royapuram,2011,Jayakumar. D,All India Anna Dravida Munnetra Kazhagam,65099,21372,Manohar. R
+Tamil Nadu,18,Harbour,2026,P K Sekarbabu,Dravida Munnetra Kazhagam,45254,11750,Sinora P S Ashok
+Tamil Nadu,18,Harbour,2021,Sekarbabu. P.K,Dravida Munnetra Kazhagam,59317,27274,Vinoj. P. Selvam
+Tamil Nadu,18,Harbour,2016,Sekar Babu P K,Dravida Munnetra Kazhagam,42071,4836,Sreenivasan K S
+Tamil Nadu,18,Harbour,2011,Karuppiah . Pala,All India Anna Dravida Munnetra Kazhagam,53920,20317,Altaf Hussain
+Tamil Nadu,19,Chepauk-Thiruvallikeni,2026,Udhayanidhi Stalin,Dravida Munnetra Kazhagam,62992,7140,Selvam. D
+Tamil Nadu,19,Chepauk-Thiruvallikeni,2021,Udhayanidhi Stalin,Dravida Munnetra Kazhagam,93285,69355,Kassali A.V.A
+Tamil Nadu,19,Chepauk-Thiruvallikeni,2016,J. Anbazhagan,Dravida Munnetra Kazhagam,67982,14164,A. Noorjahan
+Tamil Nadu,19,Chepauk-Thiruvallikeni,2011,Anbazhagan. J,Dravida Munnetra Kazhagam,64191,9203,Thameemun Ansari. M
+Tamil Nadu,20,Thousand Lights,2026,Prabhakar.J.C.D,Tamilaga Vettri Kazhagam,58965,15141,Ezhilan Naganathan
+Tamil Nadu,20,Thousand Lights,2021,Ezhilan N,Dravida Munnetra Kazhagam,71867,32462,Kushboo Sundar
+Tamil Nadu,20,Thousand Lights,2016,Selvam Ku. Ka,Dravida Munnetra Kazhagam,61726,8829,Valarmathi B
+Tamil Nadu,20,Thousand Lights,2011,Valarmathi. B,All India Anna Dravida Munnetra Kazhagam,67522,7592,Hasan Mohamed Jinnah
+Tamil Nadu,21,Anna Nagar,2026,V.K. Ramkumar,Tamilaga Vettri Kazhagam,71375,21363,N. Chitrarasu
+Tamil Nadu,21,Anna Nagar,2021,M.K. Mohan,Dravida Munnetra Kazhagam,80054,27445,S. Gokula Indira
+Tamil Nadu,21,Anna Nagar,2016,Mohan M.K.,Dravida Munnetra Kazhagam,70812,1086,Gokulaindira S
+Tamil Nadu,21,Anna Nagar,2011,Gokula Indira S,All India Anna Dravida Munnetra Kazhagam,88954,36590,Arivazhagan V.K.
+Tamil Nadu,22,Virugampakkam,2026,Sabarinathan.R,Tamilaga Vettri Kazhagam,76092,27086,Prabhakara Raja.A.M.V
+Tamil Nadu,22,Virugampakkam,2021,Amv. Prabhakara Raja,Dravida Munnetra Kazhagam,74351,18367,Virugai V.N. Ravi
+Tamil Nadu,22,Virugampakkam,2016,V.N. Virugai Ravi,All India Anna Dravida Munnetra Kazhagam,65979,2333,K Thanasekaran
+Tamil Nadu,22,Virugampakkam,2011,Partha Sarathy B,Desiya Murpokku Dravida Kazhagam,71524,14094,Thanasekaran K
+Tamil Nadu,23,Saidapet,2026,Arul Prakasam. M,Tamilaga Vettri Kazhagam,81205,28514,Subramanian. Ma
+Tamil Nadu,23,Saidapet,2021,Subramanian. Ma,Dravida Munnetra Kazhagam,80194,29408,Saidai Duraisamy
+Tamil Nadu,23,Saidapet,2016,Subramanian. Ma,Dravida Munnetra Kazhagam,79279,16255,Ponnayan.C
+Tamil Nadu,23,Saidapet,2011,Senthamizhan.G,All India Anna Dravida Munnetra Kazhagam,79856,12071,Magesh Kumaar.M
+Tamil Nadu,24,Thiyagarayanagar,2026,Anand N,Tamilaga Vettri Kazhagam,51632,13027,Sathiyanarayanan B
+Tamil Nadu,24,Thiyagarayanagar,2021,Karunanithi J,Dravida Munnetra Kazhagam,56035,137,Sathiyanaarayanan B
+Tamil Nadu,24,Thiyagarayanagar,2016,Sathyanarayanan.B,All India Anna Dravida Munnetra Kazhagam,53207,3155,Dr.N.S. Kanimozhi
+Tamil Nadu,24,Thiyagarayanagar,2011,Kalairajan V P,All India Anna Dravida Munnetra Kazhagam,75883,32462,Chellakumar A
+Tamil Nadu,25,Mylapore,2026,Venkataramanan. P,Tamilaga Vettri Kazhagam,70070,28972,Velu. Dha
+Tamil Nadu,25,Mylapore,2021,Velu. Dha,Dravida Munnetra Kazhagam,68392,12633,Nataraj.R
+Tamil Nadu,25,Mylapore,2016,Nataraj.R Ips (Rtd),All India Anna Dravida Munnetra Kazhagam,68176,14728,Karate Thiagarajan.R
+Tamil Nadu,25,Mylapore,2011,Rajalakshmi R,All India Anna Dravida Munnetra Kazhagam,80063,29204,Thangkabalu K V
+Tamil Nadu,26,Velachery,2026,Kumar. R,Tamilaga Vettri Kazhagam,80430,33305,Ashok. M.K
+Tamil Nadu,26,Velachery,2021,Jmh. Aassan Maulaana,Indian National Congress,68493,4352,M.K. Ashok
+Tamil Nadu,26,Velachery,2016,Vagai Chanderasekar,Dravida Munnetra Kazhagam,70139,8872,C Munusamy
+Tamil Nadu,26,Velachery,2011,Ashok M.K.,All India Anna Dravida Munnetra Kazhagam,82145,31720,Jayaraman M
+Tamil Nadu,27,Shozhinganallur,2026,Ecr P Saravanan,Tamilaga Vettri Kazhagam,220382,96780,S. Aravind Ramesh
+Tamil Nadu,27,Shozhinganallur,2021,S. Aravindramesh,Dravida Munnetra Kazhagam,171558,35405,K.P. Kandan
+Tamil Nadu,27,Shozhinganallur,2016,Aravind Ramesh S,Dravida Munnetra Kazhagam,147014,14913,Sundaram N
+Tamil Nadu,27,Shozhinganallur,2011,K.P. Kandan,All India Anna Dravida Munnetra Kazhagam,145385,66972,S.S. Balaji
+Tamil Nadu,28,Alandur,2026,M. Harish,Tamilaga Vettri Kazhagam,112205,29609,T.M. Anbarasan
+Tamil Nadu,28,Alandur,2021,T.M. Anbarasan,Dravida Munnetra Kazhagam,116785,40571,B. Valarmathi
+Tamil Nadu,28,Alandur,2016,T.M. Anbarasan,Dravida Munnetra Kazhagam,96877,19169,S. Ramachandran
+Tamil Nadu,28,Alandur,2011,S. Ramachandran,Desiya Murpokku Dravida Kazhagam,76537,5754,Dr. K. Ghayathri Devi
+Tamil Nadu,29,Sriperumbudur,2026,Thennarasu.K,Tamilaga Vettri Kazhagam,147611,54246,K. Selvaperunthagai
+Tamil Nadu,29,Sriperumbudur,2021,Selvaperunthagai,Indian National Congress,115353,10879,Palani
+Tamil Nadu,29,Sriperumbudur,2016,Palani.K,All India Anna Dravida Munnetra Kazhagam,101001,10716,Selvaperunthagai.K
+Tamil Nadu,29,Sriperumbudur,2011,R. Perumal,All India Anna Dravida Munnetra Kazhagam,101751,40932,D. Yasodha
+Tamil Nadu,30,Pallavaram,2026,J. Kamatchi,Tamilaga Vettri Kazhagam,133611,54693,D. Murugesan
+Tamil Nadu,30,Pallavaram,2021,Karunanithi,Dravida Munnetra Kazhagam,126427,37783,Rajendran
+Tamil Nadu,30,Pallavaram,2016,I Karunanithi,Dravida Munnetra Kazhagam,112891,22165,C.R Saraswathi
+Tamil Nadu,30,Pallavaram,2011,P. Dhansingh,All India Anna Dravida Munnetra Kazhagam,105631,17374,T. M. Anbarasan
+Tamil Nadu,31,Tambaram,2026,D. Sarathkumar,Tamilaga Vettri Kazhagam,118967,35621,R.S. Kiruthika Devi
+Tamil Nadu,31,Tambaram,2021,Raja.S.R,Dravida Munnetra Kazhagam,116840,36824,Chinnaiyah.T.K.M
+Tamil Nadu,31,Tambaram,2016,Raja S R,Dravida Munnetra Kazhagam,101835,14445,Rajendran C
+Tamil Nadu,31,Tambaram,2011,T. K. M. Chinneyah,All India Anna Dravida Munnetra Kazhagam,91702,13984,S. R. Raja
+Tamil Nadu,32,Chengalpattu,2026,S. Thiyagarajan,Tamilaga Vettri Kazhagam,137136,35641,Karthik Dhandapani
+Tamil Nadu,32,Chengalpattu,2021,Varalakshmi.M,Dravida Munnetra Kazhagam,130573,26665,Gajendran.M
+Tamil Nadu,32,Chengalpattu,2016,Varalakshmi.M,Dravida Munnetra Kazhagam,112675,26292,Kamalakkannan.R
+Tamil Nadu,32,Chengalpattu,2011,D. Murugesan,Desiya Murpokku Dravida Kazhagam,83297,291,V. G. Rangasamy
+Tamil Nadu,33,Thiruporur,2026,B. Vijayaraj,Tamilaga Vettri Kazhagam,110095,39351,R. Panneerdoss
+Tamil Nadu,33,Thiruporur,2021,S.S. Balaji,Viduthalai Chiruthaigal Katchi,93954,1947,Arumugam.K
+Tamil Nadu,33,Thiruporur,2016,Kothandapani. M,All India Anna Dravida Munnetra Kazhagam,70215,950,Viswanathan. V
+Tamil Nadu,33,Thiruporur,2011,K. Manoharan,All India Anna Dravida Munnetra Kazhagam,84169,18288,K. Arumugam
+Tamil Nadu,34,Cheyyur,2026,Rajasekar. E,All India Anna Dravida Munnetra Kazhagam,63809,5668,Mohan Raja.M.G.K
+Tamil Nadu,34,Cheyyur,2021,Babu M,Viduthalai Chiruthaigal Katchi,82750,4042,Kanitha S
+Tamil Nadu,34,Cheyyur,2016,Arasu R T,Dravida Munnetra Kazhagam,63446,304,Munusamy A
+Tamil Nadu,34,Cheyyur,2011,V. S . Raji,All India Anna Dravida Munnetra Kazhagam,78307,26584,D. Parventhan
+Tamil Nadu,35,Madurantakam,2026,Maragatham Kumaravel,Tamilaga Vettri Kazhagam (by-election),,,
+Tamil Nadu,35,Madurantakam,2026,Maragatham Kumaravel.K,All India Anna Dravida Munnetra Kazhagam,69284,7194,Ezhil Katharine Ezhilmalai
+Tamil Nadu,35,Madurantakam,2021,Maragatham. K,All India Anna Dravida Munnetra Kazhagam,86646,3570,Sathya. C.E
+Tamil Nadu,35,Madurantakam,2016,S. Pugazhenthi,Dravida Munnetra Kazhagam,73693,2957,C.K. Thamizharasan
+Tamil Nadu,35,Madurantakam,2011,S. Kanitha,All India Anna Dravida Munnetra Kazhagam,79256,18494,Dr.K. Jayakumar
+Tamil Nadu,36,Uthiramerur,2026,Munirathinam.J,Tamilaga Vettri Kazhagam,84917,14223,Sundar.K
+Tamil Nadu,36,Uthiramerur,2021,Sundar K,Dravida Munnetra Kazhagam,93427,1622,Somasundaram V
+Tamil Nadu,36,Uthiramerur,2016,Sundar.K,Dravida Munnetra Kazhagam,85513,12156,Ganesan.P
+Tamil Nadu,36,Uthiramerur,2011,P. Ganesan,All India Anna Dravida Munnetra Kazhagam,86912,13766,Ponkumar
+Tamil Nadu,37,Kancheepuram,2026,R.V. Ranjithkumar,Tamilaga Vettri Kazhagam,91350,15488,V. Somasundaram
+Tamil Nadu,37,Kancheepuram,2021,C.V.M.P. Ezhailzrasan,Dravida Munnetra Kazhagam,102712,11595,P. Magesh Kumar
+Tamil Nadu,37,Kancheepuram,2016,C.V.M.P. Ezhilarasan,Dravida Munnetra Kazhagam,90533,7548,T. Mythili
+Tamil Nadu,37,Kancheepuram,2011,V. Somasundaram,All India Anna Dravida Munnetra Kazhagam,102710,25717,P. S. Ulagarakshagan
+Tamil Nadu,38,Arakkonam,2026,V. Gandhiraj,Tamilaga Vettri Kazhagam,73776,23121,Ezhil Caroline
+Tamil Nadu,38,Arakkonam,2021,S. Ravi,All India Anna Dravida Munnetra Kazhagam,85399,27169,Gowthama Sannah.J
+Tamil Nadu,38,Arakkonam,2016,Ravi S,All India Anna Dravida Munnetra Kazhagam,68176,4161,Rajkumar N
+Tamil Nadu,38,Arakkonam,2011,S. Ravi,All India Anna Dravida Munnetra Kazhagam,79409,26237,S. Sellapandian
+Tamil Nadu,39,Sholingur,2026,G. Kapil,Tamilaga Vettri Kazhagam,84506,5686,K. Saravanan
+Tamil Nadu,39,Sholingur,2021,A.M. Munirathinam,Indian National Congress,110228,26698,A.M. Krishnan
+Tamil Nadu,39,Sholingur,2016,Parthiban.N.G,All India Anna Dravida Munnetra Kazhagam,77651,9732,Munirathinam.A.M
+Tamil Nadu,39,Sholingur,2011,P.R. Manokar,Desiya Murpokku Dravida Kazhagam,69963,9038,A.M. Muniratinam
+Tamil Nadu,40,Katpadi,2026,Dr M Sudhakar,Tamilaga Vettri Kazhagam,69868,5870,V. Ramu
+Tamil Nadu,40,Katpadi,2021,Duraimurugan,Dravida Munnetra Kazhagam,85140,746,V Ramu
+Tamil Nadu,40,Katpadi,2016,Duraimurugan,Dravida Munnetra Kazhagam,90534,23946,Appu S.R.K
+Tamil Nadu,40,Katpadi,2011,Duraimurugan,Dravida Munnetra Kazhagam,75064,2973,Appu S.R.K.(A) Radhakrishnan.S.
+Tamil Nadu,41,Ranipet,2026,Thahira,Tamilaga Vettri Kazhagam,91149,5787,R. Gandhi
+Tamil Nadu,41,Ranipet,2021,R. Gandhi,Dravida Munnetra Kazhagam,103291,16498,S.M. Sugumar
+Tamil Nadu,41,Ranipet,2016,Gandhi.R,Dravida Munnetra Kazhagam,81724,7896,Elumalai. C
+Tamil Nadu,41,Ranipet,2011,A. Mohammed John,All India Anna Dravida Munnetra Kazhagam,83834,14201,Gandhi.R
+Tamil Nadu,42,Arcot,2026,S.M. Sukumar,All India Anna Dravida Munnetra Kazhagam,105608,42720,G. Vijay Mohan
+Tamil Nadu,42,Arcot,2021,J.L. Eswarappan,Dravida Munnetra Kazhagam,103885,19958,Elavazagan.K.L
+Tamil Nadu,42,Arcot,2016,Eswarappan J L,Dravida Munnetra Kazhagam,84182,11091,Ramadoss.K.V
+Tamil Nadu,42,Arcot,2011,R. Srinivasan,All India Anna Dravida Munnetra Kazhagam,93258,19253,K.L. Elavazagan
+Tamil Nadu,43,Vellore,2026,M.M. Vinoth Kannan,Tamilaga Vettri Kazhagam,73032,6777,P. Karthikeyan
+Tamil Nadu,43,Vellore,2021,Karthikeyan .P,Dravida Munnetra Kazhagam,84299,9181,Appu S.R.K
+Tamil Nadu,43,Vellore,2016,Karthikeyan,Dravida Munnetra Kazhagam,88264,26210,Harun Rasheed
+Tamil Nadu,43,Vellore,2011,Vijay. Dr.V.S.,All India Anna Dravida Munnetra Kazhagam,71522,15176,Gnanasekaran.C.
+Tamil Nadu,44,Anaikattu,2026,D. Velazhagan,All India Anna Dravida Munnetra Kazhagam,76302,7081,A.P. Nandakumar
+Tamil Nadu,44,Anaikattu,2021,A.P. Nandakumar,Dravida Munnetra Kazhagam,95159,6360,D. Velazhagan
+Tamil Nadu,44,Anaikattu,2016,Nandakumar. A.P,Dravida Munnetra Kazhagam,77058,8768,Kalaiarasu. M
+Tamil Nadu,44,Anaikattu,2011,Kalaiarasu.M.,Pattali Makkal Katchi,80233,27903,Velu.V.B.
+Tamil Nadu,45,Kilvaithinankuppam,2026,Thenral Kumar. E,Tamilaga Vettri Kazhagam,74305,20255,Jegan Moorthy. M
+Tamil Nadu,45,Kilvaithinankuppam,2021,M. Jagan Moorthy,All India Anna Dravida Munnetra Kazhagam,84579,10582,K Seetharaman
+Tamil Nadu,45,Kilvaithinankuppam,2016,Loganathan.G,All India Anna Dravida Munnetra Kazhagam,75612,9746,Amalu V
+Tamil Nadu,45,Kilvaithinankuppam,2011,Thamizharasan.C.K,All India Anna Dravida Munnetra Kazhagam,72002,9760,Seetharaman.K
+Tamil Nadu,46,Gudiyattam,2026,K. Sindu,Tamilaga Vettri Kazhagam,82858,10097,K.B. Pradap
+Tamil Nadu,46,Gudiyattam,2021,Amulu.V,Dravida Munnetra Kazhagam,100412,6901,Paritha.G
+Tamil Nadu,46,Gudiyattam,2016,Jayanthi Padmanabhan .C,All India Anna Dravida Munnetra Kazhagam,94689,11470,K. Rajamarthandan
+Tamil Nadu,46,Gudiyattam,2011,K. Lingamuthu,Communist Party of India,79416,5842, K. Rajamarthandan
+Tamil Nadu,47,Vaniyambadi,2026,Syed Farooq Basha Ssb,Indian Union Muslim League,73181,2982,Syed Bhurhanudeen
+Tamil Nadu,47,Vaniyambadi,2021,G. Sendhil Kumar,All India Anna Dravida Munnetra Kazhagam,88018,4904,N. Mohammed Nayeem
+Tamil Nadu,47,Vaniyambadi,2016,Nilofer,All India Anna Dravida Munnetra Kazhagam,69588,14526,Syed Farooq
+Tamil Nadu,47,Vaniyambadi,2011,Sampath Kumar . Govi,All India Anna Dravida Munnetra Kazhagam,80563,18225,Abdul Basith .H
+Tamil Nadu,48,Ambur,2026,Vilwanathan. A.C.,Dravida Munnetra Kazhagam,74102,7131,Imthiyaz Pandarattudu Abdu
+Tamil Nadu,48,Ambur,2021,Vilwanathan.A.C,Dravida Munnetra Kazhagam,90476,20232,Nazar Mohamed.K
+Tamil Nadu,48,Ambur,2016,R.(E) Balasubramani,All India Anna Dravida Munnetra Kazhagam,79182,28006,V.R. Nazeer Ahmed
+Tamil Nadu,48,Ambur,2011,Aslam Basha.A,Manithaneya Makkal Katchi,60361,5091,Vijay Elanchezian.J
+Tamil Nadu,49,Jolarpet,2026,Veeramani K.C.,All India Anna Dravida Munnetra Kazhagam,78633,16083,Munisamy C
+Tamil Nadu,49,Jolarpet,2021,Devaraji.K.,Dravida Munnetra Kazhagam,89490,1091,Veeramani.K.C.
+Tamil Nadu,49,Jolarpet,2016,Veeramani.K.C.,All India Anna Dravida Munnetra Kazhagam,82525,10991,Kavitha.C
+Tamil Nadu,49,Jolarpet,2011,K.C. Veeramani,All India Anna Dravida Munnetra Kazhagam,86273,22936,G. Ponnusamy
+Tamil Nadu,50,Tiruppattur (Tirupathur),2026,Dr. Thirupathi. N,Tamilaga Vettri Kazhagam,105098,48263,Nallathambi. A
+Tamil Nadu,50,Tiruppattur (Tirupathur),2021,A. Nallathambi,Dravida Munnetra Kazhagam,96522,28240,T.K. Raja
+Tamil Nadu,50,Tiruppattur (Tirupathur),2016,Nallathambi. A,Dravida Munnetra Kazhagam,80791,7647,Kumar.T.T
+Tamil Nadu,50,Tiruppattur (Tirupathur),2011,K.G. Ramesh,All India Anna Dravida Munnetra Kazhagam,82895,21792,S. Rajendran
+Tamil Nadu,51,Uthangarai,2026,N Elaiyaraja,Tamilaga Vettri Kazhagam,70201,5198,T M Tamilselvam
+Tamil Nadu,51,Uthangarai,2021,T.M. Tamilselvam,All India Anna Dravida Munnetra Kazhagam,99675,28387,S. Arumugam
+Tamil Nadu,51,Uthangarai,2016,N. Manoranjitham,All India Anna Dravida Munnetra Kazhagam,69980,2613,S. Malathy
+Tamil Nadu,51,Uthangarai,2011,Manoranjitham,All India Anna Dravida Munnetra Kazhagam,90381,39158,Muniyammal
+Tamil Nadu,52,Bargur,2026,E.C. Govindarasan,All India Anna Dravida Munnetra Kazhagam,71240,4241,E. Muralidharan
+Tamil Nadu,52,Bargur,2021,Mathiazhagan D,Dravida Munnetra Kazhagam,97256,12614,Krishnan A
+Tamil Nadu,52,Bargur,2016,V. Rajendran,All India Anna Dravida Munnetra Kazhagam,80650,982,Govinddarasan.E.C
+Tamil Nadu,52,Bargur,2011,K.E. Krishnamurthi,All India Anna Dravida Munnetra Kazhagam,88711,29440,T.K. Raja
+Tamil Nadu,53,Krishnagiri,2026,Mukundhan.P,Tamilaga Vettri Kazhagam,89374,18844,Ashokkumar.K
+Tamil Nadu,53,Krishnagiri,2021,Ashokkumar.K,All India Anna Dravida Munnetra Kazhagam,96050,794,Senguttuvan.T
+Tamil Nadu,53,Krishnagiri,2016,T. Senguttuvan,Dravida Munnetra Kazhagam,87637,4891,V. Govindaraj
+Tamil Nadu,53,Krishnagiri,2011,K.P. Munusamy,All India Anna Dravida Munnetra Kazhagam,89776,29097,Syed Ghiyas Ul Haq
+Tamil Nadu,54,Veppanahalli,2026,Srinivasan.P.S,Dravida Munnetra Kazhagam,74691,138,Munusamy.K.P
+Tamil Nadu,54,Veppanahalli,2021,K.P. Munusamy,All India Anna Dravida Munnetra Kazhagam,94104,3054,P. Murugan
+Tamil Nadu,54,Veppanahalli,2016,Murugan P,Dravida Munnetra Kazhagam,88952,5228,Madhu A.V.M @ Hemnath M
+Tamil Nadu,54,Veppanahalli,2011,T. Senguttuvan,Dravida Munnetra Kazhagam,71471,7604,Kandan @ Murugesan.S.M
+Tamil Nadu,55,Hosur,2026,Balakrishnareddy. P,All India Anna Dravida Munnetra Kazhagam,109867,27803,Vendarkarasan.S
+Tamil Nadu,55,Hosur,2021,Prakaash Y,Dravida Munnetra Kazhagam,118231,12367,Jyothi S
+Tamil Nadu,55,Hosur,2016,Balakrishna Reddy P,All India Anna Dravida Munnetra Kazhagam,89510,22964,Gopinath K
+Tamil Nadu,55,Hosur,2011,K. Gopinath,Indian National Congress,65034,14152,S. John Timothy
+Tamil Nadu,56,Thalli,2026,Ramachandran. T,Communist Party of India,78283,5240,Dr. Nagesh Kumar. C
+Tamil Nadu,56,Thalli,2021,Ramachandran.T,Communist Party of India,120641,56226,Dr. NAGESH KUMAR.C
+Tamil Nadu,56,Thalli,2016,Y. Prakaash,Dravida Munnetra Kazhagam,74429,6245,T. Ramachandran
+Tamil Nadu,56,Thalli,2011,Ramachandran. T.,Communist Party of India,74353,6435,Prakaash. Y.
+Tamil Nadu,57,Palacodu,2026,Anbalagan. K.P.,All India Anna Dravida Munnetra Kazhagam,102807,39042,Gopi. R.
+Tamil Nadu,57,Palacodu,2021,Anbalagan.K.P.,All India Anna Dravida Munnetra Kazhagam,110070,28100,Murugan.P.K.
+Tamil Nadu,57,Palacodu,2016,Anbalagan. K.P.,All India Anna Dravida Munnetra Kazhagam,76143,5983,Murugan. P.K.
+Tamil Nadu,57,Palacodu,2011,Anbalagan K P,All India Anna Dravida Munnetra Kazhagam,94877,43213,Selvam V
+Tamil Nadu,58,Pennagaram,2026,Gajendran. S.,Tamilaga Vettri Kazhagam,81240,3165,Selvam. V.
+Tamil Nadu,58,Pennagaram,2021,Mani. G.K,Pattali Makkal Katchi,106123,21186,Inbasekaran. P.N.P
+Tamil Nadu,58,Pennagaram,2016,Inbasekaran. P.N.P.,Dravida Munnetra Kazhagam,76848,18446,Anbumani Ramadoss
+Tamil Nadu,58,Pennagaram,2011,Nanjappan N,Communist Party of India,80028,11543,Inbasekaran P N P
+Tamil Nadu,59,Dharmapuri,2026,Sowmiya Anbumani,Pattali Makkal Katchi,93713,20896,Sivan. M.
+Tamil Nadu,59,Dharmapuri,2021,Venkateshwaran.S.P.,Pattali Makkal Katchi,105630,26860,Subramani.P
+Tamil Nadu,59,Dharmapuri,2016,Subramani. P.,Dravida Munnetra Kazhagam,71056,9676,Elangovan. P.D.
+Tamil Nadu,59,Dharmapuri,2011,Baskar A,Desiya Murpokku Dravida Kazhagam,76943,4043,Santhamoorthy P
+Tamil Nadu,60,Pappireddipatti,2026,Maragatham Vetrivel,All India Anna Dravida Munnetra Kazhagam,101829,33114,Palaniappan. P
+Tamil Nadu,60,Pappireddipatti,2021,Govindasamy.A,All India Anna Dravida Munnetra Kazhagam,114507,36943,Prabhu Rajasekar.M
+Tamil Nadu,60,Pappireddipatti,2016,Palaniyappan. P,All India Anna Dravida Munnetra Kazhagam,74234,12713,Sathiyamoorthy. A
+Tamil Nadu,60,Pappireddipatti,2011,Palaniappan P,All India Anna Dravida Munnetra Kazhagam,76582,10489,Mullaiventhan V
+Tamil Nadu,61,Harur,2026,Sampathkumar. V,All India Anna Dravida Munnetra Kazhagam,75523,3329,Shanmugam. A
+Tamil Nadu,61,Harur,2021,Sampathkumar.V,All India Anna Dravida Munnetra Kazhagam,99061,30362,Kumar.A
+Tamil Nadu,61,Harur,2016,R. Murugan,All India Anna Dravida Munnetra Kazhagam,64568,11421,S. Rajendran
+Tamil Nadu,61,Harur,2011,Dillibabu P,Communist Party of India (Marxist),77703,26503,Nandhan B M
+Tamil Nadu,62,Chengam,2026,S. Velu,All India Anna Dravida Munnetra Kazhagam,87802,13278,K Bharathidhasan
+Tamil Nadu,62,Chengam,2021,Giri.M.P,Dravida Munnetra Kazhagam,108081,11570,Nainakannu.M.S
+Tamil Nadu,62,Chengam,2016,Giri .M.P,Dravida Munnetra Kazhagam,95939,12691,Dinagaran. M
+Tamil Nadu,62,Chengam,2011,Suresh@Sureshkumar.T,Desiya Murpokku Dravida Kazhagam,83722,11497,Selvaperunthagai.K
+Tamil Nadu,63,Tiruvannamalai,2026,Velu. E.V,Dravida Munnetra Kazhagam,88273,2455,Arul Arumugam
+Tamil Nadu,63,Tiruvannamalai,2021,E V Velu,Dravida Munnetra Kazhagam,137876,94673,S Thanigaivel
+Tamil Nadu,63,Tiruvannamalai,2016,E.V. Velu,Dravida Munnetra Kazhagam,116484,50348,K Rajan
+Tamil Nadu,63,Tiruvannamalai,2011,Velu E.V,Dravida Munnetra Kazhagam,84802,5126,Ramachandran.S
+Tamil Nadu,64,Kilpennathur,2026,Ramachandran.S,All India Anna Dravida Munnetra Kazhagam,90503,30465,Pitchandi.K
+Tamil Nadu,64,Kilpennathur,2021,K. Pitchandi,Dravida Munnetra Kazhagam,104675,26787,K. Selvakumar
+Tamil Nadu,64,Kilpennathur,2016,Pitchandi K,Dravida Munnetra Kazhagam,99070,34666,Selvamani K
+Tamil Nadu,64,Kilpennathur,2011,Aranganathan.A.K,All India Anna Dravida Munnetra Kazhagam,83663,4081,Pitchandi.K
+Tamil Nadu,65,Kalasapakkam,2026,Agri Krishnamurthy. S S,All India Anna Dravida Munnetra Kazhagam,89629,26740,Saravanan. P.S.T
+Tamil Nadu,65,Kalasapakkam,2021,Saravanan.P.S.T,Dravida Munnetra Kazhagam,94134,9222,Panneerselvam.V
+Tamil Nadu,65,Kalasapakkam,2016,Panneerselvam V,All India Anna Dravida Munnetra Kazhagam,84394,26414,Kumar G
+Tamil Nadu,65,Kalasapakkam,2011,Agri. Krishnamurti.S.S,All India Anna Dravida Munnetra Kazhagam,91833,38234,Vijayakumar.P.S
+Tamil Nadu,66,Polur,2026,Abishek. R,Tamilaga Vettri Kazhagam,67961,227,Saravanan. P
+Tamil Nadu,66,Polur,2021,Agri KRISHNAMURTHY. S S,All India Anna Dravida Munnetra Kazhagam,97732,9725,Sekaran. K.V
+Tamil Nadu,66,Polur,2016,Sekaran.K.V,Dravida Munnetra Kazhagam,66588,8273,Murugan.M
+Tamil Nadu,66,Polur,2011,Jayasudha.L,All India Anna Dravida Munnetra Kazhagam,92391,28545,Edirolimanian.G
+Tamil Nadu,67,Arani,2026,Jayasudha. L,All India Anna Dravida Munnetra Kazhagam,76735,5631,Mahalakshmi Govarthanan
+Tamil Nadu,67,Arani,2021,Sevoor Ramachandran. S,All India Anna Dravida Munnetra Kazhagam,102961,3128,S.S. Anbalagan
+Tamil Nadu,67,Arani,2016,S Ramachandran,All India Anna Dravida Munnetra Kazhagam,94074,7327,S Babu
+Tamil Nadu,67,Arani,2011,Babu Murugavel.R.M,Desiya Murpokku Dravida Kazhagam,88967,7966,Sivanandham.R
+Tamil Nadu,68,Cheyyar,2026,Mukkur N. Subramanian,All India Anna Dravida Munnetra Kazhagam,86680,21081,Dusi K Mohan
+Tamil Nadu,68,Cheyyar,2021,Jothi. O,Dravida Munnetra Kazhagam,102460,12271,Dusi. K. Mohan
+Tamil Nadu,68,Cheyyar,2016,Mohan K,All India Anna Dravida Munnetra Kazhagam,77766,8527,Dr. Vishnuprasad M K
+Tamil Nadu,68,Cheyyar,2011,Subramanian.N,All India Anna Dravida Munnetra Kazhagam,96180,25463,Vishnu Prasad.M.K.
+Tamil Nadu,69,Vandavasi,2026,Ambethkumar. S,Dravida Munnetra Kazhagam,63805,3333,Rani. P
+Tamil Nadu,69,Vandavasi,2021,Ambethkumar S,Dravida Munnetra Kazhagam,102064,35953,Murali S
+Tamil Nadu,69,Vandavasi,2016,S Ambethkumar,Dravida Munnetra Kazhagam,80206,18068,V Meganathan
+Tamil Nadu,69,Vandavasi,2011,Gunaseelan.V,All India Anna Dravida Munnetra Kazhagam,84529,12296,Kamalakkannan.J
+Tamil Nadu,70,Gingee,2026,Ganeshkumar A,Pattali Makkal Katchi,78201,12645,Gingee Masthan K S
+Tamil Nadu,70,Gingee,2021,Masthan K S,Dravida Munnetra Kazhagam,109625,35803,Rajendiran P
+Tamil Nadu,70,Gingee,2016,Masthan K S,Dravida Munnetra Kazhagam,88440,22057,Govindasamy A
+Tamil Nadu,70,Gingee,2011,Ganesh Kumar.A,Pattali Makkal Katchi,77026,1811,Sivalingam. R
+Tamil Nadu,71,Mailam,2026,Shanmugam C Ve,All India Anna Dravida Munnetra Kazhagam,82353,30041,Vijay Niranjan A
+Tamil Nadu,71,Mailam,2021,Sivakumar C,Pattali Makkal Katchi,81044,2230,Dr. MASILAMANI R
+Tamil Nadu,71,Mailam,2016,Masilamani R,Dravida Munnetra Kazhagam,70880,12306,Annadurai K
+Tamil Nadu,71,Mailam,2011,Nagarajan.P,All India Anna Dravida Munnetra Kazhagam,81656,20081,Prakash.R
+Tamil Nadu,72,Tindivanam,2026,Vanni Arasu,Viduthalai Chiruthaigal Katchi,63833,734,Arjunan. P
+Tamil Nadu,72,Tindivanam,2021,Arjunan P,All India Anna Dravida Munnetra Kazhagam,87152,9753,Seethapathy P
+Tamil Nadu,72,Tindivanam,2016,Seethapathy P,Dravida Munnetra Kazhagam,61879,101,Rajendran S P
+Tamil Nadu,72,Tindivanam,2011,Haridoss.D,All India Anna Dravida Munnetra Kazhagam,80553,15537,Sankar M.P
+Tamil Nadu,73,Vanur,2026,Gowtham D,Dravida Munnetra Kazhagam,68873,7034,Suresh P
+Tamil Nadu,73,Vanur,2021,Chakrapani M,All India Anna Dravida Munnetra Kazhagam,92219,21727,Vanni Arasu
+Tamil Nadu,73,Vanur,2016,Chakrapani M,All India Anna Dravida Munnetra Kazhagam,64167,10223,Mydili R
+Tamil Nadu,73,Vanur,2011,Janakiraman.I,All India Anna Dravida Munnetra Kazhagam,88834,25138,Pushparaj.S
+Tamil Nadu,74,Viluppuram,2026,Lakshmanan R,Dravida Munnetra Kazhagam,72982,4119,Mohanraj N
+Tamil Nadu,74,Viluppuram,2021,Lakshmanan R,Dravida Munnetra Kazhagam,102271,14868,SHANMUGAM C Ve
+Tamil Nadu,74,Viluppuram,2016,Shanmugam C Ve,All India Anna Dravida Munnetra Kazhagam,69421,22291,Ameer Abbas S M
+Tamil Nadu,74,Viluppuram,2011,Shanmugam.C.V,All India Anna Dravida Munnetra Kazhagam,90304,12097,Ponmudy.K
+Tamil Nadu,75,Vikravandi,2026,Sivakumar C,Pattali Makkal Katchi,69727,910,Vijai Vadivel A
+Tamil Nadu,75,Vikravandi,2021,Pugazhenthi N,Dravida Munnetra Kazhagam,93730,9573,Muthamilselvan R
+Tamil Nadu,75,Vikravandi,2016,Rathamani.K,Dravida Munnetra Kazhagam,63757,6912,Velu R
+Tamil Nadu,75,Vikravandi,2011,Ramamurthy.R,Communist Party of India (Marxist),78656,14897,Rathamani.K
+Tamil Nadu,76,Tirukkoyilur,2026,Palanisamy S,All India Anna Dravida Munnetra Kazhagam,73033,285,Vijay R Baranibalaaji
+Tamil Nadu,76,Tirukkoyilur,2021,K. Ponmudy,Dravida Munnetra Kazhagam,110980,59680,Vat. Kalivaradhan
+Tamil Nadu,76,Tirukkoyilur,2016,Ponmudy K,Dravida Munnetra Kazhagam,93837,41057,Gothandaraman G
+Tamil Nadu,76,Tirukkoyilur,2011,Venkatesan.L,Desiya Murpokku Dravida Kazhagam,78229,8791,Thangam. M
+Tamil Nadu,77,Ulundurpettai,2026,Vasanthavel G R,Dravida Munnetra Kazhagam,98471,2277,Kumaraguru R
+Tamil Nadu,77,Ulundurpettai,2021,Manikannan. A.J,Dravida Munnetra Kazhagam,115451,5256,Kumaraguru. R
+Tamil Nadu,77,Ulundurpettai,2016,R. Kumaraguru,All India Anna Dravida Munnetra Kazhagam,81973,4164,G.R. Vasanthavel
+Tamil Nadu,77,Ulundurpettai,2011,Kumaraguru.R,All India Anna Dravida Munnetra Kazhagam,114794,53508,Mohamedyousuf.M
+Tamil Nadu,78,Rishivandiyam,2026,Karthikeyan K,Dravida Munnetra Kazhagam,89711,4862,Ashok Kumar G
+Tamil Nadu,78,Rishivandiyam,2021,Karthikeyan K,Dravida Munnetra Kazhagam,113912,41728,Santhosh S A
+Tamil Nadu,78,Rishivandiyam,2016,Karthikeyan.K,Dravida Munnetra Kazhagam,92607,20503,Dhandapani.K
+Tamil Nadu,78,Rishivandiyam,2011,Vijaykant,Desiya Murpokku Dravida Kazhagam,91164,30795,Sivaraj.S
+Tamil Nadu,79,Sankarapuram,2026,Rakesh R,All India Anna Dravida Munnetra Kazhagam,80250,3440,Udhayasuriyan T
+Tamil Nadu,79,Sankarapuram,2021,Udhayasuriyan T,Dravida Munnetra Kazhagam,121186,45963,Dr. RAJA G
+Tamil Nadu,79,Sankarapuram,2016,Udhayasuriyan.T,Dravida Munnetra Kazhagam,90920,14528,Mohan P
+Tamil Nadu,79,Sankarapuram,2011,Mohan.P,All India Anna Dravida Munnetra Kazhagam,87522,12198,Udhayasuriyan.T
+Tamil Nadu,80,Kallakurichi,2026,Arul Vignesh C,Tamilaga Vettri Kazhagam,81132,798,Rajeevgandhi S
+Tamil Nadu,80,Kallakurichi,2021,Senthilkumar.M,All India Anna Dravida Munnetra Kazhagam,110643,25891,Manirathinem.K.I
+Tamil Nadu,80,Kallakurichi,2016,Prabhu A,All India Anna Dravida Munnetra Kazhagam,90108,4104,Kamaraj P
+Tamil Nadu,80,Kallakurichi,2011,K. Alaguvelu,All India Anna Dravida Munnetra Kazhagam,111249,59998,A.C. Pavarasu
+Tamil Nadu,81,Gangavalli,2026,Nallathambi. A,All India Anna Dravida Munnetra Kazhagam,73167,14404,Chinnadurai. K
+Tamil Nadu,81,Gangavalli,2021,A. Nallathambi,All India Anna Dravida Munnetra Kazhagam,89568,7361,J. Rekha Priyadharshini
+Tamil Nadu,81,Gangavalli,2016,Maruthamuthu.A,All India Anna Dravida Munnetra Kazhagam,74301,2262,Rekha Priyadharshini.J
+Tamil Nadu,81,Gangavalli,2011,Subha.R,Desiya Murpokku Dravida Kazhagam,72922,13465,Chinnadurai.K
+Tamil Nadu,82,Attur,2026,Jayasankaran. A.P.,All India Anna Dravida Munnetra Kazhagam,80843,15318,Selvabharathi. R.
+Tamil Nadu,82,Attur,2021,A.P. Jayasankaran,All India Anna Dravida Munnetra Kazhagam,95308,8257,K. Chinnadurai
+Tamil Nadu,82,Attur,2016,Chinnathambi R M,All India Anna Dravida Munnetra Kazhagam,82827,17334,Arthanari S K
+Tamil Nadu,82,Attur,2011,Madheswaran.S,All India Anna Dravida Munnetra Kazhagam,88036,29856,Arthanari.S.K.
+Tamil Nadu,83,Yercaud,2026,Usharani. P,All India Anna Dravida Munnetra Kazhagam,87772,2189,Lakshmi Janarthanan. J
+Tamil Nadu,83,Yercaud,2021,G. Chitra,All India Anna Dravida Munnetra Kazhagam,121561,25955,C. Tamilselvan
+Tamil Nadu,83,Yercaud,2016,Chitra.G,All India Anna Dravida Munnetra Kazhagam,100562,17394,Tamilselvan.C
+Tamil Nadu,83,Yercaud,2011,Perumal.C,All India Anna Dravida Munnetra Kazhagam,104221,37582,Tamilselvan.C.
+Tamil Nadu,84,Omalur,2026,Mani. R,All India Anna Dravida Munnetra Kazhagam,112246,14539,Adhiyamaan. R.V
+Tamil Nadu,84,Omalur,2021,R. Mani,All India Anna Dravida Munnetra Kazhagam,142488,55294,Rangarajan Mohan Kumaramangalam
+Tamil Nadu,84,Omalur,2016,Vetrivel.S,All India Anna Dravida Munnetra Kazhagam,89169,19956,Ammasi.S
+Tamil Nadu,84,Omalur,2011,Krishnan.C,All India Anna Dravida Munnetra Kazhagam,112102,46544,Tamizharasu.A
+Tamil Nadu,85,Mettur,2026,Venkatachalam. G,All India Anna Dravida Munnetra Kazhagam,86498,19105,Midhun Chakravarthy. M
+Tamil Nadu,85,Mettur,2021,Sadhasivam.S,Pattali Makkal Katchi,97055,656,Srinivasaperumal.S
+Tamil Nadu,85,Mettur,2016,Semmalai.S,All India Anna Dravida Munnetra Kazhagam,72751,6282,Parthiban.S.R
+Tamil Nadu,85,Mettur,2011,Parthiban.S.R.,Desiya Murpokku Dravida Kazhagam,75672,2594,Mani.G.K.
+Tamil Nadu,86,Edappadi,2026,Edappadi Palaniswami. K,All India Anna Dravida Munnetra Kazhagam,148933,98110,Premkumar. K
+Tamil Nadu,86,Edappadi,2021,Edappadi Palaniswami. K,All India Anna Dravida Munnetra Kazhagam,163154,93802,Sambathkumar. T
+Tamil Nadu,86,Edappadi,2016,Palaniswami. K,All India Anna Dravida Munnetra Kazhagam,98703,42022,Annadurai. N
+Tamil Nadu,86,Edappadi,2011,Palaniswami.K,All India Anna Dravida Munnetra Kazhagam,104586,34738,Karthe.M
+Tamil Nadu,87,Sankari,2026,Vetrivel. S,All India Anna Dravida Munnetra Kazhagam,87342,9517,Senthilkumar. K
+Tamil Nadu,87,Sankari,2021,S. Sundararajan,All India Anna Dravida Munnetra Kazhagam,115472,20045,K.M. Rajesh
+Tamil Nadu,87,Sankari,2016,Raja.S,All India Anna Dravida Munnetra Kazhagam,96202,37374,Rajeswaran.T.K
+Tamil Nadu,87,Sankari,2011,Vijayalakshmi Palanisamy.P,All India Anna Dravida Munnetra Kazhagam,105502,35079,Veerapandi S. Arumugam
+Tamil Nadu,88,Salem West,2026,Lakshmanan.S,Tamilaga Vettri Kazhagam,120407,74867,Karthe.M
+Tamil Nadu,88,Salem West,2021,Arul. R,Pattali Makkal Katchi,105483,21499,Rajendran. A
+Tamil Nadu,88,Salem West,2016,Venkatachalam.G,All India Anna Dravida Munnetra Kazhagam,80755,7247,Panneer Selvam.C.
+Tamil Nadu,88,Salem West,2011,Venkatachalam.G,All India Anna Dravida Munnetra Kazhagam,95935,27661,Rajendran.R
+Tamil Nadu,89,Salem North,2026,Sivakumar. K,Tamilaga Vettri Kazhagam,85710,14034,Rajendran. R
+Tamil Nadu,89,Salem North,2021,R. Rajendran,Dravida Munnetra Kazhagam,93432,7588,G. Venkatachalam
+Tamil Nadu,89,Salem North,2016,Rajendran.R,Dravida Munnetra Kazhagam,86583,9873,Saravanan.K.R.S
+Tamil Nadu,89,Salem North,2011,Alagapuram R Mohanraj,Desiya Murpokku Dravida Kazhagam,88956,29365,Jayaprakash G
+Tamil Nadu,90,Salem South,2026,Vijay Tamilan Parthiban. A,Tamilaga Vettri Kazhagam,91371,33369,Loganathan. M
+Tamil Nadu,90,Salem South,2021,E. Balasubramanian,All India Anna Dravida Munnetra Kazhagam,97506,22609,A.S. Saravanan
+Tamil Nadu,90,Salem South,2016,Sakthivel A B,All India Anna Dravida Munnetra Kazhagam,101696,30453,Gunasekaran M
+Tamil Nadu,90,Salem South,2011,Selvaraju.M.K.,All India Anna Dravida Munnetra Kazhagam,112691,60215,Sivalingam.S.R.
+Tamil Nadu,91,Veerapandi,2026,Palanivel. M.S,Tamilaga Vettri Kazhagam,79907,4071,Sri Balaji Sugumar. S
+Tamil Nadu,91,Veerapandi,2021,M. Rajamuthu,All India Anna Dravida Munnetra Kazhagam,111682,19895,A.K. Tharun
+Tamil Nadu,91,Veerapandi,2016,Manonmani.P,All India Anna Dravida Munnetra Kazhagam,94792,14481,Rajendran. A
+Tamil Nadu,91,Veerapandi,2011,Selvam.S.K,All India Anna Dravida Munnetra Kazhagam,100155,26498,Rajendran.A.
+Tamil Nadu,92,Rasipuram,2026,Logesh Tamilselvan D,Tamilaga Vettri Kazhagam,74808,14511,Premkumar S D
+Tamil Nadu,92,Rasipuram,2021,Mathiventhan M,Dravida Munnetra Kazhagam,90727,1952,SAROJA V. Dr
+Tamil Nadu,92,Rasipuram,2016,Saroja V. Dr,All India Anna Dravida Munnetra Kazhagam,86901,9631,Duraisamy V.P
+Tamil Nadu,92,Rasipuram,2011,Dhanapal.P,All India Anna Dravida Munnetra Kazhagam,90186,24717,Duraisamy.V.P
+Tamil Nadu,93,Senthamangalam,2026,P Chandrasekar,Tamilaga Vettri Kazhagam,68815,2655,C Chandrasekaran
+Tamil Nadu,93,Senthamangalam,2021,Ponnusamy K,Dravida Munnetra Kazhagam,90681,10493,Chandran S
+Tamil Nadu,93,Senthamangalam,2016,Chandrasekaran C,All India Anna Dravida Munnetra Kazhagam,91339,12333,Ponnusamy K
+Tamil Nadu,93,Senthamangalam,2011,Santhi.R,Desiya Murpokku Dravida Kazhagam,76637,8505,Ponnusamy.K
+Tamil Nadu,94,Namakkal,2026,Dilip C S,Tamilaga Vettri Kazhagam,79744,11008,Sridevi Mohan P S
+Tamil Nadu,94,Namakkal,2021,Ramalingam P,Dravida Munnetra Kazhagam,106494,27861,Baskar K.P.P.
+Tamil Nadu,94,Namakkal,2016,Baskar. K.P.P,All India Anna Dravida Munnetra Kazhagam,89076,13534,Chezhian. R
+Tamil Nadu,94,Namakkal,2011,Baskar.K.P.P.,All India Anna Dravida Munnetra Kazhagam,95579,35855,Devarasan.R.
+Tamil Nadu,95,Paramathi-Velur,2026,Sekar S,All India Anna Dravida Munnetra Kazhagam,61349,308,Moorthiy K S
+Tamil Nadu,95,Paramathi-Velur,2021,Sekar S,All India Anna Dravida Munnetra Kazhagam,86034,7662,Moorthiy K S
+Tamil Nadu,95,Paramathi-Velur,2016,Moorthiy K S,Dravida Munnetra Kazhagam,74418,818,Rajendhiran R
+Tamil Nadu,95,Paramathi-Velur,2011,Thaniyarasu.U,All India Anna Dravida Munnetra Kazhagam,82682,31018,Vadivel.C
+Tamil Nadu,96,Tiruchengodu,2026,Arunraj K G,Tamilaga Vettri Kazhagam,79500,28172,Srmt Sekar (A) Chandrasekar R
+Tamil Nadu,96,Tiruchengodu,2021,Eswaran E R,Dravida Munnetra Kazhagam,81688,2862,Saraswathi Pon
+Tamil Nadu,96,Tiruchengodu,2016,Saraswathi Pon,All India Anna Dravida Munnetra Kazhagam,73103,3390,Elangoavan Bar
+Tamil Nadu,96,Tiruchengodu,2011,Sampathkumar. P,Desiya Murpokku Dravida Kazhagam,78103,23945,Sundaram. M.R.
+Tamil Nadu,97,Kumarapalayam,2026,C. Vijayalakshmi,Tamilaga Vettri Kazhagam,81179,7696,P. Thangamani
+Tamil Nadu,97,Kumarapalayam,2021,Thangamani.P,All India Anna Dravida Munnetra Kazhagam,100800,31646,M. Venkatachalam
+Tamil Nadu,97,Kumarapalayam,2016,Thangamani P,All India Anna Dravida Munnetra Kazhagam,103032,47329,Yuvaraj P
+Tamil Nadu,97,Kumarapalayam,2011,Thangamani.P,All India Anna Dravida Munnetra Kazhagam,91077,26887,Selvaraju.G
+Tamil Nadu,98,Erode East,2026,M. Vijay Balaji,Tamilaga Vettri Kazhagam,69747,23966,Gopinath Palaniyappan
+Tamil Nadu,98,Erode East,2021,E. Thirumahan Everaa,Indian National Congress,67300,8904,M. Yuvaraja
+Tamil Nadu,98,Erode East,2016,Thennarasu K S,All India Anna Dravida Munnetra Kazhagam,64879,7794,Chandhirakumar V C
+Tamil Nadu,98,Erode East,2011,Chandhirakumar V.C,Desiya Murpokku Dravida Kazhagam,69166,10644,Muthusamy S
+Tamil Nadu,99,Erode West,2026,Ananth Moghan K.K.,Tamilaga Vettri Kazhagam,96836,22250,S. Muthusamy
+Tamil Nadu,99,Erode West,2021,Muthusamy S,Dravida Munnetra Kazhagam,100757,22089,Ramalingam K V
+Tamil Nadu,99,Erode West,2016,Ramalingam K.V.,All India Anna Dravida Munnetra Kazhagam,82297,4906,Muthusamy S
+Tamil Nadu,99,Erode West,2011,Ramalingam K.V,All India Anna Dravida Munnetra Kazhagam,90789,37868,Yuvaraja M
+Tamil Nadu,100,Modakkurichi,2026,D. Shanmugan,Tamilaga Vettri Kazhagam,60715,2430,S. Kirthika
+Tamil Nadu,100,Modakkurichi,2021,Saraswathi.C,Bharatiya Janata Party,78125,281,Subbulakshmi Jegadeesan
+Tamil Nadu,100,Modakkurichi,2016,V.P. Sivasubramani,All India Anna Dravida Munnetra Kazhagam,77067,2222,P. Sachidanandam
+Tamil Nadu,100,Modakkurichi,2011,Kittusamy R.N,All India Anna Dravida Munnetra Kazhagam,87705,40162,Palanisami R.M
+Tamil Nadu,101,Dharapuram,2026,P. Sathyabama,Tamilaga Vettri Kazhagam (by-election),,,
+Tamil Nadu,101,Dharapuram,2026,Sathyabama.P,All India Anna Dravida Munnetra Kazhagam,81100,16727,Indirani.T
+Tamil Nadu,101,Dharapuram,2021,Kayalvizhi N,Dravida Munnetra Kazhagam,89986,1393,Murugan L
+Tamil Nadu,101,Dharapuram,2016,Kalimuthu. V.S,Indian National Congress,83538,10017,Ponnusamy. K
+Tamil Nadu,101,Dharapuram,2011,Ponnusamy.K,All India Anna Dravida Munnetra Kazhagam,83856,15025,Jayanthi.R
+Tamil Nadu,102,Kangayam,2026,Nsn Nataraj,All India Anna Dravida Munnetra Kazhagam,71122,8133,Mani Gounder
+Tamil Nadu,102,Kangayam,2021,Saminathan.M.P,Dravida Munnetra Kazhagam,94197,7331,Ramalingam.A.S
+Tamil Nadu,102,Kangayam,2016,Thaniyarasu U,All India Anna Dravida Munnetra Kazhagam,83325,13135,Gopi P
+Tamil Nadu,102,Kangayam,2011,Nataraj. Nsn,All India Anna Dravida Munnetra Kazhagam,96005,41765,Videyal Sekar.S.
+Tamil Nadu,103,Perundurai,2026,Jayakumar. S,All India Anna Dravida Munnetra Kazhagam,70302,9693,Thoppu Venkatachalam (alias) N.D. Venkatachalam
+Tamil Nadu,103,Perundurai,2021,S. Jayakumar,All India Anna Dravida Munnetra Kazhagam,85125,14507,Kkc Balu
+Tamil Nadu,103,Perundurai,2016,Venkatachalam.N.D,All India Anna Dravida Munnetra Kazhagam,80292,12771,Samy.K.P (A) Mohanasundaram.P
+Tamil Nadu,103,Perundurai,2011,Venkatachalam.N.D,All India Anna Dravida Munnetra Kazhagam,89960,42167,Kkc Balu
+Tamil Nadu,104,Bhavani,2026,Karuppanan. K.C,All India Anna Dravida Munnetra Kazhagam,75577,7396,Balakrishnan
+Tamil Nadu,104,Bhavani,2021,Karuppanan.K.C,All India Anna Dravida Munnetra Kazhagam,100915,22523,Durairaj.K.P
+Tamil Nadu,104,Bhavani,2016,Karuppanan K C,All India Anna Dravida Munnetra Kazhagam,85748,24887,Sivakumar N
+Tamil Nadu,104,Bhavani,2011,Narayanan.P.G,All India Anna Dravida Munnetra Kazhagam,87121,28041,Mahendran.K.S
+Tamil Nadu,105,Anthiyur,2026,Haribaskar.P,All India Anna Dravida Munnetra Kazhagam,60042,1260,Sivabalan.M
+Tamil Nadu,105,Anthiyur,2021,Venkatachalam.A.G,Dravida Munnetra Kazhagam,79096,1275,Shanmugavel.K.S
+Tamil Nadu,105,Anthiyur,2016,E.M.R. Raja alias Rajakrishnan.K.R,All India Anna Dravida Munnetra Kazhagam,71575,5312,Venkatachalam A G
+Tamil Nadu,105,Anthiyur,2011,Ramanitharan.S.S,All India Anna Dravida Munnetra Kazhagam,78496,25254,Raaja.N.K.K.P
+Tamil Nadu,106,Gobichettipalayam,2026,Sengottaiyan.K.A,Tamilaga Vettri Kazhagam,82612,16620,Nallasivam.N
+Tamil Nadu,106,Gobichettipalayam,2021,Sengottaiyan K.A,All India Anna Dravida Munnetra Kazhagam,108608,28563,Manimaran G.V
+Tamil Nadu,106,Gobichettipalayam,2016,Sengottaiyan K.A,All India Anna Dravida Munnetra Kazhagam,96177,11223,Saravanan S.V
+Tamil Nadu,106,Gobichettipalayam,2011,Sengottaiyan K.A,All India Anna Dravida Munnetra Kazhagam,94872,41912,Sivaraj.N.S
+Tamil Nadu,107,Bhavanisagar,2026,V.P. Tamilselvi,Tamilaga Vettri Kazhagam,72391,4569,A. Bannari
+Tamil Nadu,107,Bhavanisagar,2021,A. Bannari,All India Anna Dravida Munnetra Kazhagam,99181,16008,P.L Sundaram
+Tamil Nadu,107,Bhavanisagar,2016,Eswaran.S,All India Anna Dravida Munnetra Kazhagam,83006,13104,Sathya.R
+Tamil Nadu,107,Bhavanisagar,2011,Sundaram P.L,Communist Party of India,82890,19403,Logeswari R
+Tamil Nadu,108,Udhagamandalam,2026,Bhojarajan.M,Bharatiya Janata Party,48488,976,Ibrahim.R
+Tamil Nadu,108,Udhagamandalam,2021,R. Ganesh,Indian National Congress,65530,5348,M. Bhojarajan
+Tamil Nadu,108,Udhagamandalam,2016,R. Ganesh,Indian National Congress,67747,10418,Vinoth
+Tamil Nadu,108,Udhagamandalam,2011,Budhichandhiran,All India Anna Dravida Munnetra Kazhagam,61605,7545,Ganesh.R
+Tamil Nadu,109,Gudalur,2026,Dhravidamani.M,Dravida Munnetra Kazhagam,65590,22833,Pon. Jayaseelan
+Tamil Nadu,109,Gudalur,2021,Pon. Jayaseelan,All India Anna Dravida Munnetra Kazhagam,64496,1945,S. Kasilingam
+Tamil Nadu,109,Gudalur,2016,M. Thiravidamani,Dravida Munnetra Kazhagam,62128,13379,S. Kalaiselvan
+Tamil Nadu,109,Gudalur,2011,Thiravidamani.M,Dravida Munnetra Kazhagam,66871,27374,Selvaraj.S
+Tamil Nadu,110,Coonoor,2026,M. Raju,Dravida Munnetra Kazhagam,50470,8099,A. Ramu
+Tamil Nadu,110,Coonoor,2021,K. Ramachandran,Dravida Munnetra Kazhagam,61820,4105,D. Vinoth
+Tamil Nadu,110,Coonoor,2016,A. Ramu,All India Anna Dravida Munnetra Kazhagam,61650,3710,B. M. Mubarak
+Tamil Nadu,110,Coonoor,2011,Ramachandran.K,Dravida Munnetra Kazhagam,61302,9292,Bellie.A
+Tamil Nadu,111,Mettuppalayam,2026,Sunilanand,Tamilaga Vettri Kazhagam,75664,7768,Smt. Kavitha Kalyanasundaram
+Tamil Nadu,111,Mettuppalayam,2021,Selvaraj A K,All India Anna Dravida Munnetra Kazhagam,105231,2456,Shanmugasundaram T R
+Tamil Nadu,111,Mettuppalayam,2016,Chinnaraj.O.K,All India Anna Dravida Munnetra Kazhagam,93595,16114,Surendran. S.
+Tamil Nadu,111,Mettuppalayam,2011,Chinnaraj O K,All India Anna Dravida Munnetra Kazhagam,93700,25775,Arunkumar B
+Tamil Nadu,112,Avanashi,2026,Kamali.S,Tamilaga Vettri Kazhagam,84209,15373,Dr. L. Murugan
+Tamil Nadu,112,Avanashi,2021,P Dhanapal,All India Anna Dravida Munnetra Kazhagam,117284,50902,Athiyamaan Raju
+Tamil Nadu,112,Avanashi,2016,Dhanapal P,All India Anna Dravida Munnetra Kazhagam,93366,30674,Anandhan E
+Tamil Nadu,112,Avanashi,2011,Karuppasamy.M.A.,All India Anna Dravida Munnetra Kazhagam,103002,61411,Natarajan.A.R.
+Tamil Nadu,113,Tiruppur North,2026,V. Sathyabama,Tamilaga Vettri Kazhagam,131401,69992,M.S.M. Anandan
+Tamil Nadu,113,Tiruppur North,2021,Vijeyakumar.K.N,All India Anna Dravida Munnetra Kazhagam,113384,40102,RAVI (Alias) SUBRAMANIAN . M
+Tamil Nadu,113,Tiruppur North,2016,Vijayakumar Kn,All India Anna Dravida Munnetra Kazhagam,106717,37774,Saminathan M P
+Tamil Nadu,113,Tiruppur North,2011,Anandan.M.S.M,All India Anna Dravida Munnetra Kazhagam,113640,73271,Govindasamy. C
+Tamil Nadu,114,Tiruppur South,2026,Balamurugan. S,Tamilaga Vettri Kazhagam,73793,12901,Dineshkumar. N
+Tamil Nadu,114,Tiruppur South,2021,Selvaraj. K.,Dravida Munnetra Kazhagam,75535,4709,Gunasekaran. S.
+Tamil Nadu,114,Tiruppur South,2016,Gunasekaran S,All India Anna Dravida Munnetra Kazhagam,73351,15933,Selvaraj K
+Tamil Nadu,114,Tiruppur South,2011,Thangavel.K,Communist Party of India (Marxist),75424,38303,Senthilkumar K
+Tamil Nadu,115,Palladam,2026,K. Ramkumar,Tamilaga Vettri Kazhagam,121297,37897,K.P. Paramasivam
+Tamil Nadu,115,Palladam,2021,Anandan M S M,All India Anna Dravida Munnetra Kazhagam,126903,32691,Muthurathinam K
+Tamil Nadu,115,Palladam,2016,Natarajan. A,All India Anna Dravida Munnetra Kazhagam,111866,32174,Krishnamoorthy. S
+Tamil Nadu,115,Palladam,2011,Paramasivam.K.P,All India Anna Dravida Munnetra Kazhagam,118140,69776,Balasubramanian.K
+Tamil Nadu,116,Sulur,2026,Nm. Sukumar,Tamilaga Vettri Kazhagam,90531,4790,V.P. Kandasamy
+Tamil Nadu,116,Sulur,2021,Kandasamy V.P.,All India Anna Dravida Munnetra Kazhagam,118968,31932,PREMIER SELVAM (A)KALICHAMY M
+Tamil Nadu,116,Sulur,2016,R. Kanagaraj,All India Anna Dravida Munnetra Kazhagam,100977,36631,V.M.C. Manoharan
+Tamil Nadu,116,Sulur,2011,Thinakaran K,Desiya Murpokku Dravida Kazhagam,88680,29532,Eswaran E R
+Tamil Nadu,117,Kavundampalayam,2026,Kanimozhi Santhosh,Tamilaga Vettri Kazhagam,146466,42140,Arunkumar Prg
+Tamil Nadu,117,Kavundampalayam,2021,G. Arunkumar,All India Anna Dravida Munnetra Kazhagam,135669,9776,R. Krishnan
+Tamil Nadu,117,Kavundampalayam,2016,V.C. Arukutty,All India Anna Dravida Munnetra Kazhagam,110870,8025,R. Payya Gounder @ Krishnan
+Tamil Nadu,117,Kavundampalayam,2011,Arukutty V C,All India Anna Dravida Munnetra Kazhagam,137058,69260,Subramanian T P
+Tamil Nadu,118,Coimbatore North,2026,V. Sampathkumar,Tamilaga Vettri Kazhagam,92500,21992,Durai. Senthamil Selvan B.E
+Tamil Nadu,118,Coimbatore North,2021,Amman K. Arjunan,All India Anna Dravida Munnetra Kazhagam,81454,4001,Shanmugasundaram V.M
+Tamil Nadu,118,Coimbatore North,2016,P.R.G. Arun Kumar,All India Anna Dravida Munnetra Kazhagam,77540,7724,S. Meenalogu
+Tamil Nadu,118,Coimbatore North,2011,Malaravan T.,All India Anna Dravida Munnetra Kazhagam,93276,40098,Veeragopal M.
+Tamil Nadu,119,Thondamuthur,2026,S.P. Velumani,All India Anna Dravida Munnetra Kazhagam,93316,14725,Sathish Raju (alias) K.P.R. Sathish
+Tamil Nadu,119,Thondamuthur,2021,S.P. Velumani,All India Anna Dravida Munnetra Kazhagam,124225,41630,Karthikeya
+Tamil Nadu,119,Thondamuthur,2016,S.P. Velumani,All India Anna Dravida Munnetra Kazhagam,109519,64041,M.A. Kovai Syed @ Syed Mohammed
+Tamil Nadu,119,Thondamuthur,2011,Velumani S P,All India Anna Dravida Munnetra Kazhagam,99886,53203,Kandaswamy M N
+Tamil Nadu,120,Coimbatore South,2026,V Senthilbalaji,Dravida Munnetra Kazhagam,59724,2271,V. Senthilkumar
+Tamil Nadu,120,Coimbatore South,2021,Vanathi Srinivasan,Bharatiya Janata Party,53209,1728,Kamalhaasan
+Tamil Nadu,120,Coimbatore South,2016,K. Arjunan @ Amman Arjunan,All India Anna Dravida Munnetra Kazhagam,59788,17419,S. Mayura Jayakumar
+Tamil Nadu,120,Coimbatore South,2011,Doraiswamy R alias Challenger Dorai,All India Anna Dravida Munnetra Kazhagam,80637,27796,Pongalur Palanisamy N
+Tamil Nadu,121,Singanallur,2026,K.S. Sri Giri Prasath,Tamilaga Vettri Kazhagam,84163,19139,V. Srinidhi
+Tamil Nadu,121,Singanallur,2021,K.R Jayaram,All India Anna Dravida Munnetra Kazhagam,81244,10854,N Karthik
+Tamil Nadu,121,Singanallur,2016,N. Karthik,Dravida Munnetra Kazhagam,75459,5180,N. Singai Muthu
+Tamil Nadu,121,Singanallur,2011,Chinnasamy R,All India Anna Dravida Munnetra Kazhagam,89487,34326,Mayura S Jayakumar
+Tamil Nadu,122,Kinathukadavu,2026,Vignesh K,Tamilaga Vettri Kazhagam,99950,11710,Sabari Karthikeyan K.V.K.S
+Tamil Nadu,122,Kinathukadavu,2021,Damodaran.S,All India Anna Dravida Munnetra Kazhagam,101537,1095,Kuruchi Prabhakaran
+Tamil Nadu,122,Kinathukadavu,2016,A. Shanmugam,All India Anna Dravida Munnetra Kazhagam,89042,1332,Kurichi Prabhakaran
+Tamil Nadu,122,Kinathukadavu,2011,Damodaran S,All India Anna Dravida Munnetra Kazhagam,94123,30266,M. Kannappan
+Tamil Nadu,123,Pollachi,2026,K. Nithyanandhan,Dravida Munnetra Kazhagam,62013,4627,Pollachi V. Jayaraman
+Tamil Nadu,123,Pollachi,2021,Pollachi V. Jayaraman,All India Anna Dravida Munnetra Kazhagam,80567,1725,K. Dr. Varadharajan
+Tamil Nadu,123,Pollachi,2016,Pollachi V Jayaraman,All India Anna Dravida Munnetra Kazhagam,78553,13368,R. Tamilmani
+Tamil Nadu,123,Pollachi,2011,Muthukaruppannasamy M K,All India Anna Dravida Munnetra Kazhagam,81446,30308,Nithyanandhan. K
+Tamil Nadu,124,Valparai,2026,Kutty (alias) Sudhakar. A,Dravida Munnetra Kazhagam,54671,9371,Dr. Sridharan. A
+Tamil Nadu,124,Valparai,2021,Amulkandasami T K,All India Anna Dravida Munnetra Kazhagam,71672,12223,Arumugam M
+Tamil Nadu,124,Valparai,2016,V. Kasthuri Vasu,All India Anna Dravida Munnetra Kazhagam,69980,8244,T. Paulpandi
+Tamil Nadu,124,Valparai,2011,Arumugham M,Communist Party of India,61171,3421,Kovaithangam
+Tamil Nadu,125,Udumalaipettai,2026,Jayakumar M.,Dravida Munnetra Kazhagam,68549,2882,Radhakrishnan K.
+Tamil Nadu,125,Udumalaipettai,2021,K. Radhakrishnan,All India Anna Dravida Munnetra Kazhagam,96893,21895,K. Thennarasu
+Tamil Nadu,125,Udumalaipettai,2016,Radhakrishnan. K,All India Anna Dravida Munnetra Kazhagam,81817,5687,Muthu. Mu. Ka
+Tamil Nadu,125,Udumalaipettai,2011,Pollachi Jayaraman. V,All India Anna Dravida Munnetra Kazhagam,95477,44560,Ilamparrithi. T
+Tamil Nadu,126,Madathukulam,2026,R Jayaramakrishnan,Dravida Munnetra Kazhagam,70458,15968,C Shanmugavelu
+Tamil Nadu,126,Madathukulam,2021,C Mahendran,All India Anna Dravida Munnetra Kazhagam,84313,6438,R. Jayaramakrishnan
+Tamil Nadu,126,Madathukulam,2016,Jayaramakrishnan R,Dravida Munnetra Kazhagam,76619,1667,Manoharan K
+Tamil Nadu,126,Madathukulam,2011,C. Shanmugavelu,All India Anna Dravida Munnetra Kazhagam,78622,19669,M.P. Saminathan
+Tamil Nadu,127,Palani,2026,Ravimanoharan. K,All India Anna Dravida Munnetra Kazhagam,66986,693,Dr. Praveen Kumar. M
+Tamil Nadu,127,Palani,2021,Senthil Kumar I.P,Dravida Munnetra Kazhagam,108566,30056,Ravi Manoharan K
+Tamil Nadu,127,Palani,2016,Senthilkumar I P,Dravida Munnetra Kazhagam,100045,25586,Kumarasamy P
+Tamil Nadu,127,Palani,2011, Venugopalu. K.S.N,All India Anna Dravida Munnetra Kazhagam,82051,1754,Senthilkumar. I.P
+Tamil Nadu,128,Oddanchatram,2026,Sakkarapani. R,Dravida Munnetra Kazhagam,93099,43249,Vidiyal S. Sekar
+Tamil Nadu,128,Oddanchatram,2021,Sakkarapani R,Dravida Munnetra Kazhagam,109970,28742,Nataraj N.P
+Tamil Nadu,128,Oddanchatram,2016,Sakkarapani R,Dravida Munnetra Kazhagam,121715,65727,Kittusamy K
+Tamil Nadu,128,Oddanchatram,2011,Sakkarapani.R,Dravida Munnetra Kazhagam,87743,14933,Baalasubramani. P
+Tamil Nadu,129,Athoor,2026,I. Periasamy,Dravida Munnetra Kazhagam,106240,22368,N. Kalaiselvi
+Tamil Nadu,129,Athoor,2021,Periyasamy I,Dravida Munnetra Kazhagam,165809,135571,Thilagabama M
+Tamil Nadu,129,Athoor,2016,Periyasamy I,Dravida Munnetra Kazhagam,121738,27147,Viswanathan R Natham
+Tamil Nadu,129,Athoor,2011,Periyasamy.I,Dravida Munnetra Kazhagam,112751,53932,Balasubramani.S
+Tamil Nadu,130,Nilakkottai,2026,Ayyanar.R,Tamilaga Vettri Kazhagam,68580,2925,Nagajothi.S
+Tamil Nadu,130,Nilakkottai,2021,S. Thenmozhi,All India Anna Dravida Munnetra Kazhagam,91461,27618,K. Murugavelrajan
+Tamil Nadu,130,Nilakkottai,2016,Thangathurai R,All India Anna Dravida Munnetra Kazhagam,85507,14776,Anbazhagan M
+Tamil Nadu,130,Nilakkottai,2011,Ramasamy.A,Puthiya Tamilagam,75124,24714,Rajangam.K.
+Tamil Nadu,131,Natham,2026,Natham Viswanathan R,All India Anna Dravida Munnetra Kazhagam,85708,11869,Selvakumar K
+Tamil Nadu,131,Natham,2021,Natham.R. Viswanathan,All India Anna Dravida Munnetra Kazhagam,107762,11932,M.A. Andi Ambalam
+Tamil Nadu,131,Natham,2016,Andi Ambalam M.A,Dravida Munnetra Kazhagam,93822,2110,Shajahan S
+Tamil Nadu,131,Natham,2011,Viswanathan.R.,All India Anna Dravida Munnetra Kazhagam,94947,53089,Vijayan.K
+Tamil Nadu,132,Dindigul,2026,Senthilkumar. I.P,Dravida Munnetra Kazhagam,74489,1131,Nazeer Raja. G
+Tamil Nadu,132,Dindigul,2021,Sreenivasan.C,All India Anna Dravida Munnetra Kazhagam,90595,17747,Pandi.N
+Tamil Nadu,132,Dindigul,2016,Sreenivasan C,All India Anna Dravida Munnetra Kazhagam,91413,20719,Basheer Ahamed M
+Tamil Nadu,132,Dindigul,2011,Balabharathi.K.,Communist Party of India (Marxist),86932,39115,Paul Baskar .J
+Tamil Nadu,133,Vedasandur,2026,Saminathan. T,Dravida Munnetra Kazhagam,84948,10063,Paramasivam. V.P.B.
+Tamil Nadu,133,Vedasandur,2021,Gandhirajan S,Dravida Munnetra Kazhagam,106481,17553,Paramasivam V P B
+Tamil Nadu,133,Vedasandur,2016,Paramasivam V.P.B,All India Anna Dravida Munnetra Kazhagam,97555,19938,Sivasakthivel Gounder R
+Tamil Nadu,133,Vedasandur,2011,Palanichamy. S.,All India Anna Dravida Munnetra Kazhagam,104511,50712,Dhandapani. M.
+Tamil Nadu,134,Aravakurichi,2026,Elango. R,Dravida Munnetra Kazhagam,70827,19382,Karthikeyan. P
+Tamil Nadu,134,Aravakurichi,2021,Elango. R,Dravida Munnetra Kazhagam,93369,24816,Annamalai. K
+Tamil Nadu,134,Aravakurichi,2011,Pallanishamy.K.C,Dravida Munnetra Kazhagam,72831,4541,Senthilnathan.V
+Tamil Nadu,135,Karur,2026,M.R. Vijayabhaskar,All India Anna Dravida Munnetra Kazhagam,71542,1821,Mathiyalagan V.P
+Tamil Nadu,135,Karur,2021,Senthilbalaji V,Dravida Munnetra Kazhagam,101757,12448,Vijayabhaskar. M.R
+Tamil Nadu,135,Karur,2016,Vijayabhaskar .M.R,All India Anna Dravida Munnetra Kazhagam,81936,441,Subramanian . Bank .K
+Tamil Nadu,135,Karur,2011,V. Senthil Balaji,All India Anna Dravida Munnetra Kazhagam,99738,44145,S. Jothi Mani
+Tamil Nadu,136,Krishnarayapuram,2026,Sathya. M,Tamilaga Vettri Kazhagam,62378,3503,Dr. Dhivya. S
+Tamil Nadu,136,Krishnarayapuram,2021,Sivagama Sundari.K,Dravida Munnetra Kazhagam,96540,31625,Muthukumar
+Tamil Nadu,136,Krishnarayapuram,2016,M. Geetha,All India Anna Dravida Munnetra Kazhagam,83977,35301,V. K. Aiyyar
+Tamil Nadu,136,Krishnarayapuram,2011,Kamaraj.S,All India Anna Dravida Munnetra Kazhagam,83145,22509,Kamaraj.P
+Tamil Nadu,137,Kulithalai,2026,Suriyanur. A. Chandran,Dravida Munnetra Kazhagam,68138,579,G. Balasubramani
+Tamil Nadu,137,Kulithalai,2021,R. Manickam,Dravida Munnetra Kazhagam,100829,23540,N.R. Chandrasekar
+Tamil Nadu,137,Kulithalai,2016,Ramar .E,Dravida Munnetra Kazhagam,89923,11896,Chandrasekaran .R
+Tamil Nadu,137,Kulithalai,2011,Pappasundaram.A,All India Anna Dravida Munnetra Kazhagam,87459,22473,Manickam.R
+Tamil Nadu,138,Manapparai,2026,R. Kathiravan,Tamilaga Vettri Kazhagam,83041,1426,Dr. Pl. Vijayakumar
+Tamil Nadu,138,Manapparai,2021,Abdul Samad P,Dravida Munnetra Kazhagam,98077,12243,Chandrasekar.R
+Tamil Nadu,138,Manapparai,2016,Chandrasekar R,All India Anna Dravida Munnetra Kazhagam,91399,18277,Mohamed Nizam M A
+Tamil Nadu,138,Manapparai,2011,Chandra Sekar R,All India Anna Dravida Munnetra Kazhagam,81020,28299,Ponnusamy K
+Tamil Nadu,139,Srirangam,2026,Ramesh,Tamilaga Vettri Kazhagam,103235,33590,S. Durairaj
+Tamil Nadu,139,Srirangam,2021,Palaniyandi.M,Dravida Munnetra Kazhagam,113904,19915,KuPa Krishnan
+Tamil Nadu,139,Srirangam,2016,Valarmathi.S,All India Anna Dravida Munnetra Kazhagam,108400,14409,Palaniyandi.M
+Tamil Nadu,139,Srirangam,2011,J Jayalalithaa,All India Anna Dravida Munnetra Kazhagam,105328,41848,N Anand
+Tamil Nadu,140,Tiruchirappalli West,2026,K.N. Nehru,Dravida Munnetra Kazhagam,88235,4786,G. Ramamoorthi
+Tamil Nadu,140,Tiruchirappalli West,2021,K.N. Nehru,Dravida Munnetra Kazhagam,118133,85109,V. Padmanathan
+Tamil Nadu,140,Tiruchirappalli West,2016,Nehru.K.N,Dravida Munnetra Kazhagam,92049,28415,Manoharan.R
+Tamil Nadu,140,Tiruchirappalli West,2011,N. Mariam Pitchai,All India Anna Dravida Munnetra Kazhagam,77492,7179,K.N. Nehru
+Tamil Nadu,141,Tiruchirappalli East,2026,C. Joseph Vijay,Tamilaga Vettri Kazhagam,91381,27416,S. Inigo Irudayaraj
+Tamil Nadu,141,Tiruchirappalli East,2021,S. Inigo Irudayaraj,Dravida Munnetra Kazhagam,94302,53797,N. Vellamandi Natarajan
+Tamil Nadu,141,Tiruchirappalli East,2016,Natarajan .N.,All India Anna Dravida Munnetra Kazhagam,79938,21894,Jerome Arockiaraj .G.
+Tamil Nadu,141,Tiruchirappalli East,2011,Manoharan R,All India Anna Dravida Munnetra Kazhagam,83046,20626,Anbil Periyasamy
+Tamil Nadu,142,Thiruverumbur,2026,Vijayakumar (A) Navalpattu S. Viji,Tamilaga Vettri Kazhagam,89837,8705,Anbil Mahesh Poyyamozhi
+Tamil Nadu,142,Thiruverumbur,2021,Anbil Mahesh Poyyamozhi,Dravida Munnetra Kazhagam,105424,49697,P Kumar
+Tamil Nadu,142,Thiruverumbur,2016,Anbil Mahesh Poyyamozhi,Dravida Munnetra Kazhagam,85950,16695,Kalaichelvan.D
+Tamil Nadu,142,Thiruverumbur,2011,S. Senthilkumar,Desiya Murpokku Dravida Kazhagam,71356,4205,K.N. Seharan
+Tamil Nadu,143,Lalgudi,2026,Leemarose Martin,All India Anna Dravida Munnetra Kazhagam,60795,2739,Ku Pa Krishnan
+Tamil Nadu,143,Lalgudi,2021,A. Soundarapandian,Dravida Munnetra Kazhagam,84914,16949,D.R. Dharmaraj
+Tamil Nadu,143,Lalgudi,2016,Soundarapandian A,Dravida Munnetra Kazhagam,77946,3837,Vijayamurthy M
+Tamil Nadu,143,Lalgudi,2011,Soundarapandian.A,Dravida Munnetra Kazhagam,65363,7155,Sendhureswaran.A.D
+Tamil Nadu,144,Manachanallur,2026,Kathiravan. S,Dravida Munnetra Kazhagam,81447,12364,V. Saravanan
+Tamil Nadu,144,Manachanallur,2021,S. Kathiravan,Dravida Munnetra Kazhagam,116334,59618,M. Paranjothi
+Tamil Nadu,144,Manachanallur,2016,Parameswari. M,All India Anna Dravida Munnetra Kazhagam,83083,7522,Ganesan. S
+Tamil Nadu,144,Manachanallur,2011,Poonachi. T.P.,All India Anna Dravida Munnetra Kazhagam,83105,19190,Selvaraj. N
+Tamil Nadu,145,Musiri,2026,M. Vignesh,Tamilaga Vettri Kazhagam,71281,17442,N.S. Karunairaaja
+Tamil Nadu,145,Musiri,2021,N. Thiyagarajan,Dravida Munnetra Kazhagam,90624,26836,M. Selvarasu
+Tamil Nadu,145,Musiri,2016,Selvarasu M,All India Anna Dravida Munnetra Kazhagam,89398,32087,Vijaya Babu S
+Tamil Nadu,145,Musiri,2011,N.R. Sivapathy,All India Anna Dravida Munnetra Kazhagam,82631,43791,M. Rajasekharan
+Tamil Nadu,146,Thuraiyur,2026,Ravisankar.M,Tamilaga Vettri Kazhagam,66263,9614,E. Saroja
+Tamil Nadu,146,Thuraiyur,2021,S. Stalinkumar,Dravida Munnetra Kazhagam,87786,22071,T. Indragandhi
+Tamil Nadu,146,Thuraiyur,2016,Stalinkumar .S,Dravida Munnetra Kazhagam,81444,8068,Maivizhi .A
+Tamil Nadu,146,Thuraiyur,2011,Indraganthi T,All India Anna Dravida Munnetra Kazhagam,75228,10935,Parimala Devi S
+Tamil Nadu,147,Perambalur,2026,Sivakumar. K,Tamilaga Vettri Kazhagam,90882,14393,Dr. Jayalakshmi. S.T
+Tamil Nadu,147,Perambalur,2021,M. Prabhaharan,Dravida Munnetra Kazhagam,122090,31034,R. Thamizhselvan
+Tamil Nadu,147,Perambalur,2016,R. Thamizhselvan,All India Anna Dravida Munnetra Kazhagam,101073,6853,P. Sivakami
+Tamil Nadu,147,Perambalur,2011,Tamizhselvan.R,All India Anna Dravida Munnetra Kazhagam,98497,19079,Prabhaharan.M
+Tamil Nadu,148,Kunnam,2026,Sivasankar. S.S,Dravida Munnetra Kazhagam,87237,15557,Saranya. A
+Tamil Nadu,148,Kunnam,2021,S.S. Sivasankar,Dravida Munnetra Kazhagam,103922,6329,R.T. Ramachandran
+Tamil Nadu,148,Kunnam,2016,Ramachandran.R.T,All India Anna Dravida Munnetra Kazhagam,78218,18796,Durairaj.T
+Tamil Nadu,148,Kunnam,2011,Sivasankar.S.S,Dravida Munnetra Kazhagam,81723,22957,Durai. Kamaraj
+Tamil Nadu,149,Ariyalur,2026,Rajendran S,All India Anna Dravida Munnetra Kazhagam,95219,24498,Latha Balu
+Tamil Nadu,149,Ariyalur,2021,Chinnappa K,Dravida Munnetra Kazhagam,103975,3234,Rajendran S
+Tamil Nadu,149,Ariyalur,2016,Rajendran. S,All India Anna Dravida Munnetra Kazhagam,88523,2043,Sivasankar. S.S
+Tamil Nadu,149,Ariyalur,2011,Durai. Manivel,All India Anna Dravida Munnetra Kazhagam,88726,17820,Amaramoorthy D
+Tamil Nadu,150,Jayankondam,2026,Vaithilingam G.,Pattali Makkal Katchi,88992,18490,Kannan Ka. So. Ka.
+Tamil Nadu,150,Jayankondam,2021,Kannan Ka So Ka,Dravida Munnetra Kazhagam,99529,5452,Balu K
+Tamil Nadu,150,Jayankondam,2016,Ramajeyalingam.J.K.N,All India Anna Dravida Munnetra Kazhagam,75672,22934,Guru @ Gurunathan.J
+Tamil Nadu,150,Jayankondam,2011,Guru @ Gurunathan J,Pattali Makkal Katchi,92739,15138,Elavazhagan P
+Tamil Nadu,151,Tittakudi,2026,Ganesan C.V,Dravida Munnetra Kazhagam,63106,2629,Rajasekar A
+Tamil Nadu,151,Tittakudi,2021,C.V. Ganesan,Dravida Munnetra Kazhagam,83726,21563,D. Periyasamy
+Tamil Nadu,151,Tittakudi,2016,Ganesan V,Dravida Munnetra Kazhagam,65139,2212,Ayyasamy P
+Tamil Nadu,151,Tittakudi,2011,K. Tamil Azhagan,Desiya Murpokku Dravida Kazhagam,61897,12642,M. Sinthanaiselvan
+Tamil Nadu,152,Vriddhachalam,2026,Premallatha Vijayakant,Desiya Murpokku Dravida Kazhagam,69351,2387,Vijay.S
+Tamil Nadu,152,Vriddhachalam,2021,Radhakrishnan,Indian National Congress,77064,862,Karthikeyan. J
+Tamil Nadu,152,Vriddhachalam,2016,Kalaiselvan V T,All India Anna Dravida Munnetra Kazhagam,72611,13777,Govindasamy P
+Tamil Nadu,152,Vriddhachalam,2011,V. Muthukumar,Desiya Murpokku Dravida Kazhagam,72902,13641,T. Neethirajan
+Tamil Nadu,153,Neyveli,2026,Rajendran.R,All India Anna Dravida Munnetra Kazhagam,63731,10962,Saba. Rajendran
+Tamil Nadu,153,Neyveli,2021,Saba. Rajendran,Dravida Munnetra Kazhagam,75177,977,Jagan.K
+Tamil Nadu,153,Neyveli,2016,Saba. Rajendran,Dravida Munnetra Kazhagam,54299,17791,Rajsekar R
+Tamil Nadu,153,Neyveli,2011,M.P.S. Sivasubramaniyan,All India Anna Dravida Munnetra Kazhagam,69549,8118,T. Velmurugan
+Tamil Nadu,154,Panruti,2026,Mohan. K,All India Anna Dravida Munnetra Kazhagam,78398,10663,Abdur Rahman. A.R
+Tamil Nadu,154,Panruti,2021,Velmurugan.T,Dravida Munnetra Kazhagam,93801,4697,Rajendran.R
+Tamil Nadu,154,Panruti,2016,Sathya.P,All India Anna Dravida Munnetra Kazhagam,72353,3128,Ponkumar
+Tamil Nadu,154,Panruti,2011,P. Sivakolunthu,Desiya Murpokku Dravida Kazhagam,82187,10716,Saba. Rajendran
+Tamil Nadu,155,Cuddalore,2026,B. Rajkumar,Tamilaga Vettri Kazhagam,70856,15519,A.S. Chandarasekaran
+Tamil Nadu,155,Cuddalore,2021,G. Iyappan,Dravida Munnetra Kazhagam,84563,5151,M.C. Sampath
+Tamil Nadu,155,Cuddalore,2016,Sampath M C,All India Anna Dravida Munnetra Kazhagam,70922,24413,Pugazhendi Ela
+Tamil Nadu,155,Cuddalore,2011,M.C. Sampath,All India Anna Dravida Munnetra Kazhagam,85953,33678,E. Pugazhendi
+Tamil Nadu,156,Kurinjipadi,2026,M.R.K. Panneerselvam,Dravida Munnetra Kazhagam,76695,7589,A Bhuvanenthiran
+Tamil Nadu,156,Kurinjipadi,2021,M.R.K. Panneerselvam,Dravida Munnetra Kazhagam,101456,17527,Selvi Ramajayam
+Tamil Nadu,156,Kurinjipadi,2016,Panneerselvam Mrk,Dravida Munnetra Kazhagam,82864,28108,Rajendran R
+Tamil Nadu,156,Kurinjipadi,2011,R. Rajendran,All India Anna Dravida Munnetra Kazhagam,88345,23848,M.R.K. Panneerselvam
+Tamil Nadu,157,Bhuvanagiri,2026,Arunmozhithevan . A,All India Anna Dravida Munnetra Kazhagam,75707,2487,Saravanan. Durai . K
+Tamil Nadu,157,Bhuvanagiri,2021,Arunmozhithevan. A,All India Anna Dravida Munnetra Kazhagam,96453,8259,Saravanan. Durai.K
+Tamil Nadu,157,Bhuvanagiri,2016,Durai K. Saravanan,Dravida Munnetra Kazhagam,60554,5488,Selvi Ramajayam
+Tamil Nadu,157,Bhuvanagiri,2011,Selvi.R,All India Anna Dravida Munnetra Kazhagam,87413,13117,T. Arivuselvan
+Tamil Nadu,158,Chidambaram,2026,Thamimun Ansari. M,Dravida Munnetra Kazhagam,69739,5747,Pandian. K.A
+Tamil Nadu,158,Chidambaram,2021,K.A. Pandian,All India Anna Dravida Munnetra Kazhagam,91961,16937,S. Abdul Rahman
+Tamil Nadu,158,Chidambaram,2016,Pandian K A,All India Anna Dravida Munnetra Kazhagam,58543,1506,Senthilkumar K R
+Tamil Nadu,158,Chidambaram,2011,K. Balakrishnan,Communist Party of India (Marxist),72054,2879,Sridhar Vandaiyar
+Tamil Nadu,159,Kattumannarkoil,2026,L.E. Jothimani,Viduthalai Chiruthaigal Katchi,85179,33063,A. Sozhan
+Tamil Nadu,159,Kattumannarkoil,2021,Sinthanai Selvan,Viduthalai Chiruthaigal Katchi,86056,10565,N. Murugumaran
+Tamil Nadu,159,Kattumannarkoil,2016,Murugumaran.N,All India Anna Dravida Munnetra Kazhagam,48450,87,Thirumaavalavan. Thol
+Tamil Nadu,159,Kattumannarkoil,2011,N. Murugumaran,All India Anna Dravida Munnetra Kazhagam,83665,31725,D. Ravikumar
+Tamil Nadu,160,Sirkazhi,2026,Senthilselvan.R,Dravida Munnetra Kazhagam,71449,11417,Sakthi.M
+Tamil Nadu,160,Sirkazhi,2021,Panneerselvam.M,Dravida Munnetra Kazhagam,94057,12148,Bharathi.P.V
+Tamil Nadu,160,Sirkazhi,2016,Bharathi.P.V,All India Anna Dravida Munnetra Kazhagam,76487,9003,Killai Ravindran.S
+Tamil Nadu,160,Sirkazhi,2011,Sakthi . M,All India Anna Dravida Munnetra Kazhagam,83881,27379,Durairajan .P
+Tamil Nadu,161,Mayiladuthurai,2026,Jamal Mohamed Younoos. Y.N,Indian National Congress,68011,10845,Palanisamy. A M. Com.
+Tamil Nadu,161,Mayiladuthurai,2021,Rajakumar.S,Indian National Congress,73642,2742,Palanisamy.A
+Tamil Nadu,161,Mayiladuthurai,2016,Rathakrishnan.V,All India Anna Dravida Munnetra Kazhagam,70949,4778,Anbazhagan.K
+Tamil Nadu,161,Mayiladuthurai,2011,R. Arulselvan,Desiya Murpokku Dravida Kazhagam,63326,3017,S. Rajakumar
+Tamil Nadu,162,Poompuhar,2026,Nivedha M Murugan,Dravida Munnetra Kazhagam,81096,8260,Pavunraj. S
+Tamil Nadu,162,Poompuhar,2021,Nivedha M. Murugan,Dravida Munnetra Kazhagam,96102,3299,S. Pavunraj
+Tamil Nadu,162,Poompuhar,2016,Pavunraj.S,All India Anna Dravida Munnetra Kazhagam,87666,19935,Shajahan.A.M
+Tamil Nadu,162,Poompuhar,2011,Pavunraj.S,All India Anna Dravida Munnetra Kazhagam,85839,11373,Agoram.K
+Tamil Nadu,163,Nagapattinam,2026,M.H. Jawahirullah,Dravida Munnetra Kazhagam,56305,9781,M. Sugumar
+Tamil Nadu,163,Nagapattinam,2021,J. Mohamed Shanavas,Viduthalai Chiruthaigal Katchi,66281,7238,Thanka. Kathiravan
+Tamil Nadu,163,Nagapattinam,2016,Thamimun Ansari.M,All India Anna Dravida Munnetra Kazhagam,64903,20550,Mohamed Jafarullah.A
+Tamil Nadu,163,Nagapattinam,2011,K A Jayapal,All India Anna Dravida Munnetra Kazhagam,61870,5743,Mohamed Sheik Dawood
+Tamil Nadu,164,Kilvelur,2026,Latha. T,Communist Party of India (Marxist),56108,2278,Senthil Pandian. P
+Tamil Nadu,164,Kilvelur,2021,Nagaimaali V P,Communist Party of India (Marxist),67988,16985,Vadivel Ravanan S
+Tamil Nadu,164,Kilvelur,2016,Mathivanan.U,Dravida Munnetra Kazhagam,61999,10170,Meena.N
+Tamil Nadu,164,Kilvelur,2011,Mahalingam P,Communist Party of India (Marxist),59402,724,Mathivanan U
+Tamil Nadu,165,Vedaranyam,2026,Manian. O.S,All India Anna Dravida Munnetra Kazhagam,59172,7331,Pugazhendi. M
+Tamil Nadu,165,Vedaranyam,2021,O.S. Manian,All India Anna Dravida Munnetra Kazhagam,78719,12329,S.K. Vetharathinam
+Tamil Nadu,165,Vedaranyam,2016,Manian.O.S,All India Anna Dravida Munnetra Kazhagam,60836,22998,Rajendiran.P.V
+Tamil Nadu,165,Vedaranyam,2011,N.V. Kamaraj,All India Anna Dravida Munnetra Kazhagam,53799,10928,S.K. Vedarathinam
+Tamil Nadu,166,Thiruthuraipoondi,2026,Marimuthu.K,Communist Party of India,74062,12922,Pandiyan.S
+Tamil Nadu,166,Thiruthuraipoondi,2021,Marimuthu K,Communist Party of India,97092,30068,Suresh Kumar C
+Tamil Nadu,166,Thiruthuraipoondi,2016,Adalarasan. P,Dravida Munnetra Kazhagam,72127,13250,Umamaheswari. K
+Tamil Nadu,166,Thiruthuraipoondi,2011,K. Ulaganathan,Communist Party of India,83399,22287,P. Selvadurai
+Tamil Nadu,167,Mannargudi,2026,Kamaraj. S,Amma Makkal Munnettra Kazhagam,68416,1566,Rajaa.T.R.B
+Tamil Nadu,167,Mannargudi,2021,Rajaa T R B,Dravida Munnetra Kazhagam,87172,37393,Rajamanickam Siva
+Tamil Nadu,167,Mannargudi,2016,Rajaa.T.R.B,Dravida Munnetra Kazhagam,91137,9937,Kamaraj. S
+Tamil Nadu,167,Mannargudi,2011,T.R.B. Rajaa,Dravida Munnetra Kazhagam,81320,3982,Siva. Rajamanickam
+Tamil Nadu,168,Thiruvarur,2026,Kalaivanan Poondi K,Dravida Munnetra Kazhagam,93408,18148,Veeramani V
+Tamil Nadu,168,Thiruvarur,2021,Kalaivanan Poondi K.,Dravida Munnetra Kazhagam,108906,51174,Pannerselvam A.N.R.
+Tamil Nadu,168,Thiruvarur,2016,Karunanidhi .M,Dravida Munnetra Kazhagam,121473,68366,Pannerselvam .R
+Tamil Nadu,168,Thiruvarur,2011,Karunanidhi. M,Dravida Munnetra Kazhagam,109014,50249,Rajendran. M
+Tamil Nadu,169,Nannilam,2026,Kamaraj. R,All India Anna Dravida Munnetra Kazhagam,103462,41724,Mohamed Mubarak
+Tamil Nadu,169,Nannilam,2021,Kamaraj R,All India Anna Dravida Munnetra Kazhagam,103637,4424,Jothiraman S
+Tamil Nadu,169,Nannilam,2016,Kamaraj. R,All India Anna Dravida Munnetra Kazhagam,100918,21276,Duraivelan. S.M.B
+Tamil Nadu,169,Nannilam,2011,Kamaraj.R,All India Anna Dravida Munnetra Kazhagam,92071,10404,Elangovan.R
+Tamil Nadu,170,Thiruvidaimarudur,2026,Govi. Chezhiaan,Dravida Munnetra Kazhagam,79951,14116,S. Prabakaran
+Tamil Nadu,170,Thiruvidaimarudur,2021,Govi. Chezhiaan,Dravida Munnetra Kazhagam,95763,10680,S. Union Veeramani
+Tamil Nadu,170,Thiruvidaimarudur,2016,Chezhiaan. Govi,Dravida Munnetra Kazhagam,77538,532,Settu.U
+Tamil Nadu,170,Thiruvidaimarudur,2011,Chezhiaan. Govi,Dravida Munnetra Kazhagam,77175,394,Pandiyarajan.T
+Tamil Nadu,171,Kumbakonam,2026,Vinoth,Tamilaga Vettri Kazhagam,78650,679,Anbalagan G
+Tamil Nadu,171,Kumbakonam,2021,G. Anbalagan,Dravida Munnetra Kazhagam,96057,21383,G.M. Srithar Vandayar
+Tamil Nadu,171,Kumbakonam,2016,G. Anbalagan,Dravida Munnetra Kazhagam,85048,8457,Rathna.S
+Tamil Nadu,171,Kumbakonam,2011,Anbalagan.G,Dravida Munnetra Kazhagam,78642,1272,Eramanathan. Rama
+Tamil Nadu,172,Papanasam,2026,A.M. Shahjahan,Indian Union Muslim League,69284,1065,Azarudeen Uduman Ali
+Tamil Nadu,172,Papanasam,2021,M.H. Dr. JAWAHIRULLAH,Dravida Munnetra Kazhagam,86567,16273,K. Gopinathan
+Tamil Nadu,172,Papanasam,2016,Doraikkannu R,All India Anna Dravida Munnetra Kazhagam,82614,24365,Loganathan T R
+Tamil Nadu,172,Papanasam,2011,R. Doraikkannu,All India Anna Dravida Munnetra Kazhagam,85635,18007,M. Ramkumar
+Tamil Nadu,173,Thiruvaiyaru,2026,Durai. Chandrasekaran,Dravida Munnetra Kazhagam,80425,8555,Mathi. Manikandan
+Tamil Nadu,173,Thiruvaiyaru,2021,Durai. Chandrasekaran,Dravida Munnetra Kazhagam,103210,53650,S. Venkatesan
+Tamil Nadu,173,Thiruvaiyaru,2016,Durai. Chandrasekaran,Dravida Munnetra Kazhagam,100043,14343,M.G.M. Subramanian
+Tamil Nadu,173,Thiruvaiyaru,2011,M. Rethinasami,All India Anna Dravida Munnetra Kazhagam,88784,12962,S. Aranganathan
+Tamil Nadu,174,Thanjavur,2026,R. Vijaysaravanan,Tamilaga Vettri Kazhagam,87705,16955,Shan. Ramanathan
+Tamil Nadu,174,Thanjavur,2021,T.K.G. Neelamegam,Dravida Munnetra Kazhagam,103772,47149,V. Arivudainambi
+Tamil Nadu,174,Thanjavur,2011,M. Rengasamy,All India Anna Dravida Munnetra Kazhagam,75415,7329,S.N.M. Ubayadullah
+Tamil Nadu,175,Orathanadu,2026,R. Vaithilingam,Dravida Munnetra Kazhagam,86759,35028,Dr. K. Arvind
+Tamil Nadu,175,Orathanadu,2021,R. Vaithilingam,All India Anna Dravida Munnetra Kazhagam,90063,28835,M. Ramchandran
+Tamil Nadu,175,Orathanadu,2016,Ramchandran. M,Dravida Munnetra Kazhagam,84378,3645,Vaithilingam. R
+Tamil Nadu,175,Orathanadu,2011,R. Vaithilingam,All India Anna Dravida Munnetra Kazhagam,91724,32644,T. Mahesh Krishanasamy
+Tamil Nadu,176,Pattukkottai,2026,Annadurai K,Dravida Munnetra Kazhagam,65963,13754,Mathan C
+Tamil Nadu,176,Pattukkottai,2021,K. Annadurai,Dravida Munnetra Kazhagam,79065,25269,N.R. Rengarajan
+Tamil Nadu,176,Pattukkottai,2016,Sekar. V,All India Anna Dravida Munnetra Kazhagam,70631,12358,Mahendran. K
+Tamil Nadu,176,Pattukkottai,2011,N.R. Rengarajan,Indian National Congress,55482,8779, N. Senthilkumar
+Tamil Nadu,177,Peravurani,2026,Ashokkumar. N,Dravida Munnetra Kazhagam,60919,3162,Govi. Elango
+Tamil Nadu,177,Peravurani,2021,N. Ashokkumar,Dravida Munnetra Kazhagam,89130,23503,S.V. Thirugnanasambandam
+Tamil Nadu,177,Peravurani,2016,Govindarasu M,All India Anna Dravida Munnetra Kazhagam,73908,995,Ashok Kumar N
+Tamil Nadu,177,Peravurani,2011,C. Arunpandian,Desiya Murpokku Dravida Kazhagam,51010,7194,K. Mahendran
+Tamil Nadu,178,Gandharvakottai,2026,N. Subramanian,Tamilaga Vettri Kazhagam,58795,11039,C. Uthayakumar
+Tamil Nadu,178,Gandharvakottai,2021,M. Chinnadurai,Communist Party of India (Marxist),69710,12721,S. Jayabharathi
+Tamil Nadu,178,Gandharvakottai,2016,Arumugam.B,All India Anna Dravida Munnetra Kazhagam,64043,3047,Anbarasan.K
+Tamil Nadu,178,Gandharvakottai,2011,Subramanian. N,All India Anna Dravida Munnetra Kazhagam,67128,19699,Kavithaipithan. S
+Tamil Nadu,179,Viralimalai,2026,Vijayabaskar. C,All India Anna Dravida Munnetra Kazhagam,105773,62073,Murugesan. P
+Tamil Nadu,179,Viralimalai,2021,Vijaya Basker C,All India Anna Dravida Munnetra Kazhagam,102179,23598,Palaniappan
+Tamil Nadu,179,Viralimalai,2016,Vijaya Baskar C,All India Anna Dravida Munnetra Kazhagam,84701,8447,Palaniappan M
+Tamil Nadu,179,Viralimalai,2011,Vijaya Basker. C,All India Anna Dravida Munnetra Kazhagam,77285,39309,Regupathy. S
+Tamil Nadu,180,Pudukkottai,2026,V. Muthuraja,Dravida Munnetra Kazhagam,66825,1867,K.M. Shariff
+Tamil Nadu,180,Pudukkottai,2021,V . Muthuraja,Dravida Munnetra Kazhagam,85802,13001,Karthik Thondaiman
+Tamil Nadu,180,Pudukkottai,2016,Periyannan Arassu,Dravida Munnetra Kazhagam,66739,2084,Karthik Thondaiman
+Tamil Nadu,180,Pudukkottai,2011,Muthukumaran.P,Communist Party of India,65466,3101,Periyannan Arassu
+Tamil Nadu,181,Thirumayam,2026,Regupathy.S,Dravida Munnetra Kazhagam,58201,1492,Chinthamani.C
+Tamil Nadu,181,Thirumayam,2021,S. Regupathy,Dravida Munnetra Kazhagam,71349,1382,P.K. Vairamuthu
+Tamil Nadu,181,Thirumayam,2016,Regupathy S,Dravida Munnetra Kazhagam,72373,766,Vairamuthu Pk
+Tamil Nadu,181,Thirumayam,2011,Vairamuthu. P.K.,All India Anna Dravida Munnetra Kazhagam,78913,31135,Subburam. Rm.
+Tamil Nadu,182,Alangudi,2026,Siva.V. Meyyanathan,Dravida Munnetra Kazhagam,64929,12977,Kandasamy
+Tamil Nadu,182,Alangudi,2021,Siva.V. Meyyanathan,Dravida Munnetra Kazhagam,87935,25847,Dharma Thangavel
+Tamil Nadu,182,Alangudi,2016,Meyyanathan . Siva .V,Dravida Munnetra Kazhagam,72992,9941,Gnana Kalaiselvan
+Tamil Nadu,182,Alangudi,2011,Krishnan. Kupa,All India Anna Dravida Munnetra Kazhagam,57250,5127,Arulmani.S
+Tamil Nadu,183,Aranthangi,2026,Mohamed Farvas. J,Tamilaga Vettri Kazhagam,73244,10062,Ramachandran . T
+Tamil Nadu,183,Aranthangi,2021,Ramachandran T,Indian National Congress,81835,30893,Rajanayagam M
+Tamil Nadu,183,Aranthangi,2016,Rathinasabhapathy E,All India Anna Dravida Munnetra Kazhagam,69905,2291,Ramachandran T
+Tamil Nadu,183,Aranthangi,2011,Raja Nayagam M,All India Anna Dravida Munnetra Kazhagam,67559,16656,Thirunavukkarasar Su
+Tamil Nadu,184,Karaikudi,2026,Dr. Prabhu. Tk,Tamilaga Vettri Kazhagam,101358,46074,Mangudi. S
+Tamil Nadu,184,Karaikudi,2021,S. Mangudi,Indian National Congress,75954,21589,H. Raja
+Tamil Nadu,184,Karaikudi,2016,Ramasamy Kr,Indian National Congress,93419,18283,Karpagam Ilango
+Tamil Nadu,184,Karaikudi,2011,Palanichamy. Cholan. Ct,All India Anna Dravida Munnetra Kazhagam,86104,18900,Ramasamy. Kr
+Tamil Nadu,185,Tiruppattur (Sivaganga),2026,Seenivasa Sethupathy. R,Tamilaga Vettri Kazhagam,83375,1,Periakaruppan. Kr
+Tamil Nadu,185,Tiruppattur (Sivaganga),2021,Kr. Periyakaruppan,Dravida Munnetra Kazhagam,103682,37374,Marudhu Alaguraj
+Tamil Nadu,185,Tiruppattur (Sivaganga),2016,Periakaruppan Kr,Dravida Munnetra Kazhagam,110719,42004,Asokan Kr
+Tamil Nadu,185,Tiruppattur (Sivaganga),2011,Periyakaruppan. Kr,Dravida Munnetra Kazhagam,83485,1584,Raja Kannappan. Rs
+Tamil Nadu,186,Sivaganga,2026,Kulanthai Rani A,Tamilaga Vettri Kazhagam,73737,15081,Senthilnathan Pr
+Tamil Nadu,186,Sivaganga,2021,PR. Senthilnathan,All India Anna Dravida Munnetra Kazhagam,82153,11253,S. Gunasekaran
+Tamil Nadu,186,Sivaganga,2016,Baskaran.G,All India Anna Dravida Munnetra Kazhagam,81697,6636,Sathianathan.M @ Meppal M. Sakthi
+Tamil Nadu,186,Sivaganga,2011,Gunasekaran.S,Communist Party of India,75176,4382,Rajasekaran.V
+Tamil Nadu,187,Manamadurai,2026,Elangovan.D,Tamilaga Vettri Kazhagam,69971,1208,Tamilarasi.A
+Tamil Nadu,187,Manamadurai,2021,Tamilarasi A.,Dravida Munnetra Kazhagam,89364,14091,Nagarajan S.
+Tamil Nadu,187,Manamadurai,2016,Mariappankennady S,All India Anna Dravida Munnetra Kazhagam,89893,14889,Chitraselvi S
+Tamil Nadu,187,Manamadurai,2011,Gunasekaran.M,All India Anna Dravida Munnetra Kazhagam,83535,14020,Tamilarasi.A
+Tamil Nadu,188,Melur,2026,P. Viswanathan,Indian National Congress,60080,2724,A. Maduraiveeran
+Tamil Nadu,188,Melur,2021,Periyapullan @ Selvam P.,All India Anna Dravida Munnetra Kazhagam,83344,35162,Ravichandran T.
+Tamil Nadu,188,Melur,2016,Periyapullan @ Selvam P,All India Anna Dravida Munnetra Kazhagam,88909,19723,Ragupthy A.P
+Tamil Nadu,188,Melur,2011,Samy R,All India Anna Dravida Munnetra Kazhagam,85869,24462,Rani R
+Tamil Nadu,189,Madurai East,2026,Karthikeyan S,Tamilaga Vettri Kazhagam,118777,16547,Moorthy P
+Tamil Nadu,189,Madurai East,2021,Moorthy P,Dravida Munnetra Kazhagam,122729,49604,Gopalakrishnan R
+Tamil Nadu,189,Madurai East,2016,Moorthy P,Dravida Munnetra Kazhagam,108569,32772,P Pandi
+Tamil Nadu,189,Madurai East,2011,Tamilarasan K,All India Anna Dravida Munnetra Kazhagam,99447,28755,Moorthy P
+Tamil Nadu,190,Sholavandan,2026,Karuppaiah.M.V,Tamilaga Vettri Kazhagam,63907,2678,Venkatesan.A
+Tamil Nadu,190,Sholavandan,2021,Venkatesan A,Dravida Munnetra Kazhagam,84240,17045,Manickam K
+Tamil Nadu,190,Sholavandan,2016,Manickam K,All India Anna Dravida Munnetra Kazhagam,87044,24857,Bhavani.C
+Tamil Nadu,190,Sholavandan,2011,Karuppiah M V,All India Anna Dravida Munnetra Kazhagam,86376,36608,Ilanseliyan M
+Tamil Nadu,191,Madurai North,2026,A. Kallanai,Tamilaga Vettri Kazhagam,72853,18038,G. Thalapathi
+Tamil Nadu,191,Madurai North,2021,Thalapathi G,Dravida Munnetra Kazhagam,73010,22916,Saravanan P
+Tamil Nadu,191,Madurai North,2016,V.V. Rajan Chellappa,All India Anna Dravida Munnetra Kazhagam,70460,18839,V. Karthikeyan
+Tamil Nadu,191,Madurai North,2011,Bose.A.K,All India Anna Dravida Munnetra Kazhagam,90706,46400,Rajendran.K.S.K
+Tamil Nadu,192,Madurai South,2026,M.M. Gopison,Tamilaga Vettri Kazhagam,62415,21529,M. Boominathan
+Tamil Nadu,192,Madurai South,2021,Boominathan.M,Dravida Munnetra Kazhagam,62812,6515,Saravanan. S.S
+Tamil Nadu,192,Madurai South,2016,Saravanan .S.S.,All India Anna Dravida Munnetra Kazhagam,62683,23763,Balachandran .M
+Tamil Nadu,192,Madurai South,2011,Annadurai R,Communist Party of India (Marxist),83441,45451,Varadharajan S P
+Tamil Nadu,193,Madurai Central,2026,Madhar Badhurudeen,Tamilaga Vettri Kazhagam,63414,19128,Palanivel Thiaga Rajan
+Tamil Nadu,193,Madurai Central,2021,Palanivel Thiaga Rajan,Dravida Munnetra Kazhagam,73205,34176,Jothi Muthuramalingam N
+Tamil Nadu,193,Madurai Central,2016,Palanivel Thiagarajan,Dravida Munnetra Kazhagam,64662,5762,Jeyabal M
+Tamil Nadu,193,Madurai Central,2011,Sundarrajan R,Desiya Murpokku Dravida Kazhagam,76063,19560,Syed Ghouse Basha S
+Tamil Nadu,194,Madurai West,2026,Thangapandi Sr,Tamilaga Vettri Kazhagam,88250,11931,Balaji R
+Tamil Nadu,194,Madurai West,2021,Raju. K,All India Anna Dravida Munnetra Kazhagam,83883,9121,Chinnammal. C
+Tamil Nadu,194,Madurai West,2016,Raju K,All India Anna Dravida Munnetra Kazhagam,82529,16398,Thalapathi G
+Tamil Nadu,194,Madurai West,2011,Raju K,All India Anna Dravida Munnetra Kazhagam,94798,38761,Thalapathi G
+Tamil Nadu,195,Thiruparankundram,2026,Nirmalkumar. R.,Tamilaga Vettri Kazhagam,114316,41553,Kiruthiga Thangapandi
+Tamil Nadu,195,Thiruparankundram,2021,V.V. Rajanchellappa,All India Anna Dravida Munnetra Kazhagam,103683,29489,Ponnuthai
+Tamil Nadu,195,Thiruparankundram,2016,Seenivel S M,All India Anna Dravida Munnetra Kazhagam,93453,22992,Manimaran M
+Tamil Nadu,195,Thiruparankundram,2011,Raja A.K.T,Desiya Murpokku Dravida Kazhagam,95469,48502,Sundararajan C R
+Tamil Nadu,196,Thirumangalam,2026,Manimaran.M,Dravida Munnetra Kazhagam,88291,23807,Udhayakumar.R.B
+Tamil Nadu,196,Thirumangalam,2021,Udhayakumar R B,All India Anna Dravida Munnetra Kazhagam,100338,14087,Manimaran M
+Tamil Nadu,196,Thirumangalam,2016,Udhayakumar.R.B,All India Anna Dravida Munnetra Kazhagam,95864,23590,Jeyaram.R
+Tamil Nadu,196,Thirumangalam,2011,Muthuramalingam M,All India Anna Dravida Munnetra Kazhagam,101494,26367,Manimaran M
+Tamil Nadu,197,Usilampatti,2026,Vijay. M,Tamilaga Vettri Kazhagam,65743,1805,Mahendran. I
+Tamil Nadu,197,Usilampatti,2021,Ayyappan P,All India Anna Dravida Munnetra Kazhagam,71255,7477,Kathiravan P V
+Tamil Nadu,197,Usilampatti,2016,Neethipathi P,All India Anna Dravida Munnetra Kazhagam,106349,32906,Ilamakezhan.K
+Tamil Nadu,197,Usilampatti,2011,Kathiravan P V,All India Forward Bloc,88253,15320,Ramasamy S O
+Tamil Nadu,198,Andipatti,2026,Maharajan.A,Dravida Munnetra Kazhagam,74324,9554,Pandi.V
+Tamil Nadu,198,Andipatti,2021,A. Maharajan,Dravida Munnetra Kazhagam,93541,8538,A. Logirajan
+Tamil Nadu,198,Andipatti,2016,Thangatamilselvam,All India Anna Dravida Munnetra Kazhagam,103129,30196,Mookaiah.L
+Tamil Nadu,198,Andipatti,2011,Thangatamilselvan,All India Anna Dravida Munnetra Kazhagam,91721,21031,Mookaiah.L
+Tamil Nadu,199,Periyakulam,2026,Sabari Iyngaran G.,Tamilaga Vettri Kazhagam,85656,19321,Sakthivel P.
+Tamil Nadu,199,Periyakulam,2021,K.S. Saravanakumaar,Dravida Munnetra Kazhagam,92251,21321,M Murugan
+Tamil Nadu,199,Periyakulam,2016,Kathirkamu.K,All India Anna Dravida Munnetra Kazhagam,90599,14350,Anbazhagan
+Tamil Nadu,199,Periyakulam,2011,Laser.A,Communist Party of India (Marxist),76687,5641,Anbazhagan.V
+Tamil Nadu,200,Bodinayakanur,2026,Panneerselvam.O,Dravida Munnetra Kazhagam,85206,6805,Prakash.S
+Tamil Nadu,200,Bodinayakanur,2021,O. Panneerselvam,All India Anna Dravida Munnetra Kazhagam,100050,11021,Thangatamilselvan
+Tamil Nadu,200,Bodinayakanur,2016,O. Panneerselvam,All India Anna Dravida Munnetra Kazhagam,99531,15608,S. Lakshmanan
+Tamil Nadu,200,Bodinayakanur,2011,Panneerselvam O,All India Anna Dravida Munnetra Kazhagam,95235,29906,Lakshmanan S
+Tamil Nadu,201,Cumbum,2026,Jeganathmishra Pla,Tamilaga Vettri Kazhagam,85394,751,Eramakrishnan N
+Tamil Nadu,201,Cumbum,2021,N. Eramakrishnan,Dravida Munnetra Kazhagam,104800,42413,Syedukhan.S.P.M
+Tamil Nadu,201,Cumbum,2016,S.T.K. Jakkaiyan,All India Anna Dravida Munnetra Kazhagam,91099,11221,Ramakrishnan Cumbum.N
+Tamil Nadu,201,Cumbum,2011,Eramakrishnan.N,Dravida Munnetra Kazhagam,80307,12168,Murugesan.P
+Tamil Nadu,202,Rajapalayam,2026,Jegadeshwari. K,Tamilaga Vettri Kazhagam,65548,10605,Thangapandian. S
+Tamil Nadu,202,Rajapalayam,2021,Thangapandian S.,Dravida Munnetra Kazhagam,74158,3898,Rajenthrabhalaji K.T
+Tamil Nadu,202,Rajapalayam,2016,Thangappandian. S.,Dravida Munnetra Kazhagam,74787,4802,A.A.S. Shyam
+Tamil Nadu,202,Rajapalayam,2011,K. Gopalsamy,All India Anna Dravida Munnetra Kazhagam,80125,21432,S. Thangapandian
+Tamil Nadu,203,Srivilliputhur,2026,Karthik.A,Tamilaga Vettri Kazhagam,65653,8581,Mahalingam.P
+Tamil Nadu,203,Srivilliputhur,2021,E.M. Manraj,All India Anna Dravida Munnetra Kazhagam,70475,12738,P.S.W. Madhavarao
+Tamil Nadu,203,Srivilliputhur,2016,Chandra Prabha. M,All India Anna Dravida Munnetra Kazhagam,88103,36673,Muthukumar.C
+Tamil Nadu,203,Srivilliputhur,2011,V. Ponnupandi,Communist Party of India,73485,6228,R.V.K. Durai
+Tamil Nadu,204,Sattur,2026,Kadarkarairaj. A,Dravida Munnetra Kazhagam,62060,5989,Nainar Nagenthran
+Tamil Nadu,204,Sattur,2021,A.R.R. Raghuraman,Dravida Munnetra Kazhagam,74174,11179,R.K. Ravichandhran
+Tamil Nadu,204,Sattur,2016,S.G. Subramanian,All India Anna Dravida Munnetra Kazhagam,71513,4427,V. Srinivasan
+Tamil Nadu,204,Sattur,2011,R.B. Uthayakumar,All India Anna Dravida Munnetra Kazhagam,88918,29345,A. Kadarkarairaj
+Tamil Nadu,205,Sivakasi,2026,Keerthana S,Tamilaga Vettri Kazhagam,68709,11670,Ashokan G
+Tamil Nadu,205,Sivakasi,2021,Ashokan.G,Indian National Congress,78947,17319,Lakshmi Ganesan
+Tamil Nadu,205,Sivakasi,2016,Rajenthrabhalaji K.T,All India Anna Dravida Munnetra Kazhagam,76734,14748,C. Sreeraja
+Tamil Nadu,205,Sivakasi,2011,Rajenthra Bhalaji.K.T,All India Anna Dravida Munnetra Kazhagam,87333,35654,Vanaraja .T
+Tamil Nadu,206,Virudhunagar,2026,Selvam P,Tamilaga Vettri Kazhagam,63653,9391,Vijayaprabhakar
+Tamil Nadu,206,Virudhunagar,2021,Seenivasan A.R.R,Dravida Munnetra Kazhagam,73297,21339,Pandurangan G
+Tamil Nadu,206,Virudhunagar,2016,Seenivasan A.R.R,Dravida Munnetra Kazhagam,65499,2870,Kalanithi.K
+Tamil Nadu,206,Virudhunagar,2011,Pandiarajan.K,Desiya Murpokku Dravida Kazhagam,70441,21438,Armstrongnaveen.T.
+Tamil Nadu,207,Aruppukkottai,2026,Ramachandran. K.K.S.S.R,Dravida Munnetra Kazhagam,65104,4943,Karthik Kumar. K
+Tamil Nadu,207,Aruppukkottai,2021,K.K.S.S.R. Ramachandran,Dravida Munnetra Kazhagam,91040,39034,Vaigaichelvan
+Tamil Nadu,207,Aruppukkottai,2016,Ramachandran.K.K.S.S.R,Dravida Munnetra Kazhagam,81485,18054,Vaigaichelvan. Dr
+Tamil Nadu,207,Aruppukkottai,2011,Vaigaichelvan,All India Anna Dravida Munnetra Kazhagam,76546,10638,Ramachandran. K.K.S.S.R
+Tamil Nadu,208,Tiruchuli,2026,Thangam Thenarasu,Dravida Munnetra Kazhagam,75085,13485,Samayan.S
+Tamil Nadu,208,Tiruchuli,2021,Thangam Thenarasu,Dravida Munnetra Kazhagam,102225,60992,Rajasekar S
+Tamil Nadu,208,Tiruchuli,2016,Thangam Thenarasu,Dravida Munnetra Kazhagam,89927,26577,K. Dinesh Babu
+Tamil Nadu,208,Tiruchuli,2011,Thangam Thenarasu,Dravida Munnetra Kazhagam,81613,19952,Esakki Muthu
+Tamil Nadu,209,Paramakudi,2026,Advocate. Kathiravan. K.K,Dravida Munnetra Kazhagam,59161,3548,Gopirajan. G
+Tamil Nadu,209,Paramakudi,2021,Murugesan S,Dravida Munnetra Kazhagam,84864,13285,Sadhan Prabhakar N
+Tamil Nadu,209,Paramakudi,2016,Muthiah.S. Dr,All India Anna Dravida Munnetra Kazhagam,79254,11389,Thisaiveeran.U
+Tamil Nadu,209,Paramakudi,2011,Sundararaj.S (Dr),All India Anna Dravida Munnetra Kazhagam,86150,34606,Ramprabu.R
+Tamil Nadu,210,Tiruvadanai,2026,Rajeev,Tamilaga Vettri Kazhagam,69551,2513,Rm. Karumanickam
+Tamil Nadu,210,Tiruvadanai,2021,Rm. Karumanikam,Indian National Congress,79364,13852,Kc. Animuthu
+Tamil Nadu,210,Tiruvadanai,2016,Karunaas,All India Anna Dravida Munnetra Kazhagam,76786,8696,Thivakaran. S.P
+Tamil Nadu,210,Tiruvadanai,2011,Thangavelan Suba,Dravida Munnetra Kazhagam,64165,927,Mujupur Rahman S
+Tamil Nadu,211,Ramanathapuram,2026,Katharbatcha Muthuramalingam,Dravida Munnetra Kazhagam,89137,12459,Shahul Hameed
+Tamil Nadu,211,Ramanathapuram,2021,Katharbatcha Muthuramalingam,Dravida Munnetra Kazhagam,111075,50312,D. Kuppuramu
+Tamil Nadu,211,Ramanathapuram,2016,Manikandan.M,All India Anna Dravida Munnetra Kazhagam,89365,33222,Jawahirullah.M.H
+Tamil Nadu,211,Ramanathapuram,2011,Jawahirulla,Manithaneya Makkal Katchi,65831,15757,Hasan Ali K
+Tamil Nadu,212,Mudhukulathur,2026,R.S. Rajakannappan,Dravida Munnetra Kazhagam,68003,16598,Malarvizhi. B
+Tamil Nadu,212,Mudhukulathur,2021,R.S. Rajakannappan,Dravida Munnetra Kazhagam,101901,20721,Keerthika Muniyasamy
+Tamil Nadu,212,Mudhukulathur,2016,S. Pandi,Indian National Congress,94946,13348,M. Keerthika
+Tamil Nadu,212,Mudhukulathur,2011,Murugan M,All India Anna Dravida Munnetra Kazhagam,83225,20089,Sathiamoorthy V
+Tamil Nadu,213,Vilathikulam,2026,Markandayan G V,Dravida Munnetra Kazhagam,58395,8228,P. Kasiram
+Tamil Nadu,213,Vilathikulam,2021,Markandayan V,Dravida Munnetra Kazhagam,90348,38549,Chinnappan P
+Tamil Nadu,213,Vilathikulam,2016,Uma Maheswari K,All India Anna Dravida Munnetra Kazhagam,71496,18718,Beemaraj S
+Tamil Nadu,213,Vilathikulam,2011,Markandayan. V,All India Anna Dravida Munnetra Kazhagam,72753,22597,Perumalsamy. K
+Tamil Nadu,214,Thoothukkudi,2026,Srinath,Tamilaga Vettri Kazhagam,100536,37731,P. Geetha Jeevan
+Tamil Nadu,214,Thoothukkudi,2021,P. Geetha Jeevan,Dravida Munnetra Kazhagam,92314,50310,SDR Vijayaseelan
+Tamil Nadu,214,Thoothukkudi,2016,Geetha Jeevan P,Dravida Munnetra Kazhagam,88045,20908,Chellapandian.S.T.
+Tamil Nadu,214,Thoothukkudi,2011,Chellapandian S.T,All India Anna Dravida Munnetra Kazhagam,89010,26193,Geetha Jeevan P
+Tamil Nadu,215,Tiruchendur,2026,Anitha R. Radhakrishnan,Dravida Munnetra Kazhagam,72723,5872,J. Murugan
+Tamil Nadu,215,Tiruchendur,2021,Anitha R. Radhakrishnan,Dravida Munnetra Kazhagam,88274,25263,Radhakrishnan M
+Tamil Nadu,215,Tiruchendur,2016,Anitha R Radhakrishnan,Dravida Munnetra Kazhagam,88357,26001,Sarathkumar.R
+Tamil Nadu,215,Tiruchendur,2011,Anitha R Radhakrishnan,Dravida Munnetra Kazhagam,68741,640,Manoharan. Pr
+Tamil Nadu,216,Srivaikuntam,2026,Saravanan. G,Tamilaga Vettri Kazhagam,58814,1186,Shanmuganathan. S. P
+Tamil Nadu,216,Srivaikuntam,2021,Oorvasi Amirtharaj .S,Indian National Congress,76843,17372,S.P. Shunmuganathan
+Tamil Nadu,216,Srivaikuntam,2016,Shanmuganathan S.P,All India Anna Dravida Munnetra Kazhagam,65198,3531,Rani Venkatesan V
+Tamil Nadu,216,Srivaikuntam,2011,Shunmuganathan.S.P,All India Anna Dravida Munnetra Kazhagam,69708,21122,Sudalaiyandi.M.B
+Tamil Nadu,217,Ottapidaram,2026,P . Mathanraja,Tamilaga Vettri Kazhagam,81625,29083,P.M. Ramajeyam
+Tamil Nadu,217,Ottapidaram,2021,Shunmugaiah M C,Dravida Munnetra Kazhagam,73110,8510,Mohan P
+Tamil Nadu,217,Ottapidaram,2016,Sundararaj.R,All India Anna Dravida Munnetra Kazhagam,65071,493,Dr. Krishnasamy.K
+Tamil Nadu,217,Ottapidaram,2011,Dr.K. Krishnasamy,Puthiya Tamilagam,71330,25126,S. Raja
+Tamil Nadu,218,Kovilpatti,2026,Karunanithi.K,Dravida Munnetra Kazhagam,61643,843,Balasubramanian.S
+Tamil Nadu,218,Kovilpatti,2021,Kadambur Raju,All India Anna Dravida Munnetra Kazhagam,68556,12403,Ttv Dhinakaran
+Tamil Nadu,218,Kovilpatti,2016,C. Kadambur Raju,All India Anna Dravida Munnetra Kazhagam,64514,428,A. Subramanian
+Tamil Nadu,218,Kovilpatti,2011,Kadambur Raju C,All India Anna Dravida Munnetra Kazhagam,73007,26480,Ramachandran G
+Tamil Nadu,219,Sankarankovil,2026,Dr. Dhilipan Jaishankar,All India Anna Dravida Munnetra Kazhagam,64865,6489,C. Ramarajan
+Tamil Nadu,219,Sankarankovil,2021,Raja E,Dravida Munnetra Kazhagam,71347,5297,Rajalakshmi V M
+Tamil Nadu,219,Sankarankovil,2016,Rajalakshmi M,All India Anna Dravida Munnetra Kazhagam,78751,14489,Anbumani G
+Tamil Nadu,219,Sankarankovil,2011,Karuppasamy.C,All India Anna Dravida Munnetra Kazhagam,72297,10395,Umamaheswari.M
+Tamil Nadu,220,Vasudevanallur,2026,E. Raja,Dravida Munnetra Kazhagam,63045,6583,Ananthan Ayyasamy
+Tamil Nadu,220,Vasudevanallur,2021,Doctor.T Sadhan Thirumalaikumar,Dravida Munnetra Kazhagam,68730,2367,Manoharan A
+Tamil Nadu,220,Vasudevanallur,2016,Manoharan A,All India Anna Dravida Munnetra Kazhagam,73904,18758,Anbalagan S
+Tamil Nadu,220,Vasudevanallur,2011,"Dr. Duraiappa.S.,M.B.B.S.,",All India Anna Dravida Munnetra Kazhagam,80633,28090,Ganesan.S
+Tamil Nadu,221,Kadayanallur,2026,Rajendran. T. M,Dravida Munnetra Kazhagam,79832,6253,C. Krishnamurali
+Tamil Nadu,221,Kadayanallur,2021,C. Krishnamurali,All India Anna Dravida Munnetra Kazhagam,88474,24349,K.A.M. Muhammed Abubacker
+Tamil Nadu,221,Kadayanallur,2016,Muhammed Abubacker.K.A.M,Indian Union Muslim League,70763,1194,Sheik Dawood. S
+Tamil Nadu,221,Kadayanallur,2011,Chendur Pandian .P,All India Anna Dravida Munnetra Kazhagam,80794,16086,Peter Alphonse .S
+Tamil Nadu,222,Tenkasi,2026,Dr. Kalai Kathiravan,Dravida Munnetra Kazhagam,79699,10299,S. Selva Mohandas Pandian
+Tamil Nadu,222,Tenkasi,2021,Palani Nadar.S,Indian National Congress,89315,370,Selva Mohandas Pandian.S
+Tamil Nadu,222,Tenkasi,2016,Selvamohandas Pandian S,All India Anna Dravida Munnetra Kazhagam,86339,462,Palani Nadar S
+Tamil Nadu,222,Tenkasi,2011,Sarath Kumar.R,All India Anna Dravida Munnetra Kazhagam,92253,22967,Karuppasami Pandian.Y
+Tamil Nadu,223,Alangulam,2026,Paul Manoj Pandian,Dravida Munnetra Kazhagam,69170,7798,K R P Prabakaran
+Tamil Nadu,223,Alangulam,2021,Paul Manoj Pandian,All India Anna Dravida Munnetra Kazhagam,74153,3539,Dr. Poongothai Aladi Aruna
+Tamil Nadu,223,Alangulam,2016,Dr. Poongothai Aladi Aruna,Dravida Munnetra Kazhagam,88891,4754,Hepzi Karthikeyan
+Tamil Nadu,223,Alangulam,2011,P. G. Rajendran,All India Anna Dravida Munnetra Kazhagam,78098,299,Dr. Poongothai Aladi Aruna
+Tamil Nadu,224,Tirunelveli,2026,Murughan.R.S.,Tamilaga Vettri Kazhagam,75840,11414,Subramanian.S
+Tamil Nadu,224,Tirunelveli,2021,Nainar Nagenthran,Bharatiya Janata Party,92282,23107,A.L.S. Lakshmanan
+Tamil Nadu,224,Tirunelveli,2016,Lakshmanan A.L.S.,Dravida Munnetra Kazhagam,81761,601,Nainar Nagenthran
+Tamil Nadu,224,Tirunelveli,2011,Nainar Nagenthran,All India Anna Dravida Munnetra Kazhagam,86220,38491,Lakshmanan.A.L.S
+Tamil Nadu,225,Ambasamudram,2026,Dr. Esakki Subaya,All India Anna Dravida Munnetra Kazhagam,65589,10245,V.P. Durai
+Tamil Nadu,225,Ambasamudram,2021,Esakki Subaya,All India Anna Dravida Munnetra Kazhagam,85211,16915,Avudaiappan R
+Tamil Nadu,225,Ambasamudram,2016,R. Murugaiah Pandian,All India Anna Dravida Munnetra Kazhagam,78555,13166,Avudaiappan. R
+Tamil Nadu,225,Ambasamudram,2011,E Subaya,All India Anna Dravida Munnetra Kazhagam,80156,24609,R Avudaiappan
+Tamil Nadu,226,Palayamkottai,2026,M. Abdul Wahab,Dravida Munnetra Kazhagam,79744,13805,Maria John
+Tamil Nadu,226,Palayamkottai,2021,Abdul Wahab .M,Dravida Munnetra Kazhagam,89117,52141,Jerald .K.J.C
+Tamil Nadu,226,Palayamkottai,2016,Mohideen Khant.P.M,Dravida Munnetra Kazhagam,67463,15872,Hyder Ali S.K.A
+Tamil Nadu,226,Palayamkottai,2011,T.P.M. Mohideen Khan,Dravida Munnetra Kazhagam,58049,605,V. Palani
+Tamil Nadu,227,Nanguneri,2026,Reddiarpatti V. Narayanan,Tamilaga Vettri Kazhagam,74952,16419,Ruby.R. Manoharan
+Tamil Nadu,227,Nanguneri,2021,Ruby R Manoharan,Indian National Congress,75902,16486,N. Ganesaraja
+Tamil Nadu,227,Nanguneri,2016,Vasanthakumar. H,Indian National Congress,74932,17315,Vijayakumar. M
+Tamil Nadu,227,Nanguneri,2011,A. Narayanan,All India Anna Dravida Munnetra Kazhagam,65510,12280,H. Vasanthakumar
+Tamil Nadu,228,Radhapuram,2026,Dr. Sathish Christopher,Tamilaga Vettri Kazhagam,69947,12313,Appavu.M
+Tamil Nadu,228,Radhapuram,2021,M. Appavu,Dravida Munnetra Kazhagam,82331,5925,I.S. Inbadurai
+Tamil Nadu,228,Radhapuram,2016,I. S. Inbadurai,All India Anna Dravida Munnetra Kazhagam,69590,49,M. Appavu
+Tamil Nadu,228,Radhapuram,2011,S. Michael Rayappan,Desiya Murpokku Dravida Kazhagam,67072,21475, P. Veldurai
+Tamil Nadu,229,Kanniyakumari,2026,Thalavai Sundaram. N,All India Anna Dravida Munnetra Kazhagam,75045,214,Mahesh.R
+Tamil Nadu,229,Kanniyakumari,2021,Thalavai Sundaram N.,All India Anna Dravida Munnetra Kazhagam,109828,16210,Austin S.
+Tamil Nadu,229,Kanniyakumari,2016,Austin. S,Dravida Munnetra Kazhagam,89023,5912,Thalavai Sundaram. N
+Tamil Nadu,229,Kanniyakumari,2011,Patchaimal.K.T,All India Anna Dravida Munnetra Kazhagam,86903,17804,Suresh Rajan.N
+Tamil Nadu,230,Nagercoil,2026,Austin,Dravida Munnetra Kazhagam,69880,7570,Bervin Kings G
+Tamil Nadu,230,Nagercoil,2021,Gandhi M.R.,Bharatiya Janata Party,88804,11669,Suresh Rajan N.
+Tamil Nadu,230,Nagercoil,2016,Suresh Rajan N,Dravida Munnetra Kazhagam,67369,20956,Gandhi M.R
+Tamil Nadu,230,Nagercoil,2011,Nanjil Murugesan.A,All India Anna Dravida Munnetra Kazhagam,58819,6727,Mahesh.R
+Tamil Nadu,231,Colachal,2026,Tharahai Cuthbert,Indian National Congress,66207,2833,Prem Alex Lawrence
+Tamil Nadu,231,Colachal,2021,Prince J.G.,Indian National Congress,90681,24832,Ramesh P.
+Tamil Nadu,231,Colachal,2016,Prince J.G.,Indian National Congress,67195,26028,Ramesh P
+Tamil Nadu,231,Colachal,2011,Prince.J.G,Indian National Congress,58428,11821,Larence.P
+Tamil Nadu,232,Padmanabhapuram,2026,Chellaswamy. R,Communist Party of India (Marxist),68938,15569,Krishna Kumar. S
+Tamil Nadu,232,Padmanabhapuram,2021,T. Mano Thangaraj,Dravida Munnetra Kazhagam,87744,26885,D. John Thankam
+Tamil Nadu,232,Padmanabhapuram,2016,Mano Thangaraj T,Dravida Munnetra Kazhagam,76249,40905,Rajendra Prasad K P
+Tamil Nadu,232,Padmanabhapuram,2011,Dr. Pushpa Leela Alban,Dravida Munnetra Kazhagam,59882,19321,S. Austin
+Tamil Nadu,233,Vilavancode,2026,Praveen T.T,Indian National Congress,70755,20970,Michael Kumar K
+Tamil Nadu,233,Vilavancode,2021,Vijayadharani S,Indian National Congress,87473,28669,Jayaseelan R
+Tamil Nadu,233,Vilavancode,2016,Vijayadharani S,Indian National Congress,68789,33143,Dharmaraj C
+Tamil Nadu,233,Vilavancode,2011,Vijayadharani.S,Indian National Congress,62898,23789,Leemarose.R
+Tamil Nadu,234,Killiyoor,2026,Rajesh Kumar. S,Indian National Congress,66434,1311,Sabin. S
+Tamil Nadu,234,Killiyoor,2021,Rajesh Kumar S,Indian National Congress,101541,55400,Jude Dev K.V
+Tamil Nadu,234,Killiyoor,2016,Rajesh Kumar S,Indian National Congress,77356,46295,Pon. Vijayaragavan
+Tamil Nadu,234,Killiyoor,2011,John Jacob.S,Indian National Congress,56932,24486,Chandra Kumar.T

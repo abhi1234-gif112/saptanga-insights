@@ -1,0 +1,326 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Jharkhand,1,Rajmahal,2024,Md. Tajuddin,Jharkhand Mukti Morcha,140176,43432,Anant Kumar Ojha
+Jharkhand,1,Rajmahal,2019,Anant Kumar Ojha,Bharatiya Janata Party,88904,12372,Md. Tajuddin
+Jharkhand,1,Rajmahal,2014,Anant Kumar Ojha,Bharatiya Janata Party,77481,702,Md. Tajuddin
+Jharkhand,1,Rajmahal,2009,Arun Mandal,Bharatiya Janata Party,51277,10403,Md. Tajuddin
+Jharkhand,2,Borio,2024,Dhananjay Soren,Jharkhand Mukti Morcha,97317,19273,Lobin Hembram
+Jharkhand,2,Borio,2019,Lobin Hembrom,Jharkhand Mukti Morcha,77365,17924,Surya Narayan Hansada
+Jharkhand,2,Borio,2014,Tala Marandi,Bharatiya Janata Party,57565,712,Lobin Hembrom
+Jharkhand,2,Borio,2009,Lobin Hembram,Jharkhand Mukti Morcha,37586,9040,Tala Marandi
+Jharkhand,3,Barhait,2024,Hemant Soren,Jharkhand Mukti Morcha,95612,39791,Gamliyel Hembrom
+Jharkhand,3,Barhait,2019,Hemant Soren,Jharkhand Mukti Morcha,73725,25740,Simon Malto
+Jharkhand,3,Barhait,2014,Hemant Soren,Jharkhand Mukti Morcha,62515,24087,Hemlal Murmu
+Jharkhand,3,Barhait,2009,Hemlal Murmu,Jharkhand Mukti Morcha,40621,20318,Vijay Hansdak
+Jharkhand,4,Litipara,2024,Hemlal Murmu,Jharkhand Mukti Morcha,88469,26749,Babudhan Murmu
+Jharkhand,4,Litipara,2019,Dinesh William Marandi,Jharkhand Mukti Morcha,66675,13903,Daniel Kisku
+Jharkhand,4,Litipara,2014,Dr. Anil Murmu,Jharkhand Mukti Morcha,67194,25083,Simon Marandi
+Jharkhand,4,Litipara,2009,Simon Marandi,Jharkhand Mukti Morcha,29875,5397,Anil Murmu
+Jharkhand,5,Pakaur,2024,Nisat Alam,Indian National Congress,155827,86029,Azhar Islam
+Jharkhand,5,Pakaur,2019,Alamgir Alam,Indian National Congress,128218,65108,Veni Prasad Gupta
+Jharkhand,5,Pakaur,2014,Alamgir Alam,Indian National Congress,83338,18066,Akil Akhtar
+Jharkhand,5,Pakaur,2009,Aquil Akhtar,Jharkhand Mukti Morcha,62246,5676,Alamgir Alam
+Jharkhand,6,Maheshpur,2024,Stephen Marandi,Jharkhand Mukti Morcha,114924,61175,Navneet Anthony Hembrom
+Jharkhand,6,Maheshpur,2019,Stephen Marandi,Jharkhand Mukti Morcha,89197,34106,Mistry Soren
+Jharkhand,6,Maheshpur,2014,Stephen Marandi,Jharkhand Mukti Morcha,51866,6156,Devidhan Tudu
+Jharkhand,6,Maheshpur,2009,Mistri Soren,Jharkhand Vikas Morcha (Prajatantrik),50746,21974,Devidhan Tudu
+Jharkhand,7,Sikaripara,2024,Alok Kumar Soren,Jharkhand Mukti Morcha,102199,41174,Paritosh Soren
+Jharkhand,7,Sikaripara,2019,Nalin Soren,Jharkhand Mukti Morcha,79400,29471,Paritosh Soren
+Jharkhand,7,Sikaripara,2014,Nalin Soren,Jharkhand Mukti Morcha,61901,24501,Paritosh Soren
+Jharkhand,7,Sikaripara,2009,Nalin Soren,Jharkhand Mukti Morcha,30474,1003,Paritosh Soren
+Jharkhand,8,Nala,2024,Rabindra Nath Mahato,Jharkhand Mukti Morcha,92702,10483,Madhav Chandra Mahato
+Jharkhand,8,Nala,2019,Rabindra Nath Mahato,Jharkhand Mukti Morcha,61356,3520,Satyanand Jha
+Jharkhand,8,Nala,2014,Rabindra Nath Mahto,Jharkhand Mukti Morcha,56131,7015,Satya Nand Jha
+Jharkhand,8,Nala,2009,Satyanand Jha,Bharatiya Janata Party,38119,3948,Rabindra Nath Mahato
+Jharkhand,9,Jamtara,2024,Irfan Ansari,Indian National Congress,133266,43676,Sita Murmu
+Jharkhand,9,Jamtara,2019,Irfan Ansari,Indian National Congress,112829,38741,Birendra Mandal
+Jharkhand,9,Jamtara,2014,Irfan Ansari,Indian National Congress,67486,9137,Birendra Mandal
+Jharkhand,9,Jamtara,2009,Bishnu Prasad Bhaiya,Jharkhand Mukti Morcha,62795,12843,Furkan Ansari
+Jharkhand,10,Dumka,2024,Basant Soren,Jharkhand Mukti Morcha,95685,14588,Sunil Soren
+Jharkhand,10,Dumka,2019,Hemant Soren,Jharkhand Mukti Morcha,81007,13188,Lois Marandi
+Jharkhand,10,Dumka,2014,Lois Marandi,Bharatiya Janata Party,69760,4914,Hemant Soren
+Jharkhand,10,Dumka,2009,Hemant Soren,Jharkhand Mukti Morcha,35129,2669,Lois Marandi
+Jharkhand,11,Jama,2024,Lois Marandi,Jharkhand Mukti Morcha,76424,5738,Suresh Murmu
+Jharkhand,11,Jama,2019,Sita Murmu,Jharkhand Mukti Morcha,60925,2426,Suresh Murmu
+Jharkhand,11,Jama,2014,Sita Murmu alias Sita Soren,Jharkhand Mukti Morcha,53250,2306,Suresh Murmu
+Jharkhand,11,Jama,2009,Sita Soren,Jharkhand Mukti Morcha,38550,12706,Manoj Kumar Singh
+Jharkhand,12,Jarmundi,2024,Devendra Kunwar,Bharatiya Janata Party,94892,17546,Badal
+Jharkhand,12,Jarmundi,2019,Badal,Indian National Congress,52507,3099,Devendra Kunwar
+Jharkhand,12,Jarmundi,2014,Badal,Indian National Congress,43981,2708,Hari Narayan Ray
+Jharkhand,12,Jarmundi,2009,Harinarayan Ray,Independent,33512,10487,Devendra Kunwar
+Jharkhand,13,Madhupur,2024,Hafizul Hassan,Jharkhand Mukti Morcha,143953,20027,Ganga Narayan Singh
+Jharkhand,13,Madhupur,2019,Haji Hussain Ansari,Jharkhand Mukti Morcha,88115,23069,Raj Paliwar
+Jharkhand,13,Madhupur,2014,Raj Paliwar,Bharatiya Janata Party,74325,6884,Hazi Hussain Ansari
+Jharkhand,13,Madhupur,2009,Hussain Ansari,Jharkhand Mukti Morcha,47880,20468,Shiv Dutt Sharma
+Jharkhand,14,Sarath,2024,Uday Shankar Singh,Jharkhand Mukti Morcha,135219,37429,Randhir Kumar Singh
+Jharkhand,14,Sarath,2019,Randhir Kumar Singh,Bharatiya Janata Party,90895,28720,Uday Shankar Singh
+Jharkhand,14,Sarath,2014,Randhir Kumar Singh,Jharkhand Vikas Morcha (Prajatantrik),62717,13901,Uday Shankar Singh
+Jharkhand,14,Sarath,2009,Sasank Shekhar Bhokta,Jharkhand Mukti Morcha,40282,9420,Uday Shankar Singh
+Jharkhand,15,Deoghar,2024,Suresh Paswan,Rashtriya Janata Dal,156079,39721,Narayan Das
+Jharkhand,15,Deoghar,2019,Narayan Das,Bharatiya Janata Party,95491,2624,Suresh Paswan
+Jharkhand,15,Deoghar,2014,Narayan Das,Bharatiya Janata Party,92022,45152,Suresh Paswan
+Jharkhand,15,Deoghar,2009,Suresh Paswan,Rashtriya Janata Dal,49602,17740,Baldeo Das
+Jharkhand,16,Poreyahat,2024,Pradeep Yadav,Indian National Congress,117842,34130,Devendranath Singh
+Jharkhand,16,Poreyahat,2019,Pradeep Yadav,Jharkhand Vikas Morcha (Prajatantrik),77358,13597,Gajadhar Singh
+Jharkhand,16,Poreyahat,2014,Pradip Yadav,Jharkhand Vikas Morcha (Prajatantrik),64036,11158,Devendranath Singh
+Jharkhand,16,Poreyahat,2009,Pradip Yadav,Jharkhand Vikas Morcha (Prajatantrik),67105,36704,Suraj Mandal
+Jharkhand,17,Godda,2024,Sanjay Prasad Yadav,Rashtriya Janata Dal,109487,21471,Amit Kumar Mandal
+Jharkhand,17,Godda,2019,Amit Kumar Mandal,Bharatiya Janata Party,87578,4512,Sanjay Prasad Yadav
+Jharkhand,17,Godda,2014,Raghu Nandan Mandal,Bharatiya Janata Party,87158,34486,Sanjay Prasad Yadav
+Jharkhand,17,Godda,2009,Sanjay Prasad Yadav,Rashtriya Janata Dal,43502,8755,Raghu Nandan Mandal
+Jharkhand,18,Mahagama,2024,Deepika Pandey Singh,Indian National Congress,114069,18645,Ashok Kumar
+Jharkhand,18,Mahagama,2019,Deepika Pandey Singh,Indian National Congress,89224,12499,Ashok Kumar
+Jharkhand,18,Mahagama,2014,Ashok Kumar,Bharatiya Janata Party,70635,31560,Shahid Iqbal
+Jharkhand,18,Mahagama,2009,Rajesh Ranjan,Indian National Congress,43834,8186,Ashok Kumar
+Jharkhand,19,Kodarma,2024,Dr. Neera Yadav,Bharatiya Janata Party,86734,5815,Subhash Prasad Yadav
+Jharkhand,19,Kodarma,2019,Dr. Neera Yadav,Bharatiya Janata Party,63675,1797,Amitabh Kumar
+Jharkhand,19,Kodarma,2014,Dr. Neera Yadav,Bharatiya Janata Party,84874,13525,Annapurna Devi
+Jharkhand,19,Kodarma,2009,Annapurna Devi,Rashtriya Janata Dal,46922,17283,Ramesh Singh
+Jharkhand,20,Barkatha,2024,Amit Kumar Yadav,Bharatiya Janata Party,82221,3660,Janki Prasad Yadav
+Jharkhand,20,Barkatha,2019,Amit Kumar Yadav,Independent,72572,24812,Janki Prasad Yadav
+Jharkhand,20,Barkatha,2014,Janki Prasad Yadav,Jharkhand Vikas Morcha (Prajatantrik),63336,8207,Amit Kumar Yadav
+Jharkhand,20,Barkatha,2009,Amit Kumar Yadav,Bharatiya Janata Party,39485,9368,Janki Pr Yadav
+Jharkhand,21,Barhi,2024,Manoj Kumar Yadav,Bharatiya Janata Party,113274,49291,Arun Sahu
+Jharkhand,21,Barhi,2019,Umashankar Akela,Indian National Congress,84358,11371,Manoj Kumar Yadav
+Jharkhand,21,Barhi,2014,Manoj Kumar Yadav,Indian National Congress,57818,7085,Umashankar Akela
+Jharkhand,21,Barhi,2009,Umashankar Akela,Bharatiya Janata Party,60044,8085,Manoj Yadav
+Jharkhand,22,Barkagaon,2024,Roshan Lal Choudhary,Bharatiya Janata Party,124468,31393,Amba Prasad
+Jharkhand,22,Barkagaon,2019,Amba Prasad,Indian National Congress,98862,31514,Roshan Lal Choudhary
+Jharkhand,22,Barkagaon,2014,Nirmala Devi,Indian National Congress,61817,411,Roshan Lal Chaudhary
+Jharkhand,22,Barkagaon,2009,Yogendra Saw,Indian National Congress,38683,1364,Loknath Mahto
+Jharkhand,23,Ramgarh,2024,Mamta Devi,Indian National Congress,89818,6790,Sunita Choudhary
+Jharkhand,23,Ramgarh,2019,Mamta Devi,Indian National Congress,99944,28718,Sunita Choudhary
+Jharkhand,23,Ramgarh,2014,Chandra Prakash Choudhary,Ajsu Party,98987,53818,Shahzada Anwar
+Jharkhand,23,Ramgarh,2009,Chandra Prakash Choudhary,Ajsu Party,61947,25475,Shahzada Anwar
+Jharkhand,24,Mandu,2024,Nirmal Mahto,AJSU Party,90871,231,Jai Prakash Bhai Patel
+Jharkhand,24,Mandu,2019,Jai Prakash Bhai Patel,Bharatiya Janata Party,49855,2062,Nirmal Mahto
+Jharkhand,24,Mandu,2014,Jai Prakash Bhai Patel,Jharkhand Mukti Morcha,78499,7012,Kumar Mahesh Singh
+Jharkhand,24,Mandu,2009,Teklal Mahto,Jharkhand Mukti Morcha,37198,7978,Kumar Mahesh Singh
+Jharkhand,25,Hazaribagh,2024,Pradip Prasad,Bharatiya Janata Party,139458,43477,Munna Singh
+Jharkhand,25,Hazaribagh,2019,Manish Jaiswal,Bharatiya Janata Party,106208,51812,Dr. Ramchandra Prasad
+Jharkhand,25,Hazaribagh,2014,Manish Jaiswal,Bharatiya Janata Party,89675,27129,Pradip Prasad
+Jharkhand,25,Hazaribagh,2009,Saurabh Narain Singh,Indian National Congress,66514,9287,Deo Dayal
+Jharkhand,26,Simaria,2024,Kumar Ujjwal,Bharatiya Janata Party,111906,4001,Manoj Kumar Chandra
+Jharkhand,26,Simaria,2019,Kishun Kumar Das,Bharatiya Janata Party,61438,10996,Manoj Kumar Chandra
+Jharkhand,26,Simaria,2014,Ganesh Ganjhu,Jharkhand Vikas Morcha (Prajatantrik),67404,15640,Sujeet Kumar Bharati
+Jharkhand,26,Simaria,2009,Jai Prakash Singh Bhogta,Jharkhand Vikas Morcha (Prajatantrik),34007,8025,Ganesh Ganjhu
+Jharkhand,27,Chatra,2024,Janardhan Paswan,Lok Janshakti Party (Ram Vilas),109019,18401,Rashmi Prakash
+Jharkhand,27,Chatra,2019,Satyanand Bhokta,Rashtriya Janata Dal,101710,24055,Janardan Paswan
+Jharkhand,27,Chatra,2014,Jay Prakash Singh Bhogta,Bharatiya Janata Party,69745,20576,Satyanand Bhokta
+Jharkhand,27,Chatra,2009,Janardan Paswan,Rashtriya Janata Dal,67441,38555,Subedar Paswan
+Jharkhand,28,Dhanwar,2024,Babu Lal Marandi,Bharatiya Janata Party,106296,35438,Nizam Uddin Ansari
+Jharkhand,28,Dhanwar,2019,Babulal Marandi,Jharkhand Vikas Morcha (Prajatantrik),52352,17550,Lakshman Prasad Singh
+Jharkhand,28,Dhanwar,2014,Raj Kumar Yadaw (L),Communist Party of India (Marxist-Leninist),50634,10712,Babulal Marandi
+Jharkhand,28,Dhanwar,2009,Nizamuddin Ansari,Jharkhand Vikas Morcha (Prajatantrik),50392,4973,Raj Kumar Yadav
+Jharkhand,29,Bagodar,2024,Nagendra Mahto,Bharatiya Janata Party,127501,32617,Vinod Kumar Singh
+Jharkhand,29,Bagodar,2019,Vinod Kumar Singh,Communist Party of India (Marxist-Leninist) Liberation,98201,14545,Nagendra Mahto
+Jharkhand,29,Bagodar,2014,Nagendra Mahto,Bharatiya Janata Party,74898,4339,Vinod Kumar Singh (L)
+Jharkhand,29,Bagodar,2009,Vinod Kumar Singh,Communist Party of India (Marxist-Leninist) Liberation,54436,6718,Nagendra Mahto
+Jharkhand,30,Jamua,2024,Manju Kumari,Bharatiya Janata Party,117532,32631,Kedar Hazra
+Jharkhand,30,Jamua,2019,Kedar Hazra,Bharatiya Janata Party,58468,18175,Manju Kumari
+Jharkhand,30,Jamua,2014,Kedar Hazra,Bharatiya Janata Party,56027,23100,Satya Narayan Das
+Jharkhand,30,Jamua,2009,Chandrika Mahtha,Jharkhand Vikas Morcha (Prajatantrik),42824,18527,Satya Narayan Das
+Jharkhand,31,Gandey,2024,Kalpana Murmu Soren,Jharkhand Mukti Morcha,119372,17142,Muniya Devi
+Jharkhand,31,Gandey,2019,Dr Sarfraz Ahmad,Jharkhand Mukti Morcha,65023,8855,Jai Prakash Verma
+Jharkhand,31,Gandey,2014,Jai Prakash Verma,Bharatiya Janata Party,48838,10279,Salakhan Soren
+Jharkhand,31,Gandey,2009,Sarfraz Ahmad,Indian National Congress,39625,8455,Salkhan Soren
+Jharkhand,32,Giridih,2024,Sudivya Kumar,Jharkhand Mukti Morcha,94042,3838,Nirbhay Kumar Shahabadi
+Jharkhand,32,Giridih,2019,Sudivya Kumar,Jharkhand Mukti Morcha,80871,15884,Nirbhay Kumar Shahabadi
+Jharkhand,32,Giridih,2014,Nirbhay Kumar Shahabadi,Bharatiya Janata Party,57450,9933,Sudivya Kumar
+Jharkhand,32,Giridih,2009,Nirbhay Kumar Shahabadi,Jharkhand Vikas Morcha (Prajatantrik),28771,7102,Munna Lal
+Jharkhand,33,Dumri,2024,Jairam Kumar Mahato,Jharkhand Loktantrik Krantikari Morcha,94496,10945,Bebi Devi
+Jharkhand,33,Dumri,2019,Jagarnath Mahto,Jharkhand Mukti Morcha,71128,34288,Yashoda Devi
+Jharkhand,33,Dumri,2014,Jagarnath Mahto,Jharkhand Mukti Morcha,77984,32481,Lalchand Mahto
+Jharkhand,33,Dumri,2009,Jagarnath Mahto,Jharkhand Mukti Morcha,33960,13668,Damodar Prasad Mahto
+Jharkhand,34,Gomia,2024,Yogendra Prasad,Jharkhand Mukti Morcha,95170,36093,Puja Kumari
+Jharkhand,34,Gomia,2019,Lambodar Mahto,AJSU Party,71859,10937,Babita Devi
+Jharkhand,34,Gomia,2014,Yogendra Prasad,Jharkhand Mukti Morcha,97799,37514,Madhav Lal Singh
+Jharkhand,34,Gomia,2009,Madhav Lal Singh,Indian National Congress,31540,8303,Yogendra Prasad
+Jharkhand,35,Bermo,2024,Kumar Jaimangal (Anup Singh),Indian National Congress,90246,29375,Jairam Kumar Mahato
+Jharkhand,35,Bermo,2019,Rajendra Pd. Singh,Indian National Congress,88945,25172,Yogeshwar Mahto
+Jharkhand,35,Bermo,2014,Yogeshwar Mahto,Bharatiya Janata Party,80489,12613,Rajendra Prasad Singh
+Jharkhand,35,Bermo,2009,Rajendra Prasad Singh,Indian National Congress,47744,6611,Yogeshwar Mahto
+Jharkhand,36,Bokaro,2024,Shwettaa Singh,Indian National Congress,133438,7207,Biranchi Narayan
+Jharkhand,36,Bokaro,2019,Biranchi Narayan,Bharatiya Janata Party,112333,13313,Shweta Singh
+Jharkhand,36,Bokaro,2014,Biranchi Narayan,Bharatiya Janata Party,114321,72643,Samaresh Singh
+Jharkhand,36,Bokaro,2009,Samresh Singh,Jharkhand Vikas Morcha (Prajatantrik),53757,16305,Md. Izrail Ansari
+Jharkhand,37,Chandankiyari,2024,Uma Kant Rajak,Jharkhand Mukti Morcha,90027,33733,Arjun Rajwar
+Jharkhand,37,Chandankiyari,2019,Amar Kumar Bauri,Bharatiya Janata Party,67739,9211,Uma Kant Rajak
+Jharkhand,37,Chandankiyari,2014,Amar Kumar Bauri,Jharkhand Vikas Morcha (Prajatantrik),81925,34164,Uma Kant Rajak
+Jharkhand,37,Chandankiyari,2009,Umakant Rajak,Ajsu Party,36620,3517,Amar Kumar Bauri
+Jharkhand,38,Sindri,2024,Chandradeo Mahato,Communist Party of India (Marxist-Leninist) Liberation,105136,3448,Tara Devi
+Jharkhand,38,Sindri,2019,Indrajit Mahato,Bharatiya Janata Party,80967,8253,Anand Mahato
+Jharkhand,38,Sindri,2014,Fulchand Mandal,Bharatiya Janata Party,58623,6548,Anand Mahato
+Jharkhand,38,Sindri,2009,Phul Chand Mandal,Jharkhand Vikas Morcha (Prajatantrik),40048,3760,Anand Mahato
+Jharkhand,39,Nirsa,2024,Arup Chatterjee,Communist Party of India (Marxist-Leninist) Liberation,104855,1808,Aparna Sengupta
+Jharkhand,39,Nirsa,2019,Aparna Sengupta,Bharatiya Janata Party,89082,25458,Arup Chatterjee
+Jharkhand,39,Nirsa,2014,Arup Chatterjee,Marxist Co-Ordination,51581,1035,Ganesh Mishra
+Jharkhand,39,Nirsa,2009,Arup Chatterjee,Marxist Co-Ordination,68965,35577,Ashok Kumar Mandal
+Jharkhand,40,Dhanbad,2024,Raj Sinha,Bharatiya Janata Party,136336,48741,Ajay Kumar Dubey
+Jharkhand,40,Dhanbad,2019,Raj Sinha,Bharatiya Janata Party,120773,30629,Mannan Mallick
+Jharkhand,40,Dhanbad,2014,Raj Sinha,Bharatiya Janata Party,132091,52997,Mannan Mallick
+Jharkhand,40,Dhanbad,2009,Manan Mallick,Indian National Congress,55641,890,Raj Kumar Sinha
+Jharkhand,41,Jharia,2024,Ragini Singh,Bharatiya Janata Party,87892,14511,Purnima Niraj Singh
+Jharkhand,41,Jharia,2019,Purnima Niraj Singh,Indian National Congress,79786,12054,Ragini Singh
+Jharkhand,41,Jharia,2014,Sanjeev Singh,Bharatiya Janata Party,74062,33692,Niraj Singh
+Jharkhand,41,Jharia,2009,Kunti Devi,Bharatiya Janata Party,49131,3016,Suresh Singh
+Jharkhand,42,Tundi,2024,Mathura Prasad Mahato,Jharkhand Mukti Morcha,95527,25603,Vikash Kumar Mahato
+Jharkhand,42,Tundi,2019,Mathura Prasad Mahato,Jharkhand Mukti Morcha,72552,25659,Vikram Pandey
+Jharkhand,42,Tundi,2014,Raj Kishore Mahato,Ajsu Party,55466,1126,Mathura Prasad Mahato
+Jharkhand,42,Tundi,2009,Mathura Prasad Mahato,Jharkhand Mukti Morcha,40787,918,Saba Ahmad
+Jharkhand,43,Baghmara,2024,Shatrughan Mahto,Bharatiya Janata Party,87529,18682,Jaleshwar Mahato
+Jharkhand,43,Baghmara,2019,Dulu Mahato,Bharatiya Janata Party,78291,824,Jaleshwar Mahato
+Jharkhand,43,Baghmara,2014,Dulu Mahato,Bharatiya Janata Party,86603,29623,Jaleshwar Mahato
+Jharkhand,43,Baghmara,2009,Dulu Mahato,Jharkhand Vikas Morcha (Prajatantrik),56026,19960,Jaleshwar Mahato
+Jharkhand,44,Baharagora,2024,Samir Kumar Mohanty,Jharkhand Mukti Morcha,96870,18125,Dineshananda Goswami
+Jharkhand,44,Baharagora,2019,SAMIR Kr. MOHANTY,Jharkhand Mukti Morcha,106017,60565,Kunal Shadangi
+Jharkhand,44,Baharagora,2014,Kunal Sharangi,Jharkhand Mukti Morcha,57973,15355,Dineshananda Goswami
+Jharkhand,44,Baharagora,2009,Bidyut Baran Mahato,Jharkhand Mukti Morcha,59228,17154,Dinesh Kumar Sarangi
+Jharkhand,45,Ghatsila,2025,Somesh Chandra Soren,Jharkhand Mukti Morcha (by-election),,,
+Jharkhand,45,Ghatsila,2024,Ram Das Soren,Jharkhand Mukti Morcha,98356,22446,Babu Lal Soren
+Jharkhand,45,Ghatsila,2019,Ramdas Soren,Jharkhand Mukti Morcha,63531,6724,Lakhan Chandra Mardi
+Jharkhand,45,Ghatsila,2014,Lakshman Tudu,Bharatiya Janata Party,52506,6403,Ramdas Soren
+Jharkhand,45,Ghatsila,2009,Ramdas Soren,Jharkhand Mukti Morcha,38283,1192,Pradeep Kumar Balmuchu
+Jharkhand,46,Potka,2024,Sanjib Sardar,Jharkhand Mukti Morcha,120322,27902,Meera Munda
+Jharkhand,46,Potka,2019,Sanjib Sardar,Jharkhand Mukti Morcha,110753,43110,Menka Sardar
+Jharkhand,46,Potka,2014,Menaka Sardar,Bharatiya Janata Party,68191,6706,Sanjib Sardar
+Jharkhand,46,Potka,2009,Menaka Sardar,Bharatiya Janata Party,44095,15710,Subodh Singh Sardar
+Jharkhand,47,Jugsalai,2024,Mangal Kalindi,Jharkhand Mukti Morcha,121290,43445,Ram Chandra Sahis
+Jharkhand,47,Jugsalai,2019,Mangal Kalindi,Jharkhand Mukti Morcha,88581,21934,Muchiram Bauri
+Jharkhand,47,Jugsalai,2014,Ram Chandra Sahis,Ajsu Party,82302,25045,Mangal Kalindi
+Jharkhand,47,Jugsalai,2009,Ram Chandra Sahis,Ajsu Party,42810,3482,Rakhi Roy
+Jharkhand,48,Jamshedpur East,2024,Purnima Sahu,Bharatiya Janata Party,107191,42871,Ajoy Kumar
+Jharkhand,48,Jamshedpur East,2019,Saryu Roy,Independent,73945,15833,Raghubar Das
+Jharkhand,48,Jamshedpur East,2014,Raghubar Das,Bharatiya Janata Party,103427,70157,Anand Bihari Dubey
+Jharkhand,48,Jamshedpur East,2009,Raghubar Das,Bharatiya Janata Party,56165,22963,Abhay Singh
+Jharkhand,49,Jamshedpur West,2024,Saryu Roy,Janata Dal (United),103631,7863,Banna Gupta
+Jharkhand,49,Jamshedpur West,2019,Banna Gupta,Indian National Congress,96778,22583,Devendra Nath Singh
+Jharkhand,49,Jamshedpur West,2014,Saryu Roy,Bharatiya Janata Party,95346,10517,Banna Gupta
+Jharkhand,49,Jamshedpur West,2009,Banna Gupta,Indian National Congress,55638,3297,Saryu Roy
+Jharkhand,50,Ichagarh,2024,Sabita Mahato,Jharkhand Mukti Morcha,77552,26523,Hare Lal Mahato
+Jharkhand,50,Ichagarh,2019,Sabita Mahato,Jharkhand Mukti Morcha,57546,18710,Hare Lal Mahato
+Jharkhand,50,Ichagarh,2014,Sadhu Charan Mahato,Bharatiya Janata Party,75634,42250,Sabita Mahato
+Jharkhand,50,Ichagarh,2009,Arvind Kumar Singh,Jharkhand Vikas Morcha (Prajatantrik),45465,17636,Bishwa Ranjan Mahato
+Jharkhand,51,Seraikella,2024,Champai Soren,Bharatiya Janata Party,119379,20447,Ganesh Mahali
+Jharkhand,51,Seraikella,2019,Champai Soren,Jharkhand Mukti Morcha,111554,15667,Ganesh Mahali
+Jharkhand,51,Seraikella,2014,Champai Soren,Jharkhand Mukti Morcha,94746,1115,Ganesh Mahali
+Jharkhand,51,Seraikella,2009,Champai Soren,Jharkhand Mukti Morcha,57156,3246,Laxhman Tudu
+Jharkhand,52,Chaibasa,2024,Deepak Birua,Jharkhand Mukti Morcha,107430,64871,Geeta Balmuchu
+Jharkhand,52,Chaibasa,2019,Deepak Birua,Jharkhand Mukti Morcha,69485,26159,J. B. Tubid
+Jharkhand,52,Chaibasa,2014,Deepak Birua,Jharkhand Mukti Morcha,68801,34715,Jyoti Bhramar Tubid
+Jharkhand,52,Chaibasa,2009,Deepak Birua,Jharkhand Mukti Morcha,30274,7548,Bagun Sumbrui
+Jharkhand,53,Majhgaon,2024,Niral Purty,Jharkhand Mukti Morcha,94163,59603,Barkuwar Gagrai
+Jharkhand,53,Majhgaon,2019,Niral Purty,Jharkhand Mukti Morcha,67750,47192,Bhupendra Pingua
+Jharkhand,53,Majhgaon,2014,Niral Purty,Jharkhand Mukti Morcha,45272,11182,Madhu Kora
+Jharkhand,53,Majhgaon,2009,Barkuwar Gagrai,Bharatiya Janata Party,34534,9890,Niral Purty
+Jharkhand,54,Jaganathpur,2024,Sona Ram Sinku,Indian National Congress,57065,7383,Geeta Kora
+Jharkhand,54,Jaganathpur,2019,Sona Ram Sinku,Indian National Congress,32499,11606,Mangal Singh Bobonga
+Jharkhand,54,Jaganathpur,2014,Geeta Kora,Jai Bharat Samanta Party,48546,24611,Mangal Singh Suren
+Jharkhand,54,Jaganathpur,2009,Geeta Kora,Jai Bharat Samanta Party,37145,25740,Sonaram Birua
+Jharkhand,55,Manoharpur,2024,Jagat Majhi,Jharkhand Mukti Morcha,73034,31956,Dinesh Chandra Boipai
+Jharkhand,55,Manoharpur,2019,Joba Majhi,Jharkhand Mukti Morcha,50945,16019,Gurucharan Nayak
+Jharkhand,55,Manoharpur,2014,Joba Manjhi,Jharkhand Mukti Morcha,57558,16569,Gurucharan Nayak
+Jharkhand,55,Manoharpur,2009,Guru Charan Nayak,Bharatiya Janata Party,27360,6270,Navami Oraon
+Jharkhand,56,Chakradharpur,2024,Sukhram Oraon,Jharkhand Mukti Morcha,58639,9310,Shashibhushan Samad
+Jharkhand,56,Chakradharpur,2019,Sukhram Oraon,Jharkhand Mukti Morcha,43832,12234,Laxman Giluwa
+Jharkhand,56,Chakradharpur,2014,Shashibhushan Samad,Jharkhand Mukti Morcha,64396,26448,Navami Oraon
+Jharkhand,56,Chakradharpur,2009,Laxman Giluwa,Bharatiya Janata Party,26984,290,Sukhram Oraon
+Jharkhand,57,Kharsawan,2024,Dashrath Gagrai,Jharkhand Mukti Morcha,85772,32615,Sonaram Bodra
+Jharkhand,57,Kharsawan,2019,Dashrath Gagrai,Jharkhand Mukti Morcha,73341,22795,Jawahar Lal Banra
+Jharkhand,57,Kharsawan,2014,Dashrath Gagrai,Jharkhand Mukti Morcha,72002,11966,Arjun Munda
+Jharkhand,57,Kharsawan,2009,Mangal Singh Soy,Bharatiya Janata Party,52661,27219,Basko Besra
+Jharkhand,58,Tamar,2024,Vikas Kumar Munda,Jharkhand Mukti Morcha,65655,24246,Gopal Krishna Patar
+Jharkhand,58,Tamar,2019,Vikas Kumar Munda,Jharkhand Mukti Morcha,55491,30971,Ram Durlav Singh Munda
+Jharkhand,58,Tamar,2014,Vikash Kumar Munda,Ajsu Party,57428,26006,Gopal Krishna Patar
+Jharkhand,58,Tamar,2009,Gopal Krishna Patar,Janata Dal (United),30678,1471,Vikas Kumar Munda
+Jharkhand,59,Torpa,2024,Sudeep Gudhiya,Jharkhand Mukti Morcha,80887,40647,Koche Munda
+Jharkhand,59,Torpa,2019,Koche Munda,Bharatiya Janata Party,43482,9630,Sudeep Guria
+Jharkhand,59,Torpa,2014,Paulus Surin,Jharkhand Mukti Morcha,32003,43,Koche Munda
+Jharkhand,59,Torpa,2009,Paulus Surin,Jharkhand Mukti Morcha,34551,15799,Koche Munda
+Jharkhand,60,Khunti,2024,Ram Surya Munda,Jharkhand Mukti Morcha,91721,42053,Nilkanth Singh Munda
+Jharkhand,60,Khunti,2019,Nilkanth Singh Munda,Bharatiya Janata Party,59198,26327,Sushil Pahan
+Jharkhand,60,Khunti,2014,Nilkanth Singh Munda,Bharatiya Janata Party,47032,21515,Jidan Horo
+Jharkhand,60,Khunti,2009,Nilkanth Singh Munda,Bharatiya Janata Party,32067,436,Masi Charan Munda
+Jharkhand,61,Silli,2024,Amit Kumar,Jharkhand Mukti Morcha,73169,23867,Sudesh Kumar Mahto
+Jharkhand,61,Silli,2019,Sudesh Kumar Mahto,AJSU Party,83700,20195,Seema Devi
+Jharkhand,61,Silli,2014,Amit Kumar,Jharkhand Mukti Morcha,79747,29740,Sudesh Kumar Mahto
+Jharkhand,61,Silli,2009,Sudesh Kumar Mahto,Ajsu Party,45673,7707,Amit Kumar
+Jharkhand,62,Khijri,2024,Rajesh Kachhap,Indian National Congress,124049,29065,Ram Kumar Pahan
+Jharkhand,62,Khijri,2019,Rajesh Kachhap,Indian National Congress,83829,5469,Ram Kumar Pahan
+Jharkhand,62,Khijri,2014,Ramkumar Pahan,Bharatiya Janata Party,94581,64912,Sundri Devi
+Jharkhand,62,Khijri,2009,Sawna Lakra,Indian National Congress,41172,2778,Ram Kumar Pahan
+Jharkhand,63,Ranchi,2024,Chandreshwar Prasad Singh,Bharatiya Janata Party,107290,21949,Mahua Maji
+Jharkhand,63,Ranchi,2019,Chandreshwar Prasad Singh,Bharatiya Janata Party,79646,5904,Mahua Maji
+Jharkhand,63,Ranchi,2014,Chandreshwar Prasad Singh,Bharatiya Janata Party,95760,58863,Mahua Maji
+Jharkhand,63,Ranchi,2009,Chandreshwar Prasad Singh,Bharatiya Janata Party,66161,27111,Pradeep Tulsyan
+Jharkhand,64,Hatia,2024,Navin Jaiswal,Bharatiya Janata Party,152949,14623,Ajay Nath Shahdeo
+Jharkhand,64,Hatia,2019,Navin Jaiswal,Bharatiya Janata Party,115431,16264,Ajay Nath Shahdeo
+Jharkhand,64,Hatia,2014,Navin Jaiswal,Jharkhand Vikas Morcha (Prajatantrik),88228,8018,Seema Sharma
+Jharkhand,64,Hatia,2009,Gopal S.N. Shahdeo,Indian National Congress,39921,25,Ram Ji Lal Sharda
+Jharkhand,65,Kanke,2024,Suresh Kumar Baitha,Indian National Congress,133499,968,Dr. Jitu Charan Ram
+Jharkhand,65,Kanke,2019,Sammari Lal,Bharatiya Janata Party,111975,22540,Suresh Kumar Baitha
+Jharkhand,65,Kanke,2014,Dr. Jitu Charan Ram,Bharatiya Janata Party,115702,59804,Suresh Kumar Baitha
+Jharkhand,65,Kanke,2009,Ramchandra Baitha,Bharatiya Janata Party,45245,4571,Suresh Baitha
+Jharkhand,66,Mandar,2024,Shilpi Neha Tirkey,Indian National Congress,135936,22803,Sunny Toppo
+Jharkhand,66,Mandar,2019,Bandhu Tirkey,Jharkhand Vikas Morcha (Prajatantrik),92491,23127,Deo Kumar Dhan
+Jharkhand,66,Mandar,2014,Gangotri Kujur,Bharatiya Janata Party,54200,7605,Bandhu Tirkey
+Jharkhand,66,Mandar,2009,Bandhu Tirkey,Jharkhand Janadikhar Manch,58924,29971,Deo Kumar Dhan
+Jharkhand,67,Sisai,2024,Jiga Susaran Horo,Jharkhand Mukti Morcha,106058,38989,Arun Kumar Oraon
+Jharkhand,67,Sisai,2019,Jiga Susaran Horo,Jharkhand Mukti Morcha,93720,38418,Dinesh Oraon
+Jharkhand,67,Sisai,2014,Dinesh Oraon,Bharatiya Janata Party,44472,2593,Jiga Susaran Horo
+Jharkhand,67,Sisai,2009,Geeta Shree Oraon,Indian National Congress,39260,14941,Samir Oraon
+Jharkhand,68,Gumla,2024,Bhushan Tirkey,Jharkhand Mukti Morcha,84974,26301,Sudarshan Bhagat
+Jharkhand,68,Gumla,2019,Bhushan Tirkey,Jharkhand Mukti Morcha,67416,7667,Mishir Kujur
+Jharkhand,68,Gumla,2014,Shivshankar Oraon,Bharatiya Janata Party,50473,4032,Bhushan Tirkey
+Jharkhand,68,Gumla,2009,Kamlesh Oraon,Bharatiya Janata Party,39555,12087,Bhushan Tirkey
+Jharkhand,69,Bishunpur,2024,Chamra Linda,Jharkhand Mukti Morcha,100336,32756,Samir Oraon
+Jharkhand,69,Bishunpur,2019,Chamra Linda,Jharkhand Mukti Morcha,80864,17382,Ashok Oraon
+Jharkhand,69,Bishunpur,2014,Chamra Linda,Jharkhand Mukti Morcha,55851,10843,Samir Oraon
+Jharkhand,69,Bishunpur,2009,Chamra Linda,Rashtriya Kalyan Paksha,44461,16710,Shiv Kumar Bhagat
+Jharkhand,70,Simdega,2024,Bhushan Bara,Indian National Congress,75392,9228,Shradhanand Besra
+Jharkhand,70,Simdega,2019,Bhushan Bara,Indian National Congress,60651,285,Shradhanand Besra
+Jharkhand,70,Simdega,2014,Vimla Pradhan,Bharatiya Janata Party,45343,3194,Menon Ekka
+Jharkhand,70,Simdega,2009,Vimla Pradhan,Bharatiya Janata Party,38476,1113,Neil Tirkey
+Jharkhand,71,Kolebira,2024,Naman Bixal Kongari,Indian National Congress,75376,37031,Sujan Jojo
+Jharkhand,71,Kolebira,2019,Naman Bixal Kongari,Indian National Congress,48574,12338,Sujan Jojo
+Jharkhand,71,Kolebira,2014,Anosh Ekka,Jharkhand Party,48978,17143,Manoj Nagesiya
+Jharkhand,71,Kolebira,2009,Anosh Ekka,Jharkhand Party,28834,7502,Mahendra Bhagat
+Jharkhand,72,Lohardaga,2024,Rameshwar Oraon,Indian National Congress,113507,34670,Neru Shanti Bhagat
+Jharkhand,72,Lohardaga,2019,Rameshwar Oraon,Indian National Congress,74380,30150,Sukhdeo Bhagat
+Jharkhand,72,Lohardaga,2014,Kamal Kishore Bhagat,Ajsu Party,56920,592,Sukhdeo Bhagat
+Jharkhand,72,Lohardaga,2009,Kamal Kishor Bhagat,Ajsu Party,35816,606,Sukhdeo Bhagat
+Jharkhand,73,Manika,2024,Ramchandra Singh,Indian National Congress,74946,16854,Harikrishna Singh
+Jharkhand,73,Manika,2019,Ramchandra Singh,Indian National Congress,74000,16240,Raghupal Singh
+Jharkhand,73,Manika,2014,Harikrishn Singh,Bharatiya Janata Party,31583,1083,Ramchandra Singh
+Jharkhand,73,Manika,2009,Harikrishna Singh,Bharatiya Janata Party,18645,1769,Rameshwar Oraon
+Jharkhand,74,Latehar,2024,Prakash Ram,Bharatiya Janata Party,98062,434,Baidyanath Ram
+Jharkhand,74,Latehar,2019,Baidyanath Ram,Jharkhand Mukti Morcha,76507,16328,Prakash Ram
+Jharkhand,74,Latehar,2014,Prakash Ram,Jharkhand Vikas Morcha (Prajatantrik),71189,26787,Brajmohan Ram
+Jharkhand,74,Latehar,2009,Baidyanath Ram,Bharatiya Janata Party,34522,438,Prakash Ram
+Jharkhand,75,Panki,2024,Kushwaha Shashi Bhushan Mehta,Bharatiya Janata Party,75991,9796,Devendra Kumar Singh
+Jharkhand,75,Panki,2019,Kushwaha Shashi Bhushan Mehta,Bharatiya Janata Party,93184,37190,Devendra Kumar Singh
+Jharkhand,75,Panki,2014,Bidesh Singh,Indian National Congress,41175,1995,Kushwaha Shashi Bhushan Mehta
+Jharkhand,75,Panki,2009,Bidesh Singh,Independent,38458,20218,Madhu Singh
+Jharkhand,76,Daltonganj,2024,Alok Kumar Chaurasiya,Bharatiya Janata Party,102175,890,Krishna Nand Tripathi
+Jharkhand,76,Daltonganj,2019,Alok Kumar Chaurasiya,Bharatiya Janata Party,103698,21517,Krishna Nand Tripathi
+Jharkhand,76,Daltonganj,2014,Alok Kr. Chaurasiya,Jharkhand Vikas Morcha (Prajatantrik),59202,4347,Krishna Nand Tripathi
+Jharkhand,76,Daltonganj,2009,Krishna Nand Tripathi,Indian National Congress,43571,4233,Dileep Singh Namdhari
+Jharkhand,77,Bishrampur,2024,Naresh Prasad Singh,Rashtriya Janata Dal,74338,14587,Ramchandra Chandravanshi
+Jharkhand,77,Bishrampur,2019,Ramchandra Chandravanshi,Bharatiya Janata Party,40635,8513,Rajesh Mehta
+Jharkhand,77,Bishrampur,2014,Ram Chandra Chandravanshi,Bharatiya Janata Party,37974,13910,Anju Singh
+Jharkhand,77,Bishrampur,2009,Chandrashekhar Dubey,Indian National Congress,25609,8352,Ramchandra Chandravanshi
+Jharkhand,78,Chhatarpur,2024,Radha Krishana Kishore,Indian National Congress,71857,736,Pushpa Devi
+Jharkhand,78,Chhatarpur,2019,Pushpa Devi,Bharatiya Janata Party,64127,26792,Vijay Kumar
+Jharkhand,78,Chhatarpur,2014,Radha Krishna Kishore,Bharatiya Janata Party,43805,5862,Manoj Kumar
+Jharkhand,78,Chhatarpur,2009,Sudha Choudhary,Janata Dal (United),25854,9746,Manoj Kumar
+Jharkhand,79,Hussainabad,2024,Sanjay Kumar Singh Yadav,Rashtriya Janata Dal,81476,34364,Kamlesh Kumar Singh
+Jharkhand,79,Hussainabad,2019,Kamlesh Kumar Singh,Nationalist Congress Party,41293,9849,Sanjay Kumar Singh Yadav
+Jharkhand,79,Hussainabad,2014,Kushwaha Shivpujan Mehta,Bahujan Samaj Party,57275,27752,Kamlesh Kr. Singh
+Jharkhand,79,Hussainabad,2009,Sanjay Kumar Singh Yadav,Rashtriya Janata Dal,26735,3563,Kushwaha Shiv Pujan Mehta
+Jharkhand,80,Garhwa,2024,Satyendra Nath Tiwari,Bharatiya Janata Party,133109,16753,Mithilesh Kumar Thakur
+Jharkhand,80,Garhwa,2019,Mithilesh Kumar Thakur,Jharkhand Mukti Morcha,106681,23522,Satyendra Nath Tiwari
+Jharkhand,80,Garhwa,2014,Satyendra Nath Tiwari,Bharatiya Janata Party,75196,21755,Girinath Singh
+Jharkhand,80,Garhwa,2009,Satyendra Nath Tiwari,Jharkhand Vikas Morcha (Prajatantrik),50474,10062,Girinath Singh
+Jharkhand,81,Bhawanathpur,2024,Anant Pratap Deo,Jharkhand Mukti Morcha,146265,21462,Bhanu Pratap Shahi
+Jharkhand,81,Bhawanathpur,2019,Bhanu Pratap Shahi,Bharatiya Janata Party,96818,39904,Sogra Bibi
+Jharkhand,81,Bhawanathpur,2014,Bhanu Pratap Shahi,Navjawan Sangharsh Morcha,58908,2661,Anant Pratap Deo
+Jharkhand,81,Bhawanathpur,2009,Anant Pratap Deo,Indian National Congress,54690,22168,Bhanu Pratap Shahi

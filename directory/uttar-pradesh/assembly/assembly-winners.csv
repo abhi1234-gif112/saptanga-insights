@@ -63,13 +63,13 @@ Uttar Pradesh,20,Dhampur,2017,Ashok Kumar Rana,Bharatiya Janata Party,82169,1786
 Uttar Pradesh,20,Dhampur,2012,Th. Mool Chand Chauhan,Samajwadi Party,53365,564,Ashok Kumar Rana
 Uttar Pradesh,21,Nehtaur,2022,Omkumar,Bharatiya Janata Party,77935,258,Munshiram
 Uttar Pradesh,21,Nehtaur,2017,Omkumar,Bharatiya Janata Party,76644,23151,Munnalal Premi
-Uttar Pradesh,21,Nehtaur,2012,Om Kumar,Bahujan Samaj Party,51389,19398,Raj Kumar % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,21,Nehtaur,2012,Om Kumar,Bahujan Samaj Party,51389,19398,Raj Kumar
 Uttar Pradesh,22,Bijnor,2022,Suchi,Bharatiya Janata Party,97165,1445,Neeraj Chaudhary
 Uttar Pradesh,22,Bijnor,2017,Suchi,Bharatiya Janata Party,105548,27281,Ruchi Vira
 Uttar Pradesh,22,Bijnor,2012,Kunvar Bharatendra,Bharatiya Janata Party,68969,17836,Mahboob
 Uttar Pradesh,23,Chandpur,2022,Swami Omvesh,Samajwadi Party,90522,234,Kamlesh Saini
 Uttar Pradesh,23,Chandpur,2017,Kamlesh Saini,Bharatiya Janata Party,92345,35649,Mohammad Iqbal
-Uttar Pradesh,23,Chandpur,2012,Iqbal % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Bahujan Samaj Party,54941,15013,Shairbaz Khan
+Uttar Pradesh,23,Chandpur,2012,Iqbal,Bahujan Samaj Party,54941,15013,Shairbaz Khan
 Uttar Pradesh,24,Noorpur,2022,Ram Avatar Singh,Samajwadi Party,92574,6065,Chandraprakash Singh
 Uttar Pradesh,24,Noorpur,2017,Lokendra Singh,Bharatiya Janata Party,79172,12736,Naim Ul Hasan
 Uttar Pradesh,24,Noorpur,2012,Lokendra Singh,Bharatiya Janata Party,47566,5473,Mohd. Usmaan
@@ -135,13 +135,13 @@ Uttar Pradesh,43,Siwalkhas,2017,Jitendra Pal Singh (Billu),Bharatiya Janata Part
 Uttar Pradesh,43,Siwalkhas,2012,Ghulam Mohammed,Samajwadi Party,58852,3587,Yashvir Singh
 Uttar Pradesh,44,Sardhana,2022,Atul Pradhan,Samajwadi Party,118573,18200,Sangeet Singh Som
 Uttar Pradesh,44,Sardhana,2017,Sangeet Singh Som,Bharatiya Janata Party,97921,21625,Atul Pradhan
-Uttar Pradesh,44,Sardhana,2012,Sangeet Singh Som % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Bharatiya Janata Party,62438,12274,Hazi Mohammad Yaqub
+Uttar Pradesh,44,Sardhana,2012,Sangeet Singh Som,Bharatiya Janata Party,62438,12274,Hazi Mohammad Yaqub
 Uttar Pradesh,45,Hastinapur,2022,Dinesh,Bharatiya Janata Party,107587,7312,Yogesh Verma
 Uttar Pradesh,45,Hastinapur,2017,Dinesh Khatik,Bharatiya Janata Party,99436,36062,Yogesh Verma
 Uttar Pradesh,45,Hastinapur,2012,Prabhu Dayal Balmiki,Samajwadi Party,46742,6641,Yogesh Verma
 Uttar Pradesh,46,Kithore,2022,Shahid Manzoor,Samajwadi Party,107104,2180,Satyavir Tyagi
 Uttar Pradesh,46,Kithore,2017,Satyavir Tyagi,Bharatiya Janata Party,90622,10822,Shahid Manzoor
-Uttar Pradesh,46,Kithore,2012,Shahid Manzoor % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,73015,11106,Lakhi Ram Nagar
+Uttar Pradesh,46,Kithore,2012,Shahid Manzoor,Samajwadi Party,73015,11106,Lakhi Ram Nagar
 Uttar Pradesh,47,Meerut Cantt.,2022,Amit Agarwal,Bharatiya Janata Party,162032,118072,Manisha Ahlawat
 Uttar Pradesh,47,Meerut Cantt.,2017,Satya Prakash Agarwal,Bharatiya Janata Party,132518,76619,Satendra Solanki
 Uttar Pradesh,47,Meerut Cantt.,2012,Satya Prakash Agarwal ( Kailash Dairy Wale),Bharatiya Janata Party,70820,3613,Sunil Kumar Wadhwa
@@ -159,7 +159,7 @@ Uttar Pradesh,51,Baraut,2017,Krishanpal Malik urf Krishanpal Malik,Bharatiya Jan
 Uttar Pradesh,51,Baraut,2012,Lokesh Dixit,Bahujan Samaj Party,57209,5676,Ashwani Kumar
 Uttar Pradesh,52,Baghpat,2022,Yogesh Dhama,Bharatiya Janata Party,101420,6733,Mohd Ahmed Hameed
 Uttar Pradesh,52,Baghpat,2017,Yogesh Dhama,Bharatiya Janata Party,92566,31360,Ahmed Hameed
-Uttar Pradesh,52,Baghpat,2012,Hemlata Chaudhary % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Bahujan Samaj Party,56957,7663,Kawkab Hameed Khan
+Uttar Pradesh,52,Baghpat,2012,Hemlata Chaudhary,Bahujan Samaj Party,56957,7663,Kawkab Hameed Khan
 Uttar Pradesh,53,Loni,2022,Nandkishor,Bharatiya Janata Party,127410,8676,Madan Bhaiya
 Uttar Pradesh,53,Loni,2017,Nandkishor,Bharatiya Janata Party,113088,42813,Zakir Ali
 Uttar Pradesh,53,Loni,2012,Zakir Ali,Bahujan Samaj Party,89603,25248,Madan Bhaiya
@@ -181,7 +181,7 @@ Uttar Pradesh,58,Dholana,2017,Aaaslam Choudhary,Bahujan Samaj Party,88580,3576,R
 Uttar Pradesh,58,Dholana,2012,Dharmesh Singh Tomar,Samajwadi Party,59150,9339,Aslam
 Uttar Pradesh,59,Hapur,2022,Vijaypal (Aadhti),Bharatiya Janata Party,97862,7034,Gajraj Singh
 Uttar Pradesh,59,Hapur,2017,Vijay Pal (Aadhti),Bharatiya Janata Party,84532,15006,Gajraj Singh
-Uttar Pradesh,59,Hapur,2012,Gajraj Singh % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Indian National Congress,77242,22152,Dharampal Singh
+Uttar Pradesh,59,Hapur,2012,Gajraj Singh,Indian National Congress,77242,22152,Dharampal Singh
 Uttar Pradesh,60,Garhmukteshwar,2022,Harendra Singh,Bharatiya Janata Party,104113,26306,Ravinder Chaudhary
 Uttar Pradesh,60,Garhmukteshwar,2017,Kamal Singh Malik,Bharatiya Janata Party,91086,35294,Prashant Chaudhary
 Uttar Pradesh,60,Garhmukteshwar,2012,Madan Chauhan,Samajwadi Party,82816,18199,Farhat Hasan
@@ -224,7 +224,7 @@ Uttar Pradesh,72,Barauli,2017,Shri Dalveer Singh,Bharatiya Janata Party,125545,3
 Uttar Pradesh,72,Barauli,2012,Dalveer Singh,Rashtriya Lok Dal,80440,12023,Thakur Jayveer Singh
 Uttar Pradesh,73,Atrauli,2022,Sandeep Kumar Singh,Bharatiya Janata Party,125691,39324,Viresh Yadav
 Uttar Pradesh,73,Atrauli,2017,Sandeep Kumar Singh,Bharatiya Janata Party,115397,50967,Viresh Yadav
-Uttar Pradesh,73,Atrauli,2012,Viresh Yadav % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,54785,8867,Prem Lata Devi
+Uttar Pradesh,73,Atrauli,2012,Viresh Yadav,Samajwadi Party,54785,8867,Prem Lata Devi
 Uttar Pradesh,74,Chharra,2022,Ravendra Pal Singh,Bharatiya Janata Party,111293,24327,Laxmi Dhangar
 Uttar Pradesh,74,Chharra,2017,Ravendra Pal Singh,Bharatiya Janata Party,110738,56134,Thakur Rakesh Singh
 Uttar Pradesh,74,Chharra,2012,Rakesh Kumar,Samajwadi Party,54150,4786,Mool Chand Baghel
@@ -251,7 +251,7 @@ Uttar Pradesh,81,Chhata,2017,Laxmi Narayan,Bharatiya Janata Party,117537,63838,A
 Uttar Pradesh,81,Chhata,2012,Tejpal Singh,Rashtriya Lok Dal,94757,14594,Laxminarayan
 Uttar Pradesh,82,Mant,2022,Rajesh Chaudhary,Bharatiya Janata Party,83958,9580,Shyam Sundar Sharma
 Uttar Pradesh,82,Mant,2017,Shyam Sunder Sharma,Bahujan Samaj Party,65862,432,Yogesh Chaudhary
-Uttar Pradesh,82,Mant,2012,Jayant Chaudhary % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Rashtriya Lok Dal,87062,16055,Pt. Shyam Sunder Sharma Pachahara
+Uttar Pradesh,82,Mant,2012,Jayant Chaudhary,Rashtriya Lok Dal,87062,16055,Pt. Shyam Sunder Sharma Pachahara
 Uttar Pradesh,83,Goverdhan,2022,Meghshyam,Bharatiya Janata Party,100199,42507,Rajkumar Rawat
 Uttar Pradesh,83,Goverdhan,2017,Karinda Singh,Bharatiya Janata Party,93538,33009,Raj Kumar Rawat
 Uttar Pradesh,83,Goverdhan,2012,Rajkumar Rawat,Bahujan Samaj Party,63725,21495,Megh Shyam Singh
@@ -311,13 +311,13 @@ Uttar Pradesh,101,Amanpur,2017,Devendra Pratap,Bharatiya Janata Party,85199,4180
 Uttar Pradesh,101,Amanpur,2012,Mamtesh,Bahujan Samaj Party,37996,3656,Virendra Singh
 Uttar Pradesh,102,Patiyali,2022,Nadira Sultan,Samajwadi Party,91958,4001,Mamtesh Shakya
 Uttar Pradesh,102,Patiyali,2017,Mamtesh,Bharatiya Janata Party,72414,3771,Kiran Yadav
-Uttar Pradesh,102,Patiyali,2012,Najeeva Khan Zeenat % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,62493,27775,Suraj Singh Shakya
+Uttar Pradesh,102,Patiyali,2012,Najeeva Khan Zeenat,Samajwadi Party,62493,27775,Suraj Singh Shakya
 Uttar Pradesh,103,Aliganj,2022,Satyapal Singh Rathore,Bharatiya Janata Party,102873,3810,Rameshwar Singh Yadav
 Uttar Pradesh,103,Aliganj,2017,Satyapal Singh Rathaur,Bharatiya Janata Party,88695,13851,Rameshwar Singh Yadav
 Uttar Pradesh,103,Aliganj,2012,Rameshwar Singh,Samajwadi Party,91141,26021,Sanghmitra Maurya
 Uttar Pradesh,104,Etah,2022,Vipin kumar David,Bharatiya Janata Party,97539,17247,Jugendra Singh Yadav
 Uttar Pradesh,104,Etah,2017,Vipin Kumar David,Bharatiya Janata Party,82516,21129,Jugendra Singh Yadav
-Uttar Pradesh,104,Etah,2012,Ashish Kumar Yadav,Samajwadi Party,39282,3244,Gajendra Singh Babloo % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,104,Etah,2012,Ashish Kumar Yadav,Samajwadi Party,39282,3244,Gajendra Singh Babloo
 Uttar Pradesh,105,Marhara,2022,Virendra Singh Lodhi,Bharatiya Janata Party,101387,17609,Amit Gaurav
 Uttar Pradesh,105,Marhara,2017,Virendra,Bharatiya Janata Party,92507,33432,Amit Gaurav
 Uttar Pradesh,105,Marhara,2012,Amit Gaurav,Samajwadi Party,61827,22256,Virendra
@@ -345,7 +345,7 @@ Uttar Pradesh,112,Bisauli,2017,Kushagra Sagar,Bharatiya Janata Party,100287,1068
 Uttar Pradesh,112,Bisauli,2012,Ashutosh Maurya urf Raju,Samajwadi Party,89457,42990,Priti Sagar urf Pushpa Rani
 Uttar Pradesh,113,Sahaswan,2022,Brajesh Yadav,Samajwadi Party,83673,13945,Musarrat Ali
 Uttar Pradesh,113,Sahaswan,2017,Omkar Singh,Samajwadi Party,77543,4269,Arshad Ali
-Uttar Pradesh,113,Sahaswan,2012,Omkar Singh % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,72946,7027,Mir Hadi Ali alias Babar Mian
+Uttar Pradesh,113,Sahaswan,2012,Omkar Singh,Samajwadi Party,72946,7027,Mir Hadi Ali alias Babar Mian
 Uttar Pradesh,114,Bilsi,2022,Harish Chandra,Bharatiya Janata Party,93500,25115,Chandra Prakash Maurya
 Uttar Pradesh,114,Bilsi,2017,Pt. Radha Krishan Sharma,Bharatiya Janata Party,82070,26979,Musarrat Ali Bittan
 Uttar Pradesh,114,Bilsi,2012,Musarrat Ali Bittan,Bahujan Samaj Party,57600,8328,Vimal Krishan Aggrawal
@@ -437,7 +437,7 @@ Uttar Pradesh,142,Lakhimpur,2017,Yogesh Verma,Bharatiya Janata Party,122677,3774
 Uttar Pradesh,142,Lakhimpur,2012,Utkarsh Verma Madhur,Samajwadi Party,82713,37993,Gyan Prakash Bajpai
 Uttar Pradesh,143,Kasta,2022,Saurabh Singh,Bharatiya Janata Party,103315,13817,Suneel Kumar Lala
 Uttar Pradesh,143,Kasta,2017,Saurabh Singh,Bharatiya Janata Party,92824,24273,Sunil Kumar Lala
-Uttar Pradesh,143,Kasta,2012,Sunil Kumar Lala,Samajwadi Party,88548,26871,Saurabh Singh Sonu % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,143,Kasta,2012,Sunil Kumar Lala,Samajwadi Party,88548,26871,Saurabh Singh Sonu
 Uttar Pradesh,144,Mohammdi,2022,Lokendra Pratap Singh,Bharatiya Janata Party,99377,4871,Daud Ahmad
 Uttar Pradesh,144,Mohammdi,2017,Lokendra Pratap Singh,Bharatiya Janata Party,93000,33918,Sanjay Sharma
 Uttar Pradesh,144,Mohammdi,2012,Awasthi Bala Prasad,Bahujan Samaj Party,57737,11344,Imran Ahamad
@@ -499,7 +499,7 @@ Uttar Pradesh,163,Safipur,2022,Bamba Lal,Bharatiya Janata Party,102968,34132,Sud
 Uttar Pradesh,163,Safipur,2017,Bamba Lal,Bharatiya Janata Party,84068,27236,Ram Baran
 Uttar Pradesh,163,Safipur,2012,Sudhir Kumar,Samajwadi Party,72869,9054,Ram Baran
 Uttar Pradesh,164,Mohan,2022,Brajesh Kumar,Bharatiya Janata Party,113291,43179,Dr. ANCHAL
-Uttar Pradesh,164,Mohan,2017,Brijesh Kumar,Bharatiya Janata Party,104884,54095,Radhe Lal Rawat S/O Munnu
+Uttar Pradesh,164,Mohan,2017,Brijesh Kumar,Bharatiya Janata Party,104884,54095,Radhe Lal Rawat
 Uttar Pradesh,164,Mohan,2012,Radhey Lal Rawat,Bahujan Samaj Party,48021,9169,Mast Ram
 Uttar Pradesh,165,Unnao,2022,Pankaj Gupta,Bharatiya Janata Party,126670,31128,Abhinav Kumar
 Uttar Pradesh,165,Unnao,2017,Pankaj Gupta,Bharatiya Janata Party,119669,46072,Manisha Deepak
@@ -527,7 +527,7 @@ Uttar Pradesh,172,Lucknow North,2017,Dr. Neeraj Bora,Bharatiya Janata Party,1093
 Uttar Pradesh,172,Lucknow North,2012,Abhishek Mishra,Samajwadi Party,47580,2219,Dr. Neeraj Bora
 Uttar Pradesh,173,Lucknow East,2024,O. P. Srivastava,Bharatiya Janata Party (by-election),,53887,Mukesh Chauhan
 Uttar Pradesh,173,Lucknow East,2022,Ashutosh Tandon,Bharatiya Janata Party,152928,68731,Anurag Singh Bhadouriya
-Uttar Pradesh,173,Lucknow East,2017,Ashutosh Tandan &Quot;Gopal Ji&Quot;,Bharatiya Janata Party,135167,79230,Anurag Singh
+Uttar Pradesh,173,Lucknow East,2017,"Ashutosh Tandan ""Gopal Ji""",Bharatiya Janata Party,135167,79230,Anurag Singh
 Uttar Pradesh,173,Lucknow East,2012,Kalraj Mishra,Bharatiya Janata Party,68726,20818,Juhie Singh
 Uttar Pradesh,174,Lucknow Central,2022,Ravidas Mehrotra,Samajwadi Party,104488,10935,Rajnish Kumar Gupta
 Uttar Pradesh,174,Lucknow Central,2017,Brijesh Pathak,Bharatiya Janata Party,78400,5094,Ravidas Mehrotra
@@ -543,7 +543,7 @@ Uttar Pradesh,177,Bachhrawan,2017,Ram Naresh Rawat,Bharatiya Janata Party,65324,
 Uttar Pradesh,177,Bachhrawan,2012,Ram Lal Akela,Samajwadi Party,59576,27948,Sushil Kumar Pasi
 Uttar Pradesh,178,Tiloi,2022,Mayankeshwar Sharan Singh,Bharatiya Janata Party,99472,27829,Mohd Naim
 Uttar Pradesh,178,Tiloi,2017,Mayankeshwar Sharan Singh,Bharatiya Janata Party,96119,44047,Mohd. Saood
-Uttar Pradesh,178,Tiloi,2012,Dr. Mohd. Muslim % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Indian National Congress,61249,2710,Mayankeshwar Sharan Singh
+Uttar Pradesh,178,Tiloi,2012,Dr. Mohd. Muslim,Indian National Congress,61249,2710,Mayankeshwar Sharan Singh
 Uttar Pradesh,179,Harchandpur,2022,RAHUL RAJPOOT,Samajwadi Party,92498,14489,Rakesh Singh
 Uttar Pradesh,179,Harchandpur,2017,Rakesh Singh,Indian National Congress,65104,3652,Kanchan Lodhi
 Uttar Pradesh,179,Harchandpur,2012,Surendra Vikram Singh,Samajwadi Party,51262,14193,Shiv Ganesh Lodhi
@@ -569,7 +569,7 @@ Uttar Pradesh,186,Amethi,2022,Maharaji Prajapati,Samajwadi Party,88217,18096,Dr.
 Uttar Pradesh,186,Amethi,2017,Garima Singh,Bharatiya Janata Party,64226,5065,Gaytri Prasad
 Uttar Pradesh,186,Amethi,2012,Gayatri Prasad,Samajwadi Party,58434,8760,Ameeta Sinh
 Uttar Pradesh,187,Isauli,2022,Mohd Tahir Khan,Samajwadi Party,69629,269,Om Prakash Pandey
-Uttar Pradesh,187,Isauli,2017,Abrar Ahmad,Samajwadi Party,51583,4241,Om Prakash Pandey &Quot;Bajrangee&Quot;
+Uttar Pradesh,187,Isauli,2017,Abrar Ahmad,Samajwadi Party,51583,4241,"Om Prakash Pandey ""Bajrangee"""
 Uttar Pradesh,187,Isauli,2012,Abrar Ahmad,Samajwadi Party,48813,13941,Yash Bhadra Singh (Monu)
 Uttar Pradesh,188,Sultanpur,2022,Vinod Singh,Bharatiya Janata Party,92715,1009,Anoop Sanda
 Uttar Pradesh,188,Sultanpur,2017,Surya Bhan Singh,Bharatiya Janata Party,86786,32393,Mujeeb Ahmad
@@ -591,7 +591,7 @@ Uttar Pradesh,193,Amritpur,2017,Sushil Kumar Shakya,Bharatiya Janata Party,93502
 Uttar Pradesh,193,Amritpur,2012,Narendra Singh Yadav,Samajwadi Party,50911,18971,Dr. Jitandra Singh Yadav
 Uttar Pradesh,194,Farrukhabad,2022,Major Sunil Dutt Dwivedi,Bharatiya Janata Party,112314,39316,Suman Shakya
 Uttar Pradesh,194,Farrukhabad,2017,Mejor Sunil Dutt Dwivedi,Bharatiya Janata Party,93626,45427,Mohd. Umar Khan
-Uttar Pradesh,194,Farrukhabad,2012,Vijay Singh S/O Prem Singh,Independent,33005,147,Major Suneel Dutt Dwivedi
+Uttar Pradesh,194,Farrukhabad,2012,Vijay Singh,Independent,33005,147,Major Suneel Dutt Dwivedi
 Uttar Pradesh,195,Bhojpur,2022,Nagendra Singh Rathour,Bharatiya Janata Party,99979,27458,Arshad Jamal Siddiqui
 Uttar Pradesh,195,Bhojpur,2017,Nagendra Singh Rathore,Bharatiya Janata Party,93673,34877,Arshad Jamal Siddiqui
 Uttar Pradesh,195,Bhojpur,2012,Jamaluddin Siddiqui,Samajwadi Party,51650,18629,Mukesh Rajput
@@ -608,7 +608,7 @@ Uttar Pradesh,199,Jaswantnagar,2022,Shivpal Singh Yadav,Samajwadi Party,159718,9
 Uttar Pradesh,199,Jaswantnagar,2017,Shivpal Singh Yadav,Samajwadi Party,126834,52616,Manish Yadav Patre
 Uttar Pradesh,199,Jaswantnagar,2012,Shivpal Singh Yadav,Samajwadi Party,133563,81084,Manish Yadav Pataray
 Uttar Pradesh,200,Etawah,2022,Sarita Bhadauriya,Bharatiya Janata Party,98150,3984,Sarvesh Kumar Shakya
-Uttar Pradesh,200,Etawah,2017,Sarita Bhadauriya,Bharatiya Janata Party,91234,17342,Kuldeep Gupta &#39;Santu&#39;
+Uttar Pradesh,200,Etawah,2017,Sarita Bhadauriya,Bharatiya Janata Party,91234,17342,Kuldeep Gupta 'Santu'
 Uttar Pradesh,200,Etawah,2012,Raghuraj Singh Shakya,Samajwadi Party,74874,6264,Mahendra Singh Rajpoot
 Uttar Pradesh,201,Bharthana,2022,Raghvendra Kumar Singh,Samajwadi Party,103676,7559,Dr. SIDDHARTH SHANKER DOHRE
 Uttar Pradesh,201,Bharthana,2017,Savitri Katheria,Bharatiya Janata Party,82005,1968,Kamlesh Kumar Katheria
@@ -627,7 +627,7 @@ Uttar Pradesh,205,Rasulabad,2017,Nirmala Sankhwar,Bharatiya Janata Party,88390,3
 Uttar Pradesh,205,Rasulabad,2012,Shiv Kumar Beria,Samajwadi Party,66940,16835,Nirmala Sankhawar
 Uttar Pradesh,206,Akbarpur-Raniya,2022,Pratibha Shukla,Bharatiya Janata Party,92827,13417,Dr. Ram Prakash Kushwaha
 Uttar Pradesh,206,Akbarpur-Raniya,2017,Pratibha Shukla,Bharatiya Janata Party,87430,28729,Neeraj Singh
-Uttar Pradesh,206,Akbarpur-Raniya,2012,Ramswaroop Singh % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,69148,1243,Pratibha Shukla
+Uttar Pradesh,206,Akbarpur-Raniya,2012,Ramswaroop Singh,Samajwadi Party,69148,1243,Pratibha Shukla
 Uttar Pradesh,207,Sikandra,2022,Ajit Singh Pal,Bharatiya Janata Party,89461,31567,Prabhakar Pandey
 Uttar Pradesh,207,Sikandra,2017,Mathura Prasad Pal,Bharatiya Janata Party,87879,38103,Mahendra Katiyar (Bablu)
 Uttar Pradesh,207,Sikandra,2012,Indrapal Singh,Bahujan Samaj Party,54482,2189,Devendra Singh Bhole
@@ -675,7 +675,7 @@ Uttar Pradesh,221,Orai,2022,Gauri Shankar,Bharatiya Janata Party,128644,37648,Da
 Uttar Pradesh,221,Orai,2017,Gauri Shankar,Bharatiya Janata Party,140485,78879,Mahendra Singh
 Uttar Pradesh,221,Orai,2012,Dayashankar,Samajwadi Party,67298,7133,Satyendra Pratap
 Uttar Pradesh,222,Babina,2022,Rajeev SinghParichha,Bharatiya Janata Party,118343,44529,Yashpal Singh Yadav
-Uttar Pradesh,222,Babina,2017,Rajeev Singh &Quot;Parichha&Quot;,Bharatiya Janata Party,96713,16837,Yashpal Singh Yadav
+Uttar Pradesh,222,Babina,2017,"Rajeev Singh ""Parichha""",Bharatiya Janata Party,96713,16837,Yashpal Singh Yadav
 Uttar Pradesh,222,Babina,2012,Krishna Pal Singh Rajpoot,Bahujan Samaj Party,68144,6955,Chandrapal Singh Yadav
 Uttar Pradesh,223,Jhansi Nagar,2022,Ravi Sharma,Bharatiya Janata Party,148262,76353,Sita Ram Kushwaha
 Uttar Pradesh,223,Jhansi Nagar,2017,Ravi Sharma,Bharatiya Janata Party,117873,55778,Sita Ram Kushwaha
@@ -721,7 +721,7 @@ Uttar Pradesh,236,Chitrakoot,2017,Chandrika Prasad Upadhyay,Bharatiya Janata Par
 Uttar Pradesh,236,Chitrakoot,2012,Veer Singh,Samajwadi Party,65267,16136,Ram Sevak
 Uttar Pradesh,237,Manikpur,2022,Avinash Chandra Dwivedi,Apna Dal (Soneylal),73132,1048,Veer Singh Patel
 Uttar Pradesh,237,Manikpur,2017,R.K. Singh Patel,Bharatiya Janata Party,84988,44464,Sampat Pal
-Uttar Pradesh,237,Manikpur,2012,Chandrabhan Singh Patel % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Bahujan Samaj Party,43818,3697,Shyamacharan Gupta
+Uttar Pradesh,237,Manikpur,2012,Chandrabhan Singh Patel,Bahujan Samaj Party,43818,3697,Shyamacharan Gupta
 Uttar Pradesh,238,Jahanabad,2022,Rajendra Singh Patel,Bharatiya Janata Party,78503,18192,Madangopal Verma
 Uttar Pradesh,238,Jahanabad,2017,Jai Kumar Singh Jaiki,Apna Dal (Soneylal),81438,47606,Madangopal Verma
 Uttar Pradesh,238,Jahanabad,2012,Madan Gopal Verma,Samajwadi Party,78920,36211,Sameer Trivedi
@@ -739,7 +739,7 @@ Uttar Pradesh,242,Husainganj,2017,Ranvendra Pratap Singh urf Dhunni Bhaiya,Bhara
 Uttar Pradesh,242,Husainganj,2012,Mo. Asif,Bahujan Samaj Party,44757,2851,Usha Devi alias Anila Maurya
 Uttar Pradesh,243,Khaga,2022,Krishna Paswan,Bharatiya Janata Party,83735,5509,Ramthirth Paramhans
 Uttar Pradesh,243,Khaga,2017,Krishna Paswan,Bharatiya Janata Party,94954,56434,Om Prakash Gihar
-Uttar Pradesh,243,Khaga,2012,Krishna Paswan,Bharatiya Janata Party,59234,18922,Murli Dhar % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,243,Khaga,2012,Krishna Paswan,Bharatiya Janata Party,59234,18922,Murli Dhar
 Uttar Pradesh,244,Rampur Khas,2022,Aradhana Mishra,Indian National Congress,84334,14741,Nagesh Pratap Singh urf Chhote Sarkar
 Uttar Pradesh,244,Rampur Khas,2017,Aradhana Mishra Mona,Indian National Congress,81463,17066,Nagesh Pratap Singh urf Chhote Sarkar
 Uttar Pradesh,244,Rampur Khas,2012,Pramod Kumar,Indian National Congress,74545,31534,Hiramani Patel
@@ -753,7 +753,7 @@ Uttar Pradesh,247,Bishwavnathganj,2022,Jeet Lal,Apna Dal (Soneylal),86829,48052,
 Uttar Pradesh,247,Bishwavnathganj,2017,Rakesh Kumar Verma alias Dr.R.K. Verma,Apna Dal (Soneylal),81899,23358,Sanjay Pandey
 Uttar Pradesh,247,Bishwavnathganj,2012,Raja Ram,Samajwadi Party,49138,9187,Sindhuja Mishra Senani
 Uttar Pradesh,248,Pratapgarh,2022,Rajendra Kumar,Bharatiya Janata Party,89762,25063,Krishna Patel
-Uttar Pradesh,248,Pratapgarh,2017,Sangam Lal Gupta,Apna Dal (Soneylal),80828,34554,Nagendra Singh &Quot; Munna Yadav&Quot;
+Uttar Pradesh,248,Pratapgarh,2017,Sangam Lal Gupta,Apna Dal (Soneylal),80828,34554,"Nagendra Singh "" Munna Yadav"""
 Uttar Pradesh,248,Pratapgarh,2012,"Nagendra Singh ""Munna Yadav""",Samajwadi Party,43754,7510,Sanjay
 Uttar Pradesh,249,Patti,2022,Ram Singh,Samajwadi Party,108070,22051,Rajendra Pratap Singh urf Moti
 Uttar Pradesh,249,Patti,2017,Rajendra Pratap Singh alias Moti,Bharatiya Janata Party,75011,1473,Ram Singh
@@ -785,7 +785,7 @@ Uttar Pradesh,257,Pratappur,2017,Mohd. Mujtaba Siddqui,Bahujan Samaj Party,66805
 Uttar Pradesh,257,Pratappur,2012,Vijma Yadav,Samajwadi Party,62582,12808,Mohd. Mujtaba Siddiqi
 Uttar Pradesh,258,Handia,2022,Hakim Lal Bind,Samajwadi Party,84417,3543,Prashant Kumar Singh Rahul
 Uttar Pradesh,258,Handia,2017,Hakim Lal Bind,Bahujan Samaj Party,72446,8526,Pramila Tripathi
-Uttar Pradesh,258,Handia,2012,Maheshnarayan Singh % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,88475,45379,Dr. Rakeshdhar Tripathi
+Uttar Pradesh,258,Handia,2012,Maheshnarayan Singh,Samajwadi Party,88475,45379,Dr. Rakeshdhar Tripathi
 Uttar Pradesh,259,Meja,2022,Sandeep Singh,Samajwadi Party,78555,3439,Neelam Karvariya
 Uttar Pradesh,259,Meja,2017,Neelam Karwariya,Bharatiya Janata Party,67807,19843,Ram Sewak Singh Patel
 Uttar Pradesh,259,Meja,2012,Girish Chandra alias Gama Pandey,Samajwadi Party,44823,740,Anand Kumar alias Collector Pandey
@@ -800,7 +800,7 @@ Uttar Pradesh,262,Allahabad North,2017,Harshvardhan Bajpai,Bharatiya Janata Part
 Uttar Pradesh,262,Allahabad North,2012,Anugrah Narayan Singh,Indian National Congress,54787,16092,Harshvardhan Bajpayee
 Uttar Pradesh,263,Allahabad South,2022,Nand Gopal Gupta,Bharatiya Janata Party,97864,26182,Raish Chandra Shukla
 Uttar Pradesh,263,Allahabad South,2017,Nand Gopal Gupta Nandi,Bharatiya Janata Party,93011,28587,Haji Parvez Ahmad Tanki
-Uttar Pradesh,263,Allahabad South,2012,Haji Parvej Ahmad (Tanki),Samajwadi Party,43040,414,Nand Gopal Gupta Nandi % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,263,Allahabad South,2012,Haji Parvej Ahmad (Tanki),Samajwadi Party,43040,414,Nand Gopal Gupta Nandi
 Uttar Pradesh,264,Bara,2022,Vachaspati,Apna Dal (Soneylal),89203,12524,Ajay
 Uttar Pradesh,264,Bara,2017,Dr. Ajai Kumar,Bharatiya Janata Party,79209,34053,Ajay (Bharti Munna Bhaiya)
 Uttar Pradesh,264,Bara,2012,Dr. Ajay Kumar,Samajwadi Party,46182,3756,Bholanath Chaudhary
@@ -811,7 +811,7 @@ Uttar Pradesh,266,Kursi,2022,Sakendra Pratap,Bharatiya Janata Party,118720,217,R
 Uttar Pradesh,266,Kursi,2017,Sakendra Pratap Verma,Bharatiya Janata Party,108403,28679,Fareed Mahfooz Kidwai
 Uttar Pradesh,266,Kursi,2012,Fareed Mahfooj Kidwai,Samajwadi Party,80183,23937,Kumari Meeta Gautam
 Uttar Pradesh,267,Ram Nagar,2022,Fareed Mahfooz Kidwai,Samajwadi Party,98799,261,Sharad Kumar Awasthi
-Uttar Pradesh,267,Ram Nagar,2017,Sharad Kumar Awasthi,Bharatiya Janata Party,88937,22727,Arvinda Kumar Singh &#39;Gope&#39;
+Uttar Pradesh,267,Ram Nagar,2017,Sharad Kumar Awasthi,Bharatiya Janata Party,88937,22727,Arvinda Kumar Singh 'Gope'
 Uttar Pradesh,267,Ram Nagar,2012,Arvind Kumar Singh 'Gop',Samajwadi Party,77428,32224,Amresh Kumar
 Uttar Pradesh,268,Barabanki,2022,Dharmraj Singh Yadav,Samajwadi Party,125500,35050,Dr. Ramkumari Maurya
 Uttar Pradesh,268,Barabanki,2017,Dharmraj Singh Yadav urf Suresh Yadav,Samajwadi Party,99453,29705,Surendra Singh
@@ -890,7 +890,7 @@ Uttar Pradesh,291,Tulsipur,2012,Abdul Mashhood Khan,Samajwadi Party,67105,33710,
 Uttar Pradesh,292,Gainsari,2024,Rakesh Kumar Yadav,Samajwadi Party (by-election),,9437,Shailesh Kumar Singh
 Uttar Pradesh,292,Gainsari,2022,Dr. Shiv Pratap Yadav,Samajwadi Party,75345,5837,"Shailesh Kumar Singh ""Shailu"""
 Uttar Pradesh,292,Gainsari,2017,Shailesh Kumar Singh,Bharatiya Janata Party,55716,2303,Alauddin
-Uttar Pradesh,292,Gainsari,2012,Dr. Shiv Pratap Yadav,Samajwadi Party,56744,23700,Alauddin % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,292,Gainsari,2012,Dr. Shiv Pratap Yadav,Samajwadi Party,56744,23700,Alauddin
 Uttar Pradesh,293,Utraula,2022,Rampratap Verma,Bharatiya Janata Party,87162,21769,Hasib Khan
 Uttar Pradesh,293,Utraula,2017,Ram Pratap alias Shashikant Verma,Bharatiya Janata Party,85240,29174,Arif Anwar Hashmi
 Uttar Pradesh,293,Utraula,2012,Arif Anwar Hashmi,Samajwadi Party,40447,1005,Dhirendra Pratap Singh
@@ -934,7 +934,7 @@ Uttar Pradesh,306,Domariyaganj,2022,Saiyada Khatoon,Samajwadi Party,85098,771,Ra
 Uttar Pradesh,306,Domariyaganj,2017,Raghvendra Pratap Singh,Bharatiya Janata Party,67227,171,Saiyada Khatoon
 Uttar Pradesh,306,Domariyaganj,2012,Kamal Yusuf Malik,Peace Party,44428,1589,Saiyada Khatun
 Uttar Pradesh,307,Harraiya,2022,Ajay Singh,Bharatiya Janata Party,88200,18329,Tarayambak Nath
-Uttar Pradesh,307,Harraiya,2017,Ajay Kumar Singh &#39;&#39;Ajay Singh&#39;&#39;,Bharatiya Janata Party,97014,30106,Rajkishor Singh
+Uttar Pradesh,307,Harraiya,2017,Ajay Kumar Singh,Bharatiya Janata Party,97014,30106,Rajkishor Singh
 Uttar Pradesh,307,Harraiya,2012,Rajkishor Singh,Samajwadi Party,84409,20286,Mamata Pandey
 Uttar Pradesh,308,Kaptanganj,2022,Kavindra Chaudhary,Samajwadi Party,94273,24179,Chandra Prakash Shukla
 Uttar Pradesh,308,Kaptanganj,2017,Chandra Prakash alias Ca Chandra Prakash Shukl,Bharatiya Janata Party,70527,6827,Ram Prasad Chaudhary
@@ -1007,13 +1007,13 @@ Uttar Pradesh,330,Padrauna,2017,Swami Prasad Maurya,Bharatiya Janata Party,93649
 Uttar Pradesh,330,Padrauna,2012,Swami Prasad Maurya,Bahujan Samaj Party,42184,8162,Rajesh Kumar Jaiswal
 Uttar Pradesh,331,Tamkuhi Raj,2022,Asim Kumar,Bharatiya Janata Party,115123,66472,Uday Narayan
 Uttar Pradesh,331,Tamkuhi Raj,2017,Ajay Kumar Lallu,Indian National Congress,61211,18114,Jagadish Mishra alias Balti Baba
-Uttar Pradesh,331,Tamkuhi Raj,2012,Ajay Kumar 'Lalloo',Indian National Congress,53121,5860,Nand Kishor Mishra % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,331,Tamkuhi Raj,2012,Ajay Kumar 'Lalloo',Indian National Congress,53121,5860,Nand Kishor Mishra
 Uttar Pradesh,332,Fazilnagar,2022,Surendra Kumar Kushwaha,Bharatiya Janata Party,116029,45014,Swami Prasad Maurya
 Uttar Pradesh,332,Fazilnagar,2017,Ganga,Bharatiya Janata Party,102778,41922,Vishwnath
 Uttar Pradesh,332,Fazilnagar,2012,Ganga,Bharatiya Janata Party,49995,5494,Kalamuddin
 Uttar Pradesh,333,Kushinagar,2022,Panchanand Pathak (P.N. Pathak),Bharatiya Janata Party,115268,34790,Rajesh Pratap Rao Urf Banti Bhaiya
 Uttar Pradesh,333,Kushinagar,2017,Rajnikant Mani Tripathi,Bharatiya Janata Party,97132,48103,Rajesh Pratap Rav alias Banti Bhaiya
-Uttar Pradesh,333,Kushinagar,2012,Bramhashankar Tripathi,Samajwadi Party,66489,23688,Jawed Iqbal % Votes Candidate Name Sex Age Category Party General Postal Total Polled
+Uttar Pradesh,333,Kushinagar,2012,Bramhashankar Tripathi,Samajwadi Party,66489,23688,Jawed Iqbal
 Uttar Pradesh,334,Hata,2022,Mohan Verma,Bharatiya Janata Party,120666,59365,Ranvijay Singh
 Uttar Pradesh,334,Hata,2017,Pawan Kumar,Bharatiya Janata Party,103864,53076,Radheshyam Singh
 Uttar Pradesh,334,Hata,2012,Radheshyam,Samajwadi Party,55591,16668,Virendra
@@ -1028,7 +1028,7 @@ Uttar Pradesh,337,Deoria,2017,Janmejai Singh,Bharatiya Janata Party,88030,46236,
 Uttar Pradesh,337,Deoria,2012,Janmejai Singh,Bharatiya Janata Party,56299,23295,Pramod Singh
 Uttar Pradesh,338,Pathardeva,2022,Surya Pratap Shahi,Bharatiya Janata Party,93858,28681,Brahmashankar Tripathi
 Uttar Pradesh,338,Pathardeva,2017,Surya Pratap Shahi,Bharatiya Janata Party,99812,42997,Shakir Ali
-Uttar Pradesh,338,Pathardeva,2012,Shakir Ali % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,59905,4554,Surya Pratap Shahi
+Uttar Pradesh,338,Pathardeva,2012,Shakir Ali,Samajwadi Party,59905,4554,Surya Pratap Shahi
 Uttar Pradesh,339,Rampur Karkhana,2022,Surendra Chaurasia,Bharatiya Janata Party,90742,14670,Fasiha Manzar Ghazala Lari
 Uttar Pradesh,339,Rampur Karkhana,2017,Kamlesh Shukla,Bharatiya Janata Party,62886,9987,Fasiha Manzer Ghazala Lari
 Uttar Pradesh,339,Rampur Karkhana,2012,Choudhari Fasiha Bashir alias Gajala Lari,Samajwadi Party,51834,7147,Girijesh Shahi alias Guddu Shahi
@@ -1053,9 +1053,9 @@ Uttar Pradesh,345,Sagri,2012,Abhay Narayan,Samajwadi Party,56114,9251,Santosh Ku
 Uttar Pradesh,346,Mubarakpur,2022,Akhilesh,Samajwadi Party,80726,29103,Arvind Jaiswal
 Uttar Pradesh,346,Mubarakpur,2017,Shah Alam urf Guddu Jamali,Bahujan Samaj Party,70705,688,Akhilesh Yadav
 Uttar Pradesh,346,Mubarakpur,2012,Shah Alam Urfa Guddu Jamali,Bahujan Samaj Party,50128,8566,Akhilesh Yadav
-Uttar Pradesh,347,Azamgarh,2022,Durga Prasad Yadav,Samajwadi Party,100813,16036,"Akhilesh Kumar Mishra ''Guddu"""
+Uttar Pradesh,347,Azamgarh,2022,Durga Prasad Yadav,Samajwadi Party,100813,16036,Akhilesh Kumar Mishra
 Uttar Pradesh,347,Azamgarh,2017,Durga Prasad,Samajwadi Party,88087,26262,Akhilesh
-Uttar Pradesh,347,Azamgarh,2012,Durga Prasad Yadav % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,93629,31441,Sarvesh Singh Sipu
+Uttar Pradesh,347,Azamgarh,2012,Durga Prasad Yadav,Samajwadi Party,93629,31441,Sarvesh Singh Sipu
 Uttar Pradesh,348,Nizamabad,2022,Alam Badi,Samajwadi Party,79835,34187,Manoj
 Uttar Pradesh,348,Nizamabad,2017,Alambadi,Samajwadi Party,67274,18529,Chandra Dev Ram
 Uttar Pradesh,348,Nizamabad,2012,Alambadi,Samajwadi Party,63894,23843,Kalamuddin Khan
@@ -1140,7 +1140,7 @@ Uttar Pradesh,374,Saidpur,2017,Subhash Passi,Samajwadi Party,76664,8710,Vidyasag
 Uttar Pradesh,374,Saidpur,2012,Subhash,Samajwadi Party,90624,41969,America
 Uttar Pradesh,375,Ghazipur,2022,Jaikishan,Samajwadi Party,92472,1692,Dr. Sangeeta Balwant
 Uttar Pradesh,375,Ghazipur,2017,Sangeeta,Bharatiya Janata Party,92090,32607,Rajesh Kushwaha
-Uttar Pradesh,375,Ghazipur,2012,Vijay Kumar Mishra % Votes Candidate Name Sex Age Category Party General Postal Total Polled,Samajwadi Party,49561,241,Raj Kumar
+Uttar Pradesh,375,Ghazipur,2012,Vijay Kumar Mishra,Samajwadi Party,49561,241,Raj Kumar
 Uttar Pradesh,376,Jangipur,2022,Virendra Kumar Yadav,Samajwadi Party,103125,35063,Ram Naresh Kushwaha
 Uttar Pradesh,376,Jangipur,2017,Virendra Kumar Yadav,Samajwadi Party,71441,3239,Ram Naresh Kushwaha
 Uttar Pradesh,376,Jangipur,2012,Kailash,Samajwadi Party,72208,9464,Manish Chandra Pandey
@@ -1172,7 +1172,7 @@ Uttar Pradesh,385,Ajagara,2022,Tribhuwan Ram,Bharatiya Janata Party,101088,9160,
 Uttar Pradesh,385,Ajagara,2017,Kailash Nath Sonkar,Suheldev Bharatiya Samaj Party,83778,21349,Lalji Sonkar
 Uttar Pradesh,385,Ajagara,2012,Tribhuvan Ram,Bahujan Samaj Party,60239,2083,Lalji
 Uttar Pradesh,386,Shivpur,2022,Anil Rajbhar,Bharatiya Janata Party,115231,27687,Arvind Rajbhar
-Uttar Pradesh,386,Shivpur,2017,Anil Rajbhar,Bharatiya Janata Party,110453,54259,Anand Mohan &Quot;Guddu Yadav&Quot;
+Uttar Pradesh,386,Shivpur,2017,Anil Rajbhar,Bharatiya Janata Party,110453,54259,"Anand Mohan ""Guddu Yadav"""
 Uttar Pradesh,386,Shivpur,2012,Uday Lal Maurya,Bahujan Samaj Party,48716,12632,Dr. Piyush Yadav
 Uttar Pradesh,387,Rohaniya,2022,Dr. Sunil Patel,Apna Dal (Soneylal),118663,46472,Abhay Patel
 Uttar Pradesh,387,Rohaniya,2017,Surendra Narayan Singh,Bharatiya Janata Party,119885,57553,Mahendra Singh Patel
@@ -1187,7 +1187,7 @@ Uttar Pradesh,390,Varanasi Cantt.,2022,Saurabh Srivastava,Bharatiya Janata Party
 Uttar Pradesh,390,Varanasi Cantt.,2017,Saurabh Srivastava,Bharatiya Janata Party,132609,61326,Anil Srivastava
 Uttar Pradesh,390,Varanasi Cantt.,2012,Jyotsana Srivastava,Bharatiya Janata Party,57918,12852,Anil Srivastwa
 Uttar Pradesh,391,Sevapuri,2022,Neel Ratan Singh,Bharatiya Janata Party,105163,22531,Surendra Singh Patel
-Uttar Pradesh,391,Sevapuri,2017,Neel Ratan Singh Patel &Amp;Quot;Neelu&Amp;Quot;,Apna Dal (Soneylal),103423,49182,Surendra Singh Patel
+Uttar Pradesh,391,Sevapuri,2017,Neel Ratan Singh Patel &Quot;Neelu&Quot;,Apna Dal (Soneylal),103423,49182,Surendra Singh Patel
 Uttar Pradesh,391,Sevapuri,2012,Surendra Singh Patel,Samajwadi Party,56849,19907,Neel Ratan Patel 'Neelu'
 Uttar Pradesh,392,Bhadohi,2022,Zahid,Samajwadi Party,100738,4885,Ravindra Nath Tripathi
 Uttar Pradesh,392,Bhadohi,2017,Ravindra Nath Tripathi,Bharatiya Janata Party,79519,1105,Zahid Beg

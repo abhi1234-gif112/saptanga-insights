@@ -1,0 +1,453 @@
+{
+ "_note": "Election symbols of parties that have sitting MPs or MLAs. Pictures from Wikimedia Commons, turned to black and white and one size. Shown only next to current members: a party's symbol can change over time. Left out on purpose: AITC (the ECI froze its symbol on 17 Sep 2026), independents, and parties whose symbol or a freely licensed picture could not be confirmed.",
+ "parties": {
+  "INC": {
+   "symbol": "Hand",
+   "file": "hand.png",
+   "by": "Original design of flag & emblem by Indian National Congress.Vectorized version by Swapnil",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_National_Congress_hand_logo.svg"
+  },
+  "BJP": {
+   "symbol": "Lotus",
+   "file": "lotus.png",
+   "by": "Election Commission of India",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "src": "https://commons.wikimedia.org/wiki/File:BJP_Election_Symbol.svg"
+  },
+  "SP": {
+   "symbol": "Bicycle",
+   "file": "bicycle.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cycle.png"
+  },
+  "RLD": {
+   "symbol": "Hand pump",
+   "file": "hand-pump.png",
+   "by": "Original: Election Commission of India Vector: Sriveenkat",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Hand_Pump.svg"
+  },
+  "ADAL": {
+   "symbol": "Cup and saucer",
+   "file": "cup-and-saucer.png",
+   "by": "Election Commission of India",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cup_and_Saucer.jpg"
+  },
+  "ASPKR": {
+   "symbol": "Kettle",
+   "file": "kettle.png",
+   "by": "যাকব",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Election_symbol_kettle.jpg"
+  },
+  "AAP": {
+   "symbol": "Broom",
+   "file": "broom.png",
+   "by": "Wikigringo",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "src": "https://commons.wikimedia.org/wiki/File:AAP_Symbol.png"
+  },
+  "CPM": {
+   "symbol": "Hammer, sickle and star",
+   "file": "hammer-sickle-and-star.png",
+   "by": "Sanu N",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Cpm_election_symbol.svg"
+  },
+  "CPI": {
+   "symbol": "Ears of corn and sickle",
+   "file": "ears-of-corn-and-sickle.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Ears_of_Corn_and_Sickle.png"
+  },
+  "BSP": {
+   "symbol": "Elephant",
+   "file": "elephant.png",
+   "by": "Kanshi Ram",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Elephant.png"
+  },
+  "DMK": {
+   "symbol": "Rising sun",
+   "file": "rising-sun.png",
+   "by": "Furfur",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_election_symbol_rising_sun.svg"
+  },
+  "ADMK": {
+   "symbol": "Two leaves",
+   "file": "two-leaves.png",
+   "by": "Gnoeee",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Two_Leaves.svg"
+  },
+  "SHS": {
+   "symbol": "Bow and arrow",
+   "file": "bow-and-arrow.png",
+   "by": "Abilngeorge and others",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Bow_And_Arrow2.svg"
+  },
+  "SHSUBT": {
+   "symbol": "Flaming torch",
+   "file": "flaming-torch.png",
+   "by": "Election Commission of India",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Flaming_Torch.png"
+  },
+  "RJD": {
+   "symbol": "Hurricane lamp",
+   "file": "hurricane-lamp.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Hurricane_Lamp.png"
+  },
+  "YSRCP": {
+   "symbol": "Ceiling fan",
+   "file": "ceiling-fan.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Ceiling_Fan.svg"
+  },
+  "NCP": {
+   "symbol": "Clock",
+   "file": "clock.png",
+   "by": "Atharvgairola692004",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Clock_symbol_of_NCP.png"
+  },
+  "IUML": {
+   "symbol": "Ladder",
+   "file": "ladder.png",
+   "by": "Junior Jumper (formerly Tæ)",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Lader.svg"
+  },
+  "SAD": {
+   "symbol": "Scales",
+   "file": "scales.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Scale.png"
+  },
+  "AIMIM": {
+   "symbol": "Kite",
+   "file": "kite.png",
+   "by": "Junior Jumper (formerly Tæ)",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Kite.svg"
+  },
+  "BHRS": {
+   "symbol": "Car",
+   "file": "car.png",
+   "by": "Cheif Electoral Office",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Car.png"
+  },
+  "NPEP": {
+   "symbol": "Book",
+   "file": "book.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Book.svg"
+  },
+  "NPF": {
+   "symbol": "Cock",
+   "file": "cock.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cock.png"
+  },
+  "AINRC": {
+   "symbol": "Jug",
+   "file": "jug.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Jug.svg"
+  },
+  "JKN": {
+   "symbol": "Plough",
+   "file": "plough.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Plough.png"
+  },
+  "LJPRV": {
+   "symbol": "Helicopter",
+   "file": "helicopter.png",
+   "by": "Election Commission of India",
+   "lic": "GODL-India",
+   "lurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Helicopter.png"
+  },
+  "JSP": {
+   "symbol": "Glass tumbler",
+   "file": "glass-tumbler.png",
+   "by": "Eelelectric25",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_election_symbol_glass_tumbler.svg"
+  },
+  "AJSUP": {
+   "symbol": "Banana",
+   "file": "banana.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Banana.svg"
+  },
+  "BJD": {
+   "symbol": "Conch",
+   "file": "conch.png",
+   "by": "Furfur",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Conch.svg"
+  },
+  "MNF": {
+   "symbol": "Star",
+   "file": "star.png",
+   "by": "Jæ",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Election_Symbol_Star.svg"
+  },
+  "NCPSP": {
+   "symbol": "Man blowing turha",
+   "file": "man-blowing-turha.png",
+   "by": "ECI",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Man_Blowing_Turha.png"
+  },
+  "RLTP": {
+   "symbol": "Bottle",
+   "file": "bottle.png",
+   "by": "AshokChakra",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Water_bottle_RLP_election_symbol.svg"
+  },
+  "SKM": {
+   "symbol": "Table lamp",
+   "file": "table-lamp.png",
+   "by": "User:Nizil Shah",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Table_lamp_SKM_2014-05-12_01-11.jpg"
+  },
+  "VCK": {
+   "symbol": "Pot",
+   "file": "pot.png",
+   "by": "Aharon Noraha",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Pot_Symbol.png"
+  },
+  "SDF": {
+   "symbol": "Umbrella",
+   "file": "umbrella.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Umberlla.png"
+  },
+  "INLD": {
+   "symbol": "Spectacles",
+   "file": "spectacles.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Spectacles.png"
+  },
+  "UDP": {
+   "symbol": "Drum",
+   "file": "drum.png",
+   "by": "Original: Election Commission of India Vector: Sriveenkat",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Drums.svg"
+  },
+  "MAG": {
+   "symbol": "Lion",
+   "file": "lion.png",
+   "by": "Indian_Election_Symbol_Lion.png: Abilngeorge this file: Own work",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Lion.svg"
+  },
+  "KEC": {
+   "symbol": "Auto rickshaw",
+   "file": "auto-rickshaw.png",
+   "by": "Election Commission of India",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Auto_Rickshaw_Election_Symbol.svg"
+  },
+  "RSP": {
+   "symbol": "Spade and stoker",
+   "file": "spade-and-stoker.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Spade_and_Stoker.png"
+  },
+  "AIUDF": {
+   "symbol": "Lock and key",
+   "file": "lock-and-key.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Lock_And_Key.svg"
+  },
+  "VOTPP": {
+   "symbol": "Cultivator winnowing grain",
+   "file": "cultivator-winnowing-grain.png",
+   "by": "Furfur",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Cultivator_winnowing_grain_drawing.png"
+  },
+  "TVK": {
+   "symbol": "Whistle",
+   "file": "whistle.png",
+   "by": "Election Commission of India",
+   "lic": "Public domain",
+   "lurl": null,
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Whistle.png"
+  },
+  "PMK": {
+   "symbol": "Mango",
+   "file": "mango.png",
+   "by": "election logo released by the Indian government",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Mango_SVG.svg"
+  },
+  "TMP": {
+   "symbol": "Pineapple",
+   "file": "pineapple.png",
+   "by": "Bdm166",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Pineapple.png"
+  },
+  "IPFT": {
+   "symbol": "Dao",
+   "file": "dao.png",
+   "by": "ChongPong",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_symbol_Dao.svg"
+  },
+  "JKPDP": {
+   "symbol": "Ink pot and pen",
+   "file": "ink-pot-and-pen.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Ink_Pot_and_Pen.png"
+  },
+  "JMM": {
+   "symbol": "Bow and arrow",
+   "file": "bow-and-arrow.png",
+   "by": "Abilngeorge and others",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Bow_And_Arrow2.svg"
+  },
+  "TDP": {
+   "symbol": "Bicycle",
+   "file": "bicycle.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Cycle.png"
+  },
+  "AGP": {
+   "symbol": "Elephant",
+   "file": "elephant.png",
+   "by": "Kanshi Ram",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Elephant.png"
+  },
+  "RVLTGONP": {
+   "symbol": "Football",
+   "file": "football.png",
+   "by": "W.Debraj.M",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Election_Symbol_Football.jpg"
+  },
+  "GFP": {
+   "symbol": "Coconut",
+   "file": "coconut.png",
+   "by": "Tæ",
+   "lic": "CC BY 3.0",
+   "lurl": "https://creativecommons.org/licenses/by/3.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_election_symbol_Coconut.svg"
+  },
+  "BOPF": {
+   "symbol": "Nangol",
+   "file": "nangol.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Nangol.svg"
+  },
+  "JD(U)": {
+   "symbol": "Arrow",
+   "file": "arrow.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Arrow.png"
+  },
+  "JD(S)": {
+   "symbol": "Lady farmer carrying paddy on her head",
+   "file": "lady-farmer-carrying-paddy-on-her-head.png",
+   "by": "Commons contributor (own work)",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_election_symbol_female_farmer.svg"
+  },
+  "CPI(ML)(L)": {
+   "symbol": "Flag with three stars",
+   "file": "flag-with-three-stars.png",
+   "by": "Abilngeorge",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "src": "https://commons.wikimedia.org/wiki/File:Indian_Election_Symbol_Flag_with_three_stars.png"
+  }
+ }
+}

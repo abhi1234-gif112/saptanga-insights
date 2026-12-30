@@ -16,6 +16,13 @@ miss = {(r["state"], int(r["year"])): int(r["missing_acs"] or 0) for r in csv.Di
 nodata = collections.defaultdict(list)
 for r in csv.DictReader(open(D / "ae_load_report.csv")):
     if r["status"] == "NO DATA": nodata[SAME.get(r["state"], r["state"])].append(int(r["year"]))
+cand = collections.defaultdict(list)
+for r in csv.DictReader(gzip.open(D / "ae_candidates.csv.gz", "rt")):
+    if r["won"] == "1": cand[r["state"], int(r["year"]), r["ac_no"]].append(r)
+twice = collections.Counter()  # a contested seat listed a second time as "unopposed" is a slip in the results file: count it once
+for (s, y, _), v in cand.items():
+    if any(int(r["votes"] or 0) for r in v): twice.update((s, y, r["party"]) for r in v if r["uncontested"] == "1" and not int(r["votes"] or 0))
+print("counted once:", dict(twice))
 out = collections.defaultdict(list); used = {}
 for r in csv.DictReader(open(D / "ae_summary.csv")):
     s, y = r["state"], int(r["year"]); n = SAME.get(s, s)
@@ -23,6 +30,7 @@ for r in csv.DictReader(open(D / "ae_summary.csv")):
     w = won[s, y]; m = miss[s, y]
     if (s, y) in FIX: p, k = FIX[s, y]; next(z for z in w if z[0] == p)[1] += k; m -= k
     assert sum(k for _, k in w) == int(r["seats"]) + (FIX[s, y][1] if (s, y) in FIX else 0), (s, y)
+    w = [[p, k - twice[s, y, p]] for p, k in w]; w = [z for z in w if z[1]]
     w.sort(key=lambda z: (-z[1], z[0]))
     for p, _ in w: used[f"{s if s == n else n}|{y}|{p}"] = names.get((s, y, p)) or anyname.get(p, p)
     out[n].append([y, sum(k for _, k in w), int(r["electors"] or 0), float(r["turnout"] or 0), w, m])

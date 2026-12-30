@@ -1,0 +1,701 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Andhra Pradesh,1,Ichchapuram,2024,Ashok Bendalam,Telugu Desam Party,110612,39783,Piriya Vijaya
+Andhra Pradesh,1,Ichchapuram,2019,Ashok Bendalam,Telugu Desam Party,79992,7145,Piriya Sairaj
+Andhra Pradesh,1,Ichchapuram,2014,Ashok Bendalam,Telugu Desam Party,86815,25278,Nartu Rama Rao
+Andhra Pradesh,1,Ichchapuram,2009,Piriya Sairaj,Telugu Desam Party,45277,2275,Narthu Ramarao
+Andhra Pradesh,2,Palasa,2024,Gouthu Sireesha,Telugu Desam Party,101560,40350,Appalaraju Seediri
+Andhra Pradesh,2,Palasa,2019,Appalaraju Seediri,Yuvajana Sramika Rythu Congress Party (YSRCP),76603,16247,Gouthu Sireesha
+Andhra Pradesh,2,Palasa,2014,Gouthu Syam Sunder Sivaji,Telugu Desam Party,69658,17525,Babu Rao Vajja
+Andhra Pradesh,2,Palasa,2009,Juttu Jagannaikulu,Indian National Congress,47931,6814,Gowthu Syam Sundara Sivaji
+Andhra Pradesh,3,Tekkali,2024,Atchannaidu Kinjarapu,Telugu Desam Party,107923,34435,Duvvada Srinivas
+Andhra Pradesh,3,Tekkali,2019,Atchannaidu Kinjarapu,Telugu Desam Party,87658,8545,Perada Tilak
+Andhra Pradesh,3,Tekkali,2014,Atchannaidu Kinjarapu,Telugu Desam Party,81167,8387,Duvvada Srinivas
+Andhra Pradesh,3,Tekkali,2009,Revatipathi Korla,Indian National Congress,47513,1893,Atchannaidu Kinjarapu
+Andhra Pradesh,4,Pathapatnam,2024,Mamidi Govinda Rao,Telugu Desam Party,89452,26527,Reddy Shanthi
+Andhra Pradesh,4,Pathapatnam,2019,Reddy Shanthi,Yuvajana Sramika Rythu Congress Party (YSRCP),76941,15551,Kalamata Venkata Ramana Murthy
+Andhra Pradesh,4,Pathapatnam,2014,Kalamata Venkata Ramana Murthy,Yuvajana Sramika Rythu Congress Party (YSRCP),69320,3865,Satrucharla Vijaya Rama Raju
+Andhra Pradesh,4,Pathapatnam,2009,Vijayaramaraju Satrucherla,Indian National Congress,58936,20790,Kalamata Venkata Ramana Murty
+Andhra Pradesh,5,Srikakulam,2024,Gondu Shankar,Telugu Desam Party,117091,52521,Dharmana Prasada Rao
+Andhra Pradesh,5,Srikakulam,2019,Dharmana Prasada Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),84084,5777,Gunda Lakshmi Devi
+Andhra Pradesh,5,Srikakulam,2014,Gunda Lakshmi Devi,Telugu Desam Party,88814,24131,Dharmana Prasada Rao
+Andhra Pradesh,5,Srikakulam,2009,Dharmana Prasada Rao,Indian National Congress,56457,4470,Appala Suryanarayana Gunda
+Andhra Pradesh,6,Amadalavalasa,2024,Koona Ravi Kumar,Telugu Desam Party,88003,35032,Thammineni Seetaram
+Andhra Pradesh,6,Amadalavalasa,2019,Thammineni Seetharam,Yuvajana Sramika Rythu Congress Party (YSRCP),77897,13991,Koona Ravikumar
+Andhra Pradesh,6,Amadalavalasa,2014,Koona Ravikumar,Telugu Desam Party,65233,5449,Thammineni Seetharam
+Andhra Pradesh,6,Amadalavalasa,2009,Boddepalli Satyavathi,Indian National Congress,48128,16209,Thammineni Seetharam
+Andhra Pradesh,7,Etcherla,2024,Eswara Rao Nadukuditi (N.E.R),Bharatiya Janata Party,112770,29089,Gorle. Kiran Kumar
+Andhra Pradesh,7,Etcherla,2019,Gorle. Kiran Kumar,Yuvajana Sramika Rythu Congress Party (YSRCP),99672,18711,Kalavenkata Rao Kimidi
+Andhra Pradesh,7,Etcherla,2014,Kalavenkatarao Kimidi,Telugu Desam Party,85769,4741,Gorle Kirankumar
+Andhra Pradesh,7,Etcherla,2009,Meesala Neelakantam,Indian National Congress,59365,15015,Nayana Suryanarayana Reddy
+Andhra Pradesh,8,Narasannapeta,2024,Baggu Ramanamurthy,Telugu Desam Party,99951,29371,Dharmana Krishnadas
+Andhra Pradesh,8,Narasannapeta,2019,Dharmana Krishna Das,Yuvajana Sramika Rythu Congress Party (YSRCP),86797,19555,Baggu Ramana Murthy
+Andhra Pradesh,8,Narasannapeta,2014,Ramanamurty Baggu,Telugu Desam Party,76559,4800,Dharmana Krishna Das
+Andhra Pradesh,8,Narasannapeta,2009,Dharmana Krishna Das,Indian National Congress,60426,17589,Baggu Lakshmana Rao
+Andhra Pradesh,9,Rajam,2024,Kondru Murali Mohan,Telugu Desam Party,94385,20722,Dr. Tale Rajesh
+Andhra Pradesh,9,Rajam,2019,Kambala Jogulu,Yuvajana Sramika Rythu Congress Party (YSRCP),83561,16848,Kondru Murali Mohan
+Andhra Pradesh,9,Rajam,2014,Kambala Jogulu,Yuvajana Sramika Rythu Congress Party (YSRCP),69192,512,Kavali Prathibha Bharathi
+Andhra Pradesh,9,Rajam,2009,Kondru Murali Mohan,Indian National Congress,61771,27133,Kavali Prathibha Bharathi
+Andhra Pradesh,10,Palakonda,2024,Jayakrishna Nimmaka,Janasena Party,75208,13291,Viswasarayi Kalavathi
+Andhra Pradesh,10,Palakonda,2019,Viswasarayi Kalavathi,Yuvajana Sramika Rythu Congress Party (YSRCP),72054,17980,Jayakrishna Nimmaka
+Andhra Pradesh,10,Palakonda,2014,Viswasarayi Kalavathi,Yuvajana Sramika Rythu Congress Party (YSRCP),55337,1620,Jaya Krishna Nimmaka
+Andhra Pradesh,10,Palakonda,2009,Nimmaka Sugreevulu,Indian National Congress,45909,16150,Gopalarao Nimmaka
+Andhra Pradesh,11,Kurupam,2024,Jagadeeswari Thoyaka,Telugu Desam Party,83355,23500,Pamula Pushpa Sreevani
+Andhra Pradesh,11,Kurupam,2019,Pushpasreevani . Pamula,Yuvajana Sramika Rythu Congress Party (YSRCP),74527,26602,Veera Vara Thodramal Nara Simha Priya Thatraj
+Andhra Pradesh,11,Kurupam,2014,Pamula Pushpa Sreevani,Yuvajana Sramika Rythu Congress Party (YSRCP),55435,19083,Janardhan Thatraj Veera Vara Todramala
+Andhra Pradesh,11,Kurupam,2009,Janardhana That Raj Veera Vara Thodaramala,Indian National Congress,48493,15053,Nimmaka Jayaraju
+Andhra Pradesh,12,Parvathipuram,2024,Bonela Vijaya Chandra,Telugu Desam Party,83905,24414,Alajangi Jogarao
+Andhra Pradesh,12,Parvathipuram,2019,Alajangi Jogarao,Yuvajana Sramika Rythu Congress Party (YSRCP),75304,24199,Bobbili Chiranjeevulu
+Andhra Pradesh,12,Parvathipuram,2014,Bobbili Chiranjeevulu,Telugu Desam Party,62458,6129,Jammana Prasanna Kumar
+Andhra Pradesh,12,Parvathipuram,2009,Jayamani Savarapu,Indian National Congress,49614,2718,Bobbili Chiranjeevulu
+Andhra Pradesh,13,Salur,2024,Gummidi Sandhyarani,Telugu Desam Party,80211,13733,Rajanna Dora Peedika
+Andhra Pradesh,13,Salur,2019,Peedika. Rajanna Dora,Yuvajana Sramika Rythu Congress Party (YSRCP),78430,20029,R. P. Bhanj Deo
+Andhra Pradesh,13,Salur,2014,Rajanna Dora Peedika,Yuvajana Sramika Rythu Congress Party (YSRCP),63755,4997,Rajendra Pratap Bhanj Deo
+Andhra Pradesh,13,Salur,2009,Rajanna Dora Peedika,Indian National Congress,49517,1656,Gummidi Sandhya Rani
+Andhra Pradesh,14,Bobbili,2024,R.V.S.K.K. Ranga Rao @ Babynayana,Telugu Desam Party,112366,44648,Venkata China Appala Naidu Sambangi
+Andhra Pradesh,14,Bobbili,2019,Sambangi Venkatachina Appala Naidu,Yuvajana Sramika Rythu Congress Party (YSRCP),84955,8352,Venkata Sujay Krishna Ranga Rao Ravu
+Andhra Pradesh,14,Bobbili,2014,Venkata Sujay Krishna Ranga Rao Ravu,Yuvajana Sramika Rythu Congress Party (YSRCP),83587,6958,Thentu Lakshmu Naidu
+Andhra Pradesh,14,Bobbili,2009,Venkata Sujay Krishna Ranga Rao Ravu,Indian National Congress,75697,24172,Thentu Lakshmunaidu
+Andhra Pradesh,15,Cheepurupalle,2024,Kalavenkatarao Kimidi,Telugu Desam Party,88225,11971,Botcha Satyanarayana
+Andhra Pradesh,15,Cheepurupalle,2019,Botcha Satyanarayana,Yuvajana Sramika Rythu Congress Party (YSRCP),89262,26498,Nagarjuna Kimidi
+Andhra Pradesh,15,Cheepurupalle,2014,Kimidi Mrunalini,Telugu Desam Party,63787,20842,Botcha Satyanarayana
+Andhra Pradesh,15,Cheepurupalle,2009,Botcha Satyanarayana,Indian National Congress,60677,5942,Gadde Baburao
+Andhra Pradesh,16,Gajapathinagaram,2024,Kondapalli Srinivas,Telugu Desam Party,98051,25301,Appalanarasayya Botcha
+Andhra Pradesh,16,Gajapathinagaram,2019,Appalanarasayya Botcha,Yuvajana Sramika Rythu Congress Party (YSRCP),93270,27011,Appala Naidu Kondapalli
+Andhra Pradesh,16,Gajapathinagaram,2014,Appalanaidu Kondapalli,Telugu Desam Party,65117,19423,Kadubandi Srinivasa Rao
+Andhra Pradesh,16,Gajapathinagaram,2009,Appalanarasayya Botcha,Indian National Congress,66670,27674,Aruna Padala
+Andhra Pradesh,17,Nellimarla,2024,Lokam Naga Madhavi,Janasena Party,109915,39829,Appalanaidu Baddukonda
+Andhra Pradesh,17,Nellimarla,2019,Appala Naidu Baddukonda,Yuvajana Sramika Rythu Congress Party (YSRCP),94258,28051,Narayanaswamy Naidu Pathivada
+Andhra Pradesh,17,Nellimarla,2014,Narayana Swamy Naidu Pathivada,Telugu Desam Party,71267,6973,P.V.V. Suryanarayana Raju(Suresh Babu)
+Andhra Pradesh,17,Nellimarla,2009,Appalanaidu Baddukonda,Indian National Congress,48155,597,Narayanaswamy Naidu Pathivada
+Andhra Pradesh,18,Vizianagaram,2024,Aditi Vijayalakshmi Gajapathi Raju Pusapati,Telugu Desam Party,121241,60609,Kolagatla Veerabhadra Swamy
+Andhra Pradesh,18,Vizianagaram,2019,Veera Bhadra Swamy Kolagatla,Yuvajana Sramika Rythu Congress Party (YSRCP),78849,6417,Aditi Vijayalakshmi Gajapathi Raju Pusapati
+Andhra Pradesh,18,Vizianagaram,2014,Geetha Meesala,Telugu Desam Party,77320,15404,Kolagatla. Veerabhadh Raswamy
+Andhra Pradesh,18,Vizianagaram,2009,Ashok Gajapathi Raju Pusapati,Telugu Desam Party,52890,3282,Kolagatla Veerabhadra Swamy
+Andhra Pradesh,19,Srungavarapukota,2024,Kolla Lalitha Kumari,Telugu Desam Party,111026,38790,Kadubandi Srinivasa Rao
+Andhra Pradesh,19,Srungavarapukota,2019,Kadubandi Srinivasa Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),91451,11365,Kolla Lalitha Kumari
+Andhra Pradesh,19,Srungavarapukota,2014,Kolla Lalitha Kumari,Telugu Desam Party,82177,28572,Rongali Jagannadham
+Andhra Pradesh,19,Srungavarapukota,2009,Kolla Lalitha Kumari,Telugu Desam Party,40142,3440,Allu Kesava Venkata Joginaidu
+Andhra Pradesh,20,Bhimili,2024,Ganta Srinivasa Rao,Telugu Desam Party,176230,92401,Muttamsetti (Avanthi) Srinivasa Rao
+Andhra Pradesh,20,Bhimili,2019,Muttamsetti Srinivasarao (Avanthi Srinivas),Yuvajana Sramika Rythu Congress Party (YSRCP),101629,9712,Sabbam Hari
+Andhra Pradesh,20,Bhimili,2014,Ganta Srinivasa Rao,Telugu Desam Party,118020,37226,Karri Sita Ramu
+Andhra Pradesh,20,Bhimili,2009,Muttamsetti Srinivasa Rao (Avanthi Sirnu),Praja Rajyam Party,52130,6310,Anjaneya Raju N.R.
+Andhra Pradesh,21,Visakhapatnam East,2024,Ramakrishna Babu Velagapudi,Telugu Desam Party,132047,70877,M V V Satyanarayana
+Andhra Pradesh,21,Visakhapatnam East,2019,Ramakrishna Babu Velagapudi,Telugu Desam Party,87073,26474,Akkaramani Vijaya Nirmala
+Andhra Pradesh,21,Visakhapatnam East,2014,Ramakrishna Babu Velagapudi,Telugu Desam Party,100624,47883,Vamsi Krishna Srinivas
+Andhra Pradesh,21,Visakhapatnam East,2009,Ramakrishna Babu Velagapudi,Telugu Desam Party,44233,4031,Chennuboina Srinivasa Rao (Vami Krishna)
+Andhra Pradesh,22,Visakhapatnam South,2024,Ch. Vamsi Krishna Srinivas,Janasena Party,97868,64594,Ganesh Kumar Vasupalli
+Andhra Pradesh,22,Visakhapatnam South,2019,Ganesh Kumar Vasupalli,Telugu Desam Party,52172,3729,Dronamraju Srinivasa Rao
+Andhra Pradesh,22,Visakhapatnam South,2014,Vasupalli Ganesh Kumar,Telugu Desam Party,66686,18316,Kola Guruvulu
+Andhra Pradesh,22,Visakhapatnam South,2009,Dronamraju Srinivasa Rao,Indian National Congress,45971,341,Kola Guruvulu
+Andhra Pradesh,23,Visakhapatnam North,2024,Vishnu Kumar Raju Penmetsa,Bharatiya Janata Party,108801,47534,Kannaparaju Kammila (K.K. Raju)
+Andhra Pradesh,23,Visakhapatnam North,2019,Ganta Srinivasa Rao,Telugu Desam Party,67352,1944,Kammila Kannaparaju (K.K. Raju)
+Andhra Pradesh,23,Visakhapatnam North,2014,Penmetsa Vishnu Kumar Raju,Bharatiya Janata Party,82079,18240,Chokkakula Venkata Rao
+Andhra Pradesh,23,Visakhapatnam North,2009,Vijaya Kumar Thynala,Indian National Congress,49344,5523,Dr Shirin Rahman Shaik
+Andhra Pradesh,24,Visakhapatnam West,2024,P.G.V.R. Naidu(Ganababu),Telugu Desam Party,90805,35184,Adari Anand Kumar
+Andhra Pradesh,24,Visakhapatnam West,2019,P G V R Naidu(Gana Babu),Telugu Desam Party,68699,18981,Vijay Prasad Malla
+Andhra Pradesh,24,Visakhapatnam West,2014,P.G.V.R. Naidu (Gana Babu),Telugu Desam Party,76791,30857,Dadi Ratnakar
+Andhra Pradesh,24,Visakhapatnam West,2009,Vijaya Prasad Malla,Indian National Congress,45018,4144,Gana Venkata Reddi Naidu Petakamsetti (Ganababu)
+Andhra Pradesh,25,Gajuwaka,2024,Palla Srinivasa Rao,Telugu Desam Party,157703,95235,Amarnath Gudivada
+Andhra Pradesh,25,Gajuwaka,2019,Nagireddy Tippala,Yuvajana Sramika Rythu Congress Party (YSRCP),75292,16753,Pawan Kalyan Konidala
+Andhra Pradesh,25,Gajuwaka,2014,Palla Srinivas Rao,Telugu Desam Party,97109,21712,Nagireddy Tippala
+Andhra Pradesh,25,Gajuwaka,2009,Chinthalapudi Venkataramaiah,Praja Rajyam Party,50994,17907,Nagi Reddy Tippala
+Andhra Pradesh,26,Chodavaram,2024,Surya Naga Sanyasi Raju Kalidindi,Telugu Desam Party,109651,42189,Karanam Dharmasri
+Andhra Pradesh,26,Chodavaram,2019,Karanam Dharmasri,Yuvajana Sramika Rythu Congress Party (YSRCP),94215,27637,Kalidindi Surya Naga Sanyasi Raju
+Andhra Pradesh,26,Chodavaram,2014,Kalidindi Surya Naga Sanyasi Raju (Babu),Telugu Desam Party,80560,909,Karanam Dharmasri
+Andhra Pradesh,26,Chodavaram,2009,Kalidindi Suryana Naga Sanyasi Raju,Telugu Desam Party,55641,1385,Karanam Dharmasree
+Andhra Pradesh,27,Madugula,2024,Bandaru Satyanarayana Murthy,Telugu Desam Party,91869,28026,Anuradha Erli
+Andhra Pradesh,27,Madugula,2019,Budi Mutyala Naidu,Yuvajana Sramika Rythu Congress Party (YSRCP),78830,16392,Gavireddi Ramanaidu
+Andhra Pradesh,27,Madugula,2014,Budi. Mutyala Naidu,Yuvajana Sramika Rythu Congress Party (YSRCP),72299,4761,Gavireddi Ramanaidu
+Andhra Pradesh,27,Madugula,2009,Gavireddi Rama Naidu,Telugu Desam Party,52762,6827,Avugadda Rama Murthy Naidu
+Andhra Pradesh,28,Araku Valley,2024,Regam Matyalingam,Yuvajana Sramika Rythu Congress Party (YSRCP),65658,31877,Rajarao Pangi
+Andhra Pradesh,28,Araku Valley,2019,Chetti. Palguna,Yuvajana Sramika Rythu Congress Party (YSRCP),53101,25441,Donnu Dora Siyyari
+Andhra Pradesh,28,Araku Valley,2014,Kidari Sarveswara Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),63700,34053,Siveri Soma
+Andhra Pradesh,28,Araku Valley,2009,Siveri Soma,Telugu Desam Party,34959,402,Vanjangi Kanthamma
+Andhra Pradesh,29,Paderu,2024,Matsyarasa Visweswara Raju,Yuvajana Sramika Rythu Congress Party (YSRCP),68170,19338,Eswari Giddi
+Andhra Pradesh,29,Paderu,2019,Bhagya Lakshmi Kottagulli,Yuvajana Sramika Rythu Congress Party (YSRCP),71153,42804,Eswari. Giddi
+Andhra Pradesh,29,Paderu,2014,Eswari Giddi,Yuvajana Sramika Rythu Congress Party (YSRCP),52384,26141,Goddeti Demudu
+Andhra Pradesh,29,Paderu,2009,Pasupuleti Balaraju,Indian National Congress,35653,587,Goddeti Demudu
+Andhra Pradesh,30,Anakapalle,2024,Konathala Ramakrishna,Janasena Party,115126,65764,Bharath Kumar Malasala
+Andhra Pradesh,30,Anakapalle,2019,Amarnath Gudivada,Yuvajana Sramika Rythu Congress Party (YSRCP),73207,8169,Peela Govinda Satyanarayana
+Andhra Pradesh,30,Anakapalle,2014,Peela Govinda Satyanarayana,Telugu Desam Party,79911,22341,Konathala Raghunath
+Andhra Pradesh,30,Anakapalle,2009,Ganta Srinivasa Rao,Praja Rajyam Party,58568,10866,Konathala Ramakrishna
+Andhra Pradesh,31,Pendurthi,2024,Panchakarla Ramesh Babu,Janasena Party,149611,81870,Annamreddy Adeep Raj
+Andhra Pradesh,31,Pendurthi,2019,Annamreddy Adeep Raj,Yuvajana Sramika Rythu Congress Party (YSRCP),99759,28860,Bandaru Satyanarayana Murthy
+Andhra Pradesh,31,Pendurthi,2014,Bandaru Satyanarayana Murthy,Telugu Desam Party,94531,18648,Gandi. Babji
+Andhra Pradesh,31,Pendurthi,2009,Panchakarla Ramesh Babu,Praja Rajyam Party,51700,3272,Gandi Babji
+Andhra Pradesh,32,Yelamanchili,2024,Sundarapu Vijay Kumar,Janasena Party,109443,48956,Uppalapati Venkata Ramanamurthy Raju
+Andhra Pradesh,32,Yelamanchili,2019,Uppalapati Venkata Ramanamurthy Raju,Yuvajana Sramika Rythu Congress Party (YSRCP),71934,4146,Panchakarla Ramesh Babu
+Andhra Pradesh,32,Yelamanchili,2014,Panchakarla Ramesh Babu,Telugu Desam Party,80563,8375,Pragada Nageswara Rao
+Andhra Pradesh,32,Yelamanchili,2009,Uppalapati Venkata Ramanamurthy Raju (Kannababu),Indian National Congress,53960,10090,Gonthina Venkata Nageswara Rao
+Andhra Pradesh,33,Payakaraopet,2024,Anitha Vangalapudi,Telugu Desam Party,120042,43727,Jogulu Kambala
+Andhra Pradesh,33,Payakaraopet,2019,Golla Baburao,Yuvajana Sramika Rythu Congress Party (YSRCP),98745,31189,B. Bangaraiah
+Andhra Pradesh,33,Payakaraopet,2014,Anitha Vangalapudi,Telugu Desam Party,86355,2828,Changala Venkata Rao
+Andhra Pradesh,33,Payakaraopet,2009,Golla Baburao,Indian National Congress,50698,656,Chengala Venkata Rao
+Andhra Pradesh,34,Narsipatnam,2024,Ayyannapatrudu Chintakayala,Telugu Desam Party,99849,24676,Uma Sankara Ganesh Petla
+Andhra Pradesh,34,Narsipatnam,2019,Uma Sankara Ganesh Petla,Yuvajana Sramika Rythu Congress Party (YSRCP),93818,23366,Ayyanna Patrudu Chintakayala
+Andhra Pradesh,34,Narsipatnam,2014,Ayyannapatrudu Chinthakayala,Telugu Desam Party,79726,2338,Uma Sankar Ganesh Petla
+Andhra Pradesh,34,Narsipatnam,2009,Bolem Muthyala Papa,Indian National Congress,65465,8287,Ayyannapatrudu Chintakayala
+Andhra Pradesh,35,Tuni,2024,Divya Yanamala,Telugu Desam Party,97206,15177,Dadisetti Raja
+Andhra Pradesh,35,Tuni,2019,Dadisetti Raja,Yuvajana Sramika Rythu Congress Party (YSRCP),92459,24016,Yanamala Krishnudu
+Andhra Pradesh,35,Tuni,2014,Dadisetti Raja,Yuvajana Sramika Rythu Congress Party (YSRCP),84755,18573,Yanamala Krishnudu
+Andhra Pradesh,35,Tuni,2009,Venkata Krishnam Raju Sriraja Vatsavayi,Indian National Congress,55386,8510,Yanamala Ramakrishnudu
+Andhra Pradesh,36,Prathipadu (Kakinada),2024,Varupula Satya Prabha,Telugu Desam Party,103002,38768,Varupula Subbarao
+Andhra Pradesh,36,Prathipadu (Kakinada),2019,Sri Purnachandra Prasad Parvatha,Yuvajana Sramika Rythu Congress Party (YSRCP),77103,4611,Varupula Raja
+Andhra Pradesh,36,Prathipadu (Kakinada),2014,Varupula Subbarao,Yuvajana Sramika Rythu Congress Party (YSRCP),63693,3413,Parvatha Sri Satyanarayanamurthy
+Andhra Pradesh,36,Prathipadu (Kakinada),2009,Parvatha Srisatyanarayana Murthy,Telugu Desam Party,46925,3286,Varupula Subbarao
+Andhra Pradesh,37,Pithapuram,2024,Konidala Pawan Kalyan,Janasena Party,134394,70279,Vanga Geetha Viswanath
+Andhra Pradesh,37,Pithapuram,2019,Dorababu Pendem,Yuvajana Sramika Rythu Congress Party (YSRCP),83459,14992,S.V.S.N. Varma
+Andhra Pradesh,37,Pithapuram,2014,S.V.S.N. Varma,Independent,97511,47080,Dora Babu Pendem
+Andhra Pradesh,37,Pithapuram,2009,Vanga Geetha Viswanadh,Praja Rajyam Party,46623,1036,Varma S.V.S.N.
+Andhra Pradesh,38,Kakinada Rural,2024,Pantam Venkateswara Rao (Pantam Nanaji),Janasena Party,134414,72040,Kurasala Kanna Babu
+Andhra Pradesh,38,Kakinada Rural,2019,Kurasala Kannababu,Yuvajana Sramika Rythu Congress Party (YSRCP),74068,8789,Ananthlakshmi Pilli
+Andhra Pradesh,38,Kakinada Rural,2014,Anantha Lakshmi Pilli,Telugu Desam Party,61144,9048,Srinivasa Venu Gopala Krishna Chelluboyina
+Andhra Pradesh,38,Kakinada Rural,2009,Kurasala Kannababu,Praja Rajyam Party,53494,8037,Venkateswara Rao Nulukurthi
+Andhra Pradesh,39,Peddapuram,2024,China Rajappa Nimmakayala,Telugu Desam Party,105685,40451,Davuluri Dorababu
+Andhra Pradesh,39,Peddapuram,2019,Nimmakayala China Rajappa,Telugu Desam Party,67393,4027,Thota Saraswathi Ane Vani
+Andhra Pradesh,39,Peddapuram,2014,Nimmakayala China Rajappa,Telugu Desam Party,75914,10663,Thota Subbarao Naidu
+Andhra Pradesh,39,Peddapuram,2009,Pantham Gandhi Mohan,Praja Rajyam Party,46211,3056,Boddu Bhaskara Ramarao
+Andhra Pradesh,40,Anaparthy,2024,Ramakrishna Reddy Nallamilli,Bharatiya Janata Party,105720,20850,Doctor. Sathi Suryanarayana Reddy
+Andhra Pradesh,40,Anaparthy,2019,Doctor. Sathi Suryanarayana Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),111771,55207,Nallamilli Ramakrishna Reddy
+Andhra Pradesh,40,Anaparthy,2014,Nallamilli Ramakrishna Reddy,Telugu Desam Party,83398,1373,Suryanaraayana Reddy Sathi
+Andhra Pradesh,40,Anaparthy,2009,Nallamilli Seshareddy,Indian National Congress,70623,35874,Gollala Mamidada D.R.K. Reddy
+Andhra Pradesh,41,Kakinada City,2024,Vanamadi Venkateswara Rao @ Kondababu,Telugu Desam Party,113014,56572,Dwarampudi Chandrasekhara Reddy
+Andhra Pradesh,41,Kakinada City,2019,Dwarampudi Chandra Sekhara Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),73890,14111,Vanamadi Venkateswara Rao @ Kondababu
+Andhra Pradesh,41,Kakinada City,2014,Vanamadi Venkateswararao (Kondababu),Telugu Desam Party,76467,24000,Dwarampudi Chandrasekhara Reddy
+Andhra Pradesh,41,Kakinada City,2009,Dwarampudi Chandrasekhara Reddy,Indian National Congress,44606,9279,Bandana Hari
+Andhra Pradesh,42,Ramachandrapuram,2024,Vasamsetti. Subash,Telugu Desam Party,97652,26291,Pilli Surya Prakash
+Andhra Pradesh,42,Ramachandrapuram,2019,Chelluboyina Srinivasa Venugopalakrishna,Yuvajana Sramika Rythu Congress Party (YSRCP),75365,5168,Thota Trimurthulu
+Andhra Pradesh,42,Ramachandrapuram,2014,Thota Trimurthulu,Telugu Desam Party,85254,16922,Pilli Bose
+Andhra Pradesh,42,Ramachandrapuram,2009,Bose Pilli,Indian National Congress,56589,4031,Thota Trimurthulu
+Andhra Pradesh,43,Mummidivaram,2024,Datla Subbaraju (Buchibabu),Telugu Desam Party,118687,38736,Ponnada Venkata Satish Kumar
+Andhra Pradesh,43,Mummidivaram,2019,Ponnada Venkata Satish Kumar,Yuvajana Sramika Rythu Congress Party (YSRCP),78522,5547,Datla Subba Raju (Butchi Babu)
+Andhra Pradesh,43,Mummidivaram,2014,Datla Subba Raju (Buchi Babu),Telugu Desam Party,98274,29538,Guthula Venkata Sai Srinivasa Rao
+Andhra Pradesh,43,Mummidivaram,2009,Ponnada Venkata Satish Kumar,Indian National Congress,51087,1925,Srinuvasa Raju Nadimpalli
+Andhra Pradesh,44,Amalapuram,2024,Aithabathula Anandarao,Telugu Desam Party,104022,38628,Viswarupu Pinipe
+Andhra Pradesh,44,Amalapuram,2019,Viswarupu Pinipe,Yuvajana Sramika Rythu Congress Party (YSRCP),72003,25654,Aithabathula Anandarao
+Andhra Pradesh,44,Amalapuram,2014,Aithabathula Anandarao,Telugu Desam Party,76444,12413,Babu Rao Golla
+Andhra Pradesh,44,Amalapuram,2009,Pinipe Viswsarupu,Indian National Congress,57922,6273,Chinta Krishna Murthy
+Andhra Pradesh,45,Razole,2024,Deva Varaprasad,Janasena Party,95514,39011,Gollapalli Surya Rao
+Andhra Pradesh,45,Razole,2019,Rapaka Vara Prasada Rao,Janasena Party,50053,814,Rajeswara Rao Bonthu
+Andhra Pradesh,45,Razole,2014,Gollapalli Surya Rao,Telugu Desam Party,66960,4683,Bonthu Rajeswara Rao
+Andhra Pradesh,45,Razole,2009,Rapaka Vara Prasada Rao,Indian National Congress,52319,5869,Nalli Venkata Krishna Mallik
+Andhra Pradesh,46,Gannavaram (Dr. B.R. Ambedkar Konaseema),2024,Giddi. Satyanarayana,Janasena Party,96108,33367,Vipparthi . Venugopalarao
+Andhra Pradesh,46,Gannavaram (Dr. B.R. Ambedkar Konaseema),2019,Kondeti Chitti Babu,Yuvajana Sramika Rythu Congress Party (YSRCP),67373,22207,Nelapudi Stalin Babu
+Andhra Pradesh,46,Gannavaram (Dr. B.R. Ambedkar Konaseema),2014,Pulaparty Narayana Murty,Telugu Desam Party,74967,13505,Chitti Babu Kondeti
+Andhra Pradesh,46,Gannavaram (Dr. B.R. Ambedkar Konaseema),2009,Pamula Rajeswari Devi,Indian National Congress,44756,3105,Pulaparti Narayanamurthy
+Andhra Pradesh,47,Kothapeta,2024,Bandaru Satyananda Rao,Telugu Desam Party,134286,56479,Chirla Jaggi Reddy
+Andhra Pradesh,47,Kothapeta,2019,Chirla Jaggireddy,Yuvajana Sramika Rythu Congress Party (YSRCP),82645,4038,Bandaru Satyananda Rao
+Andhra Pradesh,47,Kothapeta,2014,Chirla. Jaggireddy,Yuvajana Sramika Rythu Congress Party (YSRCP),88357,713,Bandaru Satyananda Rao
+Andhra Pradesh,47,Kothapeta,2009,Bandaru Satyananda Rao,Praja Rajyam Party,62453,2470,Chirla Jaggi Reddy
+Andhra Pradesh,48,Mandapeta,2024,Jogeswara Rao.V,Telugu Desam Party,116309,44435,Thota Trimurthulu
+Andhra Pradesh,48,Mandapeta,2019,Jogeswara Rao. V,Telugu Desam Party,78029,10600,Pilli Subhas Chandra Bose
+Andhra Pradesh,48,Mandapeta,2014,Jogeswara Rao. V,Telugu Desam Party,100113,36014,Girajala Venkata Swamy Naidu
+Andhra Pradesh,48,Mandapeta,2009,Jogeswara Rao V.,Telugu Desam Party,68104,17440,Chowdary Vvss
+Andhra Pradesh,49,Rajanagaram,2024,Bathula Balaramakrishna,Janasena Party,105995,34049,Jakkampudi Raja
+Andhra Pradesh,49,Rajanagaram,2019,Jakkampudi Raja,Yuvajana Sramika Rythu Congress Party (YSRCP),90680,31772,Pendurthi Venkatesh
+Andhra Pradesh,49,Rajanagaram,2014,Pendurthi Venkatesh,Telugu Desam Party,81476,8887,Jakkampudi Vijaya Lakshmi
+Andhra Pradesh,49,Rajanagaram,2009,Pendurthi Venkatesh,Telugu Desam Party,51520,6936,Chitturi Ravindra
+Andhra Pradesh,50,Rajahmundry City,2024,Adireddy Srinivas,Telugu Desam Party,123291,71404,Margani Bharat Ram
+Andhra Pradesh,50,Rajahmundry City,2019,Adireddy Bhavani,Telugu Desam Party,83702,30065,Routhu Surya Prakasa Rao
+Andhra Pradesh,50,Rajahmundry City,2014,Akula Satyanarayana,Bharatiya Janata Party,79531,26377,Bommana Raj Kumar
+Andhra Pradesh,50,Rajahmundry City,2009,Routhu Surya Prakasarao,Indian National Congress,41369,1284,Gorantla Buchaiah Choudary
+Andhra Pradesh,51,Rajahmundry Rural,2024,Gorantla Butchaiah Choudary,Telugu Desam Party,129060,64090,Gopalakrishna Chelluboyina(Venu)
+Andhra Pradesh,51,Rajahmundry Rural,2019,Gorantla Butchaiah Choudary,Telugu Desam Party,74166,10404,Akula Veerraju
+Andhra Pradesh,51,Rajahmundry Rural,2014,Gorantla Butchaiah Chowdary,Telugu Desam Party,87540,18058,Akula Veerraju
+Andhra Pradesh,51,Rajahmundry Rural,2009,Chandana Ramesh,Telugu Desam Party,44617,1547,Ravanam Swami Naidu
+Andhra Pradesh,52,Jaggampeta,2024,Jyothula Nehru,Telugu Desam Party,113593,52676,Thota Narasimham
+Andhra Pradesh,52,Jaggampeta,2019,Jyothula Chanti Babu,Yuvajana Sramika Rythu Congress Party (YSRCP),93496,23365,Jyothula Nehru
+Andhra Pradesh,52,Jaggampeta,2014,Jyothula Nehru,Yuvajana Sramika Rythu Congress Party (YSRCP),88146,15932,Jyothula Chanti Babu @ Naga Veera Venkata Vishnu Satya Marthandarao
+Andhra Pradesh,52,Jaggampeta,2009,Thota Narasimham,Indian National Congress,51184,789,Jyothula Nehru
+Andhra Pradesh,53,Rampachodavaram,2024,Miriyala Sirisha Devi,Telugu Desam Party,90087,9139,Nagulapalli Dhanalakshmi
+Andhra Pradesh,53,Rampachodavaram,2019,Nagulapalli Dhanalakshmi.,Yuvajana Sramika Rythu Congress Party (YSRCP),98318,39206,Vanthala Rajeswari
+Andhra Pradesh,53,Rampachodavaram,2014,Vantala Rajeswari,Yuvajana Sramika Rythu Congress Party (YSRCP),52156,8222,Seethamsetti Venkateswara Rao
+Andhra Pradesh,53,Rampachodavaram,2009,Kosuri Kasi Viswanadha Veera Venkata Satyanarayana Reddy,Indian National Congress,32654,10803,Chinnam Babu Ramesh
+Andhra Pradesh,54,Kovvur,2024,Muppidi Venkateswara Rao,Telugu Desam Party,92743,33946,Talari Venkata Rao
+Andhra Pradesh,54,Kovvur,2019,Taneti Vanita,Yuvajana Sramika Rythu Congress Party (YSRCP),79892,25248,Anitha Vangalapudi
+Andhra Pradesh,54,Kovvur,2014,K. S. Jawahar,Telugu Desam Party,74661,12745,Vanita Taneti
+Andhra Pradesh,54,Kovvur,2009,T V Rama Rao,Telugu Desam Party,55669,15478,Koyye Mosenu Raju
+Andhra Pradesh,55,Nidadavole,2024,Kandula Durgesh,Janasena Party,102699,33304,G. Srinivas Naidu
+Andhra Pradesh,55,Nidadavole,2019,G. Srinivas Naidu,Yuvajana Sramika Rythu Congress Party (YSRCP),81001,21688,Burugupalli Sesharao
+Andhra Pradesh,55,Nidadavole,2014,Burugupalli Sesha Rao,Telugu Desam Party,81591,6359,S. Rajiv Krishna
+Andhra Pradesh,55,Nidadavole,2009,Burugupalli Sesha Rao,Telugu Desam Party,51680,5766,G. Srinivas Naidu
+Andhra Pradesh,56,Achanta,2024,Satyanarayana Pithani,Telugu Desam Party,85402,26554,Cherukuvada Sri Ranganadha Raju
+Andhra Pradesh,56,Achanta,2019,Cherukuvada Sriranganadha Raju,Yuvajana Sramika Rythu Congress Party (YSRCP),66494,12886,Satyanarayana Pithani
+Andhra Pradesh,56,Achanta,2014,Satyanarayana Pithani,Telugu Desam Party,63549,3920,Mudunuri Prasada Raju
+Andhra Pradesh,56,Achanta,2009,Satyanarayana Pithani,Indian National Congress,54903,15755,Karri Radha Krishna Reddy
+Andhra Pradesh,57,Palacole,2024,Dr. Nimmala Ramanaidu,Telugu Desam Party,113114,67945,Gudala Sri Hari Gopala Rao (Gudala Gopi)
+Andhra Pradesh,57,Palacole,2019,Dr. Nimmala Ramanaidu,Telugu Desam Party,67549,17809,Dr. SATYANARAYANA MURTY CHAVATAPALLI @Dr. BABJI
+Andhra Pradesh,57,Palacole,2014,Dr. Nimmala Ramanaidu,Telugu Desam Party,51523,6383,Meka Seshu Babu
+Andhra Pradesh,57,Palacole,2009,Usha Rani Bangaru,Indian National Congress,49720,5446,Konidala Chiranjeevi
+Andhra Pradesh,58,Narasapuram,2024,Bommidi Nayakar,Janasena Party,94116,49738,Mudunuri Prasada Raju
+Andhra Pradesh,58,Narasapuram,2019,Mudunuri Prasada Raju,Yuvajana Sramika Rythu Congress Party (YSRCP),55556,6436,Bommidi. Nayaker
+Andhra Pradesh,58,Narasapuram,2014,Bandaru Madhava Naidu,Telugu Desam Party,72747,21712,Kothapalli Subbarayudu (Pedababu)
+Andhra Pradesh,58,Narasapuram,2009,Mudunuri Prasada Raju,Indian National Congress,58560,17325,Kothapalli Subbarayudu (Peda Babu)
+Andhra Pradesh,59,Bhimavaram,2024,Ramanjaneyulu Pulaparthi (Anjibabu),Janasena Party,130424,66974,Grandhi Srinivas
+Andhra Pradesh,59,Bhimavaram,2019,Grandhi Srinivas,Yuvajana Sramika Rythu Congress Party (YSRCP),70642,8357,Pawan Kalyan Konidala
+Andhra Pradesh,59,Bhimavaram,2014,Ramanjaneyulu Pulaparthi (Anji Babu),Telugu Desam Party,90772,13726,Grandhi Srinivas
+Andhra Pradesh,59,Bhimavaram,2009,Ramanjaneyulu Pulaparthi (Anjibabu),Indian National Congress,63862,22099,Vegesna Suryanarayana Raju (Kanakaraju Suri)
+Andhra Pradesh,60,Undi,2024,Kanumuru Raghu Rama Krishna Raju (R R R),Telugu Desam Party,116902,56777,Penmetsa Venkata Lakshmi Narasimha Raju (P.V.L)
+Andhra Pradesh,60,Undi,2019,Mantena Ramaraju (Kalapudi Rambabu),Telugu Desam Party,82730,10949,P V L Narasimha Raju
+Andhra Pradesh,60,Undi,2014,V V Siva Rama Raju (Kalavapudi Siva),Telugu Desam Party,101530,36231,Pathapati Sarraju
+Andhra Pradesh,60,Undi,2009,V V Siva Rama Raju (Kalavapudi Siva),Telugu Desam Party,68102,15748,Pathapati Sarraju
+Andhra Pradesh,61,Tanuku,2024,Arimilli Radha Krishna,Telugu Desam Party,129547,72121,Karumuri Venkata Nageswara Rao
+Andhra Pradesh,61,Tanuku,2019,Karumuri Venkata Nageswara Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),75975,2195,Arimilli Radha Krishna
+Andhra Pradesh,61,Tanuku,2014,Arimilli Radha Krishna,Telugu Desam Party,101015,30948,Cheerla Radha Krishna
+Andhra Pradesh,61,Tanuku,2009,Karumuri Venkata Nageswara Rao,Indian National Congress,53211,1451,Y T Raja
+Andhra Pradesh,62,Tadepalligudem,2024,Bolisetty Srinivas,Janasena Party,116443,62492,Kottu Satyanarayana
+Andhra Pradesh,62,Tadepalligudem,2019,Kottu Satyanarayana,Yuvajana Sramika Rythu Congress Party (YSRCP),70741,16466,ELI VENKATA MADHUSUDHANARAO (Nani)
+Andhra Pradesh,62,Tadepalligudem,2014,Pydikondala Manikyalarao,Bharatiya Janata Party,73339,14073,Thota Poorna Gopala Satyanarayana
+Andhra Pradesh,62,Tadepalligudem,2009,Eli Venkata Madhusudhanarao (Nani),Praja Rajyam Party,48747,3020,Kottu Satyanarayana
+Andhra Pradesh,63,Ungutur,2024,Dharmaraju Patsamatla,Janasena Party,108894,44945,Puppala Srinivasa Rao (Vasu Babu)
+Andhra Pradesh,63,Ungutur,2019,Puppala Srinivasarao (Vasubabu),Yuvajana Sramika Rythu Congress Party (YSRCP),94621,33153,Ganni Veeranjaneyulu
+Andhra Pradesh,63,Ungutur,2014,Ganni Veeranjaneyulu,Telugu Desam Party,82118,8930,Puppala Srinivasa Rao (Vasubabu)
+Andhra Pradesh,63,Ungutur,2009,Vatti Vasant Kumar,Indian National Congress,52973,6459,Ganni Laxmi Kantam
+Andhra Pradesh,64,Denduluru,2024,Chintamaneni Prabhakar,Telugu Desam Party,107287,26266,Abbaya Chowdary Kotharu
+Andhra Pradesh,64,Denduluru,2019,Abbaya Chowdary Kothari,Yuvajana Sramika Rythu Congress Party (YSRCP),96142,17459,Chinthamaneni Prabhakar
+Andhra Pradesh,64,Denduluru,2014,Chinthamaneni Prabhakar,Telugu Desam Party,92209,17746,Karumuri Venkata Nageswararao
+Andhra Pradesh,64,Denduluru,2009,Prabhakar Chintamaneni,Telugu Desam Party,69673,14231,Kotharu Ramachandra Rao
+Andhra Pradesh,65,Eluru,2024,Badeti Radha Krishnayya (Chanti),Telugu Desam Party,111562,62388,Alla Kali Krishna Srinivas (Alla Nani)
+Andhra Pradesh,65,Eluru,2019,Alla Kali Krishna Srinivas (Alla Nani),Yuvajana Sramika Rythu Congress Party (YSRCP),72247,4072,Badeti Kota Rama Rao (Bujji)
+Andhra Pradesh,65,Eluru,2014,Badeti Kota Ramarao (Bujji),Telugu Desam Party,82483,24603,Alla Kali Krishna Srinivas (Alla Nani)
+Andhra Pradesh,65,Eluru,2009,Alla Kali Krishna Srinivas ( Alla Nani),Indian National Congress,49962,13682,Badeti Kota Rama Rao (Bujji)
+Andhra Pradesh,66,Gopalapuram,2024,Maddipati Venkata Raju,Telugu Desam Party,114420,26784,Taneti Vanita
+Andhra Pradesh,66,Gopalapuram,2019,Venkatrao Talari,Yuvajana Sramika Rythu Congress Party (YSRCP),111785,37461,Muppidi Venkateswara Rao
+Andhra Pradesh,66,Gopalapuram,2014,Muppidi Venkateswararao,Telugu Desam Party,95299,11540,Talari Venkatrao
+Andhra Pradesh,66,Gopalapuram,2009,Taneti Vanita,Telugu Desam Party,70659,14653,Usha Tigiripalli
+Andhra Pradesh,67,Polavaram,2024,Chirri Balaraju,Janasena Party,101453,7935,Tellam Rajya Lakshmi
+Andhra Pradesh,67,Polavaram,2019,Tellam Bala Raju,Yuvajana Sramika Rythu Congress Party (YSRCP),110523,42070,Boragam Srinivasulu
+Andhra Pradesh,67,Polavaram,2014,Modiyam Srinivasa Rao,Telugu Desam Party,83767,15720,Tellam Balaraju
+Andhra Pradesh,67,Polavaram,2009,Tellam Bala Raju,Indian National Congress,50298,5664,Punem Singanna Dora
+Andhra Pradesh,68,Chintalapudi,2024,Roshan Kumar Songa,Telugu Desam Party,120126,27766,Kambham Vijaya Raju
+Andhra Pradesh,68,Chintalapudi,2019,Vunnamatla Rakada Eliza,Yuvajana Sramika Rythu Congress Party (YSRCP),115755,36175,Karra Rajarao
+Andhra Pradesh,68,Chintalapudi,2014,Peethala Sujatha,Telugu Desam Party,105417,15164,Burla Devi Priya
+Andhra Pradesh,68,Chintalapudi,2009,Maddala Rajesh Kumar,Indian National Congress,68078,1417,Karra Raja Rao
+Andhra Pradesh,69,Tiruvuru,2024,Kolikapudi Srinivasa Rao,Telugu Desam Party,100719,21874,Nallagatla Swamy Das
+Andhra Pradesh,69,Tiruvuru,2019,Kokkiligadda Rakshana Nidhi,Yuvajana Sramika Rythu Congress Party (YSRCP),89118,10835,Kothapalli Samuel Jawahar
+Andhra Pradesh,69,Tiruvuru,2014,Kokkiligadda Rakshana Nidhi,Yuvajana Sramika Rythu Congress Party (YSRCP),78144,1676,Nallagatla Swamy Das
+Andhra Pradesh,69,Tiruvuru,2009,Dirisam Padma Jyothi,Indian National Congress,63624,265,Swamy Das Nallagatla
+Andhra Pradesh,70,Nuzvid,2024,Kolusu Partha Sarathy,Telugu Desam Party,108229,12378,Meka Venkata Pratap Apparao
+Andhra Pradesh,70,Nuzvid,2019,Meka Venkata Pratap Apparao,Yuvajana Sramika Rythu Congress Party (YSRCP),101950,16210,Muddaraboina Venkateswararao.
+Andhra Pradesh,70,Nuzvid,2014,Meka Venkata Pratap Apparao,Yuvajana Sramika Rythu Congress Party (YSRCP),95565,10397,Muddaraboina Venkateswara Rao
+Andhra Pradesh,70,Nuzvid,2009,Chinnam Rama Kotaiah,Telugu Desam Party,70206,5143,Venkata Pratap Appa Rao Meka
+Andhra Pradesh,71,Gannavaram (Krishna),2024,Yarlagadda Venkata Rao,Telugu Desam Party,135552,37628,Vamsi Vallabhaneni
+Andhra Pradesh,71,Gannavaram (Krishna),2019,Vamsi Vallabhaneni,Telugu Desam Party,103881,838,Yarlagadda Venkatrao
+Andhra Pradesh,71,Gannavaram (Krishna),2014,Vallabhaneni Vamsi Mohan,Telugu Desam Party,99163,9548,Dutta Ramachandrarao
+Andhra Pradesh,71,Gannavaram (Krishna),2009,Venkata Bala Vardhana Rao Dasari,Telugu Desam Party,82218,15295,Muddaraboina Venkateswara Rao
+Andhra Pradesh,72,Gudivada,2024,Venigandla Ramu,Telugu Desam Party,109980,53040,Kodali Sri Venkateswara Rao (Nani)
+Andhra Pradesh,72,Gudivada,2019,Kodali Sri Venkateswara Rao (Nani),Yuvajana Sramika Rythu Congress Party (YSRCP),89833,19479,Devineni Avinash
+Andhra Pradesh,72,Gudivada,2014,Kodali Sri Venkateswara Rao (Nani),Yuvajana Sramika Rythu Congress Party (YSRCP),81298,11537,Raavi Venkateswara Rao
+Andhra Pradesh,72,Gudivada,2009,Kodali Sri Venkateswara Rao ( Nani ),Telugu Desam Party,68034,17630,Pinnamaneni Venkateswara Rao
+Andhra Pradesh,73,Kaikalur,2024,Kamineni Srinivas,Bharatiya Janata Party,109280,45273,Dulam Nageswara Rao (Dnr)
+Andhra Pradesh,73,Kaikalur,2019,Dulam Nageswara Rao (Dnr),Yuvajana Sramika Rythu Congress Party (YSRCP),82128,9357,Jayamangala Venkata Ramana
+Andhra Pradesh,73,Kaikalur,2014,Kamineni Srinivas,Bharatiya Janata Party,88092,21571,Uppala Ram Prasad
+Andhra Pradesh,73,Kaikalur,2009,Jayamangala Venkata Ramana,Telugu Desam Party,50346,974,Kamineni Srinivas
+Andhra Pradesh,74,Pedana,2024,Kagitha Krishnaprasad,Telugu Desam Party,91394,38123,Uppala Ramesh(Ramu)
+Andhra Pradesh,74,Pedana,2019,Jogi Ramesh,Yuvajana Sramika Rythu Congress Party (YSRCP),61920,7839,Kagitha Krishna Prasad
+Andhra Pradesh,74,Pedana,2014,Kagitha Venkata Rao,Telugu Desam Party,71779,13694,Buragadda Vedavyas
+Andhra Pradesh,74,Pedana,2009,Jogi Ramesh,Indian National Congress,44480,1192,Kagita Venkata Rao
+Andhra Pradesh,75,Machilipatnam,2024,Kollu. Ravindra,Telugu Desam Party,105044,50242,Perni Krishnamurthy (Kittu)
+Andhra Pradesh,75,Machilipatnam,2019,Perni Venkataramaiah (Nani),Yuvajana Sramika Rythu Congress Party (YSRCP),66141,5851,Kollu Ravindra
+Andhra Pradesh,75,Machilipatnam,2014,Kollu Ravindra,Telugu Desam Party,75209,15806,Perni Venkatramaiah (Nani)
+Andhra Pradesh,75,Machilipatnam,2009,Perni Venkataramaiah,Indian National Congress,48580,11399,Kollu Ravindra
+Andhra Pradesh,76,Avanigadda,2024,Buddhaprasad Mandali,Janasena Party,113460,46434,Ramesh Babu Simhadri
+Andhra Pradesh,76,Avanigadda,2019,Ramesh Babu Simhadri,Yuvajana Sramika Rythu Congress Party (YSRCP),78445,20725,Buddhaprasad Mandali
+Andhra Pradesh,76,Avanigadda,2014,Buddha Prasad Mandali,Telugu Desam Party,80995,5958,Ramesh Babu Simhadri
+Andhra Pradesh,76,Avanigadda,2009,Ambati Brahmanaiah,Telugu Desam Party,55316,417,Buddha Prasad Mandali
+Andhra Pradesh,77,Pamarru,2024,Kumar Raja Varla,Telugu Desam Party,94189,29690,Anil Kumar Kaile
+Andhra Pradesh,77,Pamarru,2019,Anil Kumar Kaile,Yuvajana Sramika Rythu Congress Party (YSRCP),88547,30873,Uppuleti Kalpana
+Andhra Pradesh,77,Pamarru,2014,Uppuleti Kalpana,Yuvajana Sramika Rythu Congress Party (YSRCP),69546,1069,Varla Ramaiah
+Andhra Pradesh,77,Pamarru,2009,D.Y. Das,Indian National Congress,60048,6940,Uppuleti Kalpana
+Andhra Pradesh,78,Penamaluru,2024,Bode Prasad,Telugu Desam Party,144912,59915,Jogi Ramesh
+Andhra Pradesh,78,Penamaluru,2019,Kolusu Partha Sarathy,Yuvajana Sramika Rythu Congress Party (YSRCP),101485,11317,Bode Prasad
+Andhra Pradesh,78,Penamaluru,2014,Bode Prasad,Telugu Desam Party,102330,31448,Kukkala Vidyasagar
+Andhra Pradesh,78,Penamaluru,2009,Parthasarothy Kolusu,Indian National Congress,61346,177,Chalasani Venkateswara Rao
+Andhra Pradesh,79,Vijayawada West,2024,Yalamanchili Satyanarayana Chowdary (Sujana Chowdary),Bharatiya Janata Party,105669,47032,Asif Shaik
+Andhra Pradesh,79,Vijayawada West,2019,Velam Palli Srinivasa Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),58435,7671,Shabana Musarat Khatoon
+Andhra Pradesh,79,Vijayawada West,2014,Jaleel Khan,Yuvajana Sramika Rythu Congress Party (YSRCP),63180,3108,Velampalli Srinivasa Rao
+Andhra Pradesh,79,Vijayawada West,2009,Velampalli Srinivasa Rao,Praja Rajyam Party,51467,8342,Mallika Begum
+Andhra Pradesh,80,Vijayawada Central,2024,Bonda Umamaheswararao,Telugu Desam Party,130034,68886,Velampalli Srinivasa Rao
+Andhra Pradesh,80,Vijayawada Central,2019,Malladi Vishnu,Yuvajana Sramika Rythu Congress Party (YSRCP),70721,25,Bonda Umamaheswara Rao
+Andhra Pradesh,80,Vijayawada Central,2014,Bonda Umamaheswara Rao,Telugu Desam Party,82669,27161,Gowtham Reddy Punuru
+Andhra Pradesh,80,Vijayawada Central,2009,Malladi Vishnu,Indian National Congress,52426,848,Vangaveeti Radhakrishnan
+Andhra Pradesh,81,Vijayawada East,2024,Gadde Rama Mohan,Telugu Desam Party,118841,49640,Avinash Devineni
+Andhra Pradesh,81,Vijayawada East,2019,Gadde Rama Mohan,Telugu Desam Party,82990,15164,Boppana Bhava Kumar
+Andhra Pradesh,81,Vijayawada East,2014,Gadde Rama Mohan,Telugu Desam Party,88784,15503,Vangaveeti Radhakrishnan
+Andhra Pradesh,81,Vijayawada East,2009,Ravi Yalamanchili,Praja Rajyam Party,53319,190,Devineni Rajasekhar(Nehru)
+Andhra Pradesh,82,Mylavaram,2024,Vasantha Venkata Krishna Prasad,Telugu Desam Party,137338,42829,Tirapathirao Sarnala
+Andhra Pradesh,82,Mylavaram,2019,Vasantha Venkata Krishna Prasad,Yuvajana Sramika Rythu Congress Party (YSRCP),114940,12653,Uma Maheswararao Devineni
+Andhra Pradesh,82,Mylavaram,2014,Uma Maheswara Rao Devineni,Telugu Desam Party,94539,7569,Jogi Ramesh
+Andhra Pradesh,82,Mylavaram,2009,Uma Maheswara Rao Devineni,Telugu Desam Party,78554,12667,Appasani Sandeep
+Andhra Pradesh,83,Nandigama,2024,Tangirala Sowmya,Telugu Desam Party,102201,27395,Monditoka Jagan Mohan Rao
+Andhra Pradesh,83,Nandigama,2019,Monditoka Jagan Mohana Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),87493,10881,Tangirala Sowmya
+Andhra Pradesh,83,Nandigama,2014,Thangirala Prabhakara Rao,Telugu Desam Party,78721,5212,Dr. Monditoka Jagan Mohan Rao
+Andhra Pradesh,83,Nandigama,2009,Prabhakara Rao Tangirala,Telugu Desam Party,60489,5171,Parameswara Rao Velpula
+Andhra Pradesh,84,Jaggayyapeta,2024,Rajagopal Sreeram (Tataiah),Telugu Desam Party,98479,15977,Udaya Bhanu Samineni
+Andhra Pradesh,84,Jaggayyapeta,2019,Udayabhanu Samineni,Yuvajana Sramika Rythu Congress Party (YSRCP),87965,4778,Rajagopal Sreeram
+Andhra Pradesh,84,Jaggayyapeta,2014,Raja Gopal Sreeram (Tathaiah),Telugu Desam Party,80939,1846,Udaya Bhanu Samineni
+Andhra Pradesh,84,Jaggayyapeta,2009,Rajagopal Sreeram,Telugu Desam Party,75107,9678,Udaya Bhanu Saminei
+Andhra Pradesh,85,Pedakurapadu,2024,Bhashyam Praveen,Telugu Desam Party,112957,21089,Namburu Sankara Rao
+Andhra Pradesh,85,Pedakurapadu,2019,Namburu Sankara Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),99577,14104,Kommalapati Sridhar
+Andhra Pradesh,85,Pedakurapadu,2014,Kommalapati Sridhar,Telugu Desam Party,90310,9196,Bolla Brahmanaidu
+Andhra Pradesh,85,Pedakurapadu,2009,Kommalapati Sreedhar,Telugu Desam Party,69013,9878,Noorjahan
+Andhra Pradesh,86,Tadikonda,2024,Tenali Sravan Kumar,Telugu Desam Party,109585,39606,Sucharitha Mekathoti
+Andhra Pradesh,86,Tadikonda,2019,Vundavalli Sridevi,Yuvajana Sramika Rythu Congress Party (YSRCP),86848,4433,Tenali Sravan Kumar
+Andhra Pradesh,86,Tadikonda,2014,Tenali Sravana Kumar,Telugu Desam Party,80847,7542,Heni Christina Kathera
+Andhra Pradesh,86,Tadikonda,2009,Dokka Manikya Vara Prasada Rao,Indian National Congress,61406,3620,Sravan Kumar Tenali
+Andhra Pradesh,87,Mangalagiri,2024,Nara Lokesh,Telugu Desam Party,167710,91413,Murugudu Lavanya
+Andhra Pradesh,87,Mangalagiri,2019,Alla Rama Krishna Reddy (RK),Yuvajana Sramika Rythu Congress Party (YSRCP),108464,5337,Nara Lokesh
+Andhra Pradesh,87,Mangalagiri,2014,Alla Rama Krishna Reddy (Rk),Yuvajana Sramika Rythu Congress Party (YSRCP),88977,12,Ganji Chiranjeevi
+Andhra Pradesh,87,Mangalagiri,2009,Kamala Kandru,Indian National Congress,52585,12762,Tammisetty Janaki Devi
+Andhra Pradesh,88,Ponnur,2024,Dhulipalla Narendra Kumar,Telugu Desam Party,110410,32915,Ambati Murali Krishna
+Andhra Pradesh,88,Ponnur,2019,Kilari Venkata Roshaiah,Yuvajana Sramika Rythu Congress Party (YSRCP),87570,1112,Dhulipalla Narendra Kumar
+Andhra Pradesh,88,Ponnur,2014,Dhulipalla Narendra Kumar,Telugu Desam Party,88386,7761,Ravi Venkata Ramana
+Andhra Pradesh,88,Ponnur,2009,Dhulipalla Narendra Kumar,Telugu Desam Party,61008,2168,Marupudi Leeladhara Rao
+Andhra Pradesh,89,Vemuru,2024,Ananda Babu Nakka,Telugu Desam Party,94922,22021,Ashok Babu Varikuti
+Andhra Pradesh,89,Vemuru,2019,Merugu Nagarjuna,Yuvajana Sramika Rythu Congress Party (YSRCP),81671,9999,Ananda Babu Nakka
+Andhra Pradesh,89,Vemuru,2014,Ananda Babu Nakka,Telugu Desam Party,77222,2127,Merugu. Nagarjuna
+Andhra Pradesh,89,Vemuru,2009,Ananda Babu Nakka,Telugu Desam Party,55168,2230,Merugu Nagarjuna
+Andhra Pradesh,90,Repalle,2024,Anagani Satya Prasad,Telugu Desam Party,111129,39947,Evuru Ganesh
+Andhra Pradesh,90,Repalle,2019,Anagani Satya Prasad,Telugu Desam Party,89975,11555,Venkata Ramana Rao Mopidevi
+Andhra Pradesh,90,Repalle,2014,Anagani Satya Prasad,Telugu Desam Party,85076,13355,Mopidevi Venkata Ramana Rao
+Andhra Pradesh,90,Repalle,2009,Mopidevi Venkata Ramana Rao,Indian National Congress,64679,5945,Anagani Satya Prasad
+Andhra Pradesh,91,Tenali,2024,Nadendla Manohar,Janasena Party,123961,48112,Annabathuni Sivakumar
+Andhra Pradesh,91,Tenali,2019,Annabathuni Siva Kumar,Yuvajana Sramika Rythu Congress Party (YSRCP),94495,17649,Alapati Rajendra Prasad
+Andhra Pradesh,91,Tenali,2014,Alapati Rajendra Prasad,Telugu Desam Party,93524,19065,Annabattuni Siva Kumar
+Andhra Pradesh,91,Tenali,2009,Nadendla Manohar,Indian National Congress,61582,2884,Rajendra Prasad Alapati
+Andhra Pradesh,92,Bapatla,2024,Vegesana Narendra Varma Raju,Telugu Desam Party,90626,27768,Kona Raghupathi
+Andhra Pradesh,92,Bapatla,2019,Kona Raghupathi,Yuvajana Sramika Rythu Congress Party (YSRCP),79836,15199,Annam Satish Prabhakar
+Andhra Pradesh,92,Bapatla,2014,Kona Raghupathi,Yuvajana Sramika Rythu Congress Party (YSRCP),71076,5813,Annam Satish Prabhakar
+Andhra Pradesh,92,Bapatla,2009,Gade Venkata Reddy,Indian National Congress,37456,1363,Chirala Govardhana Reddy
+Andhra Pradesh,93,Prathipadu (Guntur),2024,Burla Ramanjaneyulu,Telugu Desam Party,128665,42015,Balasani Kiran Kumar
+Andhra Pradesh,93,Prathipadu (Guntur),2019,Mekathoti Sucharitha,Yuvajana Sramika Rythu Congress Party (YSRCP),92508,7398,Dokka Manikya Varaprasada Rao
+Andhra Pradesh,93,Prathipadu (Guntur),2014,Ravela Kishore Babu,Telugu Desam Party,96274,7405,Mekathoti. Sucharitha
+Andhra Pradesh,93,Prathipadu (Guntur),2009,Sucharitha Mekathoti,Indian National Congress,66324,2042,Kandukuri Veeraiah
+Andhra Pradesh,94,Guntur West,2024,Galla Madhavi,Telugu Desam Party,116067,51150,Rajini Vidadala
+Andhra Pradesh,94,Guntur West,2019,Maddali Giridhara Rao,Telugu Desam Party,71864,4289,Chandragiri Yesuratnam
+Andhra Pradesh,94,Guntur West,2014,Modugula Venu Gopala Reddy,Telugu Desam Party,78837,17913,Appi Reddy Lella
+Andhra Pradesh,94,Guntur West,2009,Kanna Lakshminarayana,Indian National Congress,44676,3301,Chukkapalli Ramesh
+Andhra Pradesh,95,Guntur East,2024,Mohammed Naseer Ahmed,Telugu Desam Party,100815,31962,Noori Fathima Shaik
+Andhra Pradesh,95,Guntur East,2019,Mohammed Mustafa Shaik,Yuvajana Sramika Rythu Congress Party (YSRCP),77047,22091,Mohammed Naseer
+Andhra Pradesh,95,Guntur East,2014,Mohammad Musthafa Shaik,Yuvajana Sramika Rythu Congress Party (YSRCP),74131,3151,Maddali Giridhara Rao
+Andhra Pradesh,95,Guntur East,2009,Shaik Mastan Vali,Indian National Congress,45586,9012,Shaik Showkat
+Andhra Pradesh,96,Chilakaluripet,2024,Prathipati Pullarao,Telugu Desam Party,111062,33262,Kavati Siva Naga Manohar Naidu
+Andhra Pradesh,96,Chilakaluripet,2019,Rajini Vidadala,Yuvajana Sramika Rythu Congress Party (YSRCP),94430,8301,Prathipati Pullarao
+Andhra Pradesh,96,Chilakaluripet,2014,Prathipati Pulla Rao,Telugu Desam Party,89591,10684,Marri Rajasekhar
+Andhra Pradesh,96,Chilakaluripet,2009,Prathipati Pulla Rao,Telugu Desam Party,77399,19813,Marri Rajasekhar
+Andhra Pradesh,97,Narasaraopet,2024,Aravinda Babu Chadalavada,Telugu Desam Party,103167,19705,Gopireddy Srinivasa Reddy
+Andhra Pradesh,97,Narasaraopet,2019,Gopireddy Srinivasareddy,Yuvajana Sramika Rythu Congress Party (YSRCP),100994,32277,Aravinda Babu Chadalavada
+Andhra Pradesh,97,Narasaraopet,2014,Dr. Gopireddy Srinivasa Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),87761,15766,Nalabothu Venkata Rao
+Andhra Pradesh,97,Narasaraopet,2009,Kasu Venkata Krishna Reddy,Indian National Congress,58988,5971,Kodela Siva Prasad Rao
+Andhra Pradesh,98,Sattenapalle,2024,Kanna Lakshminarayana,Telugu Desam Party,117965,27836,Ambati Rambabu
+Andhra Pradesh,98,Sattenapalle,2019,Ambati Rambabu,Yuvajana Sramika Rythu Congress Party (YSRCP),105063,20876,Kodela Siva Prasada Rao
+Andhra Pradesh,98,Sattenapalle,2014,Kodela Siva Prasada Rao,Telugu Desam Party,85247,924,Ambati Rambabu
+Andhra Pradesh,98,Sattenapalle,2009,Yarram Venkateswara Reddy,Indian National Congress,61949,7147,Nimmakayala Raja Narayana
+Andhra Pradesh,99,Vinukonda,2024,Anzanneyllu G.V,Telugu Desam Party,131438,30267,Bolla Brahma Naidu
+Andhra Pradesh,99,Vinukonda,2019,Bolla Brahma Naidu,Yuvajana Sramika Rythu Congress Party (YSRCP),120703,28628,G V Aanzaneyulu
+Andhra Pradesh,99,Vinukonda,2014,G. V. Aanzaneyulu,Telugu Desam Party,104321,21407,Dr. Nannapaneni Sudha
+Andhra Pradesh,99,Vinukonda,2009,Gonuguntla Venkata Seeta Ramanjaneyulu,Telugu Desam Party,89961,24103,Narendra Nath Chebrolu
+Andhra Pradesh,100,Gurajala,2024,Yarapathineni Srinivasa Rao,Telugu Desam Party,128201,29486,Kasu Mahesh Reddy
+Andhra Pradesh,100,Gurajala,2019,Kasu Mahesh Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),117204,28613,Yarapathineni Srinivasa Rao
+Andhra Pradesh,100,Gurajala,2014,Yarapathineni Srinivasa Rao,Telugu Desam Party,94827,7187,Janga Krishna Murthy
+Andhra Pradesh,100,Gurajala,2009,Yarapathineni Srinivasa Rao,Telugu Desam Party,72250,10021,Ala Venkateswarlu
+Andhra Pradesh,101,Macherla,2024,Julakanti Brahmananda Reddy,Telugu Desam Party,122413,33318,Ramakrishnareddy. Pinnelli
+Andhra Pradesh,101,Macherla,2019,Ramakrishnareddy Pinnelli.,Yuvajana Sramika Rythu Congress Party (YSRCP),110406,21918,Anji Reddy Annapureddy
+Andhra Pradesh,101,Macherla,2014,Rama Krishna Reddy Pinnelli,Yuvajana Sramika Rythu Congress Party (YSRCP),94249,3535,Chalamareddy Kommareddy
+Andhra Pradesh,101,Macherla,2009,Rama Krishna Reddy Pinnelli,Indian National Congress,66953,9785,Julakanti Brahmananda Reddy
+Andhra Pradesh,102,Yerragondapalem,2024,Chandra Sekhar Tatiparthi,Yuvajana Sramika Rythu Congress Party (YSRCP),91741,5200,Erixion Babu Guduri
+Andhra Pradesh,102,Yerragondapalem,2019,Audimulapu Suresh,Yuvajana Sramika Rythu Congress Party (YSRCP),99408,31632,Budala Ajitha Rao
+Andhra Pradesh,102,Yerragondapalem,2014,David Raju Palaparthi,Yuvajana Sramika Rythu Congress Party (YSRCP),85774,19071,Ajitha Rao Budala
+Andhra Pradesh,102,Yerragondapalem,2009,Audimulapu Suresh,Indian National Congress,67040,13194,David Raju Palaparthi
+Andhra Pradesh,103,Darsi,2024,Buchepalli Siva Prasad Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),101889,2456,Gottipati Lakshmi
+Andhra Pradesh,103,Darsi,2019,Maddisetty Venugopal,Yuvajana Sramika Rythu Congress Party (YSRCP),111914,39057,Kadiri Babu Rao
+Andhra Pradesh,103,Darsi,2014,Raghava Rao Sidda,Telugu Desam Party,88821,1374,Buchepalli Shiva Prasad Reddy
+Andhra Pradesh,103,Darsi,2009,Buchepalli Siva Prasada Reddy,Indian National Congress,66418,13390,Mannam Venkata Ramana
+Andhra Pradesh,104,Parchur,2024,Yeluri Sambasiva Rao,Telugu Desam Party,110575,24013,Yadam Balaji
+Andhra Pradesh,104,Parchur,2019,Yeluri Samba Sivarao,Telugu Desam Party,97076,1647,Daggubati Venkateswara Rao
+Andhra Pradesh,104,Parchur,2014,Yeluri Sambasiva Rao,Telugu Desam Party,97248,10775,Gottipati Bharath Kumar
+Andhra Pradesh,104,Parchur,2009,Daggubati Venkateswara Rao,Indian National Congress,73691,2960,Gottipati Narasimha Rao
+Andhra Pradesh,105,Addanki,2024,Gottipati Ravi Kumar,Telugu Desam Party,116418,24890,Chinna Hanimireddy Panem
+Andhra Pradesh,105,Addanki,2019,Gottipati Ravikumar,Telugu Desam Party,105545,12991,Bachina Chenchu Garataiah
+Andhra Pradesh,105,Addanki,2014,Gottipati Ravikumar (Bujji),Yuvajana Sramika Rythu Congress Party (YSRCP),99537,4235,Venkatesh Karanam
+Andhra Pradesh,105,Addanki,2009,Gottipati Ravikumar,Indian National Congress,86035,15764,Karanam Bala Rama Krishna Murthy
+Andhra Pradesh,106,Chirala,2024,Madduluri Mala Kondaiah,Telugu Desam Party,72700,20984,Karanam Venkatesh
+Andhra Pradesh,106,Chirala,2019,Karanam Balarama Krishna Murthy,Telugu Desam Party,83901,17419,Amanchi Krishna Mohan
+Andhra Pradesh,106,Chirala,2014,Amanchi Krishna Mohan,Navodyam Party,57544,10335,Pothula Suneetha
+Andhra Pradesh,106,Chirala,2009,Amanchi Krishna Mohan,Indian National Congress,56600,11286,Janjanam Srinivasarao
+Andhra Pradesh,107,Santhanuthalapadu,2024,Vijay Kumar B.N,Telugu Desam Party,105757,30385,Nagarjuna Merugu
+Andhra Pradesh,107,Santhanuthalapadu,2019,T.J.R. Sudhakar Babu,Yuvajana Sramika Rythu Congress Party (YSRCP),89160,9078,Vijay Kumar B.N
+Andhra Pradesh,107,Santhanuthalapadu,2014,Audimulapu Suresh,Yuvajana Sramika Rythu Congress Party (YSRCP),80954,1276,Vijay Kumar B.N
+Andhra Pradesh,107,Santhanuthalapadu,2009,B.N. Vijay Kumar,Indian National Congress,63769,9531,Anjaiah Jala
+Andhra Pradesh,108,Ongole,2024,Damacharla Janardhana Rao,Telugu Desam Party,118800,34026,Balineni Srinivasa Reddy (Vasu)
+Andhra Pradesh,108,Ongole,2019,Balineni Srinivasa Reddy (Vasu),Yuvajana Sramika Rythu Congress Party (YSRCP),101022,22245,Damacharla Janardhana Rao
+Andhra Pradesh,108,Ongole,2014,Damacharla Janardhana Rao,Telugu Desam Party,93025,12428,Balineni Srinivasareddy (Vasu)
+Andhra Pradesh,108,Ongole,2009,Balineni Srinivasa Reddy (Vasu),Indian National Congress,67214,22986,Edara Hari Babu
+Andhra Pradesh,109,Kandukur,2024,Inturi Nageswara Rao,Telugu Desam Party,109173,18558,Madhu Sudhanrao Burra
+Andhra Pradesh,109,Kandukur,2019,Maheedhar Reddy Manugunta,Yuvajana Sramika Rythu Congress Party (YSRCP),101275,14936,Pothula Rama Rao
+Andhra Pradesh,109,Kandukur,2014,Pothula Ramarao,Yuvajana Sramika Rythu Congress Party (YSRCP),84538,3806,Divi Sivaram
+Andhra Pradesh,109,Kandukur,2009,Maheedhar Reddy Manugunta,Indian National Congress,74553,4243,Divi Siva Ram
+Andhra Pradesh,110,Kondapi,2024,Doctor Dola Sree Bala Veeranjaneya Swamy,Telugu Desam Party,116674,24756,Audimulapu Suresh
+Andhra Pradesh,110,Kondapi,2019,Doctor Dola Sree Bala Veeranjaneya Swamy,Telugu Desam Party,98142,1024,Madasi Venkaiah
+Andhra Pradesh,110,Kondapi,2014,Doctor. Dola Sree Bala Veeranjaneya Swamy,Telugu Desam Party,92234,5440,Jupudi Prabhakara Rao
+Andhra Pradesh,110,Kondapi,2009,Gurrala Venkata Seshu,Indian National Congress,72075,5164,Sri Bala Veeranjaneya Swami Dola
+Andhra Pradesh,111,Markapuram,2024,Kandula Narayana Reddy,Telugu Desam Party,99005,13979,Anna Rambabu
+Andhra Pradesh,111,Markapuram,2019,Kunduru Nagarjuna Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92680,18667,Kandula Narayana Reddy
+Andhra Pradesh,111,Markapuram,2014,Janke Venkata Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),82411,9802,Kandula Narayana Reddy
+Andhra Pradesh,111,Markapuram,2009,Kandula Narayana Reddy,Telugu Desam Party,69744,9054,Kunduru Pedda Kondareddy
+Andhra Pradesh,112,Giddalur,2024,Ashok Reddy Muthumula,Telugu Desam Party,98463,973,Kunduru Nagarjuna Reddy (Kp)
+Andhra Pradesh,112,Giddalur,2019,Anna Rambabu,Yuvajana Sramika Rythu Congress Party (YSRCP),133111,81035,Ashok Reddy Muthumula
+Andhra Pradesh,112,Giddalur,2014,Ashok Reddy Muthumula,Yuvajana Sramika Rythu Congress Party (YSRCP),94413,12893,Anna Rambabu
+Andhra Pradesh,112,Giddalur,2009,Anna Rambabu,Praja Rajyam Party,55573,7546,Byraboina Chandrasekhar
+Andhra Pradesh,113,Kanigiri,2024,Dr. Ugra Narasimha Reddy Mukku,Telugu Desam Party,107045,14604,Daddala Narayana
+Andhra Pradesh,113,Kanigiri,2019,Burra Madhu Sudhan Yadav,Yuvajana Sramika Rythu Congress Party (YSRCP),112730,40903,Dr. MUKKU UGRA NARASIMHA REDDY
+Andhra Pradesh,113,Kanigiri,2014,Kadiri Babu Rao,Telugu Desam Party,79492,7207,Burra Madhusudana Rao
+Andhra Pradesh,113,Kanigiri,2009,Ugra Narasimha Reddy Mukku,Indian National Congress,60161,2935,Sunkara Madhu Sudhana Rao
+Andhra Pradesh,114,Kavali,2024,Dagumati Venkata Krishna Reddy,Telugu Desam Party,106536,30948,Ramireddy Pratap Kumar Reddy
+Andhra Pradesh,114,Kavali,2019,Ramireddy Pratap Kumar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),95828,14117,Katamreddy Vishnu Vardhan Reddy
+Andhra Pradesh,114,Kavali,2014,Ramireddy Pratap Kumar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),89589,4969,Beeda Masthan Rao
+Andhra Pradesh,114,Kavali,2009,Beeda Masthan Rao,Telugu Desam Party,69219,19027,Katam Reddy Vishnuvardhan Reddy
+Andhra Pradesh,115,Atmakur,2024,Anam. Ramanarayana Reddy,Telugu Desam Party,91165,7576,Mekapati Vikram Reddy
+Andhra Pradesh,115,Atmakur,2019,Mekapati Goutham Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92758,22276,Bollineni Krishnaiah
+Andhra Pradesh,115,Atmakur,2014,Mekapati Goutham Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),91686,31412,Guturu Murali Kanna Babu
+Andhra Pradesh,115,Atmakur,2009,Anam Rama Narayana Reddy,Indian National Congress,76907,18644,Kommi Lakshmaiah Naidu
+Andhra Pradesh,116,Kovur,2024,Prashanthi Reddy Vemireddy,Telugu Desam Party,130623,54583,Nallapareddy Prasanna Kumar Reddy
+Andhra Pradesh,116,Kovur,2019,Nallapareddy Prasanna Kumar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),116239,39891,Polamreddy Srinivasulu Reddy
+Andhra Pradesh,116,Kovur,2014,Polamreddy Srinivasulu Reddy,Telugu Desam Party,94108,7937,Nallapareddy Prasanna Kumar Reddy
+Andhra Pradesh,116,Kovur,2009,Nallapareddy Prasanna Kumar Reddy,Telugu Desam Party,73212,7444,Polamreddy Sreenivasulu Reddy
+Andhra Pradesh,117,Nellore City,2024,Narayana Ponguru,Telugu Desam Party,120551,72489,Khaleel Ahamad Md
+Andhra Pradesh,117,Nellore City,2019,Anil Kumar Poluboina,Yuvajana Sramika Rythu Congress Party (YSRCP),75040,1988,Narayana Ponguru
+Andhra Pradesh,117,Nellore City,2014,Anil Kumar Poluboina,Yuvajana Sramika Rythu Congress Party (YSRCP),74372,19087,M. Sridhara Krishna Reddy
+Andhra Pradesh,117,Nellore City,2009,Mungamuru Sridhara Krishna Reddy,Praja Rajyam Party,36103,90,Anil Kumar Poluboina
+Andhra Pradesh,118,Nellore Rural,2024,Kotamreddy Sridhar Reddy,Telugu Desam Party,109975,34480,Adala Prabhakara Reddy
+Andhra Pradesh,118,Nellore Rural,2019,Kotamreddy Sridhar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),85724,20776,Abdul Aziz Shaik
+Andhra Pradesh,118,Nellore Rural,2014,Kotamreddy Sridhar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),79103,25653,Sannapureddy. Suresh Reddy
+Andhra Pradesh,118,Nellore Rural,2009,Anam Vivekananda Reddy,Indian National Congress,46941,3131,Anam Venkata Ramana Reddy
+Andhra Pradesh,119,Sarvepalli,2024,Chandra Mohan Reddy Somireddy,Telugu Desam Party,103278,16288,Kakani Govardhan Reddy
+Andhra Pradesh,119,Sarvepalli,2019,Kakani Govardhan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),97272,13973,Chandramohan Reddy Somireddy
+Andhra Pradesh,119,Sarvepalli,2014,Kakani Govardhan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),85744,5446,Chandramohan Reddy Somireddy
+Andhra Pradesh,119,Sarvepalli,2009,Adala Prabhakara Reddy,Indian National Congress,73760,10284,Chandra Mohan Reddy Somireddy
+Andhra Pradesh,120,Gudur,2024,Pasim Sunil Kumar,Telugu Desam Party,102675,21192,Meriga Muralidhar
+Andhra Pradesh,120,Gudur,2019,Velagapalli Varaprasad Rao,Yuvajana Sramika Rythu Congress Party (YSRCP),109759,45458,Pasim Sunil Kumar
+Andhra Pradesh,120,Gudur,2014,Pasim Sunil Kumar,Yuvajana Sramika Rythu Congress Party (YSRCP),80698,9048,Dr. Bathala Radha Jyothsna Latha
+Andhra Pradesh,120,Gudur,2009,Durga Prasad Rao Balli,Telugu Desam Party,64330,11238,Panabaka Krishnaiah
+Andhra Pradesh,121,Sullurpeta,2024,Nelavala Vijayasree,Telugu Desam Party,111048,29115,Kiliveti Sanjeevaiah
+Andhra Pradesh,121,Sullurpeta,2019,Kiliveti Sanjeevaiah,Yuvajana Sramika Rythu Congress Party (YSRCP),119627,61292,Dr. Parasa Venkata Rathnaiah
+Andhra Pradesh,121,Sullurpeta,2014,Sanjeevaiah Kiliveti,Yuvajana Sramika Rythu Congress Party (YSRCP),85343,3726,Parasa Venkata Rathnaiah
+Andhra Pradesh,121,Sullurpeta,2009,Dr. Parasa Venkata Rathnaiah,Telugu Desam Party,66089,5367,Vinnamala Saraswathi
+Andhra Pradesh,122,Venkatagiri,2024,Kurugondla Ramakrishna,Telugu Desam Party,104398,16294,Nedurumalli Ram Kumar Reddy
+Andhra Pradesh,122,Venkatagiri,2019,Anam Ramanarayana Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),109204,38720,Kurugondla Ramakrishna
+Andhra Pradesh,122,Venkatagiri,2014,Kurugondla Ramakrishna,Telugu Desam Party,83669,5635,Kommi Lakshmaiah Naidu
+Andhra Pradesh,122,Venkatagiri,2009,Kurugondla Rama Krishna,Telugu Desam Party,69731,6766,Nedurumalli Rajyalakshmi
+Andhra Pradesh,123,Udayagiri,2024,Kakarla Suresh,Telugu Desam Party,101537,9621,Mekapati Rajagopal Reddy
+Andhra Pradesh,123,Udayagiri,2019,Mekapati Chandra Sekhar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),106487,36528,Bollineni Venkata Ramarao
+Andhra Pradesh,123,Udayagiri,2014,Bollineni Venkata Ramarao,Telugu Desam Party,85873,3622,Chandrasekhar Reddy Mekapati
+Andhra Pradesh,123,Udayagiri,2009,Mekapati Chandra Sekhar Reddy,Indian National Congress,69352,13482,Kambam Vijaya Rami Reddy
+Andhra Pradesh,124,Badvel,2024,Dasari Sudha,Yuvajana Sramika Rythu Congress Party (YSRCP),90410,18567,Bojja Roshanna
+Andhra Pradesh,124,Badvel,2019,Dr. G. Venkata Subbaiah,Yuvajana Sramika Rythu Congress Party (YSRCP),95482,44734,Dr. Obulapuram Raja Sekhar
+Andhra Pradesh,124,Badvel,2014,Thiriveedi. Jayaramulu,Yuvajana Sramika Rythu Congress Party (YSRCP),78879,10079,N. D. Vijaya Jyothi
+Andhra Pradesh,124,Badvel,2009,Kamalamma P.M,Indian National Congress,78486,36594,Chennaiah Lakkineni
+Andhra Pradesh,125,Rajampet,2024,Akepati Amarnath Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92609,7016,Bala Subramanyam Sugavasi
+Andhra Pradesh,125,Rajampet,2019,Meda Venkata Mallikarjuna Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),95266,35272,Bathyala Changal Rayudu
+Andhra Pradesh,125,Rajampet,2014,Meda Venkata Mallikarjuna Reddy,Telugu Desam Party,83884,11617,Amarnath Reddy Akepati
+Andhra Pradesh,125,Rajampet,2009,Amaranath Reddy Akepati,Indian National Congress,60397,12342,Madan Mohan Reddy .K.
+Andhra Pradesh,126,Kadapa,2024,Madhavi Reddappa Gari,Telugu Desam Party,90988,18860,Amzath Basha Shaik Bepari
+Andhra Pradesh,126,Kadapa,2019,Amzath Basha Shaik Bepari,Yuvajana Sramika Rythu Congress Party (YSRCP),104822,54794,Ameer Babu Nawabjan
+Andhra Pradesh,126,Kadapa,2014,Amzath Basha S. B,Yuvajana Sramika Rythu Congress Party (YSRCP),95077,45205,Durgaprasad Rao Sudha
+Andhra Pradesh,126,Kadapa,2009,Ahamadullah Mohammad Syed,Indian National Congress,61613,7350,Kandula Sivananda Reddy
+Andhra Pradesh,127,Kodur,2024,Arava Sreedhar,Janasena Party,78594,11101,Koramutla Sreenivasulu
+Andhra Pradesh,127,Kodur,2019,Koramutla Sreenivasulu,Yuvajana Sramika Rythu Congress Party (YSRCP),78312,34879,Panthagani Narasimha Prasad
+Andhra Pradesh,127,Kodur,2014,Koramutla Sreenivasulu,Yuvajana Sramika Rythu Congress Party (YSRCP),66820,1972,Obili Subbaramaiah
+Andhra Pradesh,127,Kodur,2009,Koramutla Srinivasulu,Indian National Congress,51747,12388,Ajay Babu Nandavaram Benjimin
+Andhra Pradesh,128,Rayachoti,2024,Mandipalli Ramprasad Reddy(Ramudu),Telugu Desam Party,95925,2495,Gadikota Srikanth Reddy
+Andhra Pradesh,128,Rayachoti,2019,Gadikota. Srikanth Reddy.,Yuvajana Sramika Rythu Congress Party (YSRCP),98990,32862,Ramesh Kumar Reddy Reddappagari
+Andhra Pradesh,128,Rayachoti,2014,Gadikota Srikanth Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),96891,34782,Ramesh Kumar Reddy Reddeppagari
+Andhra Pradesh,128,Rayachoti,2009,Gadikota Srikanth Reddy,Indian National Congress,71901,14832,Palakondrayudu Sugavasi
+Andhra Pradesh,129,Pulivendla,2024,Ys Jagan Mohan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),116315,61687,B. Tech Ravi
+Andhra Pradesh,129,Pulivendla,2019,Y S Jagan Mohan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),132356,90110,Satish Reddy Singa Reddy
+Andhra Pradesh,129,Pulivendla,2014,Y.S. Jagan Mohan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),124576,75243,Venkata Satish Kumar Reddy Singareddy
+Andhra Pradesh,129,Pulivendla,2009,Y.S. Raja Sekhar Reddy,Indian National Congress,103556,68681,Venkata Satish Kumar Reddy Singareddy
+Andhra Pradesh,130,Kamalapuram,2024,Krishna Chaitanya Reddy Putha,Telugu Desam Party,95207,25357,Pochimareddy Ravindranath Reddy
+Andhra Pradesh,130,Kamalapuram,2019,Pochimareddy Ravindranath Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),88482,27333,Narasimha Reddy Putha
+Andhra Pradesh,130,Kamalapuram,2014,Pochimareddy Ravindranath Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),78547,5345,Putha Narasimha Reddy
+Andhra Pradesh,130,Kamalapuram,2009,Gandluru Veera Siva Reddy,Indian National Congress,65386,4163,Putta Narasimha Reddy
+Andhra Pradesh,131,Jammalamadugu,2024,Adinarayana Reddy Chadipirala,Bharatiya Janata Party,109640,17191,Mule Sudheer Reddy
+Andhra Pradesh,131,Jammalamadugu,2019,Mule Sudheer Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),125005,51641,Rama Subba Reddy Ponnapureddy
+Andhra Pradesh,131,Jammalamadugu,2014,Adinarayana Reddy. Chadipirala,Yuvajana Sramika Rythu Congress Party (YSRCP),100794,12167,Ramasubbareddy Ponnapureddy.
+Andhra Pradesh,131,Jammalamadugu,2009,Adi Narayana Reddy Chadipiralla,Indian National Congress,84416,7384,Rama Subba Reddy Ponnapureddy
+Andhra Pradesh,132,Proddatur,2024,Nandyala Varada Rajula Reddy,Telugu Desam Party,106712,22744,Rachamallu Siva Prasad Reddy
+Andhra Pradesh,132,Proddatur,2019,Rachamallu Siva Prasad Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),107941,43148,Mallela Linga Reddy
+Andhra Pradesh,132,Proddatur,2014,Rachamallu Siva Prasad Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),93866,12945,Nandyala Varada Rajulu Reddy
+Andhra Pradesh,132,Proddatur,2009,Lingaareddy Mallela,Telugu Desam Party,73023,16156,Nandyala Varada Rajulu Reddy
+Andhra Pradesh,133,Mydukur,2024,Putta Sudhakar Yadav,Telugu Desam Party,96181,20950,Raghurami Reddy Settipally
+Andhra Pradesh,133,Mydukur,2019,Raghurami Reddy Settipally,Yuvajana Sramika Rythu Congress Party (YSRCP),94849,29344,Putta Sudhakar Yadav
+Andhra Pradesh,133,Mydukur,2014,Raghuramireddy Settipalli,Yuvajana Sramika Rythu Congress Party (YSRCP),85539,11522,Putta Sudhakar Yadav
+Andhra Pradesh,133,Mydukur,2009,Duggireddy Lakshmireddy Ravindra Reddy,Indian National Congress,62377,4361,Raghurami Reddy Settipalli
+Andhra Pradesh,134,Allagadda,2024,Akhila Priya Bhuma,Telugu Desam Party,98881,12037,Brijendra Reddy Gangula (Nani)
+Andhra Pradesh,134,Allagadda,2019,Gangula Brijendra Reddy (Nani),Yuvajana Sramika Rythu Congress Party (YSRCP),105905,35613,Akhila Priya Bhuma
+Andhra Pradesh,134,Allagadda,2014,Bhuma Shobha Nagi Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92108,17928,Gangula Prabhakara Reddy
+Andhra Pradesh,134,Allagadda,2009,Bhuma Shobha Nagi Reddy,Praja Rajyam Party,61555,1958,Gangula Prathap Reddy
+Andhra Pradesh,135,Srisailam,2024,Budda Rajasekhara Reddy,Telugu Desam Party,81699,6385,Silpa Chakrapani Reddy
+Andhra Pradesh,135,Srisailam,2019,Silpa Chakrapani Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92236,38698,Budda Rajasekhara Reddy
+Andhra Pradesh,135,Srisailam,2014,Budda Raja Sekhara Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),74249,4861,Silpa Chakrapani Reddy
+Andhra Pradesh,135,Srisailam,2009,Earasu Prathap Reddy,Indian National Congress,49384,4307,Budda Rajasekhera Reddy
+Andhra Pradesh,136,Nandikotkur,2024,G Jayasurya,Telugu Desam Party,92004,9792,Dara Sudheer
+Andhra Pradesh,136,Nandikotkur,2019,Thoguru Arthur,Yuvajana Sramika Rythu Congress Party (YSRCP),102565,40610,Bandi Jayaraju
+Andhra Pradesh,136,Nandikotkur,2014,Isaiah. Yakkaladevi,Yuvajana Sramika Rythu Congress Party (YSRCP),87496,21814,Labbi Venkata Swamy
+Andhra Pradesh,136,Nandikotkur,2009,Labbi Venkataswamy,Indian National Congress,63442,5773,Chimme Bitchanna
+Andhra Pradesh,137,Kurnool,2024,T.G. Bharath,Telugu Desam Party,91690,18876,(Retd) A. Md. Imtiaz I.A.S.
+Andhra Pradesh,137,Kurnool,2019,Abdul Hafeez Khan,Yuvajana Sramika Rythu Congress Party (YSRCP),72819,5353,T.G. Bharath
+Andhra Pradesh,137,Kurnool,2014,S.V. Mohan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),57962,3479,T.G. Venkatesh
+Andhra Pradesh,137,Kurnool,2009,T.G. Venkatesh,Indian National Congress,68467,44067,Abdul Gafoor.M
+Andhra Pradesh,138,Panyam,2024,Gowru Charitha Reddy,Telugu Desam Party,141272,40591,Katasani Ramabhupal Reddy
+Andhra Pradesh,138,Panyam,2019,Katasani Rambhupal Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),122476,43857,Gowru Charitha Reddy
+Andhra Pradesh,138,Panyam,2014,Gowru Charitha Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),72245,11647,Katasani Rama Bhupal Reddy
+Andhra Pradesh,138,Panyam,2009,Katasani Ramabhupal Reddy,Indian National Congress,63323,8914,Byreddy Rajasekher Reddy
+Andhra Pradesh,139,Nandyal,2024,Nasyam Mohammed Farook,Telugu Desam Party,103075,12333,Silpa Ravi Chandra Kishore Reddy
+Andhra Pradesh,139,Nandyal,2019,Shilpa Ravi Chandra Kishore Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),108868,34560,Bhuma Brahmanandha Reddy
+Andhra Pradesh,139,Nandyal,2014,Bhuma Nagi Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),82194,3604,Silpa Mohan Reddy
+Andhra Pradesh,139,Nandyal,2009,Silpa Mohan Reddy,Indian National Congress,67430,31889,A. V. Subba Reddy
+Andhra Pradesh,140,Banaganapalle,2024,B.C. Janardhan Reddy,Telugu Desam Party,110603,25566,Katasani Rami Reddy
+Andhra Pradesh,140,Banaganapalle,2019,Katasani Rami Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),99998,13384,B.C. Janardhan Reddy
+Andhra Pradesh,140,Banaganapalle,2014,Janardhana Reddy B.C.,Telugu Desam Party,95727,17341,Rami Reddy Katasani
+Andhra Pradesh,140,Banaganapalle,2009,Katasani Rami Reddy,Praja Rajyam Party,55438,13686,Challa Rama Krsihna Reddy
+Andhra Pradesh,141,Dhone,2024,Kotla Jaya Surya Prakash Reddy,Telugu Desam Party,93523,6049,Buggana Raja Reddy
+Andhra Pradesh,141,Dhone,2019,Buggana Raja Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),100845,35516,Kambalapadu Ediga Prathap
+Andhra Pradesh,141,Dhone,2014,Buggana Rajendranath,Yuvajana Sramika Rythu Congress Party (YSRCP),83683,11152,Kambalapadu Ediga Prathap
+Andhra Pradesh,141,Dhone,2009,Kambalapadu Ediga Krishna Murthy,Telugu Desam Party,60769,4651,Kotla Sujathamma
+Andhra Pradesh,142,Pattikonda,2024,K.E. Shyam Kumar,Telugu Desam Party,98849,14211,Kangati Sreedevi
+Andhra Pradesh,142,Pattikonda,2019,Kangati Sreedevi,Yuvajana Sramika Rythu Congress Party (YSRCP),100981,42065,K E Shyam Kumar
+Andhra Pradesh,142,Pattikonda,2014,Kambalapadu Ediga Krishna Murthy,Telugu Desam Party,62706,7899,Kotla Hari Chakrapani Reddy
+Andhra Pradesh,142,Pattikonda,2009,Kambalapadu Edige Prabhakar,Telugu Desam Party,67640,9972,S.V. Chandra Mohan Reddy
+Andhra Pradesh,143,Kodumur,2024,Boggula Dastagiri,Telugu Desam Party,101703,21583,Audimulapu Sathish
+Andhra Pradesh,143,Kodumur,2019,Jaradoddi Sudhakar,Yuvajana Sramika Rythu Congress Party (YSRCP),95037,36045,Burla. Ramanjaneyulu
+Andhra Pradesh,143,Kodumur,2014,M. Mani Gandhi,Yuvajana Sramika Rythu Congress Party (YSRCP),84206,52384,Madharapu Renukamma
+Andhra Pradesh,143,Kodumur,2009,Parigela Murali Krishna,Indian National Congress,47844,5325,M. Mani Gandhi
+Andhra Pradesh,144,Yemmiganur,2024,B. Jayanageswara Reddy,Telugu Desam Party,103089,15837,Butta Renuka
+Andhra Pradesh,144,Yemmiganur,2019,K Chennakesava Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),96498,25610,B Jaya Nageswara Reddy
+Andhra Pradesh,144,Yemmiganur,2014,B. Jayanageswara Reddy,Telugu Desam Party,84483,14361,K. Jagan Mohan Reddy
+Andhra Pradesh,144,Yemmiganur,2009,K. Chenna Kesava Reddy,Indian National Congress,53766,2323,B.V. Mohan Reddy
+Andhra Pradesh,145,Mantralayam,2024,Y. Balanagi Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),87662,12805,N. Raghavendra Reddy
+Andhra Pradesh,145,Mantralayam,2019,Y. Balanagi Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),86896,23879,Palakurthi Thikka Reddy
+Andhra Pradesh,145,Mantralayam,2014,Y Balanagireddy,Yuvajana Sramika Rythu Congress Party (YSRCP),69858,7462,Palakurthi Thikkareddy
+Andhra Pradesh,145,Mantralayam,2009,Y. Balanagi Reddy,Telugu Desam Party,52431,10697,Dalavai Ramaiah
+Andhra Pradesh,146,Adoni,2024,Dr. Partha Sarathi Valmiki,Bharatiya Janata Party,89929,18164,Y. Sai Prasad Reddy
+Andhra Pradesh,146,Adoni,2019,Y. Sai Prasad Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),74109,12319,Konka Meenakshi Naidu
+Andhra Pradesh,146,Adoni,2014,Y. Saiprasad Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),72121,16831,K. Meenakshi Naidu
+Andhra Pradesh,146,Adoni,2009,K. Meenakshi Naidu,Telugu Desam Party,45294,256,Y. Sai Prasad Reddy
+Andhra Pradesh,147,Alur,2024,B. Virupakshi,Yuvajana Sramika Rythu Congress Party (YSRCP),100264,2831,B. Veerabhadra Gowd
+Andhra Pradesh,147,Alur,2019,Gummanur Jayaram,Yuvajana Sramika Rythu Congress Party (YSRCP),107101,39896,Kotla Sujathamma
+Andhra Pradesh,147,Alur,2014,Gummanur Jaya Ram,Yuvajana Sramika Rythu Congress Party (YSRCP),69466,1919,B. Veerabhadra Gowd
+Andhra Pradesh,147,Alur,2009,Patil Neeraja Reddy,Indian National Congress,43105,5645,Gummanuru Jayaram
+Andhra Pradesh,148,Rayadurg,2024,Kalava Srinivasulu,Telugu Desam Party,130309,41659,Mettu Govinda Reddy
+Andhra Pradesh,148,Rayadurg,2019,Kapu Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),109043,14049,Kalava Srinivasulu
+Andhra Pradesh,148,Rayadurg,2014,Kalava Srinivasulu,Telugu Desam Party,92344,1827,Kapu Ramachandra Reddy
+Andhra Pradesh,148,Rayadurg,2009,Kapu Ramachandra Reddy,Indian National Congress,76259,14091,Mettu Govinda Reddy
+Andhra Pradesh,149,Uravakonda,2024,Payyavula Keshav,Telugu Desam Party,102046,21704,Y. Visweswara Reddy
+Andhra Pradesh,149,Uravakonda,2019,Payyavula Keshav,Telugu Desam Party,90209,2132,Y. Visweswara Reddy
+Andhra Pradesh,149,Uravakonda,2014,Y. Visweswara Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),81042,2275,Payyavula Keshav
+Andhra Pradesh,149,Uravakonda,2009,Payyavula Keshav,Telugu Desam Party,64728,229,Y Visweswara Reddy
+Andhra Pradesh,150,Guntakal,2024,Gummanur Jayaram,Telugu Desam Party,101700,6826,Y. Venkata Rama Reddy
+Andhra Pradesh,150,Guntakal,2019,Y. Venkatarama Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),106922,48532,R Jitendra Gowd
+Andhra Pradesh,150,Guntakal,2014,R. Jithendra Goud,Telugu Desam Party,81655,5094,Y. Venkata Rami Reddy
+Andhra Pradesh,150,Guntakal,2009,Madhusudhan,Indian National Congress,61097,9344,Sainath Goud Ramagowni
+Andhra Pradesh,151,Tadpatri,2024,Ashmit Reddy J.C,Telugu Desam Party,113755,27731,Kethireddy Peddareddy
+Andhra Pradesh,151,Tadpatri,2019,K. Pedda Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),92911,7511,Ashmit Reddy.J.C.
+Andhra Pradesh,151,Tadpatri,2014,Prabhakar Reddy. J.C,Telugu Desam Party,96740,22172,V.R. Rami Reddy
+Andhra Pradesh,151,Tadpatri,2009,Diwakar Reddy J.C.,Indian National Congress,63358,6955,Peram Nagi Reddy
+Andhra Pradesh,152,Singanamala,2024,Bandaru Sravani Sree,Telugu Desam Party,102957,8788,M. Veeranjaneyulu
+Andhra Pradesh,152,Singanamala,2019,Padmavathy Jonnalagadda,Yuvajana Sramika Rythu Congress Party (YSRCP),118044,46242,Bandaru Sravani Sree
+Andhra Pradesh,152,Singanamala,2014,B. Yamini Bala,Telugu Desam Party,86679,4584,Jonnalagadda Padmavathy
+Andhra Pradesh,152,Singanamala,2009,Dr Sake Sailajanath,Indian National Congress,65367,3176,Pamidi Shamanthakamani
+Andhra Pradesh,153,Anantapur Urban,2024,Daggupati Prasad,Telugu Desam Party,103334,23023,Anantha Venkatarami Reddy
+Andhra Pradesh,153,Anantapur Urban,2019,Anantha Venkatarami Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),88704,28698,Prabhakar Chowdary .V
+Andhra Pradesh,153,Anantapur Urban,2014,Prabhakar Chowdary. V,Telugu Desam Party,74704,9334,B. Gurunatha Reddy
+Andhra Pradesh,153,Anantapur Urban,2009,B Gurunatha Reddy,Indian National Congress,45275,13242,Mahalakshmi Sreenivasulu
+Andhra Pradesh,154,Kalyandurg,2024,Amilineni Surendra Babu,Telugu Desam Party,118878,37734,Talari Rangaiah
+Andhra Pradesh,154,Kalyandurg,2019,K.V. Usha Sricharan,Yuvajana Sramika Rythu Congress Party (YSRCP),88051,19896,Umamaheswara Naidu Madineni
+Andhra Pradesh,154,Kalyandurg,2014,Vunnam Hanumantharaya Chowdary,Telugu Desam Party,91981,22319,Boya Thippe Swamy
+Andhra Pradesh,154,Kalyandurg,2009,Neelakantapuram Raghuveera Reddy,Indian National Congress,69614,4388,Vunnam Hanumantharaya Chowdary
+Andhra Pradesh,155,Raptadu,2024,Paritala Sunithamma,Telugu Desam Party,116140,23329,Thopudurthi Prakash Reddy
+Andhra Pradesh,155,Raptadu,2019,Thopudurthi Prakash Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),111201,25575,Paritala Sreeram
+Andhra Pradesh,155,Raptadu,2014,Paritala Sunithamma,Telugu Desam Party,91394,7774,Thopudurthy Prakash Reddy
+Andhra Pradesh,155,Raptadu,2009,Paritala Sunithamma,Telugu Desam Party,64559,1707,Thopudurthi Prakash Reddy
+Andhra Pradesh,156,Madakasira,2024,M.S. Raju,Telugu Desam Party,79983,351,Iralakkappa.S.L
+Andhra Pradesh,156,Madakasira,2019,M Thippeswamy,Yuvajana Sramika Rythu Congress Party (YSRCP),88527,13136,K Eranna
+Andhra Pradesh,156,Madakasira,2014,K. Eeranna,Telugu Desam Party,76741,14712,Mopuragundu Thippe Swamy
+Andhra Pradesh,156,Madakasira,2009,K Sudhakar,Indian National Congress,70657,10415,K Eranna
+Andhra Pradesh,157,Hindupur,2024,Nandamuri Balakrishna,Telugu Desam Party,107250,32597,Deepika T N
+Andhra Pradesh,157,Hindupur,2019,Nandamuri Balakrishna,Telugu Desam Party,91704,17028,Shaik Mohammed Iqbal
+Andhra Pradesh,157,Hindupur,2014,Balakrishna Nandamuri,Telugu Desam Party,81543,16196,B. Naveen Nischal
+Andhra Pradesh,157,Hindupur,2009,P Abdul Ghani,Telugu Desam Party,45506,8764,B Naveen Nischal
+Andhra Pradesh,158,Penukonda,2024,S. Savitha,Telugu Desam Party,113832,33388,K.V. Usha Shricharan
+Andhra Pradesh,158,Penukonda,2019,Malagundla Sankaranarayana,Yuvajana Sramika Rythu Congress Party (YSRCP),96607,15058,B.K. Parthasarathi
+Andhra Pradesh,158,Penukonda,2014,B.K. Parthasarathi,Telugu Desam Party,79793,17415,Malagundla Sankaranarayana
+Andhra Pradesh,158,Penukonda,2009,B K Parthasarathi,Telugu Desam Party,68400,14385,K T Sreedhar
+Andhra Pradesh,159,Puttaparthi,2024,Palle Sindhura Reddy,Telugu Desam Party,91741,8760,Duddukunta Sreedhar Reddy
+Andhra Pradesh,159,Puttaparthi,2019,Duddukunta Sreedhar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),97234,31255,Palle. Raghunatha Reddy
+Andhra Pradesh,159,Puttaparthi,2014,Palle Raghunatha Reddy,Telugu Desam Party,76910,6964,Chinthapanti Somasekhara Reddy
+Andhra Pradesh,159,Puttaparthi,2009,Palle Raghunatha Reddy,Telugu Desam Party,59356,1021,Kadapala Mohan Reddy
+Andhra Pradesh,160,Dharmavaram,2024,Satya Kumar Yadav,Bharatiya Janata Party,106544,3734,Kethireddy Venkatarami Reddy
+Andhra Pradesh,160,Dharmavaram,2019,Kethireddy Venkatarami Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),106909,15666,Gonuguntla Suryanarayana
+Andhra Pradesh,160,Dharmavaram,2014,Gonugguntla Suryanarayana,Telugu Desam Party,99246,14211,Kethireddy Venkata Rami Reddy
+Andhra Pradesh,160,Dharmavaram,2009,Kethireddi Venkata Rami Reddy,Indian National Congress,61260,19172,G Suryanarayana
+Andhra Pradesh,161,Kadiri,2024,Kandikunta Venkata Prasad,Telugu Desam Party,103610,6265,Maqbool B.S.
+Andhra Pradesh,161,Kadiri,2019,P.V. Sidda Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),102432,27243,Kandikunta Venkata Prasad
+Andhra Pradesh,161,Kadiri,2014,Attar. Chand Basha,Yuvajana Sramika Rythu Congress Party (YSRCP),81639,968,Kandikunta Venkata Prasad
+Andhra Pradesh,161,Kadiri,2009,Kandikunta Venkata Prasad,Telugu Desam Party,72308,14977,Battala Venkataramana
+Andhra Pradesh,162,Thamballapalle,2024,P. Dwarakanatha Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),94136,10103,D. Jayachandra Reddy
+Andhra Pradesh,162,Thamballapalle,2019,Peddireddy Dwarakanatha Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),105444,46938,Gullola Shankar
+Andhra Pradesh,162,Thamballapalle,2014,G. Shankar,Telugu Desam Party,82090,9190,Anipireddy Venkata Praveen Kumar Reddy
+Andhra Pradesh,162,Thamballapalle,2009,Anipireddy Venkata Praveen Kumar Reddy,Telugu Desam Party,46653,2958,Gullolla Sankar
+Andhra Pradesh,163,Pileru,2024,Nallari Kishan Kumar Reddy,Telugu Desam Party,105582,25081,Chinthala Ramachandra Reddy
+Andhra Pradesh,163,Pileru,2019,Chinthala Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),87300,7874,Nallari Kishan Kumar Reddy
+Andhra Pradesh,163,Pileru,2014,Chinthala Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),71949,15313,Nallari Kishan Kumar Reddy
+Andhra Pradesh,163,Pileru,2009,Nallari Kiran Kumar Reddy,Indian National Congress,53905,9132,Imtiyaz Ahmed Shaik
+Andhra Pradesh,164,Madanapalle,2024,M. Shajahan Basha (Jaha),Telugu Desam Party,97980,5509,Nisar Ahamad. S.
+Andhra Pradesh,164,Madanapalle,2019,M. Nawaz Basha,Yuvajana Sramika Rythu Congress Party (YSRCP),92066,29648,Dommalapati Ramesh
+Andhra Pradesh,164,Madanapalle,2014,Dr. Desai Thippa Reddy. M.S.,Yuvajana Sramika Rythu Congress Party (YSRCP),81252,16589,Challapalle Narasimha Reddy
+Andhra Pradesh,164,Madanapalle,2009,M. Shajahan Basha (Jaha),Indian National Congress,53456,10872,R. Krishna Sagar Reddy
+Andhra Pradesh,165,Punganur,2024,Peddireddi Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),100793,6095,Challa Ramachandra Reddy
+Andhra Pradesh,165,Punganur,2019,Peddireddi Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),107431,43555,N. Anesha Reddy
+Andhra Pradesh,165,Punganur,2014,Peddireddigari Ramachandra Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),104587,31731,M. Venkataramana Raju
+Andhra Pradesh,165,Punganur,2009,Peddireddy Ramachandra Reddy,Indian National Congress,84083,40727,M. Venkatramana Raju
+Andhra Pradesh,166,Chandragiri,2024,Pulivarthi. Nani,Telugu Desam Party,143667,43852,Chevireddy Mohith Reddy
+Andhra Pradesh,166,Chandragiri,2019,Dr. CHEVIREDDY BHASKAR REDDY,Yuvajana Sramika Rythu Congress Party (YSRCP),127790,41755,Pullivarthi Venkata Mani Prasad @Nani
+Andhra Pradesh,166,Chandragiri,2014,Chevireddy Bhaskar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),100924,4518,Arunakumari Galla
+Andhra Pradesh,166,Chandragiri,2009,Aruna Kumari Galla,Indian National Congress,71942,10980,R.K. Roja
+Andhra Pradesh,167,Tirupati,2024,Aranii Srenevasulu(Jmc),Janasena Party,124107,61956,Abhinay Bhumana
+Andhra Pradesh,167,Tirupati,2019,Bhumana Karunakar Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),80544,708,M Suguna
+Andhra Pradesh,167,Tirupati,2014,M. Venkataramana,Telugu Desam Party,99313,41539,Bhumana. Karunakar Reddy
+Andhra Pradesh,167,Tirupati,2009,Konidala Chiranjeevi,Praja Rajyam Party,56309,15930,Karunakar Reddy Bhumana
+Andhra Pradesh,168,Srikalahasti,2024,Bojjala Venkata Sudhir Reddy,Telugu Desam Party,121565,43304,Biyyapu Madhusudhan Reddy
+Andhra Pradesh,168,Srikalahasti,2019,Biyyapu Madhusudhan Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),109541,38141,Bojjala Venkata Sudhir Reddy
+Andhra Pradesh,168,Srikalahasti,2014,Gopala Krishna Reddy Bojjala,Telugu Desam Party,89953,7583,Biyyapu Madhusudhan Reddy
+Andhra Pradesh,168,Srikalahasti,2009,Gopalakrishna Reddy Bojjala,Telugu Desam Party,70707,12463,S.C.V. Naidu
+Andhra Pradesh,169,Satyavedu,2024,K. Adimulam,Telugu Desam Party,85471,3739,Nukathoti Rajesh
+Andhra Pradesh,169,Satyavedu,2019,Adimulam Koneti,Yuvajana Sramika Rythu Congress Party (YSRCP),103941,44744,Jadda Rajasekhar
+Andhra Pradesh,169,Satyavedu,2014,Talari Aditya,Telugu Desam Party,77655,4227,K. Adimulam
+Andhra Pradesh,169,Satyavedu,2009,H. Hemalatha,Telugu Desam Party,65471,9691,Kalathuru Narayanaswamy
+Andhra Pradesh,170,Nagari,2024,Gali Bhanu Prakash,Telugu Desam Party,107797,45004,R.K. Roja
+Andhra Pradesh,170,Nagari,2019,R.K. Roja,Yuvajana Sramika Rythu Congress Party (YSRCP),80333,2708,Gali Bhanu Prakash
+Andhra Pradesh,170,Nagari,2014,R.. K Roja,Yuvajana Sramika Rythu Congress Party (YSRCP),74724,858,Gali Muddu Krishnama Naidu
+Andhra Pradesh,170,Nagari,2009,Gali Muddukrishnama Naidu,Telugu Desam Party,60849,1308,Chenga Reddy Reddyvari
+Andhra Pradesh,171,Gangadhara Nellore,2024,Dr. Vm. Thomas,Telugu Desam Party,101176,26011,K. Krupalakshmi
+Andhra Pradesh,171,Gangadhara Nellore,2019,K. Narayana Swamy,Yuvajana Sramika Rythu Congress Party (YSRCP),103038,45594,Anaganti Harikrishna
+Andhra Pradesh,171,Gangadhara Nellore,2014,Narayanaswamy,Yuvajana Sramika Rythu Congress Party (YSRCP),84538,20565,Kuthuhalam Gummadi
+Andhra Pradesh,171,Gangadhara Nellore,2009,Kuthuhalam Gummadi,Indian National Congress,62249,10826,Gandhi
+Andhra Pradesh,172,Chittoor,2024,Gurajala Jagan Mohan (Gjm),Telugu Desam Party,88066,14604,M.C. Vijayananda Reddy
+Andhra Pradesh,172,Chittoor,2019,Aranii Srenevasulu (Jangalapalli),Yuvajana Sramika Rythu Congress Party (YSRCP),91206,39968,A. S. Manohar
+Andhra Pradesh,172,Chittoor,2014,D. A. Sathya Prabha,Telugu Desam Party,73430,6799,Jangalapalli Srinivasulu (Jmc)
+Andhra Pradesh,172,Chittoor,2009,C.K. Jayachandra Reddy @ C.K. Babu,Indian National Congress,46094,1710,Arani Srinivasulu J.M.C
+Andhra Pradesh,173,Puthalapattu,2024,K. Murali Mohan,Telugu Desam Party,102137,15634,M. Suneel Kumar
+Andhra Pradesh,173,Puthalapattu,2019,M. Babu,Yuvajana Sramika Rythu Congress Party (YSRCP),103265,29163,Lalitha Kumari
+Andhra Pradesh,173,Puthalapattu,2014,M. Sunil Kumar,Yuvajana Sramika Rythu Congress Party (YSRCP),83200,902,L. Lalitha Kumari
+Andhra Pradesh,173,Puthalapattu,2009,Dr.P. Ravi,Indian National Congress,64484,951,L. Lalitha Kumari
+Andhra Pradesh,174,Palamaner,2024,Amaranatha Reddy. N,Telugu Desam Party,123232,20122,Venkate Gowda. N
+Andhra Pradesh,174,Palamaner,2019,N Venkate Gowda,Yuvajana Sramika Rythu Congress Party (YSRCP),119241,31616,Amarnatha Reddy. N
+Andhra Pradesh,174,Palamaner,2014,N. Amaranath Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),96541,2890,R.V. Subash Chandra Bose
+Andhra Pradesh,174,Palamaner,2009,Amaranatha Reddy.N,Telugu Desam Party,79977,15548,Reddeppa Reddy.R
+Andhra Pradesh,175,Kuppam,2024,Chandrababu Naidu Nara,Telugu Desam Party,121929,48006,K.R.J. Bharath
+Andhra Pradesh,175,Kuppam,2019,Nara Chandra Babu Naidu,Telugu Desam Party,100146,30722,Krishna Chandra Mouli
+Andhra Pradesh,175,Kuppam,2014,Nara Chandra Babu Naidu,Telugu Desam Party,102952,47121,K. Chandramouli
+Andhra Pradesh,175,Kuppam,2009,Nara Chandrababu Naidu,Telugu Desam Party,89952,46066,M. Subramanyam Reddy

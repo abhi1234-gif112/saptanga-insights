@@ -3,7 +3,7 @@
 set -e
 RAW="$1"; mkdir -p "$RAW/lgd" "$RAW/geo"; cd "$RAW"
 B=https://github.com/ramSeraph/indian_admin_boundaries/releases/download
-for f in states/SOI_States districts/SOI_Districts districts/LGD_Districts constituencies/LGD_Parliament_Constituencies constituencies/LGD_Assembly_Constituencies; do
+for f in states/SOI_States districts/SOI_Districts districts/LGD_Districts constituencies/LGD_Parliament_Constituencies constituencies/LGD_Assembly_Constituencies subdistricts/LGD_Subdistricts blocks/LGD_Blocks; do
   n=$(basename $f).parquet; [ -s "geo/$n" ] || curl -fsSL -o "geo/$n" "$B/$f.parquet"; done
 for f in SBM_ULBs SBM_Wards LivingAtlas_Wards WB_AMRUT_ULBs; do [ -s "geo/$f.parquet" ] || curl -fsSL -o "geo/$f.parquet" "$B/urban/$f.parquet"; done
 # LGD snapshot: bump TAG when a newer monthly release is wanted (see the repository's docs/DOWNLOADS.md)

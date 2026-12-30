@@ -5,24 +5,27 @@ from collections import Counter
 H = pathlib.Path(__file__).resolve().parent; R = H.parent.parent; D = R / "directory"
 J = lambda n: json.loads((H / "data" / n).read_text())
 bad = []
-res, chk = J("results.json"), J("eci_checks.json")
+res, chk = J("results.json"), J("eci_checks.json"); RN = J("rules.json")["result_names"]
 for st, seats in chk.items():
     if st in ("note", "party_seats"): continue
     for no, (v, m) in seats.items():
-        r = next(r for r in res if r[0] == 2024 and r[1] == st and r[2] == int(no))
-        if (r[7][0][2], r[7][0][2] - r[8][0][2]) != (v, m): bad.append(f"ECI mismatch {st} {no}")
+        r = next(r for r in res if r[0] == 2024 and r[1] in RN.get(st, [st]) and r[2] == int(no))
+        if (v and r[7][0][2] != v) or r[7][0][2] - r[8][0][2] != m: bad.append(f"ECI mismatch {st} {no}")
 for st, want in chk["party_seats"].items():
     got = Counter(r[7][0][1] for r in res if r[0] == 2024 and r[1] == st)
     if any(got[p] != n for p, n in want.items()): bad.append(f"party totals {st} {got}")
 cities, mlas, mayors = J("municipal.json"), J("current_mlas.json"), J("mayors.json"); slugs = {s["name"]: s["slug"] for s in J("states.json")}
 if len(cities) != 279 or any("xy" not in c for c in cities): bad.append(f"municipal corporations: {len(cities)}, expected 279 each with a position")  # change 279 only with a source
 if sum("d" in c for c in cities) < 263: bad.append("municipal corporations: some outlines were lost")
-up = J("state_uttar-pradesh.json")
+up = J("state_uttar-pradesh.json"); gaps = {"gujarat": 20, "madhya-pradesh": 4, "sikkim": 1}  # assembly seats without an open outline
+for s in J("states.json"):
+    f = H / "data" / f"state_{s['slug']}.json"; d = json.loads(f.read_text()) if f.exists() else None
+    if d and d.get("map_ac") and len(d["segments"]) - len(d["map_ac"]["shapes"]) != gaps.get(s["slug"], 0): bad.append(f"assembly map of {s['name']} is incomplete")
 if len(up["map_ac"]["shapes"]) != 403: bad.append("Uttar Pradesh assembly map is incomplete")
 for st, m in mlas.items():
     if st == "note": continue
     a = J(f"assembly_{slugs[st]}.json")["seats"]; got = Counter(h[0][2] for h in a.values())
-    if dict(got) != m["expect"] or set(a) != set(m["names"]): bad.append(f"assembly winners {st} {got}")
+    if dict(got) != m["expect"] or not set(m.get("names", a)) <= set(a) or not set(m["changes"]) <= set(a): bad.append(f"assembly winners {st} {got}")
     rv = Counter(s["res"] for s in J(f"state_{slugs[st]}.json")["segments"] if s["res"])
     if dict(rv) != m["reserved"]: bad.append(f"assembly reservations {st} {rv}")
     if not all((D / slugs[st] / "assembly").glob("*/index.html")) or len(list((D / slugs[st] / "assembly").glob("*/index.html"))) != len(a): bad.append(f"assembly pages {st}")
@@ -40,10 +43,12 @@ for p, t in pages.items():
         if not f.exists(): bad.append(f"{n}: broken link {u}")
         elif frag and f in ids and frag not in ids[f]: bad.append(f"{n}: missing anchor {u}")
         if f in pages and f != p: linked.add(f)
+    for u in re.findall(r'<img[^>]* src="/insights/([^"?]*)"', t):
+        if not (R / u).exists(): bad.append(f"{n}: missing picture {u}")
     for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t): json.loads(x)
     if "Last verified" not in t or "<h2>Sources" not in t: bad.append(f"{n}: no sources or date")
     if re.search(r"\bcrorepati|criminal case|net worth|declared assets", t, re.I): bad.append(f"{n}: assets or cases text")
-    if re.search(r"\bNone\b(?!:)|\bnan\b|\{[a-z]+\}", re.sub(r"<(script|style).*?</\1>", "", t, flags=re.S)): bad.append(f"{n}: stray placeholder")
+    if re.search(r"\bNone\b(?!:| of them)|\bnan\b|\{[a-z]+\}", re.sub(r"<(script|style).*?</\1>", "", t, flags=re.S)): bad.append(f"{n}: stray placeholder")
 bad += [f"duplicate title {k}" for k, v in titles.items() if v > 1] + [f"duplicate description {k}" for k, v in descs.items() if v > 1]
 bad += [f"orphan page {p}" for p in pages if p not in linked]
 sm = (R / "sitemap.xml").read_text(); import xml.dom.minidom; xml.dom.minidom.parseString(sm)

@@ -1,0 +1,662 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Nagaland,1,Dimapur-I,2023,H. Tovihoto Ayemi,Bharatiya Janata Party,13325,6959,Kewekhape Therie
+Nagaland,1,Dimapur-I,2018,H. Tovihoto Ayemi,Bharatiya Janata Party,11721,6600,Pukhavi Yepthomi
+Nagaland,1,Dimapur-I,2013,Tovihoto Ayemi,Naga People's Front,6952,1838,K.L. Chishi
+Nagaland,1,Dimapur-I,2008,K.L. Chishi,Indian National Congress,8700,3926,Atomi
+Nagaland,1,Dimapur-I,2003,Shri. Hokishe Sema,Bharatiya Janata Party,7494,3414,Shri. Kevi Zakiesatuo
+Nagaland,1,Dimapur-I,1998,I. Vikheshe,Indian National Congress,0,,
+Nagaland,1,Dimapur-I,1993,I. Vikheshe,Independent,7573,137,Hokishe
+Nagaland,1,Dimapur-I,1989,Vikheshe Sema,Indian National Congress,11719,6867,Manik Bhattacharjee
+Nagaland,1,Dimapur-I,1987,Hokishe,Indian National Congress,10790,5265,Crellan Pesyie
+Nagaland,1,Dimapur-I,1982,Md. Anwar Hussain,Indian National Congress,4554,1212,Chhlie Kevichhsa
+Nagaland,1,Dimapur-I,1977,Awar Hussain,Indian National Congress,2421,482,Chalie Kevichusa
+Nagaland,2,Dimapur-II,2023,Moatoshi Longkumer,Nationalist Democratic Progressive Party,23856,5147,Y. Vikheho Awomi
+Nagaland,2,Dimapur-II,2018,Moatoshi Longkumer,Naga People's Front,21942,6939,Supulebten
+Nagaland,2,Dimapur-II,2013,S.I Jamir,Indian National Congress,14151,1615,Savi Liegise
+Nagaland,2,Dimapur-II,2008,S.I. Jamir,Indian National Congress,17954,2759,Savi Liegise
+Nagaland,2,Dimapur-II,2003,Hewoto,Naga People's Front,14006,788,Shri: Imtisunget Jamir
+Nagaland,2,Dimapur-II,1998,Imtisunget Jamir,Indian National Congress,0,,
+Nagaland,2,Dimapur-II,1993,S. Imtisunget Jamir,Indian National Congress,15385,4446,Golmei Patrick
+Nagaland,2,Dimapur-II,1989,Imtisunget Jamir,Indian National Congress,18468,14387,Webansao
+Nagaland,2,Dimapur-II,1987,Imti Sungat Jamir,Independent,8763,483,I. Vikheshe
+Nagaland,2,Dimapur-II,1982,I. Vikheshe,Indian National Congress,4854,2196,Lhomithi Sema
+Nagaland,2,Dimapur-II,1977,I. Vikheshe,Indian National Congress,3406,592,Neisatuo Kiditsu
+Nagaland,3,Dimapur-III,2023,Hekani Jakhalu,Nationalist Democratic Progressive Party,14395,1536,Azheto Zhimomi
+Nagaland,3,Dimapur-III,2018,Azheto Zhimomi,Naga People's Front,13162,2138,Tokheho
+Nagaland,3,Dimapur-III,2013,Tokheho,Indian National Congress,12809,2031,Azheto
+Nagaland,3,Dimapur-III,2008,Azheto Zhimomi,Indian National Congress,7874,3003,L. Inazhe Sema
+Nagaland,3,Dimapur-III,2003,Shri: Kihoto Hollon,Nationalist Democratic Movement,6549,286,Shri: Azheto Zhimomi
+Nagaland,3,Dimapur-III,1998,Atovi Sumi,Indian National Congress,1955,1618,T.L. Angami
+Nagaland,3,Dimapur-III,1993,Kihoto Hollohon,Indian National Congress,6478,4782,Rajiv
+Nagaland,3,Dimapur-III,1989,K. Kihoto Hollohon,Nagaland Peoples Conference,4413,513,Vihepu Yepthomi
+Nagaland,3,Dimapur-III,1987,Vehepu Yepthomi,Independent,4200,1375,Prodep Singyong
+Nagaland,3,Dimapur-III,1982,Lolit Mech,Indian National Congress,2994,2003,Dabalal Mech
+Nagaland,3,Dimapur-III,1977,Debalal Mech,Indian National Congress,1807,449,Satish Langtha
+Nagaland,4,Ghaspani-I,2023,N. Jacob Zhimomi,Bharatiya Janata Party,32037,20096,V. Phushika Aomi
+Nagaland,4,Ghaspani-I,2018,N. Jacob Zhimomi,Bharatiya Janata Party,23391,2595,Z. Kasheto Yeptho
+Nagaland,4,Ghaspani-I,2013,N. Jacob Zhimomi,Independent,26287,1032,Khekiho Zhimomi
+Nagaland,4,Ghaspani-I,2008,Y. Hewoto Awomi,Indian National Congress,17646,1514,Khekiho Zhimomi
+Nagaland,4,Ghaspani-I,2003,Shri: H. Khekiho Zhimomi,Naga People's Front,22888,13288,Dr. Kanito
+Nagaland,4,Ghaspani-I,1998,Dr. V. Kanito,Indian National Congress,0,,
+Nagaland,4,Ghaspani-I,1993,Shikiho,Indian National Congress,28406,8550,Razouvotuo
+Nagaland,4,Ghaspani-I,1989,Khekiho,Nagaland Peoples Conference,10000,1201,Shikiho Sema
+Nagaland,4,Ghaspani-I,1987,Shikiho Sema,Indian National Congress,10551,3756,Khekiho
+Nagaland,4,Ghaspani-I,1982,Shikiho Sema,Indian National Congress,3665,984,L. Hekiye Yeptho
+Nagaland,4,Ghaspani-I,1977,K. Shikhu,Independent,2928,248,Lhouvisier
+Nagaland,5,Ghaspani-II,2023,Zhaleo Rio,Nationalist Democratic Progressive Party,11405,4175,Z. Kasheto Yeptho
+Nagaland,5,Ghaspani-II,2018,Zhaleo Rio,Nationalist Democratic Progressive Party,10939,4916,Dr. Kevingulie Khro
+Nagaland,5,Ghaspani-II,2013,Zhaleo Rio,Naga People's Front,11189,2388,Y. Hewoto Awomi
+Nagaland,5,Ghaspani-II,2008,K. Hollohon,Independent,8312,1651,Rokonicha
+Nagaland,5,Ghaspani-II,2003,Shri: Rokonicha,Indian National Congress,6337,367,Shri: Dr. Kakheto Zhimomi
+Nagaland,5,Ghaspani-II,1998,Rokonicha,Indian National Congress,0,,
+Nagaland,5,Ghaspani-II,1993,Kakheto,Indian National Congress,10407,1116,Rokonicha
+Nagaland,5,Ghaspani-II,1989,L. Hekiye Sema,Indian National Congress,8351,2384,Rokonicha
+Nagaland,5,Ghaspani-II,1987,Rokonicha,Naga National Democratic Party,3483,83,Hekiye L.
+Nagaland,5,Ghaspani-II,1982,Rokonicha,Naga National Democratic Party,3590,68,Langkam
+Nagaland,5,Ghaspani-II,1977,Rokonicha,United Democratic Front,2245,228,Langkam
+Nagaland,6,Tenning,2023,Namri Nchang,Nationalist Congress Party,6736,337,Tarie Zeliang
+Nagaland,6,Tenning,2018,Namri Nchang,Nationalist Democratic Progressive Party,7018,168,Namduadi Rangkau Zeliang
+Nagaland,6,Tenning,2013,Namri Nchang,Naga People's Front,9151,1148,Tarie Zeliang
+Nagaland,6,Tenning,2008,Tarie,Indian National Congress,15234,4911,K. Samuel Medaliang
+Nagaland,6,Tenning,2003,Shri: T.R. Zelaing,Indian National Congress,6374,2199,Shri: Namri Nchang
+Nagaland,6,Tenning,1998,T.R. Zelang,Indian National Congress,0,,
+Nagaland,6,Tenning,1993,T. R. Zeliang,Indian National Congress,6005,2544,Lalkholen
+Nagaland,6,Tenning,1989,T. R. Zeliang,Nagaland Peoples Conference,3387,666,H. L. Singson
+Nagaland,6,Tenning,1987,Henlum L. Singson,Indian National Congress,2235,53,T. R. Zeliang
+Nagaland,6,Tenning,1982,Henlun L. Singsen,Independent,2222,670,C. R. Zeliang
+Nagaland,6,Tenning,1977,N. C. Zeling,Indian National Congress,2224,17,Azu Newmai
+Nagaland,7,Peren,2023,Taditui Rangkau Zeliang,Nationalist Democratic Progressive Party,16800,9915,Kingudi Joseph
+Nagaland,7,Peren,2018,Taditui Rangkau Zeliang,Naga People's Front,14064,5432,Iherie Ndang
+Nagaland,7,Peren,2013,T.R. Zeliang,Naga People's Front,13627,2636,Iherie Ndang
+Nagaland,7,Peren,2008,T.R. Zeliang,Naga People's Front,14959,3879,Vatsu Meru
+Nagaland,7,Peren,2003,Shri: Vatsu Meru,Naga People's Front,7869,1211,Shri: Neiba Ndang
+Nagaland,7,Peren,1998,Neiba Ndang,Indian National Congress,0,,
+Nagaland,7,Peren,1993,Neiba Ndang,Indian National Congress,5686,1409,Bangdi Lheilung
+Nagaland,7,Peren,1989,Bangdi Iheilung,Nagaland Peoples Conference,4429,807,Ata
+Nagaland,7,Peren,1987,Bangdi Eheilung,Naga National Democratic Party,2548,685,N. C. Zeliang
+Nagaland,7,Peren,1982,L. Lungalang,Naga National Democratic Party,3954,1486,Longbe Neru
+Nagaland,7,Peren,1977,L. Lunalang,United Democratic Front,3524,1520,Imriet Dieing
+Nagaland,8,Western Angami,2023,Salhoutuonuo Kruse,Nationalist Democratic Progressive Party,7078,7,Keneizhakho Nakhro
+Nagaland,8,Western Angami,2018,Keneizhakho Nakhro,Naga People's Front,6516,694,Er. Kevisekho Kruse
+Nagaland,8,Western Angami,2013,Kiyanilie Peseyie,Naga People's Front,5969,1000,Asu Keyho
+Nagaland,8,Western Angami,2008,Kiyanilie Peseyie,Naga People's Front,6284,1430,Achubu
+Nagaland,8,Western Angami,2003,Shri: Kiyanilie,Naga People's Front,5192,966,Shri: Asu Keyho
+Nagaland,8,Western Angami,1998,Asu Keyho,Independent,5562,1478,N.T. Nakhro
+Nagaland,8,Western Angami,1993,Shurhiu,Nagaland Peoples Council,3215,237,Asu Keyho
+Nagaland,8,Western Angami,1989,N. T. Nakhro,Nagaland Peoples Conference,3499,548,Crellan Peseyie
+Nagaland,8,Western Angami,1987,Shurhiu,Naga National Democratic Party,2811,686,Vibikho
+Nagaland,8,Western Angami,1982,Setu Lietise,Naga National Democratic Party,1780,681,N. T. Nakhro
+Nagaland,8,Western Angami,1977,Setu,Independent,1926,70,Tsolie
+Nagaland,9,Kohima Town,2023,Dr. Tseilhoutuo Rhutso (Dr. Ato),National People's Party,9844,1342,Dr. Neikiesalie Nicky Kire
+Nagaland,9,Kohima Town,2018,Dr. Neikiesalie Nicky Kire,Nationalist Democratic Progressive Party,12605,2372,Dr. Tseilhoutuo Rhutso
+Nagaland,9,Kohima Town,2013,Dr. Neikiesalie Nicky Kire,Naga People's Front,15506,6711,Dr. Er. Vikuotuolie Angami
+Nagaland,9,Kohima Town,2008,Dr. Neikiesalie Nicky Kire,Naga People's Front,16197,7103,Z. Obed Solo
+Nagaland,9,Kohima Town,2003,Shri: Z. Obed,Naga People's Front,8367,497,Shri: T. Abao Kire
+Nagaland,9,Kohima Town,1998,T. Abao Kire,Independent,9166,460,Z. Obed
+Nagaland,9,Kohima Town,1993,Obed Z.,Indian National Congress,7732,3590,K. V. Keditsu
+Nagaland,9,Kohima Town,1989,K. V. Kedetsu,Nagaland Peoples Conference,5182,225,Khrieketoulie
+Nagaland,9,Kohima Town,1987,J. B. Jasokie,Indian National Congress,4880,670,Khrieketoulie
+Nagaland,9,Kohima Town,1982,J. B. Jasokio,Naga National Democratic Party,3574,798,Khyomo
+Nagaland,9,Kohima Town,1977,J. B. Jaskie,Indian National Congress,3262,558,Peiezotuo Atuo
+Nagaland,10,Northern Angami-I,2023,Dr. Kekhrielhoulie Yhome,Nationalist Democratic Progressive Party,7724,1690,Khriehu Liezietsu
+Nagaland,10,Northern Angami-I,2018,Khriehu Liezietsu,Naga People's Front,7782,2516,Dr. Kekhrielhoulie Yhome
+Nagaland,10,Northern Angami-I,2013,Khriehu Liezietsu,Naga People's Front,8232,2160,Prasielie Pienyu
+Nagaland,10,Northern Angami-I,2008,Shurhozelie,Naga People's Front,6229,973,Prasielie Pienyu
+Nagaland,10,Northern Angami-I,2003,Shri: Shurhozelie,Naga People's Front,5502,799,Shri: Seyiekuolie
+Nagaland,10,Northern Angami-I,1998,Seyiekuolie,Indian National Congress,0,,
+Nagaland,10,Northern Angami-I,1993,Shurhozelie,Nagaland Peoples Council,0,,
+Nagaland,10,Northern Angami-I,1989,Tseivilie Miachieo,Indian National Congress,3273,738,Shurhozelie
+Nagaland,10,Northern Angami-I,1987,Shurhozelie,Naga National Democratic Party,2027,3,Neikhotso Linyu
+Nagaland,10,Northern Angami-I,1982,Shorhozelic,Naga National Democratic Party,2189,784,P. Vikuolie
+Nagaland,10,Northern Angami-I,1977,Shurhozelie,United Democratic Front,2446,1493,Neituo
+Nagaland,11,Northern Angami-II,2023,Neiphiu Rio,Nationalist Democratic Progressive Party,17045,15824,Seyievilie Sachu
+Nagaland,11,Northern Angami-II,2013,Neiphiu Rio,Naga People's Front,15305,12671,Kevise Sogotsu
+Nagaland,11,Northern Angami-II,2008,Neiphiu Rio,Naga People's Front,13641,10761,Sevetso
+Nagaland,11,Northern Angami-II,2003,Shri: Neiphi-U Rio,Naga People's Front,9882,6067,Shri: Zakio Metha
+Nagaland,11,Northern Angami-II,1998,Neiphiu Rio,Indian National Congress,0,,
+Nagaland,11,Northern Angami-II,1993,Neiphiu,Indian National Congress,5411,1100,R. Sopu
+Nagaland,11,Northern Angami-II,1989,Neiphiu Rio,Indian National Congress,4366,303,Chupfuo
+Nagaland,11,Northern Angami-II,1987,K. V. Keditsu,Independent,2012,84,Neiphiu Rio
+Nagaland,11,Northern Angami-II,1982,Chupfuo,Naga National Democratic Party,2620,144,K. V. Kuditsw
+Nagaland,11,Northern Angami-II,1977,Chupfuo,United Democratic Front,2589,722,P. Sopu Angami
+Nagaland,12,Tseminyu,2023,Jwenga Seb,Janata Dal (United),8096,2563,Loguseng Semp
+Nagaland,12,Tseminyu,2018,R. Khing,Nationalist Democratic Progressive Party,7925,863,Er. Levi Rengma
+Nagaland,12,Tseminyu,2013,Er. Levi Rengma,Independent,9212,768,R. Khing
+Nagaland,12,Tseminyu,2008,R. Khing,Naga People's Front,8216,66,Er. Levi Rengma
+Nagaland,12,Tseminyu,2003,Shri: R. Khing,Janata Dal (United),8327,1715,Shri: Nillo
+Nagaland,12,Tseminyu,1998,Nillo Rengma,Indian National Congress,0,,
+Nagaland,12,Tseminyu,1993,Nillo,Indian National Congress,8369,3711,Khasu Kath
+Nagaland,12,Tseminyu,1989,Khasu,Nagaland Peoples Conference,4350,551,Nillo
+Nagaland,12,Tseminyu,1987,Nillo,Indian National Congress,3019,578,R. S. Rengma
+Nagaland,12,Tseminyu,1982,R. S. Ranghma,Naga National Democratic Party,2104,65,Nillo
+Nagaland,12,Tseminyu,1977,R. S. Rengma,United Democratic Front,2888,394,Riga Thong
+Nagaland,13,Pughoboto,2023,Dr. Sukhato A. Sema,Lok Janshakti Party (Ram Vilas),7808,850,Y. Vikheho Swu
+Nagaland,13,Pughoboto,2018,Y. Vikheho Swu,Naga People's Front,6258,70,Dr. Sukhato A. Sema
+Nagaland,13,Pughoboto,2013,Y. Vikheho Swu,Naga People's Front,7208,2286,Joshua Sumi
+Nagaland,13,Pughoboto,2008,Joshua,Indian National Congress,6853,432,Y. Vikheho Swu
+Nagaland,13,Pughoboto,2003,Shri: Huska,Janata Dal (United),5745,1152,Shri: Joshua
+Nagaland,13,Pughoboto,1998,Joshua Sumi,Indian National Congress,0,,
+Nagaland,13,Pughoboto,1993,Huska Sumi,Nagaland Peoples Council,3395,156,Joshua Sema
+Nagaland,13,Pughoboto,1989,Joshua,Nagaland Peoples Conference,2386,323,Huska
+Nagaland,13,Pughoboto,1987,Joshua Achumi,Indian National Congress,2502,163,Huska Sumi
+Nagaland,13,Pughoboto,1982,Huska,Independent,3728,1341,Zhutovi
+Nagaland,13,Pughoboto,1977,Huska,United Democratic Front,3218,892,Atovi Sema
+Nagaland,14,Southern Angami-I,2023,Kevipodi Sophie,Independent,6643,177,Medo Yhokha
+Nagaland,14,Southern Angami-I,2018,Vikho-O YhoshÜ,Nationalist Democratic Progressive Party,5821,2082,Medokul Sophie
+Nagaland,14,Southern Angami-I,2013,Vikho-O Yhoshu,Naga People's Front,8413,4492,Nagakul
+Nagaland,14,Southern Angami-I,2008,Vikho-O Yhoshu,Naga People's Front,6774,1768,Medokul
+Nagaland,14,Southern Angami-I,2003,Shri: Medokul,Indian National Congress,2845,430,Shri: Mavil Khieya
+Nagaland,14,Southern Angami-I,1998,Mavil Khieya,Independent,3964,676,K. Tase
+Nagaland,14,Southern Angami-I,1993,Ruguozelhou,Nagaland Peoples Council,5448,2218,Mavil Khieya
+Nagaland,14,Southern Angami-I,1989,Mavil Khieya,Indian National Congress,3241,367,Dietho-O
+Nagaland,14,Southern Angami-I,1987,Diethoo,Independent,2123,902,Puse Zhotso
+Nagaland,14,Southern Angami-I,1982,Puse,Independent,2338,425,Vistonei K. Angami
+Nagaland,14,Southern Angami-I,1977,Vitsonei K. Angami,United Democratic Front,1885,745,N. Zao Angami
+Nagaland,15,Southern Angami-II,2023,Kropol Vitsu,Bharatiya Janata Party,5985,450,Zale Neikha
+Nagaland,15,Southern Angami-II,2018,Zale Neikha,Nationalist Democratic Progressive Party,7563,771,Er. Kropol Vitsu
+Nagaland,15,Southern Angami-II,2013,Kropol Vitsu,Naga People's Front,10626,5451,K.V. Pusa
+Nagaland,15,Southern Angami-II,2008,K.V. Pusa,Indian National Congress,5116,518,Dr. Atha Vizol
+Nagaland,15,Southern Angami-II,2003,Shri: K. V. Pusa,Indian National Congress,5466,1219,Shri: Zaku Tsukru
+Nagaland,15,Southern Angami-II,1998,K.V. Pusa,Indian National Congress,0,,
+Nagaland,15,Southern Angami-II,1993,K.V. Pusa,Independent,3572,624,Vizadel
+Nagaland,15,Southern Angami-II,1989,Vizadel,Nagaland Peoples Conference,2715,102,K. Viswesul Pusa
+Nagaland,15,Southern Angami-II,1987,Vizaden,Indian National Congress,2080,95,Vizol
+Nagaland,15,Southern Angami-II,1982,Vizadel,Independent,1635,154,Pusazo
+Nagaland,15,Southern Angami-II,1977,Vizol,United Democratic Front,0,,
+Nagaland,16,Pfutsero,2023,Dr. Neisatuo Mero,Independent,7995,104,Neiba Kronu
+Nagaland,16,Pfutsero,2018,Neiba Kronu,Nationalist Democratic Progressive Party,6228,1314,Thenucho
+Nagaland,16,Pfutsero,2013,Neiba Kronu,Naga People's Front,6636,687,Kewekhape Therie
+Nagaland,16,Pfutsero,2008,Neiba,Naga People's Front,10574,1121,Kewekhape Therie
+Nagaland,16,Pfutsero,2003,Shri: Kewekhape,Naga People's Front,8268,1503,Shri: Lhiweshelo Mero
+Nagaland,16,Pfutsero,1998,Kewekhape Therie,Indian National Congress,0,,
+Nagaland,16,Pfutsero,1993,Kewekhape,Indian National Congress,7473,2048,Thenucho
+Nagaland,16,Pfutsero,1989,Thenucho,Nagaland Peoples Conference,3821,89,Lhiweshelo Mero
+Nagaland,16,Pfutsero,1987,Jhenucho,Naga National Democratic Party,3543,252,Lhiweshelo
+Nagaland,16,Pfutsero,1982,Thinuco,Naga National Democratic Party,2310,377,Lhiweshelo
+Nagaland,16,Pfutsero,1977,Lhiweshielo,United Democratic Front,1568,727,Vepari
+Nagaland,17,Chizami,2023,K. G Kenye,Nationalist Democratic Progressive Party,7088,1279,Kevechutso Doulo
+Nagaland,17,Chizami,2018,Kezhienyi Khalo,Naga People's Front,6563,403,Kevechutso Doulo
+Nagaland,17,Chizami,2013,Deo Nukhu,Naga People's Front,5695,442,Kevechutso
+Nagaland,17,Chizami,2008,Deo Nukhu,Indian National Congress,8117,175,Kewezu
+Nagaland,17,Chizami,2003,Shri: Deo Nukhu,Samata Party,4616,847,Shri: Zhovehu Lohe
+Nagaland,17,Chizami,1998,Zhovehu Lohe,Indian National Congress,0,,
+Nagaland,17,Chizami,1993,Zhovehu,Indian National Congress,4031,260,Kewezu
+Nagaland,17,Chizami,1989,Keivezu G. Kenye,Nagaland Peoples Conference,3463,150,Zhovehu Lohe
+Nagaland,17,Chizami,1987,Zhovehu Lohe,Indian National Congress,2872,318,Kewezu G. Kenye
+Nagaland,17,Chizami,1982,Zhevehu,Independent,1892,110,Soyio
+Nagaland,17,Chizami,1977,Soyie,United Democratic Front,1831,92,Yevehu Lohe
+Nagaland,18,Chazouba,2023,Kudecho Khamo,Nationalist Democratic Progressive Party,9485,2238,Dr. Chotisuh Sazo
+Nagaland,18,Chazouba,2018,Chotisuh Sazo,Naga People's Front,11432,942,Kudecho Khamo
+Nagaland,18,Chazouba,2013,Chotisuh Sazo,Naga People's Front,14104,6401,Vaprumu Demo
+Nagaland,18,Chazouba,2008,Chotisuh Sazo,Independent,8754,1352,Vaprumu Demo
+Nagaland,18,Chazouba,2003,Shri: Thenucho,Naga People's Front,6166,1871,Shri: Nuzota Swuro
+Nagaland,18,Chazouba,1998,Nuzota Swuro,Indian National Congress,6533,2007,Yesonu Veyie
+Nagaland,18,Chazouba,1993,Vamuzo,Nagaland Peoples Council,5506,804,Povotso Lohe
+Nagaland,18,Chazouba,1989,Melhupra Vero,Indian National Congress,4870,111,Vamuzo
+Nagaland,18,Chazouba,1987,Vamuzo,Naga National Democratic Party,5250,1280,Nuzota Swuro
+Nagaland,18,Chazouba,1982,Vamuzo,Naga National Democratic Party,4494,499,Notsutso
+Nagaland,18,Chazouba,1977,Vamuzo,United Democratic Front,3233,1379,Zhovepra Rosetso
+Nagaland,19,Phek,2023,Kuzholuzo Nienu,Naga People's Front,9489,48,Kupota Khesoh
+Nagaland,19,Phek,2018,Kuzholuzo Nienu,Naga People's Front,11127,4931,Kupota Khesoh
+Nagaland,19,Phek,2013,Kuzholuzo Nienu,Naga People's Front,11447,3888,Er. Vekho Swuro
+Nagaland,19,Phek,2008,Kuzholuzo,Naga People's Front,10919,6276,Dezoto Rhakho
+Nagaland,19,Phek,2003,Shri: Kuzholuzo,Naga People's Front,9084,2802,Shri: Zachilhu Vadeo
+Nagaland,19,Phek,1998,Zachilhu,Indian National Congress,0,,
+Nagaland,19,Phek,1993,Zachilhu,Indian National Congress,5836,562,Kuzhohusa
+Nagaland,19,Phek,1989,Zachilhu,Indian National Congress,4128,808,Vejoi
+Nagaland,19,Phek,1987,Vejoi,Naga National Democratic Party,3653,180,Zachilhu
+Nagaland,19,Phek,1982,Vejayi,Naga National Democratic Party,2485,281,Zacbilhu
+Nagaland,19,Phek,1977,Vejoyi,United Democratic Front,2584,933,Zalhuzu
+Nagaland,20,Meluri,2023,Z. Nyusietho Nyuthe,Nationalist Democratic Progressive Party,11256,3580,Yitachu
+Nagaland,20,Meluri,2018,Yitachu,Naga People's Front,7928,74,Z Nyusietho Nyuthe
+Nagaland,20,Meluri,2013,Yitachu,Naga People's Front,12030,5551,Khuosatho
+Nagaland,20,Meluri,2008,Yitachu,Naga People's Front,11121,2937,Penthu
+Nagaland,20,Meluri,2003,Shri: Yitachu,Naga People's Front,5557,725,Shri: Khuosatho
+Nagaland,20,Meluri,1998,Khuosatho,Indian National Congress,7001,4594,Wetetso
+Nagaland,20,Meluri,1993,Zutsepa Katiary,Nagaland Peoples Council,4589,362,Khuosatho
+Nagaland,20,Meluri,1989,Khuosatho,Indian National Congress,3206,557,Chiekhutso
+Nagaland,20,Meluri,1987,Chiekhutso,Naga National Democratic Party,2673,517,Asang
+Nagaland,20,Meluri,1982,Chiekhutso,Naga National Democratic Party,3373,471,M. Asang Smock
+Nagaland,20,Meluri,1977,Chekhutso,United Democratic Front,1794,236,P. K. T. Marhutho
+Nagaland,21,Tuli,2023,A. Pangjung Jamir,Bharatiya Janata Party,10319,3029,Amenba Yaden
+Nagaland,21,Tuli,2018,Amenba Yaden,Naga People's Front,3865,886,L. Temjen Jamir
+Nagaland,21,Tuli,2013,Amenba Yaden,Independent,7408,2749,L. Temjen Jamir
+Nagaland,21,Tuli,2008,L. Temjen Jamir,Naga People's Front,4411,180,T. Tali
+Nagaland,21,Tuli,2003,Shri: T. Tali,Indian National Congress,10131,2708,Shri: L. Temjen Jamir
+Nagaland,21,Tuli,1998,T. Tali,Indian National Congress,0,,
+Nagaland,21,Tuli,1993,T. Tali,Indian National Congress,8042,1853,Lakato
+Nagaland,21,Tuli,1989,Tsuknungpenzu,Indian National Congress,5356,132,T. Tali
+Nagaland,21,Tuli,1987,T. Tali,Naga National Democratic Party,5906,2374,Tsuknungpenzu
+Nagaland,21,Tuli,1982,I. Merachiba,Indian National Congress,2969,424,T. Tali
+Nagaland,21,Tuli,1977,T. Tali,United Democratic Front,2845,1349,I. Merachiba
+Nagaland,22,Arkakong,2023,Nuklutoshi,National People's Party,9387,1203,Imnatiba
+Nagaland,22,Arkakong,2018,Shri Imnatiba,National People's Party,6307,793,Shri Nuklutoshi
+Nagaland,22,Arkakong,2013,Nuklutoshi,Naga People's Front,8544,1450,Takatiba Masa Ao
+Nagaland,22,Arkakong,2008,Nuklutoshi,Naga People's Front,9035,580,Takatiba Masa Ao
+Nagaland,22,Arkakong,2003,Shri: Takatiba Masa Ao,Indian National Congress,7950,498,Shri: Imtiyanger
+Nagaland,22,Arkakong,1998,Imtiyanger,Indian National Congress,0,,
+Nagaland,22,Arkakong,1993,Soalemba,Indian National Congress,6552,1255,M. Pongener
+Nagaland,22,Arkakong,1989,Jongpongchiten,Indian National Congress,4175,1252,Marchiba
+Nagaland,22,Arkakong,1987,Jongpongchiten,Indian National Congress,3747,1253,Marchiba
+Nagaland,22,Arkakong,1982,Marchiba,Independent,2480,119,R. C. Chitten Jamir
+Nagaland,22,Arkakong,1977,Tsukjemwati,United Democratic Front,1806,656,R. C. Chiten Jamir
+Nagaland,23,Impur,2023,T. N. Mannen,Nationalist Democratic Progressive Party,6825,1095,Bendangkokba
+Nagaland,23,Impur,2018,Dr Imtiwapang Aier,Naga People's Front,4852,62,T N Mannen
+Nagaland,23,Impur,2013,Dr. Imtiwapang Aier,Indian National Congress,6122,2525,T.N. Manen
+Nagaland,23,Impur,2008,Nungsangyapang,Indian National Congress,10373,4189,T.N. Mannen
+Nagaland,23,Impur,2003,Shri: Nungsangyapang,Indian National Congress,7597,2109,Shri: T. Yubangnenba
+Nagaland,23,Impur,1998,T. Chuba,Indian National Congress,0,,
+Nagaland,23,Impur,1993,T. Yupangnenba,Indian National Congress,3133,21,Temjentemsu
+Nagaland,23,Impur,1989,T. Chuba,Indian National Congress,4135,403,N. Yabang Aier
+Nagaland,23,Impur,1987,T. Chuba,Independent,4246,679,S. Lima Aier
+Nagaland,23,Impur,1982,Kariba,Indian National Congress,3944,72,T. Chuba
+Nagaland,23,Impur,1977,Kariba,United Democratic Front,1850,109,T. Chuba
+Nagaland,24,Angetyongpang,2023,Tongpang Ozukum,Nationalist Democratic Progressive Party,8046,2220,Er. K. Wati
+Nagaland,24,Angetyongpang,2018,Tongpang Ozukum,Independent,4607,950,Alemtemshi Jamir
+Nagaland,24,Angetyongpang,2013,S. Chuba Longkumer,Independent,5480,412,Sashimar
+Nagaland,24,Angetyongpang,2008,T. Sentichuba,Indian National Congress,8304,1235,Jongshilemba
+Nagaland,24,Angetyongpang,2003,Shri: Jonshilemba,Independent,4535,2441,Shri: T. Sentichuba
+Nagaland,24,Angetyongpang,1998,T. Sentichuba,Indian National Congress,0,,
+Nagaland,24,Angetyongpang,1993,T. Sentichuba,Nagaland Peoples Council,4433,396,S. Limatemjen
+Nagaland,24,Angetyongpang,1989,S. Lima,Indian National Congress,3837,1513,Temsu Ao
+Nagaland,24,Angetyongpang,1987,Akumbenba,Nagaland Peoples Party,2227,159,S. Lima
+Nagaland,24,Angetyongpang,1982,Sentichuba Ao,Naga National Democratic Party,2957,389,Akumbenba
+Nagaland,24,Angetyongpang,1977,Sentichuba,United Democratic Front,2783,766,Limasangwa
+Nagaland,25,Mongoya,2023,Imkongmar,Nationalist Democratic Progressive Party,6818,1042,S. Supongmeren Jamir
+Nagaland,25,Mongoya,2018,Ngangshi K Ao,Naga People's Front,6883,348,Alemtemshi Jamir
+Nagaland,25,Mongoya,2013,Merentoshi R. Jamir,Naga People's Front,8808,4683,Dr. Ngangshi K. Ao
+Nagaland,25,Mongoya,2008,Dr. Ngangshi K. Ao,Independent,7325,3034,Supongmeren
+Nagaland,25,Mongoya,2003,Shri: S. Supongmeren Jamir,Indian National Congress,7081,3936,Shri: Nungsanginba
+Nagaland,25,Mongoya,1998,T. Imtimeren Jamir,Indian National Congress,0,,
+Nagaland,25,Mongoya,1993,N. I. Jamir,Indian National Congress,5389,526,Temjentoshi
+Nagaland,25,Mongoya,1989,N. I. Jamir,Indian National Congress,4713,2127,Nungsangemba
+Nagaland,25,Mongoya,1987,N. I. Jamir,Indian National Congress,4220,2946,J. Maputemjen
+Nagaland,25,Mongoya,1982,N. I. Jamir,Indian National Congress,3289,692,Sentiyangba
+Nagaland,25,Mongoya,1977,T. Imtimeren,United Democratic Front,2275,381,Aoshingang
+Nagaland,26,Aonglenden,2023,Sharingain Longkumer,Nationalist Democratic Progressive Party,7363,4520,Toshipokba
+Nagaland,26,Aonglenden,2018,Imtikumzuk,Nationalist Democratic Progressive Party,5206,88,Toshipokba
+Nagaland,26,Aonglenden,2013,Imtikumzuk,Indian National Congress,5604,971,Toshipokba
+Nagaland,26,Aonglenden,2008,Nungshizenba,Indian National Congress,4380,1539,Imtikumzuk
+Nagaland,26,Aonglenden,2003,Shri: S.C. Jamir,Indian National Congress,8714,7786,Smti: Chubalemla
+Nagaland,26,Aonglenden,1998,S.C. Jamir,Indian National Congress,0,,
+Nagaland,26,Aonglenden,1993,Nungshizenba,Indian National Congress,6157,4011,Bendangnukshi
+Nagaland,26,Aonglenden,1989,Nungshizenba,Indian National Congress,6293,5787,Alichiba
+Nagaland,26,Aonglenden,1987,Nungshizenba,Indian National Congress,3686,1265,M. Bendangnukshi
+Nagaland,26,Aonglenden,1982,S. C. Jamir,Indian National Congress,3212,904,Kilangmeren
+Nagaland,26,Aonglenden,1977,S. C. Jamir,United Democratic Front,2688,1102,I. Bendang
+Nagaland,27,Mokokchung Town,2023,Metsubo Jamir,Nationalist Democratic Progressive Party,5318,3911,Alem Jongshi
+Nagaland,27,Mokokchung Town,2018,Metsubo Jamir,Nationalist Democratic Progressive Party,2964,1004,C. Apok Jamir
+Nagaland,27,Mokokchung Town,2013,C. Apok Jamir,Indian National Congress,2229,47,Rosemtong
+Nagaland,27,Mokokchung Town,2008,C. Apok Jamir,Indian National Congress,2085,626,Aolepden
+Nagaland,27,Mokokchung Town,2003,Shri: Nungshizenba,Indian National Congress,1937,262,Shri: L. Nokzenketba
+Nagaland,27,Mokokchung Town,1998,Nungshizenba,Indian National Congress,0,,
+Nagaland,27,Mokokchung Town,1993,S. C. Jamir,Indian National Congress,4580,4494,Bendangtoshi
+Nagaland,27,Mokokchung Town,1989,S. C. Jamir,Indian National Congress,2017,1606,Takuyaba
+Nagaland,27,Mokokchung Town,1987,Imtimeren,Indian National Congress,861,77,Imkongmar
+Nagaland,27,Mokokchung Town,1982,Takuyaba,Naga National Democratic Party,535,82,I. Chuba
+Nagaland,27,Mokokchung Town,1977,Takuyaba,United Democratic Front,827,482,Koramoa Jamir
+Nagaland,28,Koridang,2026,Daochier L. Imchen,Bharatiya Janata Party (by-election),,,
+Nagaland,28,Koridang,2023,Imkong L. Imchen,Bharatiya Janata Party,8340,410,Maj. Toshikaba (Retd)
+Nagaland,28,Koridang,2018,Imkong L Imchen,Naga People's Front,7525,128,T Chalukumba Ao
+Nagaland,28,Koridang,2013,Imkong L. Imchen,Naga People's Front,11869,5735,T. Chalukumba Ao
+Nagaland,28,Koridang,2008,Imkong L. Imchen,Naga People's Front,10144,1197,T. Chenung Longchar
+Nagaland,28,Koridang,2003,Shri: Imkong Imchen,Independent,7258,364,Shri: T. Nokyu Longchar
+Nagaland,28,Koridang,1998,T. Nokyu Longchar,Indian National Congress,0,,
+Nagaland,28,Koridang,1993,T. Nokyu Longchar,Independent,3957,256,Alemwapang
+Nagaland,28,Koridang,1989,L. Nokzenketba,Indian National Congress,3574,707,Bendangtoshi
+Nagaland,28,Koridang,1987,Nokzenketba,Indian National Congress,3045,619,Bendangtoshi
+Nagaland,28,Koridang,1982,Nokzenketba,Independent,2025,70,Dalle Nomo
+Nagaland,28,Koridang,1977,Dalle Namo,United Democratic Front,2102,294,Akangtemjan
+Nagaland,29,Jangpetkong,2023,Temjenmenba,Nationalist Democratic Progressive Party,6238,2001,Imjongwati Longkumer
+Nagaland,29,Jangpetkong,2018,Longrineken,Bharatiya Janata Party,3615,276,E.T Sunup
+Nagaland,29,Jangpetkong,2013,Longrineken,Naga People's Front,3117,156,E.T. Sunup
+Nagaland,29,Jangpetkong,2008,I. Imkong,Indian National Congress,7721,2311,Longrineken
+Nagaland,29,Jangpetkong,2003,Shri: I. Imkong,Indian National Congress,6329,4832,Shri: Chubatemjen
+Nagaland,29,Jangpetkong,1998,I. Imkong,Indian National Congress,0,,
+Nagaland,29,Jangpetkong,1993,I. Imkong,Indian National Congress,6281,3777,Chubatemjen
+Nagaland,29,Jangpetkong,1989,Chubatemjen Ao,Indian National Congress,3201,467,I. Imkong
+Nagaland,29,Jangpetkong,1987,Chubatemjen A.,Indian National Congress,2516,751,Kiremwati
+Nagaland,29,Jangpetkong,1982,I. Imkong,Indian National Congress,3320,39,Imchalemba
+Nagaland,29,Jangpetkong,1977,Imchalemba,United Democratic Front,2044,309,Arienba
+Nagaland,30,Alongtaki,2023,Temjen Imna Along,Bharatiya Janata Party,9274,3748,J. Lanu Longchar
+Nagaland,30,Alongtaki,2018,Temjen Imna Along,Bharatiya Janata Party,5981,86,Dr. Benjongliba Aier
+Nagaland,30,Alongtaki,2013,Dr. Benjongliba,Naga People's Front,7087,1491,Moatoshi Longkumer
+Nagaland,30,Alongtaki,2008,Sakusangba,Naga People's Front,9521,3884,Tiameren Aier
+Nagaland,30,Alongtaki,2003,Shri: Tiameren,Bharatiya Janata Party,7423,2435,Shri: T. Saku Aier
+Nagaland,30,Alongtaki,1998,Tongpang Nungshi,Indian National Congress,0,,
+Nagaland,30,Alongtaki,1993,Tongpangnungshi,Independent,4605,1674,Tiameren
+Nagaland,30,Alongtaki,1989,Tiameren Imchen,Indian National Congress,3305,662,Imnanungsang
+Nagaland,30,Alongtaki,1987,Tiameren Imchen,Indian National Congress,2082,310,Aomeri
+Nagaland,30,Alongtaki,1982,Tiamaran,Independent,1769,72,Bandangtoshi
+Nagaland,30,Alongtaki,1977,Bendangtoshi,United Democratic Front,2156,440,Tiameren
+Nagaland,31,Akuluto,2023,Kazheto,Bharatiya Janata Party,0,,
+Nagaland,31,Akuluto,2018,Kazheto Kinimi,Bharatiya Janata Party,4844,735,K Khekaho Assumi
+Nagaland,31,Akuluto,2013,Khekaho,Indian National Congress,6070,1983,Kakheto
+Nagaland,31,Akuluto,2008,Kheto,Indian National Congress,7100,3215,Khetoho
+Nagaland,31,Akuluto,2003,Shri: Kheto,Naga People's Front,3318,540,Shri: Kakheto
+Nagaland,31,Akuluto,1998,Kakheto,Indian National Congress,0,,
+Nagaland,31,Akuluto,1993,Kakheto,Independent,2637,529,Khehoto
+Nagaland,31,Akuluto,1989,I. Khehoto Sema,Indian National Congress,2017,105,I. Vitokhe
+Nagaland,31,Akuluto,1987,I. Khehoto,Indian National Congress,1644,189,I. Vitokhe
+Nagaland,31,Akuluto,1982,Khehoto,Indian National Congress,1861,706,I. Vitokhe
+Nagaland,31,Akuluto,1977,Khehoto,Indian National Congress,1774,478,Hotolu
+Nagaland,32,Atoizu,2023,Picto,Nationalist Congress Party,8294,602,Er Kahuli Sema
+Nagaland,32,Atoizu,2018,Picto,Naga People's Front,7643,838,K.L. Chishi
+Nagaland,32,Atoizu,2013,Picto,Independent,8965,3284,Doshehe Y. Sema
+Nagaland,32,Atoizu,2008,Doshehe Y. Sema,Naga People's Front,8188,566,Mghato Achumi
+Nagaland,32,Atoizu,2003,Shri: Doshihe Y. Senia,Indian National Congress,3200,18,Shri: Kiyezhe
+Nagaland,32,Atoizu,1998,Doshehe-Y-Sema,Indian National Congress,0,,
+Nagaland,32,Atoizu,1993,Kiyez-He L. Chishi,Indian National Congress,5453,3830,Mihozhe
+Nagaland,32,Atoizu,1989,Kiyezhe (K. L. Chishi),Nagaland Peoples Conference,3016,177,Yeshito
+Nagaland,32,Atoizu,1987,K. L. Chishi,Indian National Congress,2847,126,N. Yeshito Chishi
+Nagaland,32,Atoizu,1982,Kiyezhe Chichi,Indian National Congress,1852,80,Khotoheo
+Nagaland,32,Atoizu,1977,Kiyezhe L. Chishi,United Democratic Front,2993,574,Khetoho
+Nagaland,33,Suruhuto,2023,S. Toiho Yeptho,Nationalist Congress Party,6919,69,H. Khehovi
+Nagaland,33,Suruhuto,2018,H Khehovi,Bharatiya Janata Party,10860,8559,Dr. Kaito Jakhalu
+Nagaland,33,Suruhuto,2013,Shetoyi,Naga People's Front,6952,405,Kiyezhe Aye
+Nagaland,33,Suruhuto,2008,Shetoyi,Independent,7053,796,Khutovi
+Nagaland,33,Suruhuto,2003,Shri: Khutovi,Independent,4209,1693,Shri: Kiyezhe Aye
+Nagaland,33,Suruhuto,1998,Kiyezhe Sema,Indian National Congress,0,,
+Nagaland,33,Suruhuto,1993,Kiyezhe,Indian National Congress,5608,2947,Vihoshe
+Nagaland,33,Suruhuto,1989,Khukivi Awomi,Nagaland Peoples Conference,3328,658,Kiyezhe
+Nagaland,33,Suruhuto,1987,Kiyezhe Sema,Indian National Congress,2677,6,Khukivi
+Nagaland,33,Suruhuto,1982,Kiyozhe,Independent,1608,193,Khukivi
+Nagaland,33,Suruhuto,1977,Kanito,Indian National Congress,2584,458,Pukhahe
+Nagaland,34,Aghunato,2023,G. Ikuto Zhimomi,Nationalist Democratic Progressive Party,7133,592,Hukiye N. Tissica
+Nagaland,34,Aghunato,2018,Pukhayi,Nationalist Democratic Progressive Party,6399,1421,Hukiye N Tissica
+Nagaland,34,Aghunato,2013,Pukhayi,Naga People's Front,6902,761,Hukiye
+Nagaland,34,Aghunato,2008,Tokheho,Indian National Congress,6997,774,Pukhayi
+Nagaland,34,Aghunato,2003,Shri: Tokheho,Indian National Congress,4363,755,Shri: Pukhai
+Nagaland,34,Aghunato,1998,Tokheho Yepthomi,Indian National Congress,0,,
+Nagaland,34,Aghunato,1993,Tokheho Yepthomi,Indian National Congress,3885,685,Tohevi
+Nagaland,34,Aghunato,1989,Pukhayi,Indian National Congress,2780,410,Nihokhe
+Nagaland,34,Aghunato,1987,K. Kihoto Hollohon,Indian National Congress,1872,175,Nihokhe
+Nagaland,34,Aghunato,1982,Kineto Hollehon,Indian National Congress,1980,637,Akato
+Nagaland,34,Aghunato,1977,Kihoto,United Democratic Front,3509,1757,Shetovi
+Nagaland,35,Zunheboto,2023,K. Tokugha Sukhalu,Nationalist Democratic Progressive Party,15921,12028,Akavi Sumi
+Nagaland,35,Zunheboto,2018,K. Tokugha Sukhalu,Nationalist Democratic Progressive Party,9430,2548,Hukavi Zhimomi
+Nagaland,35,Zunheboto,2013,S. Hukavi Zhimomi,Indian National Congress,6827,277,Dr. K.C. Nihoshe
+Nagaland,35,Zunheboto,2008,Dr. K.C. Nihoshe,Independent,9592,1189,S. Hukavi Zhimomi
+Nagaland,35,Zunheboto,2003,Shri: Hukavi,Nationalist Democratic Movement,4700,127,Shri: Kakheho
+Nagaland,35,Zunheboto,1998,Kakheho,Independent,5218,2773,Ghutoshe
+Nagaland,35,Zunheboto,1993,Khekiho,Independent,4810,2300,Tokheho Sema
+Nagaland,35,Zunheboto,1989,Takheho,Nagaland Peoples Conference,3187,22,Ghutoshe Sema
+Nagaland,35,Zunheboto,1987,Ghutoshe,Indian National Congress,2432,800,Tokheho
+Nagaland,35,Zunheboto,1982,Chutoshe,Indian National Congress,1757,382,Vihoto
+Nagaland,35,Zunheboto,1977,Ghutoshe,Indian National Congress,2514,881,Tokheho
+Nagaland,36,Satakha,2023,G. Kaito Aye,Nationalist Democratic Progressive Party,8875,1351,Zheito Chophy
+Nagaland,36,Satakha,2018,G. Kaito Aye,Janata Dal (United),6431,2543,Zheito Chophy
+Nagaland,36,Satakha,2013,G. Kaito,Naga People's Front,10873,7168,Vitoho Zhimomi
+Nagaland,36,Satakha,2008,G. Kaito,Naga People's Front,7621,1712,Inavi
+Nagaland,36,Satakha,2003,Shri: Kaito,Indian National Congress,3792,744,Shri: Kughavi
+Nagaland,36,Satakha,1998,Kaito,Indian National Congress,0,,
+Nagaland,36,Satakha,1993,G. Kughvi,Nagaland Peoples Council,2848,593,Asheto
+Nagaland,36,Satakha,1989,Hokheto Sema,Indian National Congress,3088,281,Kughavi
+Nagaland,36,Satakha,1987,Hokheto,Indian National Congress,2902,31,Kughavi
+Nagaland,36,Satakha,1982,Hokheto,Naga National Democratic Party,2324,296,Kaito
+Nagaland,36,Satakha,1977,Kaito,Indian National Congress,2824,13,Hokheto Sema
+Nagaland,37,Tyui,2023,Yanthungo Patton,Bharatiya Janata Party,16641,8841,Senchumo Lotha
+Nagaland,37,Tyui,2018,Yanthungo Patton,Bharatiya Janata Party,11709,3092,Yankithung Yanthan
+Nagaland,37,Tyui,2013,Y. Patton,Naga People's Front,11525,5540,Yankithung Yanthan
+Nagaland,37,Tyui,2008,Yanthungo,Bharatiya Janata Party,6172,837,Yankithung Yanthan
+Nagaland,37,Tyui,2003,Shri: Yankithung Yanthan,Indian National Congress,8108,2612,Shri: T.A. Ngullie
+Nagaland,37,Tyui,1998,T.C.K. Lotha,Indian National Congress,0,,
+Nagaland,37,Tyui,1993,T. A. Ngullie,Nagaland Peoples Council,5409,886,C. Yilumo Kithan
+Nagaland,37,Tyui,1989,T. A. Nguillie,Indian National Congress,4796,884,N. L. Odyuo
+Nagaland,37,Tyui,1987,N. L. Odyuo,Naga National Democratic Party,4254,622,T. A. Ngullie
+Nagaland,37,Tyui,1982,T. A. Noullio,Indian National Congress,3437,408,N. L. Odyuo
+Nagaland,37,Tyui,1977,T. A. Ngullie,Indian National Congress,2304,134,Nsemo Ovung
+Nagaland,38,Wokha,2023,Y. Mhonbemo Humtsoe,Nationalist Congress Party,15949,3061,Renponthung Ezung
+Nagaland,38,Wokha,2018,Dr. Chumben Murry,Naga People's Front,14870,8555,Y. Mhonbemo Humtsoe
+Nagaland,38,Wokha,2013,Dr. T.M. Lotha,Nationalist Congress Party,16401,1482,Dr. Chumben Murry
+Nagaland,38,Wokha,2008,Dr. Chumben Murry,Nationalist Congress Party,14181,5911,Dr. T.M. Lotha
+Nagaland,38,Wokha,2003,Dr. T.M. Lotha,Bharatiya Janata Party,8347,2592,Shri: A. Yentsao Odtuo
+Nagaland,38,Wokha,1998,John Lotha,Indian National Congress,0,,
+Nagaland,38,Wokha,1993,John Lotha,Indian National Congress,4386,205,Dr. T. Myinthungro Lotha
+Nagaland,38,Wokha,1989,T. Myingthungo Lotha,Nagaland Peoples Conference,5346,467,John Lotha
+Nagaland,38,Wokha,1987,John Lotha,Independent,3689,340,T. Myingthungo Lotha
+Nagaland,38,Wokha,1982,Mhao Lotha,Naga National Democratic Party,2693,118,Rainbow Ezung
+Nagaland,38,Wokha,1977,Rainbow Ezung,Independent,3199,457,Mhao Lotha
+Nagaland,39,Sanis,2023,Mhathung Yanthan,Nationalist Democratic Progressive Party,15076,9513,Senkathung Jami
+Nagaland,39,Sanis,2018,Mhathung Yanthan,Nationalist Democratic Progressive Party,10548,2992,Ramongo Lotha
+Nagaland,39,Sanis,2013,N. Thomas Lotha,Independent,6983,1570,Nkhao Lotha
+Nagaland,39,Sanis,2008,Ralanthung,Naga People's Front,5114,1077,T.L. Merry
+Nagaland,39,Sanis,2003,Shri: Nkhao Lotha,Naga People's Front,5168,37,Shri: Y. Sulanthung H. Lotha
+Nagaland,39,Sanis,1998,Thomas Ngullie,Indian National Congress,0,,
+Nagaland,39,Sanis,1993,Y. Sulanthung H. Lotha,Democratic Labour Party,3245,307,Nkhao Jami
+Nagaland,39,Sanis,1989,T. N. Ngullie,Indian National Congress,2960,302,Nkhao Lotha
+Nagaland,39,Sanis,1987,T. N. Ngullie,Indian National Congress,2715,157,Nkhoa
+Nagaland,39,Sanis,1982,T. N. Ngullio,Independent,3680,1415,Mhonohan Murry
+Nagaland,39,Sanis,1977,Mhonshan Murry,United Democratic Front,2434,152,T. N. Ngullie
+Nagaland,40,Bhandari,2023,Achumbemo Kikon,Naga People's Front,13867,3589,Mmhonlumo Kikon
+Nagaland,40,Bhandari,2018,Mmhonlumo Kikon,Bharatiya Janata Party,11205,312,Achumbemo Kikon
+Nagaland,40,Bhandari,2013,Mmhonlumo,Nationalist Congress Party,8183,254,Achumbemo Kikon
+Nagaland,40,Bhandari,2008,Wochumo Kithan,Naga People's Front,6059,1758,Mmhonlumo Kikon
+Nagaland,40,Bhandari,2003,Shri: E.T. Ezung,Nationalist Democratic Movement,5240,686,Shri: L. Yanthungo Patton
+Nagaland,40,Bhandari,1998,L. Yanthungo Patton,Indian National Congress,0,,
+Nagaland,40,Bhandari,1993,T. Kikon,Nagaland Peoples Council,3753,232,E. T. Ezung
+Nagaland,40,Bhandari,1989,E. T. Ezung,Indian National Congress,5071,882,T. Kikon
+Nagaland,40,Bhandari,1987,T. Kikon,Naga National Democratic Party,3698,92,E. T. Ezung
+Nagaland,40,Bhandari,1982,E. Thungohamo Ezung,Indian National Congress,3311,95,Tsenlamo Kikon
+Nagaland,40,Bhandari,1977,Tsenlamo Kikon,National Convention of Nagaland,2951,801,Mhondamo Kithan
+Nagaland,41,Tizit,2023,P. Paiwang Konyak,Bharatiya Janata Party,10428,4603,T. Thomas Konyak
+Nagaland,41,Tizit,2018,P. Paiwang Konyak,Bharatiya Janata Party,6981,2386,Y. Wangto Konyak
+Nagaland,41,Tizit,2013,P. Paiwang Konyak,Bharatiya Janata Party,7967,2976,Aloh
+Nagaland,41,Tizit,2008,Aloh,Indian National Congress,8463,2179,Tingkup
+Nagaland,41,Tizit,2003,Shri: N. Yeangphong,Naga People's Front,5387,1331,Shri: Aloh Wangham
+Nagaland,41,Tizit,1998,Tingkup,Indian National Congress,6000,247,Yeangphong
+Nagaland,41,Tizit,1993,B. Tingkap Wangnao,Indian National Congress,5308,707,Aloh
+Nagaland,41,Tizit,1989,Yeangphong,Nagaland Peoples Conference,5149,786,B. Tingkap Wangnao
+Nagaland,41,Tizit,1987,N. Yeangphong Konyak,Indian National Congress,5161,1787,B. Tingkap Wangnao
+Nagaland,41,Tizit,1982,N. Yeangphong Konyak,Indian National Congress,2334,680,P. K. Along
+Nagaland,41,Tizit,1977,P. K. Along,United Democratic Front,1632,216,Mankho
+Nagaland,42,Wakching,2023,W. Chingang Konyak,Nationalist Democratic Progressive Party,9166,2733,M. Honang Jess
+Nagaland,42,Wakching,2018,Shri. Y.M. Yollow Konyak,Naga People's Front,7808,1764,Shri. M.C. Konyak
+Nagaland,42,Wakching,2013,Y.M. Yolow,Independent,10063,1815,M.C. Konyak
+Nagaland,42,Wakching,2008,M.C. Konyak,Bharatiya Janata Party,7476,1263,Yona
+Nagaland,42,Wakching,2003,Shri: M.C. Konyak,Bharatiya Janata Party,5859,451,Shri: P. Enyei Konyak
+Nagaland,42,Wakching,1998,P. Enyei Konyak,Indian National Congress,0,,
+Nagaland,42,Wakching,1993,P. Enyei,Nagaland Peoples Council,7251,412,Chingwang Konyak
+Nagaland,42,Wakching,1989,Chingwang,Indian National Congress,4853,44,P. Enyei
+Nagaland,42,Wakching,1987,Chingwang,Indian National Congress,5151,1144,P. Enyei
+Nagaland,42,Wakching,1982,P. Ehyol,Indian National Congress,3123,977,A. Shangkem Konyak
+Nagaland,42,Wakching,1977,Chingwang Konyak,Indian National Congress,2397,157,P. Enyei
+Nagaland,43,Tapi,2023,Wangpang Konyak,Nationalist Democratic Progressive Party (by-election),,,
+Nagaland,43,Tapi,2023,Noke Wangnao,Nationalist Democratic Progressive Party,5864,82,Wanglem Konyak
+Nagaland,43,Tapi,2018,Noke,Nationalist Democratic Progressive Party,4284,1237,N. Aphoa Konyak
+Nagaland,43,Tapi,2013,Noke,Naga People's Front,6998,2679,Lanpha
+Nagaland,43,Tapi,2008,Lanpha,Indian National Congress,6941,984,Noke
+Nagaland,43,Tapi,2003,Shri: Noke,Naga People's Front,3328,177,Shri: Lanpha
+Nagaland,43,Tapi,1998,Bongnao,Indian National Congress,0,,
+Nagaland,43,Tapi,1993,Bongnao,Indian National Congress,4756,1211,Noke
+Nagaland,43,Tapi,1989,Noke,Nagaland Peoples Conference,2753,258,K. Tingnei K.
+Nagaland,43,Tapi,1987,Noke,Naga National Democratic Party,3125,929,M. L. Tongwang
+Nagaland,43,Tapi,1982,Noke,Naga National Democratic Party,3074,1279,Benja
+Nagaland,43,Tapi,1977,Noke,United Democratic Front,2600,1565,Hoka Konyak
+Nagaland,44,Phomching,2023,K Konngam Konyak,Bharatiya Janata Party,9803,2877,Pohwang Konyak
+Nagaland,44,Phomching,2018,Pohwang Konyak,Nationalist Democratic Progressive Party,6611,632,K. Konngam Konyak
+Nagaland,44,Phomching,2013,Pohwang,Naga People's Front,10499,2437,K. Konngam Konyak
+Nagaland,44,Phomching,2008,Kongam,Indian National Congress,8802,1029,Pohwang
+Nagaland,44,Phomching,2003,Shri: Kongam,Indian National Congress,9399,4558,Shri: Pohwang
+Nagaland,44,Phomching,1998,Kongam,Indian National Congress,0,,
+Nagaland,44,Phomching,1993,Konngam,Indian National Congress,7372,532,Pohwang
+Nagaland,44,Phomching,1989,Konngam,Indian National Congress,3940,3337,P. Pohwang K.
+Nagaland,44,Phomching,1987,P. Pohwang,Indian National Congress,4226,887,Konngam
+Nagaland,44,Phomching,1982,Pohwang,Naga National Democratic Party,3231,283,Konngam
+Nagaland,44,Phomching,1977,Pohwang,United Democratic Front,2170,438,Wanpen
+Nagaland,45,Tehok,2023,C.L. John,Nationalist Democratic Progressive Party,9232,7070,C. Kawang Konyak
+Nagaland,45,Tehok,2018,C.L John,Naga People's Front,7463,4556,Er C Kawang Konyak
+Nagaland,45,Tehok,2013,C.L. John,Naga People's Front,10917,7891,W. Wangyuh
+Nagaland,45,Tehok,2008,C.L. John,Naga People's Front,7829,1403,Shaboh
+Nagaland,45,Tehok,2003,Shri: W. Wangyuh,Indian National Congress,6748,2019,Shri: Noklem
+Nagaland,45,Tehok,1998,W. Wongyuh Konyak,Indian National Congress,0,,
+Nagaland,45,Tehok,1993,T. P. Manlem,Nagaland Peoples Council,9443,6622,Chennyeim
+Nagaland,45,Tehok,1989,C. Nocklem K.,Indian National Congress,4292,390,T. P. Manlem
+Nagaland,45,Tehok,1987,T. P. Manlem,Naga National Democratic Party,3382,140,C. Nocklem K.
+Nagaland,45,Tehok,1982,C. Nocklem Konyak,Indian National Congress,3827,239,T. P. Manlen Konyak
+Nagaland,45,Tehok,1977,Manlem,Independent,1782,204,Noklem
+Nagaland,46,Mon Town,2023,Y Mankhao Konyak,Nationalist Congress Party,10870,2611,Er. Cheong Konyak
+Nagaland,46,Mon Town,2018,N. Thongwang Konyak,Naga People's Front,5429,28,Y. Mankhao Konyak
+Nagaland,46,Mon Town,2013,N. Thongwang,Naga People's Front,6870,274,Y. Mankhao
+Nagaland,46,Mon Town,2008,Chingwang,Indian National Congress,10316,3180,N. Thongwang
+Nagaland,46,Mon Town,2003,Shri: Chingwang,Indian National Congress,5701,1441,Shri: S. Yokten
+Nagaland,46,Mon Town,1998,C. John,Independent,6988,341,N. Thongwang
+Nagaland,46,Mon Town,1993,S. Yokten,Indian National Congress,7212,1492,John
+Nagaland,46,Mon Town,1989,S. Yokten,Nagaland Peoples Conference,5248,67,John Konyak
+Nagaland,46,Mon Town,1987,S. Yokten,Indian National Congress,6492,3305,Tingnei K.
+Nagaland,46,Mon Town,1982,Yoktin Konyak,Independent,1981,560,Hoka
+Nagaland,46,Mon Town,1977,L. Metna,Independent,2386,1141,Chaying
+Nagaland,47,Aboi,2023,C. Manpon Konyak,Independent,6771,3524,Wangka Konyak
+Nagaland,47,Aboi,2018,Eshak Konyak,Naga People's Front,6036,905,Awan Konyak
+Nagaland,47,Aboi,2013,Eshak Konyak,Indian National Congress,4599,693,Nyeiwang
+Nagaland,47,Aboi,2008,Nyeiwang,Naga People's Front,5415,616,Eshak
+Nagaland,47,Aboi,2003,Shri: Nyeiwang,Naga People's Front,3721,766,Shri: Eshak
+Nagaland,47,Aboi,1998,Eyong Konyak,Indian National Congress,5452,3495,Howing
+Nagaland,47,Aboi,1993,W. Eyong,Nagaland Peoples Council,4632,1382,Nyeiwang
+Nagaland,47,Aboi,1989,Nyeiwang,Indian National Congress,3324,69,W. Eyung
+Nagaland,47,Aboi,1987,W. Eyung,Indian National Congress,2868,1313,Khumpei
+Nagaland,47,Aboi,1982,Eyong Konyak,Independent,2171,997,Khampeikkonyak
+Nagaland,47,Aboi,1977,A. Longnyiem,United Democratic Front,2573,735,Nyeiwang
+Nagaland,48,Moka,2023,A Nyamnyei Konyak,National People's Party,8857,556,Ee Pangteang
+Nagaland,48,Moka,2018,E. E. Pangteang,Naga People's Front,7684,148,K. Kiko Konyak
+Nagaland,48,Moka,2013,E.E. Pangteang,Naga People's Front,10649,4825,Longang
+Nagaland,48,Moka,2008,E.E. Pangteang,Naga People's Front,8256,2066,A. Nyiamnyei
+Nagaland,48,Moka,2003,Shri: E.E. Pangteang,Naga People's Front,5837,1555,Shri: A. Nyiamnyei
+Nagaland,48,Moka,1998,Nyiamnyei Konyak,Indian National Congress,0,,
+Nagaland,48,Moka,1993,A. Naymnyei,Indian National Congress,6684,1204,E. E. Pangteang
+Nagaland,48,Moka,1989,K. Kiko,Indian National Congress,5064,1895,Nyamnyei
+Nagaland,48,Moka,1987,A. Nyamnyei,Indian National Congress,3017,179,K. Kiko Konyak
+Nagaland,48,Moka,1982,A. Niamnyei Konyak,Naga National Democratic Party,2724,811,Kiko Konyak
+Nagaland,48,Moka,1977,Manwai Awang,Independent,2304,699,Pangtiang
+Nagaland,49,Tamlu,2023,B. Bangtick Phom,Independent,8646,694,B.S. Nganlang Phom
+Nagaland,49,Tamlu,2018,B. S. Nganlang Phom,Naga People's Front,6582,958,B. Phongshak Phom
+Nagaland,49,Tamlu,2013,B.S Nganlang,Janata Dal (United),7276,1878,Nyemli
+Nagaland,49,Tamlu,2008,P. Dako Phom,Independent,17860,4928,B.S. Nganlang
+Nagaland,49,Tamlu,2003,Shri: Nyemli Phom,Indian National Congress,9427,480,B. Bangtick
+Nagaland,49,Tamlu,1998,B. Phongshak Phom,Indian National Congress,15120,3288,Dr.O. Kongyan Phom
+Nagaland,49,Tamlu,1993,B. Phongshak Phom,Indian National Congress,14000,7561,H. Nyemli Phom
+Nagaland,49,Tamlu,1989,Pangjak S. Phom,Nagaland Peoples Conference,3501,336,Bamgtick Phom
+Nagaland,49,Tamlu,1987,Bangjakphom,Indian National Congress,3434,251,H. N. Yemliphom
+Nagaland,49,Tamlu,1982,Bangjak,Indian National Congress,4618,793,N. Wokshing Phom
+Nagaland,49,Tamlu,1977,Bangjak Phom,Independent,3441,1708,Ailong Phom
+Nagaland,50,Longleng,2023,A Pongshi Phom,Nationalist Congress Party,16908,5270,S. Pangnyu Phom
+Nagaland,50,Longleng,2018,S Pangnyu Phom,Bharatiya Janata Party,9987,1006,Y. B Angam Phom
+Nagaland,50,Longleng,2013,S. Pangnyu,Naga People's Front,13171,4235,T.L. Semdok
+Nagaland,50,Longleng,2008,S. Pangnyu Phom,Nationalist Congress Party,13535,2226,Er.T.L. Semdok
+Nagaland,50,Longleng,2003,Shri: Chenlom Phom,Janata Dal (United),8595,700,Shri: Pukyong Phom
+Nagaland,50,Longleng,1998,Shami Angh,Independent,11843,558,M. Chenlom Phom
+Nagaland,50,Longleng,1993,M. Chemlom Phom,Nagaland Peoples Council,11840,876,Bukehem
+Nagaland,50,Longleng,1989,Bukchem Phom,Nagaland Peoples Conference,5003,978,Chenlom Phom
+Nagaland,50,Longleng,1987,Chenlomphom,Indian National Congress,2736,488,Heongphom
+Nagaland,50,Longleng,1982,Chenlom,Naga National Democratic Party,4462,1790,Chingko
+Nagaland,50,Longleng,1977,Chenlom,United Democratic Front,2213,266,Chirgko
+Nagaland,51,Noksen,2023,Y. Lima Onen Chang,Republican Party of India (Athawale),5151,188,H. Chuba Chang
+Nagaland,51,Noksen,2018,C.M. Chang,Nationalist Democratic Progressive Party,4436,576,W. Chingmak Chang
+Nagaland,51,Noksen,2013,C.M. Chang,Naga People's Front,5602,1092,Lima Onen Chang
+Nagaland,51,Noksen,2008,H. Chuba,Indian National Congress,2988,83,C.M. Chang
+Nagaland,51,Noksen,2003,Shri: H. Chuba,Indian National Congress,4478,983,Shri: C.M. Chang
+Nagaland,51,Noksen,1998,H. Chuba Chang,Indian National Congress,4624,2583,Nokshang
+Nagaland,51,Noksen,1993,H. Chuba Chang,Indian National Congress,2838,514,C. Chongshen Chang
+Nagaland,51,Noksen,1989,C. Chongshen,Indian National Congress,3809,3197,S. Sao Chang
+Nagaland,51,Noksen,1987,C. Chongshen,Indian National Congress,2144,831,H. Chuba Chang
+Nagaland,51,Noksen,1982,C. Chingshem,Indian National Congress,2569,1274,I. L. Ghingmak
+Nagaland,51,Noksen,1977,C. Chongshen,Indian National Congress,1918,582,I. L. Chingmak
+Nagaland,52,Longkhim Chare,2023,Sethrongkyu,Bharatiya Janata Party,10187,1623,Muthingnyuba Sangtam
+Nagaland,52,Longkhim Chare,2018,Muthingnyuba Sangtam,Naga People's Front,9316,1848,A. Imtilemba Sangtam
+Nagaland,52,Longkhim Chare,2013,A. Imtilemba Sangtam,Nationalist Congress Party,7273,1459,Thrinimong
+Nagaland,52,Longkhim Chare,2008,S.K. Sangtam,Indian National Congress,7437,963,Imtilemba Sangtam
+Nagaland,52,Longkhim Chare,2003,Shri: Imtilemba,Bharatiya Janata Party,7211,243,Shri: S.K. Sangtam
+Nagaland,52,Longkhim Chare,1998,S.K. Sangtam,Indian National Congress,0,,
+Nagaland,52,Longkhim Chare,1993,S. Kyukhangba Sangtam,Indian National Congress,7302,2508,Thrinimongsangtam
+Nagaland,52,Longkhim Chare,1989,S. K. Sangtam,Indian National Congress,4831,1222,Thrinimong
+Nagaland,52,Longkhim Chare,1987,Thrinimong,Independent,2468,347,S. K. Sangtam
+Nagaland,52,Longkhim Chare,1982,Horangse Sangtam,Naga National Democratic Party,3215,133,T. Subengse Sangtam
+Nagaland,52,Longkhim Chare,1977,Horangse,Independent,2843,302,C. Thrinimong
+Nagaland,53,Tuensang Sadar-I,2023,P. Bashangmongba Chang,Bharatiya Janata Party,12638,5644,Toyang Chang
+Nagaland,53,Tuensang Sadar-I,2018,Toyang Chang,Naga People's Front,10087,3259,T. Mongko Chang
+Nagaland,53,Tuensang Sadar-I,2013,Toyang Changkong Chang,Independent,9534,2272,L. Elam Chang
+Nagaland,53,Tuensang Sadar-I,2008,P. Chuba,Indian National Congress,9230,5152,Nungsanglemba Chang
+Nagaland,53,Tuensang Sadar-I,2003,Shri: P. Chuba,Independent,5595,91,Shri: Nungsang
+Nagaland,53,Tuensang Sadar-I,1998,P. Chuba Chang,Independent,7017,1789,Changkong Chang
+Nagaland,53,Tuensang Sadar-I,1993,Changkong Chang,Indian National Congress,4918,1763,Kechingba
+Nagaland,53,Tuensang Sadar-I,1989,Chanskong,Indian National Congress,4222,1366,S. Khoney
+Nagaland,53,Tuensang Sadar-I,1987,Changkong,Indian National Congress,3489,1747,S. Khoney Chang
+Nagaland,53,Tuensang Sadar-I,1982,H. Saochung,Indian National Congress,3190,525,Chiten Sangtam
+Nagaland,53,Tuensang Sadar-I,1977,H. Sao Chang,Indian National Congress,1914,365,Chiten Sangtam
+Nagaland,54,Tuensang Sadar-II,2023,Imtichoba,Republican Party of India (Athawale),5514,400,K. Odibendang Chang
+Nagaland,54,Tuensang Sadar-II,2018,Kejong Chang,Naga People's Front,6204,1799,H Zungkum Chang
+Nagaland,54,Tuensang Sadar-II,2013,Kejong Chang,Naga People's Front,5268,569,I.N. Mongba
+Nagaland,54,Tuensang Sadar-II,2008,Kejong,Indian National Congress,7628,353,Rhakila
+Nagaland,54,Tuensang Sadar-II,2003,Shri: A. Lakiumong,Bharatiya Janata Party,4595,491,Shri: Wongto
+Nagaland,54,Tuensang Sadar-II,1998,Kijong Chang,Indian National Congress,4479,375,K. Imlong
+Nagaland,54,Tuensang Sadar-II,1993,K. Imlong,Nagaland Peoples Council,6411,2759,A. Lakiumong
+Nagaland,54,Tuensang Sadar-II,1989,Lakiumong,Nagaland Peoples Conference,3419,723,M. B. Yimkong
+Nagaland,54,Tuensang Sadar-II,1987,Lakiumong,Indian National Congress,2659,905,M. B. Vimkong
+Nagaland,54,Tuensang Sadar-II,1982,A. Lakimong Yimchunger,Indian National Congress,1866,383,Yanchu Chang
+Nagaland,54,Tuensang Sadar-II,1977,Tochi Hanso,Indian National Congress,1773,30,M. Yanchu-Chang
+Nagaland,55,Tobu,2023,Naiba Konyak,Lok Janshakti Party (Ram Vilas),10622,506,N. Bongkhao Konyak
+Nagaland,55,Tobu,2018,N. Bongkhao Konyak,Nationalist Democratic Progressive Party,9732,1741,Naiba Konyak
+Nagaland,55,Tobu,2013,Naiba,Naga People's Front,10118,2237,Bongkhao
+Nagaland,55,Tobu,2008,Naiba,Naga People's Front,10017,2841,Bongkhao
+Nagaland,55,Tobu,2003,Shri: K. Naiba Konyak,Naga People's Front,5792,593,Shri: A. Thongo Mukiano
+Nagaland,55,Tobu,1998,Sheakpong Konyak,Indian National Congress,0,,
+Nagaland,55,Tobu,1993,Pongchallenpa,Independent,5855,1888,S. Hongpe Konyak
+Nagaland,55,Tobu,1989,Neakba,Nagaland Peoples Conference,5636,2589,Pongchai
+Nagaland,55,Tobu,1987,A. Sopen,Naga National Democratic Party,3991,344,Shiakpong
+Nagaland,55,Tobu,1982,Shialpong Konyak,Indian National Congress,3325,454,Sopen Konyak
+Nagaland,55,Tobu,1977,Nuklo,United Democratic Front,2947,869,Sopen Konyak
+Nagaland,56,Noklak,2023,P. Longon,Nationalist Congress Party,8482,734,H. Haiying
+Nagaland,56,Noklak,2018,H. Haiying,Bharatiya Janata Party,5643,5,P. Longon
+Nagaland,56,Noklak,2013,P. Longon,Naga People's Front,9168,3305,H. Haiying
+Nagaland,56,Noklak,2008,P. Longon,Naga People's Front,7939,5772,Sedem
+Nagaland,56,Noklak,2003,Shri: P. Longon,Naga People's Front,5736,943,Shri: Sedem
+Nagaland,56,Noklak,1998,Sedem Khaming,Indian National Congress,0,,
+Nagaland,56,Noklak,1993,Sedem,Nagaland Peoples Council,3427,220,W. Chuba Khaim
+Nagaland,56,Noklak,1989,Sedem,Indian National Congress,2693,72,Tongthan
+Nagaland,56,Noklak,1987,Sedem Khaming,Naga National Democratic Party,1997,154,Tochi Hanso
+Nagaland,56,Noklak,1982,Thangpong,Naga National Democratic Party,1662,334,John
+Nagaland,56,Noklak,1977,Thangpong,United Democratic Front,1652,379,John
+Nagaland,57,Thonoknyu,2023,Benei M Lamthiu,National People's Party,10467,2328,S Heno Khiamniungan
+Nagaland,57,Thonoknyu,2018,L. Khumo Khiamniungan,National People's Party,8389,4044,S. Heno Khiamniungan
+Nagaland,57,Thonoknyu,2013,L. Khumo Khiamniungan,Nationalist Congress Party,7963,1307,S. Heno
+Nagaland,57,Thonoknyu,2008,S. Heno,Naga People's Front,5600,2168,Pongon
+Nagaland,57,Thonoknyu,2003,Shri: S. Heno,Nationalist Democratic Movement,4371,2129,Shri: N.L. Aimong
+Nagaland,57,Thonoknyu,1998,Shingnyu,Indian National Congress,3022,571,N.L. Aimong
+Nagaland,57,Thonoknyu,1993,T. Khongo,Nagaland Peoples Council,3206,262,Khisangmong
+Nagaland,57,Thonoknyu,1989,Khongo,Nagaland Peoples Conference,3123,296,P. Pongom
+Nagaland,57,Thonoknyu,1987,P. Pongom,Naga National Democratic Party,1793,253,Heno
+Nagaland,57,Thonoknyu,1982,P. Pongon,Naga National Democratic Party,2280,555,Khuno Khiamniongan
+Nagaland,57,Thonoknyu,1977,Pongom,Indian National Congress,1982,698,Pottu
+Nagaland,58,Shamator-Chessore,2023,S. Keoshu Yimchunger,Nationalist Democratic Progressive Party,9065,2295,R. Tohanba
+Nagaland,58,Shamator-Chessore,2018,Toshi Wungtung,Nationalist Democratic Progressive Party,4311,307,R. Tohanba
+Nagaland,58,Shamator-Chessore,2013,R. Tohanba,Naga People's Front,6602,2914,K. Yimso Yimchunger
+Nagaland,58,Shamator-Chessore,2008,R. Tohanba,Naga People's Front,9315,2393,K. Yamukam
+Nagaland,58,Shamator-Chessore,2003,Shri: K. Yamukam,Indian National Congress,4602,223,Shri: Zungkum
+Nagaland,58,Shamator-Chessore,1998,K. Yamakam,Indian National Congress,0,,
+Nagaland,58,Shamator-Chessore,1993,K. Yamakam,Indian National Congress,5121,1895,Y. Throngshi
+Nagaland,58,Shamator-Chessore,1989,Yamukum,Nagaland Peoples Conference,3816,681,K. Zungkum
+Nagaland,58,Shamator-Chessore,1987,K. Zungkum,Naga National Democratic Party,2189,284,Yamukum
+Nagaland,58,Shamator-Chessore,1982,K. Zungkum,Naga National Democratic Party,3255,731,Yamakan Kichan
+Nagaland,58,Shamator-Chessore,1977,K. Zungkum Yimchunger,United Democratic Front,2863,208,Yamakam Kicham
+Nagaland,59,Seyochung-Sitimi,2023,C. Kipili Sangtam,National People's Party,11694,732,V. Kashiho Sangtam
+Nagaland,59,Seyochung-Sitimi,2018,V. Kashiho Sangtam,Bharatiya Janata Party,9830,1162,C Kipili Sangtam
+Nagaland,59,Seyochung-Sitimi,2013,Shri. C. Kipili Sangtam,Naga People's Front,12507,3399,Shri. Tsasepi Sangtam
+Nagaland,59,Seyochung-Sitimi,2008,C. Kipili Sangtam,Independent,8054,1300,Sethricho Shihote
+Nagaland,59,Seyochung-Sitimi,2003,Shri: C. Kipili Sangtam,Nationalist Democratic Movement,10476,5536,Shri: S. Sethricho Sangtam
+Nagaland,59,Seyochung-Sitimi,1998,S. Sethricho,Indian National Congress,7337,528,Kipili
+Nagaland,59,Seyochung-Sitimi,1993,S. Seuhricho,Indian National Congress,6130,1259,C. Kipili
+Nagaland,59,Seyochung-Sitimi,1989,Sethricho,Indian National Congress,3732,739,Yopikyu
+Nagaland,59,Seyochung-Sitimi,1987,Yopikyu,Naga National Democratic Party,3695,878,Sethricho
+Nagaland,59,Seyochung-Sitimi,1982,Yopikyu Thongtsar,Naga National Democratic Party,3290,617,L. Kichingso
+Nagaland,59,Seyochung-Sitimi,1977,Yopikyu,United Democratic Front,3236,1292,Kheshito
+Nagaland,60,Pungro-Kiphire,2023,S. Kiusumew Yimchunger,Nationalist Democratic Progressive Party,16098,2291,T. Yangseo Sangtam
+Nagaland,60,Pungro-Kiphire,2018,T. Torechu,Naga People's Front,8056,473,T. Yangseo Sangtam
+Nagaland,60,Pungro-Kiphire,2013,Torechu,Naga People's Front,15894,4545,R. Tsapikiu Sangtam
+Nagaland,60,Pungro-Kiphire,2008,Torechu,Naga People's Front,13275,3967,R.L. Akamba
+Nagaland,60,Pungro-Kiphire,2003,Shri: T. Torochu,Bharatiya Janata Party,10246,1175,Shri: Tsepikiu
+Nagaland,60,Pungro-Kiphire,1998,R.L. Akamba,Indian National Congress,0,,
+Nagaland,60,Pungro-Kiphire,1993,R. L. Akamba,Indian National Congress,4891,205,R. Sapikiu
+Nagaland,60,Pungro-Kiphire,1989,T. Rothrong,Indian National Congress,3713,20,T. Porechw
+Nagaland,60,Pungro-Kiphire,1987,T. Rothrong,Indian National Congress,4732,348,T. Torechu
+Nagaland,60,Pungro-Kiphire,1982,T. Rothrong,Indian National Congress,2770,239,Torchu Yimchunger
+Nagaland,60,Pungro-Kiphire,1977,Kichingse,Independent,1620,78,T. Rothrong

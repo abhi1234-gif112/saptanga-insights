@@ -1,0 +1,214 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Himachal Pradesh,1,Churah,2022,Hans Raj,Bharatiya Janata Party,32095,2642,Yashwant Singh
+Himachal Pradesh,1,Churah,2017,Hans Raj,Bharatiya Janata Party,28293,4944,Surender Bhardwaj
+Himachal Pradesh,1,Churah,2012,Hans Raj,Bharatiya Janata Party,24978,2211,Surinder Bhardwaj
+Himachal Pradesh,2,Bharmour,2022,Dr. Janak Raj,Bharatiya Janata Party,30336,5172,Thakur Singh Bharmouri
+Himachal Pradesh,2,Bharmour,2017,Jia Lal,Bharatiya Janata Party,25744,7349,Thakur Singh Bharmouri
+Himachal Pradesh,2,Bharmour,2012,Thakur Singh Bharmouri,Indian National Congress,24751,3467,Jia Lal
+Himachal Pradesh,3,Chamba,2022,Neeraj Nayar,Indian National Congress,32783,7782,Neelam Nayyar
+Himachal Pradesh,3,Chamba,2017,Pawan Nayyar,Bharatiya Janata Party,26763,1879,Neeraj Nayar
+Himachal Pradesh,3,Chamba,2012,B. K. Chauhan,Bharatiya Janata Party,19714,1934,Pawan Nayyar
+Himachal Pradesh,4,Dalhousie,2022,D. S. Thakur,Bharatiya Janata Party,33488,9918,Asha Kumari
+Himachal Pradesh,4,Dalhousie,2017,Asha Kumari,Indian National Congress,24224,556,D. S. Thakur
+Himachal Pradesh,4,Dalhousie,2012,Asha Kumari,Indian National Congress,25541,7365,Renu
+Himachal Pradesh,5,Bhattiyat,2022,Kuldeep Singh Pathania,Indian National Congress,25989,1567,Bikram Singh Jaryal
+Himachal Pradesh,5,Bhattiyat,2017,Bikram Singh Jaryal,Bharatiya Janata Party,29119,6885,Kuldeep Singh Pathania
+Himachal Pradesh,5,Bhattiyat,2012,Bikram Singh Jaryal,Bharatiya Janata Party,18098,111,Kuldeep Singh Pathania
+Himachal Pradesh,6,Nurpur,2022,Ranbir Singh (Nikka),Bharatiya Janata Party,44132,18752,Ajay Mahajan
+Himachal Pradesh,6,Nurpur,2017,Rakesh Pathania,Bharatiya Janata Party,34871,6642,Ajay Mahajan
+Himachal Pradesh,6,Nurpur,2012,Ajay Mahajan,Indian National Congress,26546,3367,Rakesh Pathania
+Himachal Pradesh,7,Indora,2022,Malender Rajan,Indian National Congress,30797,2250,Reeta Devi
+Himachal Pradesh,7,Indora,2017,Reeta Devi,Bharatiya Janata Party,29213,1095,Kamal Kishore
+Himachal Pradesh,7,Indora,2012,Manohar Dhiman,Independent,21424,7369,Kamal Kishor
+Himachal Pradesh,8,Fatehpur,2022,Bhawani Singh Pathania,Indian National Congress,33238,7354,Rakesh Pathania
+Himachal Pradesh,8,Fatehpur,2017,Sujan Singh Pathania,Indian National Congress,18962,1284,Kripal Singh Parmar
+Himachal Pradesh,8,Fatehpur,2012,Sujan Singh Pathania,Indian National Congress,18662,7217,Baldev Thakur
+Himachal Pradesh,9,Jawali,2022,Chander Kumar,Indian National Congress,38243,3031,Sanjay Guleria
+Himachal Pradesh,9,Jawali,2017,Arjun Singh,Bharatiya Janata Party,36999,8213,Chander Kumar
+Himachal Pradesh,9,Jawali,2012,Neeraj Bharti,Indian National Congress,23798,4434,Arjan Singh
+Himachal Pradesh,10,Dehra,2024,Kamlesh Thakur,Indian National Congress (by-election),,,
+Himachal Pradesh,10,Dehra,2022,Hoshyar Singh,Independent,22997,3877,Dr. Rajesh Sharma
+Himachal Pradesh,10,Dehra,2017,Hoshyar Singh,Independent,24206,3914,Ravinder Singh Ravi
+Himachal Pradesh,10,Dehra,2012,Ravinder Singh,Bharatiya Janata Party,24463,15293,Yog Raj
+Himachal Pradesh,11,Jaswan-Pragpur,2022,Bikram Singh,Bharatiya Janata Party,22658,1789,Surinder Singh Mankotia
+Himachal Pradesh,11,Jaswan-Pragpur,2017,Bikram Singh,Bharatiya Janata Party,23583,1862,Surinder Singh Mankotia
+Himachal Pradesh,11,Jaswan-Pragpur,2012,Bikram Singh,Bharatiya Janata Party,22000,6093,Nikhil Rajour
+Himachal Pradesh,12,Jawalamukhi,2022,Sanjay Rattan,Indian National Congress,27827,6404,Ravinder Singh
+Himachal Pradesh,12,Jawalamukhi,2017,Ramesh Chand Dhawala,Bharatiya Janata Party,27914,6464,Sanjay Rattan
+Himachal Pradesh,12,Jawalamukhi,2012,Sanjay Rattan,Indian National Congress,24929,4025,Ramesh Chand
+Himachal Pradesh,13,Jaisinghpur,2022,Yadvinder Goma,Indian National Congress,28058,2696,Ravinder Kumar Dhiman
+Himachal Pradesh,13,Jaisinghpur,2017,Ravinder Kumar,Bharatiya Janata Party,29357,10710,Yadvinder Goma
+Himachal Pradesh,13,Jaisinghpur,2012,Yadvinder Goma,Indian National Congress,22233,9735,Atma Ram
+Himachal Pradesh,14,Sullah,2022,Vipin Singh Parmar,Bharatiya Janata Party,36670,7112,Jagjiwan Paul
+Himachal Pradesh,14,Sullah,2017,Vipin Singh Parmar,Bharatiya Janata Party,38173,10291,Jagjiwan Paul
+Himachal Pradesh,14,Sullah,2012,Jagjiwan Paul,Indian National Congress,32105,4428,Vipin Singh Parmar
+Himachal Pradesh,15,Nagrota,2022,R.S. Bali,Indian National Congress,42079,15892,Arun Kumar (Kuka)
+Himachal Pradesh,15,Nagrota,2017,Arun Kumar,Bharatiya Janata Party,32039,1000,G S Bali
+Himachal Pradesh,15,Nagrota,2012,G.S. Bali,Indian National Congress,23626,2743,Arun Kumar
+Himachal Pradesh,16,Kangra,2022,Pawan Kumar Kajal,Bharatiya Janata Party,35239,19834,Choudhary Surinder Kaku
+Himachal Pradesh,16,Kangra,2017,Pawan Kumar Kajal,Indian National Congress,25549,6208,Sanjay Chaudhary
+Himachal Pradesh,16,Kangra,2012,Pawan Kajal,Independent,14632,563,Choudhary Surender Kumar
+Himachal Pradesh,17,Shahpur,2022,Kewal Singh,Indian National Congress,36603,12243,Sarveen Choudhary
+Himachal Pradesh,17,Shahpur,2017,Sarveen Choudhary,Bharatiya Janata Party,23104,6147,Major (Ret.) Vijai Singh Mankotia
+Himachal Pradesh,17,Shahpur,2012,Sarveen,Bharatiya Janata Party,25487,3123,Vijai Singh
+Himachal Pradesh,18,Dharamshala,2024,Sudhir Sharma,Bharatiya Janata Party (by-election),,,
+Himachal Pradesh,18,Dharamshala,2022,Sudhir Sharma,Indian National Congress,27323,3285,Rakesh Choudhary
+Himachal Pradesh,18,Dharamshala,2017,Kishan Kapoor,Bharatiya Janata Party,26050,2997,Sudhir Sharma
+Himachal Pradesh,18,Dharamshala,2012,Sudhir Sharma,Indian National Congress,21241,5000,Kishan Kapoor
+Himachal Pradesh,19,Palampur,2022,Ashish Butail,Indian National Congress,30874,5328,Trilok Kapoor
+Himachal Pradesh,19,Palampur,2017,Ashish Butail,Indian National Congress,24252,4324,Indu Goswami
+Himachal Pradesh,19,Palampur,2012,Brij Behari Lal Butail,Indian National Congress,23341,9029,Parveen Kumar
+Himachal Pradesh,20,Baijnath,2022,Kishori Lal,Indian National Congress,29338,3446,Mulkh Raj Premi
+Himachal Pradesh,20,Baijnath,2017,Mulkh Raj,Bharatiya Janata Party,32102,12669,Kishori Lal
+Himachal Pradesh,20,Baijnath,2012,Kishori Lal,Indian National Congress,21878,6652,Mulkh Raj
+Himachal Pradesh,21,Lahaul and Spiti,2024,Anuradha Rana,Indian National Congress (by-election),,,
+Himachal Pradesh,21,Lahaul and Spiti,2022,Ravi Thakur,Indian National Congress,9948,1616,Dr. Ram Lal Markanda
+Himachal Pradesh,21,Lahaul and Spiti,2017,Dr. Ram Lal Markanda,Bharatiya Janata Party,7756,1478,Ravi Thakur
+Himachal Pradesh,21,Lahaul and Spiti,2012,Ravi Thakur,Indian National Congress,10187,3696,Dr Ram Lal Markanda
+Himachal Pradesh,22,Manali,2022,Bhuvneshwar Gaur,Indian National Congress,29892,2957,Govind Singh Thakur
+Himachal Pradesh,22,Manali,2017,Govind Singh Thakur,Bharatiya Janata Party,27173,3005,Hari Chand Sharma
+Himachal Pradesh,22,Manali,2012,Govind Singh Thakur,Bharatiya Janata Party,17645,3198,Bhuvneshwar Gaur
+Himachal Pradesh,23,Kullu,2022,Sunder Singh Thakur,Indian National Congress,30286,4103,Narotam Singh
+Himachal Pradesh,23,Kullu,2017,Sunder Singh Thakur,Indian National Congress,31423,1538,Maheshwar Singh
+Himachal Pradesh,23,Kullu,2012,Maheshwar Singh,Himachal Lokhit Party,18582,2985,Ram Singh
+Himachal Pradesh,24,Banjar,2022,Surender Shourie,Bharatiya Janata Party,25038,4334,Khimi Ram
+Himachal Pradesh,24,Banjar,2017,Surender Shourie,Bharatiya Janata Party,28007,3240,Aditya Vikram Singh
+Himachal Pradesh,24,Banjar,2012,Karan Singh,Indian National Congress,29622,9292,Khimi Ram
+Himachal Pradesh,25,Anni,2022,Lokender Kumar,Bharatiya Janata Party,24133,6778,Paras Ram
+Himachal Pradesh,25,Anni,2017,Kishori Lal,Bharatiya Janata Party,30559,5983,Paras Ram
+Himachal Pradesh,25,Anni,2012,Khub Ram,Indian National Congress,21664,1662,Kishori Lal
+Himachal Pradesh,26,Karsog,2022,Deep Raj,Bharatiya Janata Party,34512,10534,Mahesh Raj
+Himachal Pradesh,26,Karsog,2017,Hira Lal,Bharatiya Janata Party,22102,4830,Mansa Ram
+Himachal Pradesh,26,Karsog,2012,Mansa Ram,Indian National Congress,18978,4332,Hira Lal
+Himachal Pradesh,27,Sundernagar,2022,Rakesh Jamwal,Bharatiya Janata Party,29432,8125,Sohan Lal
+Himachal Pradesh,27,Sundernagar,2017,Rakesh Kumar,Bharatiya Janata Party,32545,9263,Sohan Lal
+Himachal Pradesh,27,Sundernagar,2012,Sohan Lal,Indian National Congress,24258,8990,Roop Singh
+Himachal Pradesh,28,Nachan,2022,Vinod Kumar,Bharatiya Janata Party,33200,8956,Naresh Kumar
+Himachal Pradesh,28,Nachan,2017,Vinod Kumar,Bharatiya Janata Party,38154,15896,Lal Singh Kaushal
+Himachal Pradesh,28,Nachan,2012,Vinod Kumar,Bharatiya Janata Party,22924,3031,Tek Chand Dogra
+Himachal Pradesh,29,Seraj,2022,Jai Ram Thakur,Bharatiya Janata Party,53562,38183,Chet Ram
+Himachal Pradesh,29,Seraj,2017,Jai Ram Thakur,Bharatiya Janata Party,35519,11254,Chet Ram
+Himachal Pradesh,29,Seraj,2012,Jai Ram Thakur,Bharatiya Janata Party,30837,5752,Tara Thakur
+Himachal Pradesh,30,Darang,2022,Puran Chand Thakur,Bharatiya Janata Party,36572,618,Kaul Singh
+Himachal Pradesh,30,Darang,2017,Jawahar Thakur,Bharatiya Janata Party,31392,6541,Kaul Singh
+Himachal Pradesh,30,Darang,2012,Kaul Singh,Indian National Congress,28325,2232,Jawahar Lal
+Himachal Pradesh,31,Jogindernagar,2022,Prakash Rana,Bharatiya Janata Party,33782,4339,Thakur Surender Paul
+Himachal Pradesh,31,Jogindernagar,2017,Prakash Rana,Independent,31214,6635,Gulab Singh Thakur
+Himachal Pradesh,31,Jogindernagar,2012,Gulab Singh Thakur,Bharatiya Janata Party,30092,5916,Thakur Surender Pal
+Himachal Pradesh,32,Dharampur,2022,Chander Shekhar,Indian National Congress,31063,3026,Rajat Thakur
+Himachal Pradesh,32,Dharampur,2017,Mahender Singh,Bharatiya Janata Party,27931,11964,Chandershekhar
+Himachal Pradesh,32,Dharampur,2012,Mahender Singh,Bharatiya Janata Party,24029,1041,Chander Shekhar
+Himachal Pradesh,33,Mandi,2022,Anil Sharma,Bharatiya Janata Party,31303,10006,Champa Thakur
+Himachal Pradesh,33,Mandi,2017,Anil Sharma,Bharatiya Janata Party,31282,10257,Champa Thakur
+Himachal Pradesh,33,Mandi,2012,Anil Kumar,Indian National Congress,20866,3930,Durga Dutt
+Himachal Pradesh,34,Balh,2022,Inder Singh,Bharatiya Janata Party,31792,1307,Prakash Chaudhary
+Himachal Pradesh,34,Balh,2017,Inder Singh,Bharatiya Janata Party,34704,12811,Prakash Chaudhary
+Himachal Pradesh,34,Balh,2012,Prakash Chaudhary,Indian National Congress,20043,3116,Inder Singh
+Himachal Pradesh,35,Sarkaghat,2022,Dalip Thakur,Bharatiya Janata Party,27346,1807,Pawan Kumar
+Himachal Pradesh,35,Sarkaghat,2017,Inder Singh,Bharatiya Janata Party,30705,9302,Pawan Kumar
+Himachal Pradesh,35,Sarkaghat,2012,Inder Singh,Bharatiya Janata Party,26722,2204,Rangila Ram Rao
+Himachal Pradesh,36,Bhoranj,2022,Suresh Kumar,Indian National Congress,24779,60,Dr. Anil Dhiman
+Himachal Pradesh,36,Bhoranj,2017,Kamlesh Kumari,Bharatiya Janata Party,27961,6892,Suresh Kumar
+Himachal Pradesh,36,Bhoranj,2012,Ishwar Dass Dhiman,Bharatiya Janata Party,27323,10415,Ramesh Chand
+Himachal Pradesh,37,Sujanpur,2024,Ranjit Singh,Indian National Congress (by-election),,,
+Himachal Pradesh,37,Sujanpur,2022,Rajinder Rana,Indian National Congress,27679,399,Ranjit Singh Rana
+Himachal Pradesh,37,Sujanpur,2017,Rajinder Rana,Indian National Congress,25288,1919,Prem Kumar Dhumal
+Himachal Pradesh,37,Sujanpur,2012,Rajinder Singh,Independent,24674,14166,Anita Verma
+Himachal Pradesh,38,Hamirpur,2024,Ashish Sharma,Bharatiya Janata Party (by-election),,,
+Himachal Pradesh,38,Hamirpur,2022,Ashish Sharma,Independent,25916,12899,Dr. Pushpinder Verma
+Himachal Pradesh,38,Hamirpur,2017,Narinder Thakur,Bharatiya Janata Party,25854,7231,Kuldeep Singh Pathania
+Himachal Pradesh,38,Hamirpur,2012,Prem Kumar Dhumal,Bharatiya Janata Party,25567,9302,Narinder Thakur
+Himachal Pradesh,39,Barsar,2024,Inder Dutt Lakhanpal,Bharatiya Janata Party (by-election),,,
+Himachal Pradesh,39,Barsar,2022,Inder Dutt Lakhanpal,Indian National Congress,30293,13792,Maya Sharma
+Himachal Pradesh,39,Barsar,2017,Inder Dutt Lakhanpal,Indian National Congress,25679,439,Baldev Sharma
+Himachal Pradesh,39,Barsar,2012,Inder Dutt Lakhanpal,Indian National Congress,26041,2658,Baldev Sharma
+Himachal Pradesh,40,Nadaun,2022,Sukhvinder Singh Sukhu,Indian National Congress,36142,3363,Vijay Agnihotri
+Himachal Pradesh,40,Nadaun,2017,Sukhvinder Singh Sukhu,Indian National Congress,30980,2349,Vijay Agnihotri
+Himachal Pradesh,40,Nadaun,2012,Vijay Agnihotri,Bharatiya Janata Party,31305,6750,Sukhvinder Singh Sukhu
+Himachal Pradesh,41,Chintpurni,2022,Sudarshan Singh Babloo,Indian National Congress,32712,4858,Balbir Singh
+Himachal Pradesh,41,Chintpurni,2017,Balbir Singh,Bharatiya Janata Party,32488,8579,Kuldip Kumar
+Himachal Pradesh,41,Chintpurni,2012,Kuldip Kumar,Indian National Congress,23720,438,Balbir Singh
+Himachal Pradesh,42,Gagret,2024,Rakesh Kalia,Indian National Congress (by-election),,,
+Himachal Pradesh,42,Gagret,2022,Chaitanya Sharma,Indian National Congress,40767,15685,Rajesh Thakur
+Himachal Pradesh,42,Gagret,2017,Rajesh Thakur,Bharatiya Janata Party,33977,9320,Rakesh Kalia
+Himachal Pradesh,42,Gagret,2012,Rakesh Kalia,Indian National Congress,23581,4897,Sushil Kumar Kalia
+Himachal Pradesh,43,Haroli,2022,Mukesh Agnihotri,Indian National Congress,38652,9148,Ram Kumar
+Himachal Pradesh,43,Haroli,2017,Mukesh Agnihotri,Indian National Congress,35095,7377,Ram Kumar
+Himachal Pradesh,43,Haroli,2012,Mukesh Agnihotri,Indian National Congress,28875,5172,Prof. Ram Kumar
+Himachal Pradesh,44,Una,2022,Satpal Singh Satti,Bharatiya Janata Party,33974,1736,Satpal Singh Raizada
+Himachal Pradesh,44,Una,2017,Satpal Singh Raizada,Indian National Congress,31360,3196,Satpal Singh Satti
+Himachal Pradesh,44,Una,2012,Sat Pal Singh Satti,Bharatiya Janata Party,26835,4746,Satpal Singh Raizada
+Himachal Pradesh,45,Kutlehar,2024,Vivek Sharma,Indian National Congress (by-election),,,
+Himachal Pradesh,45,Kutlehar,2022,Davinder Kumar Bhutto,Indian National Congress,36636,7579,Virender Kanwar
+Himachal Pradesh,45,Kutlehar,2017,Virender Kanwar,Bharatiya Janata Party,31101,5606,Vivek Sharma
+Himachal Pradesh,45,Kutlehar,2012,Virender Kanwar,Bharatiya Janata Party,26028,1692,Ram Dass
+Himachal Pradesh,46,Jhanduta,2022,Jeet Ram Katwal,Bharatiya Janata Party,28268,5799,Vivek Kumar
+Himachal Pradesh,46,Jhanduta,2017,Jeet Ram Katwal,Bharatiya Janata Party,29030,4962,Beeru Ram Kishore
+Himachal Pradesh,46,Jhanduta,2012,Rikhi Ram Kondal,Bharatiya Janata Party,22941,1199,Dr. Beeru Ram Kishore
+Himachal Pradesh,47,Ghumarwin,2022,Rajesh Dharmani,Indian National Congress,35378,5611,Rajinder Garg
+Himachal Pradesh,47,Ghumarwin,2017,Rajinder Garg,Bharatiya Janata Party,34846,10435,Rajesh Dharmani
+Himachal Pradesh,47,Ghumarwin,2012,Rajesh Dharmani,Indian National Congress,22672,3208,Rajinder Garg
+Himachal Pradesh,48,Bilaspur,2022,Trilok Jamwal,Bharatiya Janata Party,30988,276,Bumber Thakur
+Himachal Pradesh,48,Bilaspur,2017,Subhash Thakur,Bharatiya Janata Party,31547,6862,Bumber Thakur
+Himachal Pradesh,48,Bilaspur,2012,Bumber Thakur,Indian National Congress,24347,5141,Suresh Chandel
+Himachal Pradesh,49,Sri Naina Deviji,2022,Randhir Sharma,Bharatiya Janata Party,29403,171,Ram Lal Thakur
+Himachal Pradesh,49,Sri Naina Deviji,2017,Ram Lal Thakur,Indian National Congress,28119,1042,Randhir Sharma
+Himachal Pradesh,49,Sri Naina Deviji,2012,Randhir Sharma,Bharatiya Janata Party,24598,1385,Ram Lal Thakur
+Himachal Pradesh,50,Arki,2022,Sanjay,Indian National Congress,30897,4822,Rajender
+Himachal Pradesh,50,Arki,2017,Virbhadra Singh,Indian National Congress,34499,6051,Rattan Singh Pal
+Himachal Pradesh,50,Arki,2012,Govind Ram Sharma,Bharatiya Janata Party,17211,2075,Sanjay
+Himachal Pradesh,51,Nalagarh,2024,Hardeep Singh Bawa,Indian National Congress (by-election),,,
+Himachal Pradesh,51,Nalagarh,2022,K. L. Thakur,Independent,33427,13264,Hardeep Singh Bawa
+Himachal Pradesh,51,Nalagarh,2017,Lakhvinder Singh Rana,Indian National Congress,25872,1242,K. L. Thakur
+Himachal Pradesh,51,Nalagarh,2012,Krishan Lal Thakur,Bharatiya Janata Party,35341,9308,Lakhvinder Singh Rana
+Himachal Pradesh,52,Doon,2022,Ram Kumar,Indian National Congress,32038,6811,Paramjeet Singh Pammi
+Himachal Pradesh,52,Doon,2017,Paramjeet Singh,Bharatiya Janata Party,29701,4319,Ram Kumar
+Himachal Pradesh,52,Doon,2012,Ram Kumar,Indian National Congress,15520,3830,Darshan Singh
+Himachal Pradesh,53,Solan,2022,Dhani Ram Shandil,Indian National Congress,30089,3858,Rajesh Kashyap
+Himachal Pradesh,53,Solan,2017,Dr. (Col.) Dhani Ram Shandil,Indian National Congress,26200,671,Rajesh Kashyap
+Himachal Pradesh,53,Solan,2012,Dhani Ram Shandil,Indian National Congress,24250,4472,Kumari Sheela
+Himachal Pradesh,54,Kasauli,2022,Vinod Sultanpuri,Indian National Congress,28200,6768,Rajiv Saizal
+Himachal Pradesh,54,Kasauli,2017,Rajiv Saizal,Bharatiya Janata Party,23656,442,Vinod Sultanpuri
+Himachal Pradesh,54,Kasauli,2012,Rajiv Saizal,Bharatiya Janata Party,19960,24,Vinod Sultanpuri
+Himachal Pradesh,55,Pachhad,2022,Reena,Bharatiya Janata Party,21215,3857,Dayal Pyari
+Himachal Pradesh,55,Pachhad,2017,Suresh Kumar Kashyap,Bharatiya Janata Party,30243,6427,Gangu Ram Musafir
+Himachal Pradesh,55,Pachhad,2012,Suresh Kumar,Bharatiya Janata Party,25488,2625,Gangu Ram Musafir
+Himachal Pradesh,56,Nahan,2022,Ajay Solanki,Indian National Congress,35291,1639,Dr. Rajeev Bindal
+Himachal Pradesh,56,Nahan,2017,Dr. Rajeev Bindal,Bharatiya Janata Party,31563,3990,Ajay Solankey
+Himachal Pradesh,56,Nahan,2012,Rajeev Bindal,Bharatiya Janata Party,25459,12824,Kush Parmar
+Himachal Pradesh,57,Sri Renukaji,2022,Vinay Kumar,Indian National Congress,28642,860,Narain Singh
+Himachal Pradesh,57,Sri Renukaji,2017,Vinay Kumar,Indian National Congress,22028,5160,Balbir Singh
+Himachal Pradesh,57,Sri Renukaji,2012,Vinay Kumar,Indian National Congress,21332,655,Hirdaya Ram
+Himachal Pradesh,58,Paonta Sahib,2022,Sukh Ram Chaudhary,Bharatiya Janata Party,31008,8596,Kirnesh Jung
+Himachal Pradesh,58,Paonta Sahib,2017,Sukh Ram,Bharatiya Janata Party,36011,12619,Kirnesh Jung
+Himachal Pradesh,58,Paonta Sahib,2012,Kirnesh Jung,Independent,23713,790,Sukh Ram
+Himachal Pradesh,59,Shillai,2022,Harshwardhan Chauhan,Indian National Congress,32093,382,Baldev Singh
+Himachal Pradesh,59,Shillai,2017,Harshwardhan Chauhan,Indian National Congress,29171,4125,Baldev Singh
+Himachal Pradesh,59,Shillai,2012,Baldev Singh Tomar,Bharatiya Janata Party,23455,1918,Harshwardhan Chauhan
+Himachal Pradesh,60,Chopal,2022,Sh. Balbir Singh Verma,Bharatiya Janata Party,25873,5033,Sh. Rajneesh Kimta
+Himachal Pradesh,60,Chopal,2017,Balbir Singh Verma,Bharatiya Janata Party,29537,4587,Dr. Subhash Chand Manglate
+Himachal Pradesh,60,Chopal,2012,Balbir Singh Verma,Independent,22056,647,Dr Subhash Chand Manglate
+Himachal Pradesh,61,Theog,2022,Kuldeep Singh Rathore,Indian National Congress,19447,5269,Ajay Shyam
+Himachal Pradesh,61,Theog,2017,Rakesh Singha,Communist Party of India (Marxist),24791,1983,Rakesh Verma
+Himachal Pradesh,61,Theog,2012,Vidya,Indian National Congress,21478,4276,Rakesh Verma
+Himachal Pradesh,62,Kasumpti,2022,Anirudh Singh,Indian National Congress,25759,8655,Suresh Bhardwaj
+Himachal Pradesh,62,Kasumpti,2017,Anirudh Singh,Indian National Congress,22061,9397,Vijay Jyoti
+Himachal Pradesh,62,Kasumpti,2012,Anirudh Singh,Indian National Congress,16929,9886,Prem Singh
+Himachal Pradesh,63,Shimla,2022,Harish Janartha,Indian National Congress,15803,3037,Sanjay Sood
+Himachal Pradesh,63,Shimla,2017,Suresh Bhardwaj,Bharatiya Janata Party,14012,1903,Harish Janartha
+Himachal Pradesh,63,Shimla,2012,Suresh Bhardwaj,Bharatiya Janata Party,11563,628,Harish
+Himachal Pradesh,64,Shimla Rural,2022,Vikramaditya Singh,Indian National Congress,35269,13860,Ravi Kumar Mehta
+Himachal Pradesh,64,Shimla Rural,2017,Vikramaditya Singh,Indian National Congress,28275,4880,Dr. Pramod Sharma
+Himachal Pradesh,64,Shimla Rural,2012,Virbhadra Singh,Indian National Congress,28892,20000,Ishwar Rohal
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,Rohit Thakur,Indian National Congress,31393,5069,Chetan Singh Bragta
+Himachal Pradesh,65,Jubbal-Kotkhai,2017,Narinder Bragta,Bharatiya Janata Party,27466,1062,Rohit Thakur
+Himachal Pradesh,65,Jubbal-Kotkhai,2012,Rohit Thakur,Indian National Congress,29219,9095,Narinder Bragta
+Himachal Pradesh,66,Rampur,2022,Nand Lal,Indian National Congress,28397,567,Kaul Singh
+Himachal Pradesh,66,Rampur,2017,Nand Lal,Indian National Congress,25730,4037,Prem Singh Daraik
+Himachal Pradesh,66,Rampur,2012,Nand Lal,Indian National Congress,27925,9471,Prem Singh Draik
+Himachal Pradesh,67,Rohru,2022,Mohan Lal Brakta,Indian National Congress,34327,19339,Shashi Bala
+Himachal Pradesh,67,Rohru,2017,Mohan Lal Brakta,Indian National Congress,29134,9408,Shashi Bala
+Himachal Pradesh,67,Rohru,2012,Mohan Lal Brakta,Indian National Congress,34465,28415,Balak Ram Negi.
+Himachal Pradesh,68,Kinnaur,2022,Jagat Singh Negi,Indian National Congress,20696,6964,Surat Negi
+Himachal Pradesh,68,Kinnaur,2017,Jagat Singh Negi,Indian National Congress,20029,120,Tejwant Singh Negi
+Himachal Pradesh,68,Kinnaur,2012,Jagat Singh Negi,Indian National Congress,20722,6288,Tejwant Singh Negi

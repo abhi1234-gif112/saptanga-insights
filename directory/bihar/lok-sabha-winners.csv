@@ -1,0 +1,583 @@
+state,seat,year,election,winner,party,votes,margin,runner_up
+Bihar,Araria,2024,general election,Pradeep Kumar Singh,Bharatiya Janata Party,600146,20094,Shahnawaz
+Bihar,Araria,2019,general election,Pradeep Kumar Singh,Bharatiya Janata Party,618434,137241,Sarfaraz Alam
+Bihar,Araria,2018,by-election,Sarfaraz Alam,Rashtriya Janata Dal,,,
+Bihar,Araria,2014,general election,Tasleem Uddin,Rashtriya Janata Dal,407978,146504,Pradeep Kumar Singh
+Bihar,Araria,2009,general election,Pradeep Kumar Singh,Bharatiya Janata Party,282742,22502,Zakir Hussain Khan
+Bihar,Araria,2004,general election,Sukdeo Paswan,Bharatiya Janata Party,216677,27744,Ramji Das Rishideo
+Bihar,Araria,1999,general election,Sukdeo Paswan,Rashtriya Janata Dal,308579,2169,Parmanand Rishidev
+Bihar,Araria,1998,general election,Ramje Das Rishideo,Bharatiya Janata Party,309233,33937,Geeta Devi
+Bihar,Araria,1996,general election,Sukdeo Paswan,Janata Dal,250263,48278,Ramji Rishideo
+Bihar,Araria,1991,general election,Sukdeo Paswan,Janata Dal,292887,170994,Sukha Paswan
+Bihar,Araria,1989,general election,Sukdeo Paswan,Janata Dal,245693,72655,Dumar Lal Bhitha
+Bihar,Araria,1984,general election,Doomar Lal Baitha,Indian National Congress,294582,198886,Mahendra Nasardar
+Bihar,Araria,1980,general election,Dumar Lal Baitha,Indian National Congress (I),189309,62824,Nawal Kishore Bharti
+Bihar,Araria,1977,general election,Mahendra Narayan Sardar,Janata Party (Bharatiya Lok Dal symbol),221829,108534,Dumar Lal Baitha
+Bihar,Araria,1971,general election,Tul Mohan Ram,Indian National Congress,134162,83185,Dumar Lal Baitha
+Bihar,Araria,1967,general election,T. M. Ram,Indian National Congress,119954,70649,J. Ram
+Bihar,Arrah,2024,general election,Sudama Prasad,Communist Party of India (Marxist-Leninist) Liberation,529382,59808,R. K. Singh
+Bihar,Arrah,2019,general election,R. K. Singh,Bharatiya Janata Party,566480,147285,Raju Yadav
+Bihar,Arrah,2014,general election,Raj Kumar Singh,Bharatiya Janata Party,391074,135870,Sribhagwan Singh Kushwaha
+Bihar,Arrah,2009,general election,Meena Singh,Janata Dal (United),212726,74720,Rama Kishore Singh
+Bihar,Arrah,2004,general election,Kanti Singh,Rashtriya Janata Dal,299422,149743,Ram Naresh Ram
+Bihar,Arrah,1999,general election,Ram Prasad Singh,Rashtriya Janata Dal,264140,92282,H P Singh
+Bihar,Arrah,1998,general election,H.P. Singh,Samata Party,286286,58164,Chandra Deo Prasad Verma
+Bihar,Arrah,1996,general election,Chandra Deo Prasad Verma,Janata Dal,192046,41041,Ram Prasad Singh
+Bihar,Arrah,1991,general election,Ram Lakhan Singh Yadav,Janata Dal,275320,55348,Surajdeo Singh
+Bihar,Arrah,1989,general election,Rameshwar Prasad,Indian Peoples Front,178211,16440,Tulsi Singh
+Bihar,Arrah,1984,general election,Bali Ram Bhagat,Indian National Congress,227206,154922,Noor Ahmad
+Bihar,Arrah,1980,general election,Chandradeo Prasad Verma,Janata Party (Secular),158533,8949,Imamul Hai Khan
+Bihar,Arrah,1977,general election,Chandradeo Prasad Verma,Janata Party (Bharatiya Lok Dal symbol),323913,210877,Baliram Bhagat
+Bihar,Aurangabad,2024,general election,Abhay Kumar Sinha,Rashtriya Janata Dal,465567,79111,Sushil Kumar Singh
+Bihar,Aurangabad,2019,general election,Sushil Kumar Singh,Bharatiya Janata Party,427721,70552,Upendra Prasad
+Bihar,Aurangabad,2014,general election,Sushil Kumar Singh,Bharatiya Janata Party,307941,66347,Nikhil Kumar
+Bihar,Aurangabad,2009,general election,Sushil Kumar Singh,Janata Dal (United),260153,72058,Shakil Ahmad Khan
+Bihar,Aurangabad,2004,general election,Nikhil Kumar,Indian National Congress,290009,7460,Sushil Kumar Singh
+Bihar,Aurangabad,1999,general election,Shyama Singh,Indian National Congress,317418,70416,Sushil Kumar Singh
+Bihar,Aurangabad,1998,general election,Sushil Kumar Singh,Samata Party,295449,86293,Virendra Kumar Singh
+Bihar,Aurangabad,1996,general election,Virendra Kumar Singh,Janata Dal,185761,23032,Satyendra Narayan Singh
+Bihar,Aurangabad,1991,general election,Ram Naresh Singh,Janata Dal,207642,52856,Satyendra Narain Sinha
+Bihar,Aurangabad,1989,general election,Ram Naresh Singh,Janata Dal,269493,57082,Shyama Singh
+Bihar,Aurangabad,1984,general election,Satyendra Narain Singh,Indian National Congress,277567,166035,Shankar Deyal Singh
+Bihar,Aurangabad,1980,general election,Satyendra Narain Singh,Janata Party,278361,174829,Sidhnath Singh
+Bihar,Aurangabad,1977,general election,Satyendra Narain Singh,Janata Party (Bharatiya Lok Dal symbol),251139,120447,Ram Swaroop Yadav
+Bihar,Aurangabad,1971,general election,Satyendra Narayan Sinha,Indian National Congress (Organisation),216647,91099,Mudrika Sinha
+Bihar,Aurangabad,1967,general election,M. Singh,Indian National Congress,96335,57679,M. Singh
+Bihar,Aurangabad,1962,general election,Lalita Rajya Laxmi,Swatantra Party,64552,9761,Ramesh Prasad Singh
+Bihar,Aurangabad,1961,by-election,R. P. Singh,Indian National Congress,,,
+Bihar,Aurangabad,1957,general election,Satyendra Narain Singh,Indian National Congress,89389,37486,Ramswarup Singh
+Bihar,Banka,2024,general election,Giridhari Yadav,Janata Dal (United),506678,103844,Jai Prakash Narayan Yadav
+Bihar,Banka,2019,general election,Giridhari Yadav,Janata Dal (United),477788,200532,Jai Prakash Narayan Yadav
+Bihar,Banka,2014,general election,Jai Prakash Narayan Yadav,Rashtriya Janata Dal,285150,10144,Putul Kumari
+Bihar,Banka,2010,by-election,Putul Kumari,Independent,,,
+Bihar,Banka,2009,general election,Digvijay Singh,Independent,185762,28716,Jai Prakesh Narain Yadav
+Bihar,Banka,2004,general election,Giridhari Yadav,Rashtriya Janata Dal,339880,4669,Digvijay Singh
+Bihar,Banka,1999,general election,Digvijay Singh,Janata Dal (United),233453,21408,Giridhari Yadav
+Bihar,Banka,1998,general election,Digvijay Singh,Samata Party,331660,11291,Giridhari Yadav
+Bihar,Banka,1996,general election,Giridhari Yadav,Janata Dal,276214,14715,Digvijay Singh
+Bihar,Banka,1991,general election,Pratap Singh,Janata Dal,241797,110387,Manorma Singh
+Bihar,Banka,1989,general election,Pratap Singh,Janata Dal,369771,216615,Manorman Singh
+Bihar,Banka,1986,by-election,M. Singh,Indian National Congress,,,
+Bihar,Banka,1985,by-election,C. Singh,Indian National Congress,,,
+Bihar,Banka,1984,general election,Manorma Singh,Indian National Congress,306703,151972,Janardan Yadav
+Bihar,Banka,1980,general election,Chandra Shekhar Singh,Indian National Congress (I),171781,76423,Limaye Madhu
+Bihar,Banka,1977,general election,Limaye Madhu,Janata Party (Bharatiya Lok Dal symbol),239550,160684,Chandra Shekhar Singh
+Bihar,Banka,1971,general election,Shiv Chandika Prasad,Indian National Congress,80017,11075,Vasudeo Yadav
+Bihar,Banka,1967,general election,B. S. Sharma,Bharatiya Jana Sangh,81297,17567,S. Devi
+Bihar,Banka,1962,general election,Shakuntala Devi,Indian National Congress,87359,37394,Kazi S.A. Matin
+Bihar,Banka,1957,general election,Shakuntala Devi,Indian National Congress,78857,54659,Rajeshwar Prasad Chaudhury
+Bihar,Begusarai,2024,general election,Giriraj Singh,Bharatiya Janata Party,649331,81480,Abdhesh Kumar Roy
+Bihar,Begusarai,2019,general election,Giriraj Singh,Bharatiya Janata Party,692193,422217,Kanhaiya Kumar
+Bihar,Begusarai,2014,general election,Bhola Singh,Bharatiya Janata Party,428227,58335,Md. Tanveer Hassan
+Bihar,Begusarai,2009,general election,Dr. Monazir Hassan,Janata Dal (United),205680,40837,Shatrughna Prasad Singh
+Bihar,Begusarai,2004,general election,Rajiv Ranjan Singh,Janata Dal (United),301562,20491,Krishna Sahi
+Bihar,Begusarai,1999,general election,Rajo Singh,Indian National Congress,318244,19950,Shyam Sundar Singh
+Bihar,Begusarai,1998,general election,Rajo Singh,Indian National Congress,296475,52907,Krishana Sahi
+Bihar,Begusarai,1996,general election,Ramendra Kumar,Independent,282191,25924,Krishna Sahi
+Bihar,Begusarai,1991,general election,Krishna Sahi,Indian National Congress,343050,67946,Ram Badan Rai
+Bihar,Begusarai,1989,general election,Lalit Vijay Singh,Janata Dal,333570,74721,Krishna Sahi
+Bihar,Begusarai,1984,general election,Krishna Shahi,Indian National Congress,387165,281636,Kapil Deo Singh
+Bihar,Begusarai,1980,general election,Krishna Shahi,Indian National Congress (I),272234,172723,Shyam Nandan Mishra
+Bihar,Begusarai,1977,general election,Shyam Nandan Mishra,Janata Party (Bharatiya Lok Dal symbol),185382,35228,Tarkeshri Sinha
+Bihar,Begusarai,1971,general election,Shyamnandan Mishra,Indian National Congress (Organisation),134836,5462,Yogendra Sharma
+Bihar,Begusarai,1967,general election,Y. Sharma,Communist Party of India,180883,88702,M. P. Mishra
+Bihar,Begusarai,1962,general election,Mathura Prasad Mishra,Indian National Congress,105883,54720,Akhtar Hasmi
+Bihar,Begusarai,1957,general election,Mathura Prasad Mishra,Indian National Congress,113294,9220,Brahmadeo Pd. Singh
+Bihar,Bhagalpur,2024,general election,Ajay Kumar Mandal,Janata Dal (United),536031,104868,Ajeet Sharma
+Bihar,Bhagalpur,2019,general election,Ajay Kumar Mandal,Janata Dal (United),618254,277630,Shailesh Kumar alias Vulo Mandal
+Bihar,Bhagalpur,2014,general election,Shailesh Kumar Urph Bulo Mandal,Rashtriya Janata Dal,367623,9485,Syed Shahnawaz Hussain
+Bihar,Bhagalpur,2009,general election,Syed Shahnawaz Hussain,Bharatiya Janata Party,228384,55811,Shakuni Choudhary
+Bihar,Bhagalpur,2006,by-election,Syed Shahnawaz Husain,Bharatiya Janata Party,,,
+Bihar,Bhagalpur,2004,general election,Sushil Kumar Modi,Bharatiya Janata Party,345151,117853,Subodh Ray
+Bihar,Bhagalpur,1999,general election,Subodh Ray,Communist Party of India (Marxist),321159,45540,Prabhash Chandra Tiwari
+Bihar,Bhagalpur,1998,general election,Prabhas Chandra Tiwari,Bharatiya Janata Party,349463,91847,Chun Chun Prasad Yadav
+Bihar,Bhagalpur,1996,general election,Chunchun Prasad Yadav,Janata Dal,269927,53137,Prabhash Chandra Tiwari
+Bihar,Bhagalpur,1991,general election,Chunchun Pra. Yadav,Janata Dal,315292,168624,Sadanand Singh
+Bihar,Bhagalpur,1989,general election,Chun Chun Prasad Yadav,Janata Dal,547723,435398,Bhagwad Jha Azad
+Bihar,Bhagalpur,1984,general election,Bhagwat Jha Azad,Indian National Congress,228030,30485,Jagesar Mandal
+Bihar,Bhagalpur,1980,general election,Bhagwat Jha Azad,Indian National Congress (I),175995,76685,Jageshwar Mandal
+Bihar,Bhagalpur,1977,general election,Dr. Ramji Singh,Janata Party (Bharatiya Lok Dal symbol),304791,184718,Bhagwat Jha Azad
+Bihar,Bhagalpur,1971,general election,Bhagwat Jha Azad,Indian National Congress,146881,61039,Rameshwar Nath Tewari
+Bihar,Bhagalpur,1967,general election,B. J. Azad,Indian National Congress,110377,34814,R. Tewary
+Bihar,Bhagalpur,1962,general election,Bhagwat Jha Azad,Indian National Congress,100657,61129,Chhabi Nath Singh
+Bihar,Bhagalpur,1957,general election,Banarshi Prasad Jhunjhunwala,Indian National Congress,93315,49439,Chhabinath Singh
+Bihar,Bhagalpur Central (1951-52 seat),1951,general election,Banarshi Pd. Jhunjhunwala,Indian National Congress,67332,33390,
+Bihar,Bhagalpur Cum Purnea (1951-52 seat),1951,general election,Anup Lal Mehata,Indian National Congress,159358,,
+Bihar,Bhagalpur Cum Purnea (1951-52 seat),1951,general election,Kirai Mushahar,Socialist Party,129144,,
+Bihar,Bhagalpur South (1951-52 seat),1951,general election,Susama Sen,Indian National Congress,71979,26724,
+Bihar,Buxar,2024,general election,Sudhakar Singh,Rashtriya Janata Dal,438345,30091,Mithilesh Tiwari
+Bihar,Buxar,2019,general election,Ashwini Kumar Choubey,Bharatiya Janata Party,473053,117609,Jagadanand Singh
+Bihar,Buxar,2014,general election,Ashwini Kumar Choubey,Bharatiya Janata Party,319012,132338,Jagadanand Singh
+Bihar,Buxar,2009,general election,Jagada Nand Singh,Rashtriya Janata Dal,132614,2238,Lal Muni Choubey
+Bihar,Buxar,2004,general election,Lalmuni Chaubey,Bharatiya Janata Party,205980,54866,Dadan Singh
+Bihar,Buxar,1999,general election,Lal Muni Choubey,Bharatiya Janata Party,235968,11606,Shivanand Tiwary
+Bihar,Buxar,1998,general election,Lalmuni Chaubey,Bharatiya Janata Party,266961,84316,Udai Pratap Singh
+Bihar,Buxar,1996,general election,Lal Muni Choubey,Bharatiya Janata Party,265427,63764,Tej Narain Singh
+Bihar,Buxar,1991,general election,Tej Narain Singh,Communist Party of India,234088,66000,Kamal Singh
+Bihar,Buxar,1989,general election,Tej Narain Singh,Communist Party of India,212596,37322,Kamal Singh
+Bihar,Buxar,1984,general election,Kamla Kant Tiwari,Indian National Congress,207732,55702,Tej Narayan Singh
+Bihar,Buxar,1980,general election,K. K. Tiwari,Indian National Congress (I),133999,31724,Suraj Prasad
+Bihar,Buxar,1977,general election,Rama Nand Tiwary,Janata Party (Bharatiya Lok Dal symbol),286418,203713,Anant Prasad Sharma
+Bihar,Buxar,1971,general election,Anant Prasad Sharma,Indian National Congress,112541,30064,Ram Subhag Singh
+Bihar,Buxar,1967,general election,R. S. Singh,Indian National Congress,94032,34223,R. Singh
+Bihar,Buxar,1962,general election,Anant Prasad Sharma,Indian National Congress,97962,5516,Kamal Singh
+Bihar,Buxar,1957,general election,Kamal Singh,Independent,75441,7824,Hargovind Mishra
+Bihar,Darbhanga,2024,general election,Gopal Jee Thakur,Bharatiya Janata Party,566630,178156,Lalit Kumar Yadav
+Bihar,Darbhanga,2019,general election,Gopal Jee Thakur,Bharatiya Janata Party,586668,267979,Abdul Bari Siddiqui
+Bihar,Darbhanga,2014,general election,Kirti Azad,Bharatiya Janata Party,314949,35043,Md. Ali Ashraf Fatmi
+Bihar,Darbhanga,2009,general election,Kirti Azad,Bharatiya Janata Party,239268,46453,Md. Ali Ashraf Fatmi
+Bihar,Darbhanga,2004,general election,Md. Ali Ashraf Fatmi,Rashtriya Janata Dal,427672,143463,Kirti Azad
+Bihar,Darbhanga,1999,general election,Kirti Azad,Bharatiya Janata Party,395549,55548,Md Ali Ashraf Fatmi
+Bihar,Darbhanga,1998,general election,Md. Ali Asharaf Fatmi,Rashtriya Janata Dal,315503,36108,Tara Kant Jha
+Bihar,Darbhanga,1996,general election,Md. Ali Ashraf Fatmi,Janata Dal,321828,104021,Dhirendra Kumar Jha
+Bihar,Darbhanga,1991,general election,Md. Ali Asraf Fatmi,Janata Dal,318253,139978,Nagendra Jha
+Bihar,Darbhanga,1989,general election,Shakeeul Rahman,Janata Dal,356894,78457,Nagendra Jha (Baghant)
+Bihar,Darbhanga,1984,general election,Vijay Kumar Mishra,Lok Dal,224540,72167,Hari Nath Mishra
+Bihar,Darbhanga,1980,general election,Hari Nath Mishra,Indian National Congress (I),225584,58201,Hukmdeo Narayan Yadav
+Bihar,Darbhanga,1977,general election,Surendra Jha Suman,Janata Party (Bharatiya Lok Dal symbol),306857,212002,Radhanandan Jha
+Bihar,Darbhanga,1972,by-election,L. N. Misra,Indian National Congress,,,
+Bihar,Darbhanga,1971,general election,Vinoda Nand Jha,Indian National Congress,130263,57146,Surendra Jha Suman
+Bihar,Darbhanga,1967,general election,S. N. Sinha,Indian National Congress,143335,53073,D. Podar
+Bihar,Darbhanga,1962,general election,Shree Narayan Das,Indian National Congress,106979,60337,Harish Chandra Mishra
+Bihar,Darbhanga,1957,general election,Shree Narayan Dass,Indian National Congress,157710,,Abdul Jalil
+Bihar,Darbhanga,1957,general election,Rameshwar Sahu,Indian National Congress,0,,Abdul Jalil
+Bihar,Darbhanga Central (1951-52 seat),1951,general election,Shri Narayan Das,Indian National Congress,79435,48629,
+Bihar,Darbhanga Cum Bhagalpur (1951-52 seat),1951,general election,Lalit Narayan Misra,Indian National Congress,94414,42537,
+Bihar,Darbhanga East (1951-52 seat),1951,general election,Aniruydh Sinha,Indian National Congress,69944,22178,
+Bihar,Darbhanga North (1951-52 seat),1951,general election,Shyam Nandan Prasad,Indian National Congress,64314,8261,
+Bihar,Gaya,2024,general election,Jitan Ram Manjhi,Hindustani Awam Morcha (Secular),494960,101812,Kumar Sarvjeet
+Bihar,Gaya,2019,general election,Vijay Kumar,Janata Dal (United),467007,152426,Jitan Ram Manjhi
+Bihar,Gaya,2014,general election,Hari Manjhi,Bharatiya Janata Party,326230,115504,Ramji Manjhi
+Bihar,Gaya,2009,general election,Hari Manjhi,Bharatiya Janata Party,246255,62453,Ramji Manjhi
+Bihar,Gaya,2004,general election,Rajesh Kumar Manjhi,Rashtriya Janata Dal,464829,102934,Balbir Chand
+Bihar,Gaya,1999,general election,Ramji Manjhi,Bharatiya Janata Party,319530,20783,Rajesh Kumar
+Bihar,Gaya,1998,general election,Krishna Kumar Chaudhary,Bharatiya Janata Party,303225,37446,Bhagwati Devi
+Bihar,Gaya,1996,general election,Bhagwati Devi,Janata Dal,294084,59623,Krishna Kumar Choudhary
+Bihar,Gaya,1991,general election,Rajesh Kumar,Janata Dal,308077,53795,Jitan Ram Manjhi
+Bihar,Gaya,1989,general election,Inswar Chaudhary,Janata Dal,390200,252923,Janki Paswan
+Bihar,Gaya,1984,general election,Ram Swaroop Ram,Indian National Congress,234195,84435,Ishwar Chaudhary
+Bihar,Gaya,1980,general election,Ramswaroop Ram,Indian National Congress (I),148208,33927,Ishwar Chaudhary
+Bihar,Gaya,1977,general election,Ishwar Chaudhry,Janata Party (Bharatiya Lok Dal symbol),341000,248318,Mishri Sada
+Bihar,Gaya,1971,general election,Ishwar Choudhary,Bharatiya Jana Sangh,111038,7099,Suresh Kumar
+Bihar,Gaya,1967,general election,R. Das,Indian National Congress,70950,33988,S. Prasad
+Bihar,Gaya,1962,general election,Brajeshwar Prasad,Indian National Congress,69933,18798,K. Brijkishore Pd. Singh
+Bihar,Gaya,1957,general election,Brajshwar Prasad,Indian National Congress,57927,33269,Rameshwar Prasad Jadav
+Bihar,Gaya East (1951-52 seat),1951,general election,Brajeshwar Prasad,Indian National Congress,124524,,
+Bihar,Gaya East (1951-52 seat),1951,general election,Ramdhari Das,Indian National Congress,103069,,
+Bihar,Gaya North (1951-52 seat),1951,general election,Bigeshwar Missir,Socialist Party,55817,6770,
+Bihar,Gaya West (1951-52 seat),1951,general election,Satyandra Narain Singh,Indian National Congress,54758,5711,
+Bihar,Gopalganj,2024,general election,Dr. Alok Kumar Suman,Janata Dal (United),511866,127180,Prem Nath Chanchal alias Chanchal Paswan
+Bihar,Gopalganj,2019,general election,Dr. Alok Kumar Suman,Janata Dal (United),568150,286434,Surendra Ram
+Bihar,Gopalganj,2014,general election,Janak Ram,Bharatiya Janata Party,478773,286936,Dr. Jyoti Bharti
+Bihar,Gopalganj,2009,general election,Purnmasi Ram,Janata Dal (United),200024,42472,Anil Kumar
+Bihar,Gopalganj,2004,general election,Anirudh Prasad alias Sadhu Yadav,Rashtriya Janata Dal,336016,192919,Prabhu Dayal Singh
+Bihar,Gopalganj,1999,general election,Raghunath Jha,Janata Dal (United),365107,36124,Kali Prasad Pandey
+Bihar,Gopalganj,1998,general election,Abdul Ghafoor,Samata Party,322012,68605,Lal Babu Pd. Yadav
+Bihar,Gopalganj,1996,general election,Lal Babu Pd. Yadav,Janata Dal,298356,119496,Kali Prasad Pandey
+Bihar,Gopalganj,1991,general election,Abdul Ghafoor,Janata Dal,351243,112650,Kali Prasad Pandey
+Bihar,Gopalganj,1989,general election,Rajmangal Mishra,Janata Dal,429563,193921,Kali Prasad Panday
+Bihar,Gopalganj,1984,general election,Kali Prasad Pandey,Independent,287360,177092,Nagina Roy
+Bihar,Gopalganj,1980,general election,Nagina Rai,Indian National Congress (I),159823,63820,Dwarka Nath Tiwari
+Bihar,Gopalganj,1977,general election,Dwarikanath Tiwary,Janata Party (Bharatiya Lok Dal symbol),294466,172992,Abdul Ghafoor
+Bihar,Gopalganj,1971,general election,Dwarika Nath Tiwary,Indian National Congress,191101,80546,Sabha Pati Singh
+Bihar,Gopalganj,1967,general election,D. N. Tiwary,Indian National Congress,71957,3016,C. Singh
+Bihar,Gopalganj,1962,general election,Dwaika Nath Tiwari,Indian National Congress,96753,38617,Siya Bihari Saran
+Bihar,Gopalganj,1957,general election,Dr. Syed Mahmud,Indian National Congress,83520,48442,Siya Bihari Sharan
+Bihar,Hajipur,2024,general election,Chirag Paswan,Lok Janshakti Party (Ram Vilas),615718,170105,Shiv Chandra Ram
+Bihar,Hajipur,2019,general election,Pashu Pati Kumar Paras,Lok Jan Shakti Party,541310,205449,Shiv Chandra Ram
+Bihar,Hajipur,2014,general election,Ramvilas Paswan,Lok Jan Shakti Party,455652,225500,Sanjeev Prasad Toni
+Bihar,Hajipur,2009,general election,Ram Sundar Das,Janata Dal (United),246715,37954,Ram Vilas Paswan
+Bihar,Hajipur,2004,general election,Ram Vilas Paswan,Lok Jan Shakti Party,477495,237801,Chhedi Paswan
+Bihar,Hajipur,1999,general election,Ram Vilas Paswan,Janata Dal (United),434609,105504,Ramai Ram
+Bihar,Hajipur,1998,general election,Ram Vilas Paswan,Janata Dal,486350,177561,Ram Sunder Das
+Bihar,Hajipur,1996,general election,Ram Bilash Paswan,Janata Dal,387781,46231,Ram Sundar Das
+Bihar,Hajipur,1991,general election,Ram Sunder Das,Janata Dal,489105,367752,Dasai Choudhary
+Bihar,Hajipur,1989,general election,Ram Vilas Paswan,Janata Dal,615129,504448,Mahabir Paswan
+Bihar,Hajipur,1984,general election,Ram Ratan Ram,Indian National Congress,314725,51216,Ram Bilas Paswan
+Bihar,Hajipur,1980,general election,Ram Vilas Paswan,Janata Party (Secular),266428,145839,Medni Paswan
+Bihar,Hajipur,1977,general election,Ram Vilas Paswan,Janata Party (Bharatiya Lok Dal symbol),469007,424545,Baleshwar Ram
+Bihar,Hajipur,1971,general election,Digvijay Narain Singh,Indian National Congress (Organisation),142771,7084,Valmiki Chaudhary
+Bihar,Hajipur,1967,general election,V. Chaudhary,Indian National Congress,100645,28530,S. Rai
+Bihar,Hajipur,1962,general election,Rajeshwar Patel,Indian National Congress,104351,21850,Achhaibat Rai
+Bihar,Hajipur,1957,general election,Rajeshwar Patel,Indian National Congress,163476,,Ram Sundar Dass
+Bihar,Hajipur,1957,general election,Chandramani Lal Chaudhary,Indian National Congress,135135,,Ram Sundar Dass
+Bihar,Jahanabad,2024,general election,Surendra Prasad Yadav,Rashtriya Janata Dal,443035,142591,Chandeshwar Prasad
+Bihar,Jahanabad,2019,general election,Chandeshwar Prasad,Janata Dal (United),335584,1751,Surendra Prasad Yadav
+Bihar,Jahanabad,2014,general election,Dr. Arun Kumar,Rashtriya Lok Samta Party,322647,42340,Surendra Prasad Yadav
+Bihar,Jahanabad,2009,general election,Jagdish Sharma,Janata Dal (United),234769,21327,Surendra Prasad Yadav
+Bihar,Jahanabad,2004,general election,Ganesh Prasad Singh,Rashtriya Janata Dal,400063,46438,Arun Kumar
+Bihar,Jahanabad,1999,general election,Arun Kumar,Janata Dal (United),333332,17287,Surendra Prasad Yadav
+Bihar,Jahanabad,1998,general election,Surendra Prasad Yadav,Rashtriya Janata Dal,355322,58907,Arun Kumar
+Bihar,Jahanabad,1996,general election,Ramashraya Prasad Singh,Communist Party of India,281157,95650,Jagdish Sharma
+Bihar,Jahanabad,1991,general election,Ramramasharay Prasad Singh,Communist Party of India,332484,34991,Mahendra Prasad
+Bihar,Jahanabad,1989,general election,Ramashray Prasad Singh,Communist Party of India,286800,72901,Shyamnandan Mishra
+Bihar,Jahanabad,1984,general election,Ramasharay Pd. Singh,Communist Party of India,376640,30976,Mahendra Prasad
+Bihar,Jahanabad,1980,general election,Mahendara Prasad,Indian National Congress (I),231946,28142,Chandra Shekhar Singh
+Bihar,Jahanabad,1977,general election,Hari Lal Prasad Sinha,Janata Party (Bharatiya Lok Dal symbol),317954,250970,Chandrika Prasad Yadav
+Bihar,Jahanabad,1971,general election,Chandra Shekhar Sinha,Communist Party of India,163733,22418,Vivekanand Sharma
+Bihar,Jahanabad,1967,general election,C. S. Singh,Communist Party of India,112287,51412,S. Devi
+Bihar,Jahanabad,1962,general election,Satyabhama Devi,Indian National Congress,73893,34829,Chandra Shekhar Singh
+Bihar,Jamui,2024,general election,Arun Bharti,Lok Janshakti Party (Ram Vilas),509046,112482,Archana Kumari
+Bihar,Jamui,2019,general election,Chirag Kumar Paswan,Lok Jan Shakti Party,529134,241049,Bhudeo Choudhary
+Bihar,Jamui,2014,general election,Chirag Kumar Paswan,Lok Jan Shakti Party,285354,85947,Sudhansu Shekhar Bhaskar
+Bihar,Jamui,2009,general election,Bhudeo Choudhary,Janata Dal (United),178560,29797,Shyam Rajak
+Bihar,Jamui,1971,general election,Bhola Manjhi,Communist Party of India,162266,41129,Nayan Tara Das
+Bihar,Jamui,1967,general election,N. T. Das,Indian National Congress,127018,14852,B. Manjhi
+Bihar,Jamui,1962,general election,Nayantara Das,Indian National Congress,101440,45796,Rameshwar Prasad Verma
+Bihar,Jhanjharpur,2024,general election,Ramprit Mandal,Janata Dal (United),533032,184169,Suman Kumar Mahaseth
+Bihar,Jhanjharpur,2019,general election,Ramprit Mandal,Janata Dal (United),602391,322951,Gulab Yadav
+Bihar,Jhanjharpur,2014,general election,Birendra Kumar Chaudhary,Bharatiya Janata Party,335481,55408,Mangani Lal Mandal
+Bihar,Jhanjharpur,2009,general election,Mangani Lal Mandal,Janata Dal (United),265175,72709,Devendra Prasad Yadav
+Bihar,Jhanjharpur,2004,general election,Devendra Prasad Yadav,Rashtriya Janata Dal,323400,12835,Jagannath Mishra
+Bihar,Jhanjharpur,1999,general election,Devendra Prasad Yadav,Janata Dal (United),375852,127814,Surendra Prasad Yadav
+Bihar,Jhanjharpur,1998,general election,Surendra Prasad Yadav,Rashtriya Janata Dal,260700,37268,Jagdish N. Choudhary
+Bihar,Jhanjharpur,1996,general election,Devendra Prasad Yadav,Janata Dal,358396,78149,Dhanik Lal Mandal(Belha Wale)
+Bihar,Jhanjharpur,1991,general election,Devendra Prasad Yadav,Janata Dal,372785,130074,Jagdina Chaudhary
+Bihar,Jhanjharpur,1989,general election,Devandra Prassad Yadav,Janata Dal,339454,159336,Gauri Sankar Rajhans
+Bihar,Jhanjharpur,1984,general election,Gauri Shankar Rajhans,Indian National Congress,375745,205392,Dhanik Lal Mandal
+Bihar,Jhanjharpur,1980,general election,Dhanik Lal Mandal,Janata Party (Secular),202710,45483,Jagannath Mishra
+Bihar,Jhanjharpur,1977,general election,Dhanik Lal Mandal,Janata Party (Bharatiya Lok Dal symbol),305554,157481,Jagannath Mishra
+Bihar,Karakat,2024,general election,Raja Ram Singh Father-Late Dipan Singh,Communist Party of India (Marxist-Leninist) Liberation,380581,105858,Pawan Singh
+Bihar,Karakat,2019,general election,Mahabali Singh,Janata Dal (United),398408,84542,Upendra Kushwaha
+Bihar,Karakat,2014,general election,Upendra Kushwaha,Rashtriya Lok Samta Party,338892,105241,Kanti Singh
+Bihar,Karakat,2009,general election,Mahabali Singh,Janata Dal (United),196946,20483,Kanti Singh
+Bihar,Katihar,2024,general election,Tariq Anwar,Indian National Congress,567092,49863,Dulal Chandra Goswami
+Bihar,Katihar,2019,general election,Dulal Chandra Goswami,Janata Dal (United),559423,57203,Tariq Anwar
+Bihar,Katihar,2014,general election,Tariq Anwar,Nationalist Congress Party,431292,114740,Nikhil Kumar Choudhary
+Bihar,Katihar,2009,general election,Nikhil Kumar Choudhary,Bharatiya Janata Party,269834,14015,Shah Tariq Anwar
+Bihar,Katihar,2004,general election,Nikhil Kumar Choudhary,Bharatiya Janata Party,288922,2565,Shah Tariq Anwar
+Bihar,Katihar,1999,general election,Nikhil Kumar Choudhary,Bharatiya Janata Party,280911,136852,Tariq Anwar
+Bihar,Katihar,1998,general election,Tariq Anawar,Indian National Congress,337360,20437,Nikhil Kumar Choudhary
+Bihar,Katihar,1996,general election,Tariq Anwar,Indian National Congress,267927,88286,Nikhil Kumar Choudhary
+Bihar,Katihar,1991,general election,Md. Yunus Salim,Janata Dal,174430,23622,Tarique Anwer
+Bihar,Katihar,1989,general election,Yuvarj,Janata Dal,338782,103178,Tarique Anwar
+Bihar,Katihar,1984,general election,Tariq Anwar,Indian National Congress,229883,45943,Juvraj
+Bihar,Katihar,1980,general election,Shah Tarique Anwar,Indian National Congress (I),138099,38156,Yuvraj
+Bihar,Katihar,1977,general election,Yuvraj,Janata Party (Bharatiya Lok Dal symbol),215074,129789,Shah Mohammad Tarique 'Anwar'
+Bihar,Katihar,1971,general election,Gyaneshwar Prasad Yadav,Bharatiya Jana Sangh,96422,12889,Sita Ram Keshri
+Bihar,Katihar,1967,general election,S. Keshari,Indian National Congress,58776,973,P. Gupta
+Bihar,Katihar,1962,general election,Priya Gupta,Praja Socialist Party,82531,17537,Bhola Nath Biswas
+Bihar,Katihar,1958,by-election,B. Biswas,Indian National Congress,,,
+Bihar,Katihar,1957,general election,Awadhesh Kumar Singh,Indian National Congress,78289,54006,Safiqul Haque
+Bihar,Khagaria,2024,general election,Rajesh Verma,Lok Janshakti Party (Ram Vilas),538657,161131,Sanjay Kumar
+Bihar,Khagaria,2019,general election,Choudhary Mehboob Ali Kaiser,Lok Jan Shakti Party,510193,248570,Mukesh Sahani
+Bihar,Khagaria,2014,general election,Choudhary Mahboob Ali Kaiser,Lok Jan Shakti Party,313806,76003,Krishna Kumari Yadav
+Bihar,Khagaria,2009,general election,Dinesh Chandra Yadav,Janata Dal (United),266964,138755,Ravindar Kr. Rana
+Bihar,Khagaria,2004,general election,Rabindra Ku. Rana,Rashtriya Janata Dal,322440,67123,Renu Kumari
+Bihar,Khagaria,1999,general election,Renu Kumari,Janata Dal (United),293412,31822,Nayana Rana
+Bihar,Khagaria,1998,general election,Shakuni Choudhury,Samata Party,333475,83187,Anil Kumar Yadav
+Bihar,Khagaria,1996,general election,Anil Kumar Yadav,Janata Dal,292892,12377,Shakuni Choudhary
+Bihar,Khagaria,1991,general election,Ram Sharan Yadav,Janata Dal,303773,153221,Vimala Rai
+Bihar,Khagaria,1989,general election,Ram Sharan Yadav,Janata Dal,300774,136522,Satish Pd. Singh
+Bihar,Khagaria,1984,general election,Chandra Shekhar Prasad Verma,Indian National Congress,252055,141526,Yogeshwar Gope
+Bihar,Khagaria,1980,general election,Satish Pd. Singh,Indian National Congress (I),170264,53769,Sumitra Devi
+Bihar,Khagaria,1977,general election,Gyaneshwar Prasad Yadav,Janata Party (Bharatiya Lok Dal symbol),230687,149292,Jai N. Mehta
+Bihar,Khagaria,1971,general election,Shivshankar Prasad Yadav,Samyukta Socialist Party,73594,548,Sumitra Devi
+Bihar,Khagaria,1967,general election,K. Singh,Samyukta Socialist Party,205253,96245,J. L. Mandal
+Bihar,Khagaria,1962,general election,Jiyalal Mandal,Indian National Congress,118385,61069,Bidaya Nand
+Bihar,Khagaria,1957,general election,Jiya Lal Mandal,Indian National Congress,121677,71102,Suresh Chandra Mishra
+Bihar,Kishanganj,2024,general election,Mohammad Jawed,Indian National Congress,402850,59692,Mujahid Alam
+Bihar,Kishanganj,2019,general election,Dr. Mohammad Jawed,Indian National Congress,367017,34466,Syed Mahmood Ashraf
+Bihar,Kishanganj,2014,general election,Mohammad Asrarul Haque,Indian National Congress,493461,194612,Dr Dilip Kumar Jaiswal
+Bihar,Kishanganj,2009,general election,Mohammad Asrarul Haque,Indian National Congress,239405,80269,Syed Mahmood Ashraf
+Bihar,Kishanganj,2004,general election,Taslimuddin,Rashtriya Janata Dal,420331,160497,Syed Shahnawaz Hussain
+Bihar,Kishanganj,1999,general election,Syed Shahnawaz Hussain,Bharatiya Janata Party,258035,8648,Taslimuddin
+Bihar,Kishanganj,1998,general election,Taslim Uddin,Rashtriya Janata Dal,236744,6488,Asrarul Haque
+Bihar,Kishanganj,1996,general election,Taslimuddin,Janata Dal,381530,164583,Vishwanath Kejriwal
+Bihar,Kishanganj,1991,general election,Syed Shahabuddin,Janata Dal,231703,79628,Vishwanath Kejriwal
+Bihar,Kishanganj,1989,general election,M.J. Akbar,Indian National Congress,178556,25991,Asrarul Haque
+Bihar,Kishanganj,1985,by-election,S. Shahabuddin,Janata Party,,,
+Bihar,Kishanganj,1984,general election,Jamilur Rahman,Indian National Congress,191754,116130,M. Mushtak
+Bihar,Kishanganj,1980,general election,Zamilur Rahman,Indian National Congress (I),170662,99049,Halimuddin Ahmad
+Bihar,Kishanganj,1977,general election,Halimuddin Ahmed,Janata Party (Bharatiya Lok Dal symbol),168175,80130,Jamilur Rahman
+Bihar,Kishanganj,1971,general election,Jamilur Rahman,Indian National Congress,122619,80914,Bal Krishna Jha
+Bihar,Kishanganj,1967,general election,L. L. Kapoor,Praja Socialist Party,84834,34283,M. Tahir
+Bihar,Kishanganj,1962,general election,Mohammad Tahir,Indian National Congress,64522,14555,Bokai Mandal
+Bihar,Kishanganj,1957,general election,Md. Tahir,Indian National Congress,68949,31284,Bokai Mandal
+Bihar,Madhepura,2024,general election,Dinesh Chandra Yadav,Janata Dal (United),640649,174534,Da Kumar Chandradeep
+Bihar,Madhepura,2019,general election,Dinesh Chandra Yadav,Janata Dal (United),624334,301527,Sharad Yadav
+Bihar,Madhepura,2014,general election,Rajesh Ranjan @ Pappu Yadav,Rashtriya Janata Dal,368937,56209,Sharad Yadav
+Bihar,Madhepura,2009,general election,Sharad Yadav,Janata Dal (United),370585,177621,Prof. Ravindra Charan Yadav
+Bihar,Madhepura,2004,by-election,Rajesh Ranjan Alias Pappu Yadav,Rashtriya Janata Dal,,,
+Bihar,Madhepura,2004,general election,Lalu Prasad,Rashtriya Janata Dal,344301,69987,Sharad Yadav
+Bihar,Madhepura,1999,general election,Sharad Yadav,Janata Dal (United),328761,30320,Lalu Prasad
+Bihar,Madhepura,1998,general election,Lalu Prasad,Rashtriya Janata Dal,297686,51983,Sharad Yadav
+Bihar,Madhepura,1996,general election,Sharad Yadav,Janata Dal,381190,237144,Anand Mandal
+Bihar,Madhepura,1991,general election,Sharad Yadav,Janata Dal,437483,285377,Anand Mohan
+Bihar,Madhepura,1989,general election,Ramesh Kumar Yadav Ravi,Janata Dal,451856,292948,Mahavir Prasad
+Bihar,Madhepura,1984,general election,Mahabir Prasad Yadav,Indian National Congress,298258,75297,Rajendra Prasad Yadav
+Bihar,Madhepura,1980,general election,Rajendra Pd. Yadav,Indian National Congress (U),204022,57498,Ramendra Kumar Yadav Ravi
+Bihar,Madhepura,1977,general election,Bindhyeshwari Prasad Mandal,Janata Party (Bharatiya Lok Dal symbol),301076,200717,Rajendra Prasad Yadav
+Bihar,Madhepura,1971,general election,Rajendra Prasad Yadav,Indian National Congress,146232,27909,Bindeshwari Pd. Mandal
+Bihar,Madhepura,1968,by-election,B. P. Mandal,Independent,,,
+Bihar,Madhepura,1967,general election,B. P. Mandal,Samyukta Socialist Party,145911,37426,K. K. Mandal
+Bihar,Madhubani,2024,general election,Ashok Kumar Yadav,Bharatiya Janata Party,553428,151945,Md Ali Ashraf Fatmi
+Bihar,Madhubani,2019,general election,Ashok Kumar Yadav,Bharatiya Janata Party,595843,454940,Badri Kumar Purbey
+Bihar,Madhubani,2014,general election,Hukm Deo Narayan Yadav,Bharatiya Janata Party,358040,20535,Abdul Bari Siddiqui
+Bihar,Madhubani,2009,general election,Hukmadeo Narayan Yadav,Bharatiya Janata Party,164094,9927,Abdulbari Siddiki
+Bihar,Madhubani,2004,general election,Dr. Shakeel Ahmad,Indian National Congress,328182,87079,Hukum Deo Narayan Yadav
+Bihar,Madhubani,1999,general election,Hukumdeo Narayan Yadav,Bharatiya Janata Party,328616,62615,Dr Shakil Ahmad
+Bihar,Madhubani,1998,general election,Dr. Shakeel Ahmad,Indian National Congress,285029,16485,Hukumdeo Narayan Yadav
+Bihar,Madhubani,1996,general election,Chaturanan Mishra,Communist Party of India,282194,53980,Hukm Dev Narayan Yadav
+Bihar,Madhubani,1991,general election,Bhogendra Jha,Communist Party of India,330111,80091,Jagannath Mishra
+Bihar,Madhubani,1989,general election,Bhogendra Jha,Communist Party of India,275858,141366,A. Hannan An.
+Bihar,Madhubani,1984,general election,Abdul Hannan An,Indian National Congress,350684,148820,Bhogendra Jha
+Bihar,Madhubani,1980,by-election,B. Jha,Communist Party of India,,,
+Bihar,Madhubani,1980,general election,Shafiqullah Ansari,Indian National Congress (I),185427,3223,Bhogendra Jha
+Bihar,Madhubani,1977,general election,Hukmdeo Narain Yadav,Janata Party (Bharatiya Lok Dal symbol),200543,57121,Bhogendra Jha
+Bihar,Madhubani,1971,general election,Jagannath Mishra,Indian National Congress,196735,87901,Vinayak Pd. Yadav
+Bihar,Madhubani,1967,general election,S. C. Jha,Samyukta Socialist Party,83690,16407,Y. Jha
+Bihar,Madhubani,1962,general election,Yogendra Jha,Praja Socialist Party,67832,1912,Anirudh Sinha
+Bihar,Madhubani,1957,general election,Anirudh Singh,Indian National Congress,80675,5086,Surya Narain Singh
+Bihar,Maharajganj,2024,general election,"Janardan Singh ""Sigriwal""",Bharatiya Janata Party,529533,102651,Aakash Kumar Singh
+Bihar,Maharajganj,2019,general election,"Janardan Singh 'Sigriwal""",Bharatiya Janata Party,546352,230772,Randhir Kumar Singh
+Bihar,Maharajganj,2014,general election,"Janardan Singh ""Sigriwal""",Bharatiya Janata Party,320753,38415,Prabhu Nath Singh
+Bihar,Maharajganj,2013,by-election,Prabhunath Singh,Rashtriya Janata Dal,,,
+Bihar,Maharajganj,2009,general election,Uma Shanaker Singh,Rashtriya Janata Dal,211610,2797,Prabhu Nath Singh
+Bihar,Maharajganj,2004,general election,Prabhunath Singh,Janata Dal (United),283506,46465,Jitendra Swami
+Bihar,Maharajganj,1999,general election,Prabhunath Singh,Janata Dal (United),398475,104063,Mahachandra Prasad Singh
+Bihar,Maharajganj,1998,general election,Prabhunath Singh,Samata Party,360265,205553,Mahachandra Prasad Singh
+Bihar,Maharajganj,1996,general election,Ram Bahadur Singh,Samata Party,325577,152854,Girija Devi
+Bihar,Maharajganj,1991,general election,Girija Devi,Janata Dal,239700,24335,Ram Bahadur Singh
+Bihar,Maharajganj,1989,general election,Chanrasbekhar,Janata Dal,382488,217318,Krishna Pratap
+Bihar,Maharajganj,1984,general election,Krishnapratap Singh,Indian National Congress,255462,133904,Ram Deo Singh
+Bihar,Maharajganj,1980,general election,Krishna Pratap Singh,Indian National Congress (I),144744,30932,Ramdeo Singh
+Bihar,Maharajganj,1977,general election,Ram Deo Singh,Janata Party (Bharatiya Lok Dal symbol),345781,251898,Daroga Prasad Roy
+Bihar,Maharajganj,1971,general election,Ramdeo Singh,Samyukta Socialist Party,98386,1008,Indra Deep Singh
+Bihar,Maharajganj,1967,general election,M. P. Singh,Indian National Congress,96212,17244,I. Sinha
+Bihar,Maharajganj,1962,general election,Krishnakanta Singh,Indian National Congress,73670,13527,Yamuna Prasad Singh
+Bihar,Maharajganj,1957,general election,Mahendra Nath Singh,Indian National Congress,71718,20945,Tara Rani
+Bihar,Monghyr Sadar Cum Jamui (1951-52 seat),1951,general election,Banarsi Pd. Sinha,Indian National Congress,131586,,
+Bihar,Monghyr Sadar Cum Jamui (1951-52 seat),1951,general election,Nayan Tara Das,Indian National Congress,118241,,
+Bihar,Munger,2024,general election,Rajiv Ranjan Singh alias Lalan Singh,Janata Dal (United),550146,80870,Kumari Anita
+Bihar,Munger,2019,general election,Rajiv Ranjan Singh alias Lalan Singh,Janata Dal (United),528762,167937,Nilam Devi
+Bihar,Munger,2014,general election,Veena Devi,Lok Jan Shakti Party,352911,109084,Rajiv Ranjan Singh alias Lalan Singh
+Bihar,Munger,2009,general election,Rajiv Ranjan Singh alias Lalan Singh,Janata Dal (United),374317,189361,Ram Badan Roy
+Bihar,Munger,2004,general election,Jay Prakash Narayan Yadav,Rashtriya Janata Dal,453286,115927,Dr. Monazir Hassan
+Bihar,Munger,1999,general election,Brahma Nand Mandal,Janata Dal (United),346615,21815,Bijoy Kumar Bijoy
+Bihar,Munger,1998,general election,"Bijoy Kumar ""Bijoy""",Rashtriya Janata Dal,350583,4065,Brahamanand Mandal
+Bihar,Munger,1996,general election,Brahmanand Mandal,Samata Party,281098,21146,Upendra Pd. Verma
+Bihar,Munger,1991,general election,Brahmanand Mandal,Communist Party of India,279472,110984,Dhanraj Singh
+Bihar,Munger,1989,general election,Dhanraj Singh,Janata Dal,279533,55186,Devendra Prasad Yadav
+Bihar,Munger,1984,general election,Devendra Pd. Yadav,Indian National Congress,268328,163343,Brahmanand Singh
+Bihar,Munger,1980,general election,Devendra Prasad Yadav,Indian National Congress (U),202181,64133,Tarini Prasad Singh
+Bihar,Munger,1977,general election,Shri Krishna Singh,Janata Party (Bharatiya Lok Dal symbol),337791,173617,Devendra Prasad Yadav
+Bihar,Munger,1971,general election,Deonandan Prasad Yadav,Indian National Congress,150482,25676,Madhu Limye
+Bihar,Munger,1967,general election,L. M. Ramchandra,Samyukta Socialist Party,168111,96684,C. S. Singh
+Bihar,Munger,1964,by-election,L. M. Ramchandra,Samyukta Socialist Party,,,
+Bihar,Munger,1962,general election,Banarsi Prasad Sinha,Indian National Congress,91861,49901,Rameshar Yadav
+Bihar,Munger,1957,general election,Banarsi Pd. Sinha,Indian National Congress,168397,,Rameshwar Yadav
+Bihar,Munger,1957,general election,Nayan Tara Das,Indian National Congress,150621,,Rameshwar Yadav
+Bihar,Muzaffarpur,2024,general election,Raj Bhushan Choudhary,Bharatiya Janata Party,619749,234927,Ajay Nishad
+Bihar,Muzaffarpur,2019,general election,Ajay Nishad,Bharatiya Janata Party,666878,409988,Raj Bhushan Choudhary
+Bihar,Muzaffarpur,2014,general election,Ajay Nishad,Bharatiya Janata Party,469295,222422,Akhilesh Pd Singh
+Bihar,Muzaffarpur,2009,general election,Captain Jai Narayan Prasad Nishad,Janata Dal (United),195091,47809,Bhagwanlal Sahni
+Bihar,Muzaffarpur,2004,general election,George Fernandes,Janata Dal (United),370127,9693,Bhagwan Lal Sahani
+Bihar,Muzaffarpur,1999,general election,Captain Jai Na. Pd. Nishad,Janata Dal (United),363820,60720,Mahendra Sahni
+Bihar,Muzaffarpur,1998,general election,Captain Jai Na. Pd. Nishad,Rashtriya Janata Dal,319996,21923,Harendra Kumar
+Bihar,Muzaffarpur,1996,general election,Jai Narain Pd. Nishad,Janata Dal,318506,80074,Harendra Kumar
+Bihar,Muzaffarpur,1991,general election,George Fernandese,Janata Dal,320833,50047,Raghunath Pandey
+Bihar,Muzaffarpur,1989,general election,George Farnandes,Janata Dal,492615,285010,Laliteshwar Pd. Sahi
+Bihar,Muzaffarpur,1984,general election,Laliteshwar Prasad Shahi,Indian National Congress,325604,148974,Jainarayan Prasad Nishad
+Bihar,Muzaffarpur,1980,general election,George Farnandes,Janata Party (Secular),195510,23109,Digvijay Narain Singh
+Bihar,Muzaffarpur,1977,general election,George Fernandes,Janata Party (Bharatiya Lok Dal symbol),396687,334217,Nitishwer Prasad Singh
+Bihar,Muzaffarpur,1971,general election,Nawal Kishore Sinha,Indian National Congress,245007,88574,Mahesh Prasad Singh
+Bihar,Muzaffarpur,1967,general election,D. N. Singh,Indian National Congress,145929,37229,R. Sahni
+Bihar,Muzaffarpur,1962,general election,Digvijoy Narain Singh,Indian National Congress,92393,50000,Kanti Kumar Sinha
+Bihar,Muzaffarpur,1957,by-election,A. Mehta,Praja Socialist Party,,,
+Bihar,Muzaffarpur,1957,general election,Shyam Nandan Sahay,Indian National Congress,88998,39615,Shyam Kumar Pd. Sinha
+Bihar,Muzaffarpur Central (1951-52 seat),1951,general election,Shyam Nandan Sahay,Indian National Congress,82652,43012,
+Bihar,Muzaffarpur Cum Darbhanga (1951-52 seat),1951,general election,Rajeshwar Patel,Indian National Congress,152490,,
+Bihar,Muzaffarpur Cum Darbhanga (1951-52 seat),1951,general election,Rameshwar Sahu,Indian National Congress,0,,
+Bihar,Muzaffarpur North East (1951-52 seat),1951,general election,Dig Vijoy Narayan Singh,Indian National Congress,70603,32509,
+Bihar,Muzaffarpur North West (1951-52 seat),1951,general election,Chandeswar Narain Prasad Sinha,Indian National Congress,51720,2482,
+Bihar,Nalanda,2024,general election,Kaushalendra Kumar,Janata Dal (United),559422,169114,Dr. Sandeep Saurav
+Bihar,Nalanda,2019,general election,Kaushlendra Kumar,Janata Dal (United),540888,256137,Ashok Kumar Azad
+Bihar,Nalanda,2014,general election,Kaushlendra Kumar,Janata Dal (United),321982,9627,Satya Nand Sharma
+Bihar,Nalanda,2009,general election,Kaushalendra Kumar,Janata Dal (United),299155,152677,Satish Kumar
+Bihar,Nalanda,2006,by-election,Ramswaroop Prasad,Janata Dal (United),,,
+Bihar,Nalanda,2004,general election,Nitish Kumar,Janata Dal (United),471310,102396,Dr. Kumar Pushpanjay
+Bihar,Nalanda,1999,general election,George Fernandes,Janata Dal (United),464458,105821,Gaya Singh
+Bihar,Nalanda,1998,general election,George Fernandes,Samata Party,444784,115670,Ram Swaroop Prasad
+Bihar,Nalanda,1996,general election,George Ferandes,Samata Party,486703,167864,Vijai Kumar Yadav
+Bihar,Nalanda,1991,general election,Vijoy Kumar Yadav,Communist Party of India,365566,91871,Ram Swaroop Prasad
+Bihar,Nalanda,1989,general election,Ram Saroop Prasad,Indian National Congress,256349,11212,Vijoy Kumar Yadav
+Bihar,Nalanda,1984,general election,Vijay Kumar Yadav,Communist Party of India,230531,39471,Pankaj Kumar Sinha
+Bihar,Nalanda,1980,general election,Vijay Kumar Yadav,Communist Party of India,198959,62601,Sidheshwar Prasad
+Bihar,Nalanda,1977,general election,Birendra Prasad,Janata Party (Bharatiya Lok Dal symbol),284684,141022,Vijay Kumar Yadav
+Bihar,Nalanda,1971,general election,Sedheshwar Prasad,Indian National Congress,223398,129700,Shyam Sunder Prasad
+Bihar,Nalanda,1967,general election,S. Prasad,Indian National Congress,148410,78093,K. N. P. Singh
+Bihar,Nalanda,1962,general election,Sidheshwar Prasad,Indian National Congress,95883,36914,Vijay Kumar Yadav
+Bihar,Nalanda,1957,general election,Kailash Pati Singh,Indian National Congress,75835,18319,Krishna Pd. Sinha
+Bihar,Nawada,2024,general election,Vivek Thakur,Bharatiya Janata Party,410608,67670,Shrawan Kumar
+Bihar,Nawada,2019,general election,Chandan Singh,Lok Jan Shakti Party,495684,148072,Vibha Devi
+Bihar,Nawada,2014,general election,Giriraj Singh,Bharatiya Janata Party,390248,140157,Raj Ballabh Prasad
+Bihar,Nawada,2009,general election,Bhola Singh,Bharatiya Janata Party,130608,34917,Veena Devi
+Bihar,Nawada,2004,general election,Virchandra Paswan,Rashtriya Janata Dal,489992,56006,Sanjay Paswan
+Bihar,Nawada,1999,general election,Sanjay Paswan,Bharatiya Janata Party,453943,84085,Vijay Kumar Choudhary
+Bihar,Nawada,1998,general election,Malti Devi,Rashtriya Janata Dal,405495,14384,Kameshwar Paswan
+Bihar,Nawada,1996,general election,Kameshwar Paswan,Bharatiya Janata Party,310194,96914,Premchand Ram
+Bihar,Nawada,1991,general election,Prem Chand Ram,Communist Party of India (Marxist),418010,101593,Mahaveer Choudhary
+Bihar,Nawada,1989,general election,Prem Pardeep,Communist Party of India (Marxist),310370,149602,Kamaswar Paswan
+Bihar,Nawada,1984,general election,Kunwar Ram,Indian National Congress,351358,237102,Prem Pradeep
+Bihar,Nawada,1980,general election,Kunwar Ram,Indian National Congress (I),183736,56187,Prem Pradeep
+Bihar,Nawada,1977,general election,Nathuni Ram,Janata Party (Bharatiya Lok Dal symbol),429785,362701,Mahabir Chaudhary
+Bihar,Nawada,1971,general election,Sukhdeo Prasad Verma,Indian National Congress,152569,53281,Mahanth Surya Prakash Narayan Puri
+Bihar,Nawada,1967,general election,M. S. P. N. Puri,Independent,110766,20220,G. P. Sinha
+Bihar,Nawada,1962,general election,Ramdhani Das,Indian National Congress,99106,71394,Akloo Manjhi
+Bihar,Nawada,1957,general election,Satyabhama Devi,Indian National Congress,109255,,Captain Mahraj Gopal Saran Singh
+Bihar,Nawada,1957,general election,Ramdhani Das,Indian National Congress,79324,,Captain Mahraj Gopal Saran Singh
+Bihar,Paschim Champaran,2024,general election,Dr. Sanjay Jaiswal,Bharatiya Janata Party,580421,136568,Madan Mohan Tiwari
+Bihar,Paschim Champaran,2019,general election,Dr. Sanjay Jaiswal,Bharatiya Janata Party,603706,293906,Brijesh Kumar Kushwaha
+Bihar,Paschim Champaran,2014,general election,Dr. Sanjay Jaiswal,Bharatiya Janata Party,371232,110254,Prakash Jha
+Bihar,Paschim Champaran,2009,general election,Dr. Sanjay Jaiswal,Bharatiya Janata Party,198781,47343,Prakash Jha
+Bihar,Pataliputra,2024,general election,Misha Bharti,Rashtriya Janata Dal,613283,85174,Ram Kripal Yadav
+Bihar,Pataliputra,2019,general election,Ram Kripal Yadav,Bharatiya Janata Party,509557,39321,Misha Bharti
+Bihar,Pataliputra,2014,general election,Ram Kripal Yadav,Bharatiya Janata Party,383262,40322,Misha Bharti
+Bihar,Pataliputra,2009,general election,Ranjan Prasad Yadav,Janata Dal (United),269298,23541,Lalu Prasad
+Bihar,Pataliputra (1951-52 seat),1951,general election,Sarangdhar Singh,Indian National Congress,64992,26698,
+Bihar,Patna Sahib,2024,general election,Ravi Shankar Prasad,Bharatiya Janata Party,588270,153846,Anshul Avijit
+Bihar,Patna Sahib,2019,general election,Ravi Shankar Prasad,Bharatiya Janata Party,607506,284657,Shatrughan Sinha
+Bihar,Patna Sahib,2014,general election,Shatrughana Sinha,Bharatiya Janata Party,485905,265805,Kunal Singh
+Bihar,Patna Sahib,2009,general election,Shatrughan Sinha,Bharatiya Janata Party,316549,166770,Vijay Kumar
+Bihar,Purnia,2024,general election,Rajesh Ranjan alias Pappu Yadav,Independent,567556,23847,Santosh Kumar
+Bihar,Purnia,2019,general election,Santosh Kumar,Janata Dal (United),632924,263461,Uday Singh alias Pappu Singh
+Bihar,Purnia,2014,general election,Santosh Kumar,Janata Dal (United),418826,116669,Uday Singh alias Pappu Singh
+Bihar,Purnia,2009,general election,Uday Singh alias Pappu Singh,Bharatiya Janata Party,362952,186227,Shanti Priya
+Bihar,Purnia,2004,general election,Uday Singh,Bharatiya Janata Party,244426,12883,Rajesh Ranjan alias Pappu Yadav
+Bihar,Purnia,1999,general election,Rajesh Ranjan,Independent,438193,252566,Jay Krishna Mandal
+Bihar,Purnia,1998,general election,Jay Krishna Mandal,Bharatiya Janata Party,265096,35817,Rajesh Ranjan
+Bihar,Purnia,1996,general election,Rajesh Ranjan,Samajwadi Party,443111,316155,Rajendra Pd. Gupta
+Bihar,Purnia,1989,general election,Taslimudin,Janata Dal,177159,54557,Ajit Sarkar
+Bihar,Purnia,1984,general election,Madhuree Singh,Indian National Congress,294076,190400,Kamal Natha Jha
+Bihar,Purnia,1980,general election,Madhuri Singh,Indian National Congress (I),163022,61956,Niyanand Arya
+Bihar,Purnia,1977,general election,Lakhan Lal Kapoor,Janata Party (Bharatiya Lok Dal symbol),199034,92037,Madhuri Singh
+Bihar,Purnia,1971,general election,Mohammad Tahir,Indian National Congress,56977,20164,Z. A. Ahmad
+Bihar,Purnia,1967,general election,P. G. S. Gupta,Indian National Congress,73842,4620,B. Gupta
+Bihar,Purnia,1962,general election,Phani Gopal Sen Gupta,Indian National Congress,117705,69791,Bisheshwar Narain Sharma
+Bihar,Purnia,1957,general election,Phani Gopal Sen Gupta,Indian National Congress,89369,43537,Balkrishna Gupta
+Bihar,Purvi Champaran,2024,general election,Radha Mohan Singh,Bharatiya Janata Party,542193,88287,Dr Rajesh Kumar
+Bihar,Purvi Champaran,2019,general election,Radha Mohan Singh,Bharatiya Janata Party,577787,293648,Aakash Kumar Singh
+Bihar,Purvi Champaran,2014,general election,Radha Mohan Singh,Bharatiya Janata Party,400452,192163,Binod Kumar Srivastava
+Bihar,Purvi Champaran,2009,general election,Radha Mohan Singh,Bharatiya Janata Party,201114,79290,Akhilesh Prasad Singh
+Bihar,Samastipur,2024,general election,Shambhavi,Lok Janshakti Party (Ram Vilas),579786,187251,Sunny Hazari
+Bihar,Samastipur,2019,by-election,Prince Raj,Lok Jan Shakti Party,,,
+Bihar,Samastipur,2019,general election,Ramchandra Paswan,Lok Jan Shakti Party,562443,251643,Dr. Ashok Kumar
+Bihar,Samastipur,2014,general election,Ram Chandra Paswan,Lok Jan Shakti Party,270401,6872,Dr. Ashok Kumar
+Bihar,Samastipur,2009,general election,Maheshwar Hazari,Janata Dal (United),259458,104376,Ram Chandra Paswan
+Bihar,Samastipur,2004,general election,Alok Kumar Mehta,Rashtriya Janata Dal,437457,126783,Ram Chandra Singh
+Bihar,Samastipur,1999,general election,Manjay Lal,Janata Dal (United),368776,12688,Ashok Singh
+Bihar,Samastipur,1998,general election,Ajit Kumar Mehta,Rashtriya Janata Dal,301099,37654,Ashok Singh
+Bihar,Samastipur,1996,general election,Ajit Kumar Mehta,Janata Dal,400117,141934,Manjay Lal
+Bihar,Samastipur,1991,general election,Manjay Lal,Janata Dal,430450,239032,Baliram Bhagat
+Bihar,Samastipur,1989,general election,Manjai Lal,Janata Dal,451477,237681,Ramdeo Rai
+Bihar,Samastipur,1984,general election,Ramdeo Rai,Indian National Congress,327585,108361,Karpoori Thakur
+Bihar,Samastipur,1980,general election,Ajit Kumar Mehta,Janata Party (Secular),236436,86524,K. K. Mandal
+Bihar,Samastipur,1978,by-election,A. K. Mehta,Janata Party,,,
+Bihar,Samastipur,1977,general election,Karpoori Thakur,Janata Party (Bharatiya Lok Dal symbol),401935,327434,Yamuna Prasad Mandal
+Bihar,Samastipur,1971,general election,Yamuna Prasad Mandal,Indian National Congress,166827,75716,Valmiki Prasad Singh
+Bihar,Samastipur,1967,general election,Y. P. Mandal,Indian National Congress,128148,31672,C. L. Rai
+Bihar,Samastipur,1962,general election,Satya Naryan Sinha,Indian National Congress,82522,21550,Rajendra Mahto
+Bihar,Samastipur,1957,general election,Satya Narayan Sinha,Indian National Congress,89266,42792,Rajendra Narain Sharma
+Bihar,Samastipur East (1951-52 seat),1951,general election,Satya Narain Sinha,Indian National Congress,63019,24229,
+Bihar,Saran,2024,general election,Rajiv Pratap Rudy,Bharatiya Janata Party,471752,13661,Rohini Acharya
+Bihar,Saran,2019,general election,Rajiv Pratap Rudy,Bharatiya Janata Party,499986,138411,Chandrika Roy
+Bihar,Saran,2014,general election,Rajiv Pratap Rudy,Bharatiya Janata Party,355120,40948,Rabri Devi
+Bihar,Saran,2009,general election,Lalu Prasad,Rashtriya Janata Dal,274209,51815,Rajiv Pratap Rudy
+Bihar,Saran Central (1951-52 seat),1951,general election,Mahendra Nath Singh,Indian National Congress,67011,38867,
+Bihar,Saran Cum Champaran (1951-52 seat),1951,general election,Bibhuti Missir,Indian National Congress,131531,,
+Bihar,Saran Cum Champaran (1951-52 seat),1951,general election,Bhola Raut,Indian National Congress,112134,,
+Bihar,Saran East (1951-52 seat),1951,general election,Satya Narain Singh,Indian National Congress,69468,45303,
+Bihar,Saran North (1951-52 seat),1951,general election,Jhulan Sinha,Indian National Congress,68062,44937,
+Bihar,Saran South (1951-52 seat),1951,general election,Dwarka Nath Tiwari,Indian National Congress,50277,19270,
+Bihar,Sasaram,2024,general election,Manoj Kumar,Indian National Congress,513004,19157,Shivesh Kumar
+Bihar,Sasaram,2019,general election,Chhedi Paswan,Bharatiya Janata Party,494800,165745,Meira Kumar
+Bihar,Sasaram,2014,general election,Chhedi Paswan,Bharatiya Janata Party,366087,63327,Meira Kumar
+Bihar,Sasaram,2009,general election,Meira Kumar,Indian National Congress,192213,42954,Muni Lal
+Bihar,Sasaram,2004,general election,Mira Kumar,Indian National Congress,416673,258262,Muni Lall
+Bihar,Sasaram,1999,general election,Muni Lall,Bharatiya Janata Party,257223,18676,Ram Keshi Bharati
+Bihar,Sasaram,1998,general election,Muni Lall,Bharatiya Janata Party,282865,88728,Ram Keshi Prasad
+Bihar,Sasaram,1996,general election,Muni Lal,Bharatiya Janata Party,282075,53633,Chhedi Paswan
+Bihar,Sasaram,1991,general election,Chhedi Paswan,Janata Dal,210823,22562,Meera Kumar
+Bihar,Sasaram,1989,general election,Chhedi Paswan,Janata Dal,306615,113656,Meera Kumar
+Bihar,Sasaram,1984,general election,Jagjiwan Ram,Indian Congress (J),207275,1372,Mahabir Paswan
+Bihar,Sasaram,1980,general election,Jagjiwan Ram,Janata Party,169207,51170,Mahabir Paswan
+Bihar,Sasaram,1977,general election,Jagivan Ram,Janata Party (Bharatiya Lok Dal symbol),327995,243810,Mungeri Lall
+Bihar,Sasaram,1971,general election,Jag Jiwan Ram,Indian National Congress,210353,122200,Mahabir Pasawan
+Bihar,Sasaram,1967,general election,J. Ram,Indian National Congress,149355,110666,S. Ram
+Bihar,Sasaram,1962,general election,Jagjivan Ram,Indian National Congress,137060,53995,Rameshwar Agnibhoj
+Bihar,Sasaram,1957,general election,Ramsubhag Singh,Indian National Congress,177130,,Sheopujan Singh
+Bihar,Sasaram,1957,general election,Jagjiwan Ram,Indian National Congress,0,,Sheopujan Singh
+Bihar,Sheohar,2024,general election,Lovely Anand,Janata Dal (United),476612,29143,Ritu Jaiswal
+Bihar,Sheohar,2019,general election,Rama Devi,Bharatiya Janata Party,608678,340360,Syed Faisal Ali
+Bihar,Sheohar,2014,general election,Rama Devi,Bharatiya Janata Party,372506,136239,Md Anwarul Haque
+Bihar,Sheohar,2009,general election,Rama Devi,Bharatiya Janata Party,233499,125684,Md. Anwarul Haque
+Bihar,Sheohar,2004,general election,Sitaram Singh,Rashtriya Janata Dal,303243,73883,Mohammad Anwarul Haq
+Bihar,Sheohar,1999,general election,Md Anwarul Haque,Rashtriya Janata Dal,347279,2535,Anand Mohan
+Bihar,Sheohar,1998,general election,Anand Mohan,All India Rashtriya Janata Party,289830,93144,Hari Kishore Singh
+Bihar,Sheohar,1996,general election,Anand Mohan,Samata Party,334994,40637,Ram Chandra Purve
+Bihar,Sheohar,1991,general election,Hari Kishore Singh,Janata Dal,311178,159936,Raghunath Jha
+Bihar,Sheohar,1989,general election,Hari Kishor Singh,Janata Dal,463687,314475,Madhureendra Kumar Singh
+Bihar,Sheohar,1984,general election,Ram Dulari Singh,Indian National Congress,254881,80553,Hari Kishor Singh
+Bihar,Sheohar,1980,general election,Ram Dulari Singh,Indian National Congress (I),174188,51392,Hari Kishore Singh
+Bihar,Sheohar,1977,general election,Thakur Girjanandan Singh,Janata Party (Bharatiya Lok Dal symbol),241672,67029,Hari Kishore Singh
+Bihar,Sitamarhi,2024,general election,Devesh Chandra Thakur,Janata Dal (United),515719,51356,Arjun Ray
+Bihar,Sitamarhi,2019,general election,Sunil Kumar Pintu,Janata Dal (United),567745,250539,Arjun Ray
+Bihar,Sitamarhi,2014,general election,Ram Kumar Sharma,Rashtriya Lok Samta Party,411265,147965,Sitaram Yadav
+Bihar,Sitamarhi,2009,general election,Arjun Roy,Janata Dal (United),232782,110566,Samir Kumar Mahaseth
+Bihar,Sitamarhi,2004,general election,Sitaram Yadav,Rashtriya Janata Dal,326165,98005,Naval Kishore Rai
+Bihar,Sitamarhi,1999,general election,Nawal Kishore Rai,Janata Dal (United),410557,101257,Suryadeo Rai
+Bihar,Sitamarhi,1998,general election,Sita Ram Yadav,Rashtriya Janata Dal,277898,23509,Nawal Kishore Rai
+Bihar,Sitamarhi,1996,general election,Nawal Kishore Rai,Janata Dal,322483,82257,Md. Anvarul Haque
+Bihar,Sitamarhi,1991,general election,Nawal Kishore Ray,Janata Dal,425186,229151,Rambriksha Chaudhary
+Bihar,Sitamarhi,1989,general election,Hukumdeo Narayan Yadav,Janata Dal,335796,170861,Nagendra Pd. Yadav
+Bihar,Sitamarhi,1984,general election,Ranshresth Khirhar,Indian National Congress,217307,121544,Indal Singh Navin
+Bihar,Sitamarhi,1980,general election,Baliram Bhagat,Indian National Congress (U),213245,32249,Shashi Shekhareshwar Pd. Narain Singh
+Bihar,Sitamarhi,1977,general election,Shyam Sunder Das,Janata Party (Bharatiya Lok Dal symbol),261321,90094,Nagendra Prasad Yadav
+Bihar,Sitamarhi,1971,general election,Nagendra Prasad Yadav,Indian National Congress,217416,28725,Thakur Jugal Kishore Singh
+Bihar,Sitamarhi,1967,general election,N.P. Yadav,Indian National Congress,141337,517,T. Y. K. Singh
+Bihar,Sitamarhi,1962,general election,Nagindra Pd. Yadab,Indian National Congress,90910,33515,Yugal Kishore Singh
+Bihar,Sitamarhi,1957,general election,Acharya J. B. Kripalani,Praja Socialist Party,125613,70778,Bujhawan Sah
+Bihar,Siwan,2024,general election,Vijaylakshmi Devi,Janata Dal (United),386508,92857,Hena Shahab
+Bihar,Siwan,2019,general election,Kavita Singh,Janata Dal (United),448473,116958,Hena Shahab
+Bihar,Siwan,2014,general election,Om Prakash Yadav,Bharatiya Janata Party,372670,113847,Hena Shahab
+Bihar,Siwan,2009,general election,Om Prakash Yadav,Independent,236194,63430,Hena Shahab
+Bihar,Siwan,2004,general election,Mohammad Shahabuddin,Rashtriya Janata Dal,317511,103578,Om Prakash Yadav
+Bihar,Siwan,1999,general election,M Sahabuddin,Rashtriya Janata Dal,385069,129840,Amar Nath Yadav
+Bihar,Siwan,1998,general election,M. Sahabuddin,Rashtriya Janata Dal,327341,120484,Vijay Shankar Dubey
+Bihar,Siwan,1996,general election,M. Sahabuddin,Janata Dal,326351,165243,Janardan Tiwari
+Bihar,Siwan,1991,general election,Brishin Patel,Janata Dal,315336,145892,Umashankar Singh
+Bihar,Siwan,1989,general election,Janardan Tiwari,Bharatiya Janata Party,334637,158951,Abdul Gaffur
+Bihar,Siwan,1984,general election,Abdul Ghafoor,Indian National Congress,250235,137992,Janardan Tiwari
+Bihar,Siwan,1980,general election,M. Yusuf,Indian National Congress (I),131297,15599,Mrityunjay Prasad Verma
+Bihar,Siwan,1977,general election,Mirtanjay Prasad Verma,Janata Party (Bharatiya Lok Dal symbol),325030,231076,Mohamad Yusuf
+Bihar,Siwan,1971,general election,Mohamad Yusuf,Indian National Congress,159794,27221,Janardan Tiwari
+Bihar,Siwan,1967,general election,M. Yusuf,Indian National Congress,98206,25777,H. Singh
+Bihar,Siwan,1962,general election,Md. Yusuf,Indian National Congress,78030,35729,Nagendra Nath Pathak
+Bihar,Siwan,1957,general election,Jhulan Singh,Indian National Congress,66147,22704,Sheo Kumar Dwibedi
+Bihar,Supaul,2024,general election,Dileshwar Kamait,Janata Dal (United),595038,169803,Chandrahas Chaupal
+Bihar,Supaul,2019,general election,Dileshwar Kamait,Janata Dal (United),597377,266853,Ranjeet Ranjan
+Bihar,Supaul,2014,general election,Ranjeet Ranjan,Indian National Congress,332927,59672,Dileshwar Kamait
+Bihar,Supaul,2009,general election,Vishwa Mohan Kumar,Janata Dal (United),313677,166075,Ranjeet Ranjan
+Bihar,Ujiarpur,2024,general election,Nityanand Rai,Bharatiya Janata Party,515965,60102,Alok Kumar Mehta
+Bihar,Ujiarpur,2019,general election,Nityanand Rai,Bharatiya Janata Party,543906,277278,Upendra Kushwaha
+Bihar,Ujiarpur,2014,general election,Nityanand Rai,Bharatiya Janata Party,317352,60469,Alok Kumar Mehta
+Bihar,Ujiarpur,2009,general election,Aswamedh Devi,Janata Dal (United),180082,25312,Alok Kumar Mehta
+Bihar,Vaishali,2024,general election,Veena Devi,Lok Janshakti Party (Ram Vilas),567043,89634,Vijay Kumar Shukla
+Bihar,Vaishali,2019,general election,Veena Devi (W/o Dinesh Prasad Singh),Lok Jan Shakti Party,568215,234584,Raghuvansh Prasad Singh
+Bihar,Vaishali,2014,general election,Rama Kishore Singh,Lok Jan Shakti Party,305450,99267,Raghuvansh Prasad Singh
+Bihar,Vaishali,2009,general election,Raghuvansh Prasad Singh,Rashtriya Janata Dal,284479,22308,Vijay Kumar Shukla
+Bihar,Vaishali,2004,general election,Raghubansh Prasad Singh,Rashtriya Janata Dal,361503,105935,Vijay Kumar Shukla
+Bihar,Vaishali,1999,general election,Raghuvansh Prasad Singh,Rashtriya Janata Dal,308458,45392,Lovely Anand
+Bihar,Vaishali,1998,general election,Raghuvansh Prasad Singh,Rashtriya Janata Dal,322101,41494,Brishim Patel
+Bihar,Vaishali,1996,general election,Raghybansh Prasad Singh,Janata Dal,354226,62683,Vrishin Patel
+Bihar,Vaishali,1991,general election,Sheo Sharan Singh,Janata Dal,346003,109843,Usha Singh
+Bihar,Vaishali,1989,general election,Usha Singh,Janata Dal,441514,213217,Kishori Sinha
+Bihar,Vaishali,1984,general election,Kishori Sinha,Indian National Congress,267546,19953,Tarkeshwari Sinha
+Bihar,Vaishali,1980,general election,Kishroi Sinha,Janata Party,121655,3331,Laliteshwar Prasad Sahi
+Bihar,Vaishali,1977,general election,Digvijoy Narain Singh,Janata Party (Bharatiya Lok Dal symbol),435757,365497,Nawal Kishore Singh
+Bihar,Valmiki Nagar,2024,general election,Sunil Kumar,Janata Dal (United),523422,98675,Deepak Yadav
+Bihar,Valmiki Nagar,2020,by-election,Sunil Kumar,Janata Dal (United),,,
+Bihar,Valmiki Nagar,2019,general election,Baidyanath Prasad Mahto,Janata Dal (United),602660,354616,Shashwat Kedar
+Bihar,Valmiki Nagar,2014,general election,Satish Chandra Dubey,Bharatiya Janata Party,364013,117795,Purnmasi Ram
+Bihar,Valmiki Nagar,2009,general election,Baidyanath Prasad Mahto,Janata Dal (United),277696,183675,Fakhruddin

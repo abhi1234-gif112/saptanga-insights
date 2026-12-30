@@ -1,0 +1,359 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Punjab,1,Sujanpur,2022,Naresh Puri,Indian National Congress,46916,4636,Dinesh Singh (Babbu)
+Punjab,1,Sujanpur,2017,Dinesh Singh,Bharatiya Janata Party,48910,18701,Amit Singh
+Punjab,1,Sujanpur,2012,Dinesh Singh,Bharatiya Janata Party,50408,23096,Naresh Puri
+Punjab,2,Bhoa,2022,Lal Chand,Aam Aadmi Party,50339,1204,Joginder Pal
+Punjab,2,Bhoa,2017,Joginder Pal,Indian National Congress,67865,27496,Seema Kumari
+Punjab,2,Bhoa,2012,Seema Kumari,Bharatiya Janata Party,50503,12148,Balbir Ram
+Punjab,3,Pathankot,2022,Ashwani Kumar Sharma,Bharatiya Janata Party,43132,7759,Amit Vij
+Punjab,3,Pathankot,2017,Amit Vij,Indian National Congress,56383,11170,Ashwani Kumar Sharma
+Punjab,3,Pathankot,2012,Ashwani Kumar Sharma,Bharatiya Janata Party,42218,17856,Raman Bhalla
+Punjab,4,Gurdaspur,2022,Barindermeet Singh Pahra,Indian National Congress,43743,7335,Gurbachan Singh Babehali
+Punjab,4,Gurdaspur,2017,Barindermeet Singh Pahra,Indian National Congress,67709,28956,Gurbachan Singh Babehali
+Punjab,4,Gurdaspur,2012,Gurbachan Singh Babbehali,Shiromani Akali Dal,59905,21570,Raman Bahl
+Punjab,5,Dina Nagar,2022,Aruna Chaudhary,Indian National Congress,51133,1131,Shamsher Singh
+Punjab,5,Dina Nagar,2017,Aruna Chaudhary,Indian National Congress,72176,31917,Bishan Dass
+Punjab,5,Dina Nagar,2012,Aruna Chaudhary,Indian National Congress,65993,12927,Bishan Dass
+Punjab,6,Qadian,2022,Partap Singh Bajwa,Indian National Congress,48679,7174,Guriqbal Singh Mahal
+Punjab,6,Qadian,2017,Fatehjang Singh Bajwa,Indian National Congress,62596,11737,Sewa Singh
+Punjab,6,Qadian,2012,Charanjit Kaur Bajwa,Indian National Congress,59843,16156,Sewa Singh Sekhwan
+Punjab,7,Batala,2022,Amansher Singh (Shery Kalsi),Aam Aadmi Party,55570,28472,Ashwani Sekhri
+Punjab,7,Batala,2017,Lakhbir Singh Lodhinangal,Shiromani Akali Dal,42517,485,Ashwani Sekhri
+Punjab,7,Batala,2012,Ashwani Sekhri,Indian National Congress,66806,18885,Lakhbir Singh Lodhi Nangal
+Punjab,8,Sri Hargobindpur,2022,Amarpal Singh,Aam Aadmi Party,53205,16963,Rajanbir Singh
+Punjab,8,Sri Hargobindpur,2017,Balwinder Singh,Indian National Congress,57489,18065,Manjit Singh
+Punjab,8,Sri Hargobindpur,2012,Des Raj Dhugga,Shiromani Akali Dal,58079,7437,Balwinder Singh Laddi
+Punjab,9,Fatehgarh Churian,2022,Tript Rajinder Singh Bajwa,Indian National Congress,46311,5545,Lakhbir Singh Lodhinangal
+Punjab,9,Fatehgarh Churian,2017,Tript Rajinder Singh Bajwa,Indian National Congress,54348,1999,Nirmal Singh Kahlon
+Punjab,9,Fatehgarh Churian,2012,Tripat Rajinder Singh Bajwa,Indian National Congress,56176,639,Nirmal Singh Kahlon
+Punjab,10,Dera Baba Nanak,2024,Gurdeep Singh Randhawa,Aam Aadmi Party (by-election),,,
+Punjab,10,Dera Baba Nanak,2022,Sukhjinder Singh Randhawa,Indian National Congress,52555,466,Ravikaran Singh Kahlon
+Punjab,10,Dera Baba Nanak,2017,Sukhjinder Singh Randhawa,Indian National Congress,60385,1194,Sucha Singh Langah
+Punjab,10,Dera Baba Nanak,2012,Sukhjinder Singh,Indian National Congress,66294,2940,Sucha Singh
+Punjab,11,Ajnala,2022,Kuldeep Singh Dhaliwal,Aam Aadmi Party,43555,7843,Amarpal Singh Bonny Ajnala
+Punjab,11,Ajnala,2017,Harpartap Singh,Indian National Congress,61378,18713,Amarpal Singh Bony Ajnala
+Punjab,11,Ajnala,2012,Bonny Amarpal Singh Ajnala,Shiromani Akali Dal,55864,1235,Harpartap Singh Ajnala
+Punjab,12,Raja Sansi,2022,Sukhbinder Singh Sarkaria,Indian National Congress,46872,5474,Vir Singh Lopoke
+Punjab,12,Raja Sansi,2017,Sukhbinder Singh Sarkaria,Indian National Congress,59628,5727,Vir Singh Lopoke
+Punjab,12,Raja Sansi,2012,Sukhbinder Singh Sarkaria,Indian National Congress,62085,1084,Vir Singh Lopoke
+Punjab,13,Majitha,2022,Ganieve Kaur Majithia,Shiromani Akali Dal,57027,26062,Sukhjinder Raj Singh (Lalli)
+Punjab,13,Majitha,2017,Bikram Singh Majithia,Shiromani Akali Dal,65803,22884,Sukhjinder Raj Singh (Lalli)
+Punjab,13,Majitha,2012,Bikram Singh Majithia (E),Shiromani Akali Dal,73944,47581,Sukhjinder Raj Singh (Lali)
+Punjab,14,Jandiala,2022,Harbhajan Singh E.T.O.,Aam Aadmi Party,59724,25383,"Sukhwinder Singh ""Danny"" Bandala"
+Punjab,14,Jandiala,2017,Sukhwinder Singh Danny Bandala,Indian National Congress,53042,18422,Dalbir Singh
+Punjab,14,Jandiala,2012,Baljit Singh Jalal Usma,Shiromani Akali Dal,57611,7290,Sardul Singh Bandala
+Punjab,15,Amritsar North,2022,Kunwar Vijay Pratap Singh,Aam Aadmi Party,58133,28318,Anil Joshi
+Punjab,15,Amritsar North,2017,Sunil Dutti,Indian National Congress,59212,14236,Anil Joshi
+Punjab,15,Amritsar North,2012,Anil Joshi,Bharatiya Janata Party,62374,16980,Karamjit Singh Rintu
+Punjab,16,Amritsar West,2022,Dr. Jasbir Singh Sandhu,Aam Aadmi Party,69251,43913,Raj Kumar Verka
+Punjab,16,Amritsar West,2017,Raj Kumar Verka,Indian National Congress,52271,26847,Rakesh Gill
+Punjab,16,Amritsar West,2012,Raj Kumar (E),Indian National Congress,45762,11591,Rakesh Gill
+Punjab,17,Amritsar Central,2022,Ajay Gupta,Aam Aadmi Party,40837,14026,Om Parkash Soni
+Punjab,17,Amritsar Central,2017,Om Parkash Soni,Indian National Congress,51242,21116,Tarun Chugh
+Punjab,17,Amritsar Central,2012,Om Parkash Soni (E),Indian National Congress,47357,12797,Tarun Chugh
+Punjab,18,Amritsar East,2022,Jeevan Jyot Kaur,Aam Aadmi Party,39679,6750,Navjot Singh Sidhu
+Punjab,18,Amritsar East,2017,Navjot Singh Sidhu,Indian National Congress,60477,42809,Rajesh Kumar Honey
+Punjab,18,Amritsar East,2012,Navjot Sidhu (E/W),Bharatiya Janata Party,33406,7099,Simarpreet Kaur
+Punjab,19,Amritsar South,2022,Inderbir Singh Nijjar,Aam Aadmi Party,53053,27503,Talbir Singh Gill
+Punjab,19,Amritsar South,2017,Inderbir Singh Bolaria,Indian National Congress,47581,22658,Inderbir Singh Nijjar
+Punjab,19,Amritsar South,2012,Inderbir Singh Bolaria (E),Shiromani Akali Dal,48310,15056,Jasbir Singh Gill (Dimpa)
+Punjab,20,Attari,2022,Jaswinder Singh,Aam Aadmi Party,56798,19794,Gulzar Singh Ranike
+Punjab,20,Attari,2017,Tarsem Singh D.C.,Indian National Congress,55335,10202,Gulzar Singh Ranike
+Punjab,20,Attari,2012,Gulzar Singh Ranike (E),Shiromani Akali Dal,56112,4983,Tarsem Singh D.C
+Punjab,21,Tarn Taran,2025,Harmeet Singh Sandhu,Aam Aadmi Party (by-election),,,
+Punjab,21,Tarn Taran,2022,Dr. Kashmir Singh Sohal,Aam Aadmi Party,52935,13588,Harmeet Singh Sandhu
+Punjab,21,Tarn Taran,2017,Dr. Dharambir Agnihotri,Indian National Congress,59794,14629,Harmeet Singh Sandhu
+Punjab,21,Tarn Taran,2012,Harmeet Singh Sandhu,Shiromani Akali Dal,50009,4621,Dr. Dharambir Agnihotri
+Punjab,22,Khem Karan,2022,Sarvan Singh Dhun,Aam Aadmi Party,64541,11882,Virsa Singh Valtoha
+Punjab,22,Khem Karan,2017,Sukhpal Singh Bhullar,Indian National Congress,81897,19602,Virsa Singh
+Punjab,22,Khem Karan,2012,Virsa Singh,Shiromani Akali Dal,73328,13102,Gurchet Singh
+Punjab,23,Patti,2022,Laljit Singh Bhullar,Aam Aadmi Party,57323,10999,Adaish Partap Singh Kairon
+Punjab,23,Patti,2017,Harminder Singh Gill,Indian National Congress,64617,8363,Adesh Partap Singh Kairon
+Punjab,23,Patti,2012,Adeshpartap Singh Kairon,Shiromani Akali Dal,64414,59,Harminder Singh Gill
+Punjab,24,Khadoor Sahib,2022,Manjinder Singh Lalpura,Aam Aadmi Party,55756,16491,Ramanjeet Singh Sahota Sikki
+Punjab,24,Khadoor Sahib,2017,Ramanjeet Singh Sahota Sikki,Indian National Congress,64666,17055,Ravinder Singh Brahampura
+Punjab,24,Khadoor Sahib,2012,Ramanjit Singh Sikki,Indian National Congress,66902,3054,Ranjit Singh Brahampura
+Punjab,25,Baba Bakala,2022,Dalbir Singh Tong,Aam Aadmi Party,52468,19552,Santokh Singh Bhalaipur
+Punjab,25,Baba Bakala,2017,Santokh Singh,Indian National Congress,45965,6587,Dalbir Singh Tong
+Punjab,25,Baba Bakala,2012,Manjit Singh Manna Mianwind (E),Shiromani Akali Dal,60244,29225,Ranjit Singh (Chhajjalwadi)
+Punjab,26,Bholath,2022,Sukhpal Singh Khaira,Indian National Congress,37254,9225,Bibi Jagir Kaur
+Punjab,26,Bholath,2017,Sukhpal Singh Khaira,Aam Aadmi Party,48873,8202,Yuvraj Bhupinder Singh
+Punjab,26,Bholath,2012,Bibi Jagir Kaur,Shiromani Akali Dal,49392,7005,Sukhpal Singh
+Punjab,27,Kapurthala,2022,Rana Gurjeet Singh,Indian National Congress,44096,7304,Manju Rana
+Punjab,27,Kapurthala,2017,Rana Gurjit Singh,Indian National Congress,56378,28817,Advocate Paramjit Singh
+Punjab,27,Kapurthala,2012,Rana Gurjit Singh,Indian National Congress,54221,14482,Sarabjeet Singh Makkar
+Punjab,28,Sultanpur Lodhi,2022,Rana Inder Partap Singh,Independent,41337,11434,Sajjan Singh Cheema
+Punjab,28,Sultanpur Lodhi,2017,Navtej Singh Cheema,Indian National Congress,41843,8162,Upinderjit Kaur
+Punjab,28,Sultanpur Lodhi,2012,Navtej Singh,Indian National Congress,47933,4298,Upinderjit Kaur
+Punjab,29,Phagwara,2022,Balwinder Singh Dhaliwal,Indian National Congress,37217,2712,Joginder Singh Mann
+Punjab,29,Phagwara,2017,Som Parkash,Bharatiya Janata Party,45479,2009,Joginder Singh Mann
+Punjab,29,Phagwara,2012,Som Parkash,Bharatiya Janata Party,46223,14579,Balbir Kumar Sodhi
+Punjab,30,Phillaur,2022,Vikramjit Singh Chaudhary,Indian National Congress,48288,12303,Baldev Singh Khaira
+Punjab,30,Phillaur,2017,Baldev Singh Khaira,Shiromani Akali Dal,41336,3477,Vikramjit Singh Chaudhary
+Punjab,30,Phillaur,2012,Avinash Chander,Shiromani Akali Dal,46115,31,Santokh Singh Chaudhary
+Punjab,31,Nakodar,2022,Inderjit Kaur Mann,Aam Aadmi Party,42868,2869,Gurpartap Singh Wadala
+Punjab,31,Nakodar,2017,Gurpratap Singh Wadala,Shiromani Akali Dal,56241,18407,Sarwan Singh Hayer
+Punjab,31,Nakodar,2012,Gurpartap Singh Wadala,Shiromani Akali Dal,61441,8592,Amarjit Singh Samra
+Punjab,32,Shahkot,2022,Hardev Singh Laddi,Indian National Congress,51661,12079,Bachitar Singh Kohar
+Punjab,32,Shahkot,2017,Ajit Singh Kohar,Shiromani Akali Dal,46913,4905,Hardev Singh Ladi
+Punjab,32,Shahkot,2012,Ajit Singh Kohar,Shiromani Akali Dal,55875,5435,Col. C D Singh Kamboj
+Punjab,33,Kartarpur,2022,Balkar Singh,Aam Aadmi Party,41830,4574,Chaudhary Surinder Singh
+Punjab,33,Kartarpur,2017,Chaudhary Surinder Singh,Indian National Congress,46729,6020,Seth Sat Paul
+Punjab,33,Kartarpur,2012,Sarwan Singh,Shiromani Akali Dal,48484,823,Chauhdary Jagjit Singh
+Punjab,34,Jalandhar West,2024,Mohinder Bhagat,Aam Aadmi Party (by-election),,,
+Punjab,34,Jalandhar West,2022,Sheetal Angural,Aam Aadmi Party,39213,4253,Sushil Kumar Rinku
+Punjab,34,Jalandhar West,2017,Sushil Kumar Rinku,Indian National Congress,53983,17334,Mahinder Pal Bhagat
+Punjab,34,Jalandhar West,2012,Chuni Lal Bhagat,Bharatiya Janata Party,48207,11343,Suman Kaypee.
+Punjab,35,Jalandhar Central,2022,Raman Arora,Aam Aadmi Party,33011,247,Rajinder Beri
+Punjab,35,Jalandhar Central,2017,Rajinder Beri,Indian National Congress,55518,24078,Manoranjan Kalia
+Punjab,35,Jalandhar Central,2012,Manoranjan Kalia,Bharatiya Janata Party,44963,1065,Rajinder Beri
+Punjab,36,Jalandhar North,2022,Avtar Singh Junior,Indian National Congress,47338,9486,K D Bhandari
+Punjab,36,Jalandhar North,2017,Avtar Singh Junior,Indian National Congress,69715,32291,K D Bhandari
+Punjab,36,Jalandhar North,2012,K.D. Bhandari,Bharatiya Janata Party,52198,1703,Avtar Henry
+Punjab,37,Jalandhar Cantt,2022,Pargat Singh Powar,Indian National Congress,40816,5808,Surinder Singh Sodhi
+Punjab,37,Jalandhar Cantt,2017,Pargat Singh Powar,Indian National Congress,59349,29124,Sarabjit Singh Makkar
+Punjab,37,Jalandhar Cantt,2012,Pargat Singh,Shiromani Akali Dal,48290,6798,Jagbir Singh Brar
+Punjab,38,Adampur,2022,Sukhwinder Singh Kotli,Indian National Congress,39554,4567,Pawan Kumar Tinu
+Punjab,38,Adampur,2017,Pawan Kumar Tinu,Shiromani Akali Dal,45229,7699,Mohinder Singh Kaypee
+Punjab,38,Adampur,2012,Sh. Pawan Kumar Tinu,Shiromani Akali Dal,48171,19306,Sh. Satnam Singh Kainth
+Punjab,39,Mukerian,2022,Jangi Lal Mahajan,Bharatiya Janata Party,41044,2691,Prof. GURDHIAN SINGH MULTANI
+Punjab,39,Mukerian,2017,Rajnish Kumar Babbi,Indian National Congress,56787,23126,Arunesh Kumar
+Punjab,39,Mukerian,2012,Rajnish Kumar,Independent,53951,12119,Arunesh Kumar
+Punjab,40,Dasuya,2022,Karambir Singh,Aam Aadmi Party,43272,8587,Arun Dogra
+Punjab,40,Dasuya,2017,Arun Dogra,Indian National Congress,56527,17638,Sukhjit Kaur
+Punjab,40,Dasuya,2012,Amarjit Singh,Bharatiya Janata Party,57969,6223,Ramesh Chander Dogra
+Punjab,41,Urmar,2022,Jasvir Singh Raja Gill,Aam Aadmi Party,42576,4190,Sangat Singh Gilzian
+Punjab,41,Urmar,2017,Sangat Singh Gilzian,Indian National Congress,51477,14954,Arbinder Singh Rasulpur
+Punjab,41,Urmar,2012,Sangat Singh,Indian National Congress,51915,5529,Arbinder Singh
+Punjab,42,Sham Chaurasi,2022,Dr. Ravjot Singh,Aam Aadmi Party,60730,21356,Pawan Kumar Adia
+Punjab,42,Sham Chaurasi,2017,Pawan Kumar Adia,Indian National Congress,46612,3815,Dr. Ravjot Singh
+Punjab,42,Sham Chaurasi,2012,Mohinder Kaur Josh,Shiromani Akali Dal,43360,5306,Chaudhary Ram Lubhaya
+Punjab,43,Hoshiarpur,2022,Bram Shanker (Jimpa),Aam Aadmi Party,51112,13859,Sunder Sham Arora
+Punjab,43,Hoshiarpur,2017,Sunder Sham Arora,Indian National Congress,49951,11233,Tikshan Sud
+Punjab,43,Hoshiarpur,2012,Sunder Sham Arora,Indian National Congress,52104,6208,Tikshan Sud
+Punjab,44,Chabbewal,2024,Ishank Kumar,Aam Aadmi Party (by-election),,,
+Punjab,44,Chabbewal,2022,Dr. Raj Kumar,Indian National Congress,47375,7646,Harminder Singh
+Punjab,44,Chabbewal,2017,Dr. Raj Kumar,Indian National Congress,57857,29261,Sohan Singh Thandal
+Punjab,44,Chabbewal,2012,Sohan Singh Thandal,Shiromani Akali Dal,45100,6246,Dr. Raj Kumar
+Punjab,45,Garhshankar,2022,Jai Krishan,Aam Aadmi Party,32341,4179,Amarpreet Singh Lally
+Punjab,45,Garhshankar,2017,Jai Krishan,Aam Aadmi Party,41720,1650,Surinder Singh Heer
+Punjab,45,Garhshankar,2012,Surinder Singh Bhulewal Rathan,Shiromani Akali Dal,47728,6293,Lov Kumar Goldy
+Punjab,46,Banga,2022,Sukhwinder Kumar Sukhi Dr.,Shiromani Akali Dal,37338,5069,Tarlochan Singh
+Punjab,46,Banga,2017,Sukhwinder Kumar,Shiromani Akali Dal,45256,1893,Harjot
+Punjab,46,Banga,2012,Tarlochan Singh,Indian National Congress,42023,3215,Mohan Singh
+Punjab,47,Nawan Shahr,2022,Dr. Nachhatar Pal,Bahujan Samaj Party,37031,5376,Lalit Mohan Ballu
+Punjab,47,Nawan Shahr,2017,Angad Singh,Indian National Congress,38197,3323,Jarnail Singh Wahid
+Punjab,47,Nawan Shahr,2012,Guriqbal Kaur,Indian National Congress,35910,1759,Satinder Kaur Kariha
+Punjab,48,Balachaur,2022,Santosh Kumari Katariaa,Aam Aadmi Party,39633,4541,Sunita Rani
+Punjab,48,Balachaur,2017,Darshan Lal,Indian National Congress,49558,19640,Nand Lal
+Punjab,48,Balachaur,2012,Nand Lal,Shiromani Akali Dal,36800,14857,Shiv Ram Singh
+Punjab,49,Anandpur Sahib,2022,Harjot Singh Bains,Aam Aadmi Party,82132,45780,Kanwar Pal Singh
+Punjab,49,Anandpur Sahib,2017,Kanwar Pal Singh,Indian National Congress,60800,23881,Dr. Parminder Sharma
+Punjab,49,Anandpur Sahib,2012,Madan Mohan Mittal,Bharatiya Janata Party,62600,7886,Kanwar Pal Singh
+Punjab,50,Rupnagar,2022,Dinesh Kumar Chadha,Aam Aadmi Party,59903,23632,Brinder Singh Dhillon
+Punjab,50,Rupnagar,2017,Amarjit Singh Sandoa,Aam Aadmi Party,58994,23707,Brinder Singh Dhillon
+Punjab,50,Rupnagar,2012,Dr Daljeet Singh Cheema,Shiromani Akali Dal,41595,8882,Romesh Dutt Sharma
+Punjab,51,Chamkaur Sahib,2022,Charanjit Singh,Aam Aadmi Party,70248,7942,Charanjit Singh Channi
+Punjab,51,Chamkaur Sahib,2017,Charanjit Singh Channi,Indian National Congress,61060,12308,Charanjit Singh
+Punjab,51,Chamkaur Sahib,2012,Charanjit Singh Channi,Indian National Congress,54640,3659,Jagmeet Kaur
+Punjab,52,Kharar,2022,Anmol Gagan Maan,Aam Aadmi Party,78273,37885,Ranjit Singh Gill
+Punjab,52,Kharar,2017,Kanwar Sandhu,Aam Aadmi Party,54171,2012,Jagmohan Singh Kang
+Punjab,52,Kharar,2012,Jagmohan Singh,Indian National Congress,49451,6779,Ujjagar Singh
+Punjab,53,S. A. S. Nagar,2022,Kulwant Singh,Aam Aadmi Party,77134,34097,Balbir Singh Sidhu
+Punjab,53,S. A. S. Nagar,2017,Balbir Singh Sidhu,Indian National Congress,66844,27873,Narinder Singh
+Punjab,53,S. A. S. Nagar,2012,Balbir Singh Sidhu,Indian National Congress,64005,16756,Balwant Singh Ramoowalia
+Punjab,54,Bassi Pathana,2022,Rupinder Singh,Aam Aadmi Party,54018,37841,Gurpreet Singh
+Punjab,54,Bassi Pathana,2017,Gurpreet Singh,Indian National Congress,47319,10046,Santokh Singh
+Punjab,54,Bassi Pathana,2012,Justice Nirmal Singh,Shiromani Akali Dal,45692,11509,Harbans Kaur Dullo
+Punjab,55,Fatehgarh Sahib,2022,Lakhbir Singh Rai,Aam Aadmi Party,57706,32199,Kuljit Singh Nagra
+Punjab,55,Fatehgarh Sahib,2017,Kuljit Singh Nagra,Indian National Congress,58205,23867,Didar Singh Bhatti
+Punjab,55,Fatehgarh Sahib,2012,Kuljit Singh Nagra,Indian National Congress,36573,3538,Prem Singh Chandumajra
+Punjab,56,Amloh,2022,Gurinder Singh Garry Birring,Aam Aadmi Party,52912,24663,Gurpreet Singh Raju Khanna
+Punjab,56,Amloh,2017,Randeep Singh,Indian National Congress,39669,3946,Gurpreet Singh Raju Khanna
+Punjab,56,Amloh,2012,Randeep Singh,Indian National Congress,32503,2528,Jagdeep Singh Cheema
+Punjab,57,Khanna,2022,Tarunpreet Singh Sond,Aam Aadmi Party,62425,35620,Jasdeep Kaur Yadu
+Punjab,57,Khanna,2017,Gurkirat Singh Kotli,Indian National Congress,55690,20591,Anil Dutt Phally
+Punjab,57,Khanna,2012,Gurkirat Singh,Indian National Congress,45045,7278,Ranjit Singh Talwandi
+Punjab,58,Samrala,2022,Jagtar Singh Diyalpura,Aam Aadmi Party,57557,30890,Paramjit Singh Dhillon
+Punjab,58,Samrala,2017,Amrik Singh Dhillon,Indian National Congress,51930,11005,Sarbans Singh Manki
+Punjab,58,Samrala,2012,Amrik Singh,Indian National Congress,54810,8950,Kirpal Singh
+Punjab,59,Sahnewal,2022,Hardeep Singh Mundian,Aam Aadmi Party,61515,15193,Vikram Singh Bajwa
+Punjab,59,Sahnewal,2017,Sharanjit Singh Dhillon,Shiromani Akali Dal,63184,4551,Satwinder Kaur Bitti
+Punjab,59,Sahnewal,2012,Sharanjit Singh Dhillon,Shiromani Akali Dal,71583,21216,Vikram Singh Bajwa
+Punjab,60,Ludhiana East,2022,Daljit Singh Grewal (Bhola),Aam Aadmi Party,68682,35922,Sanjeev Talwar
+Punjab,60,Ludhiana East,2017,Sanjeev Talwar,Indian National Congress,43010,1581,Daljit Singh Grewal (Bhola)
+Punjab,60,Ludhiana East,2012,Ranjit Singh Dhillon,Shiromani Akali Dal,38157,4571,Gurmail Singh Pehalwan
+Punjab,61,Ludhiana South,2022,Rajinder Pal Kaur,Aam Aadmi Party,43811,26138,Satinderpal Singh Tajpuri
+Punjab,61,Ludhiana South,2017,Balvinder Singh Bains,,53955,30917,Bhupinder Singh Sidhu
+Punjab,61,Ludhiana South,2012,Balwinder Singh Bains,Independent,49594,32233,Hakam Singh Giaspura
+Punjab,62,Atam Nagar,2022,Kulwant Singh Sidhu,Aam Aadmi Party,44601,16354,Kamaljit Singh Karwal
+Punjab,62,Atam Nagar,2017,Simarjeet Singh Bains,,53421,16913,Kamal Jit Singh Karwal
+Punjab,62,Atam Nagar,2012,Simarjit Singh Bains,Independent,51063,28503,Hira Singh Gabria
+Punjab,63,Ludhiana Central,2022,Ashok Parashar (Pappi),Aam Aadmi Party,32789,4804,Gurdev Sharma Debi
+Punjab,63,Ludhiana Central,2017,Surinder Kumar Dawar,Indian National Congress,47871,20480,Gurdev Sharma Debi
+Punjab,63,Ludhiana Central,2012,Surinder Kumar Dawar,Indian National Congress,47737,7196,Satpal Gosain
+Punjab,64,Ludhiana West,2025,Sanjeev Arora,Aam Aadmi Party (by-election),,,
+Punjab,64,Ludhiana West,2022,Gurpreet Bassi Gogi,Aam Aadmi Party,40443,7512,Bharat Bhushan Ashu
+Punjab,64,Ludhiana West,2017,Bharat Bhushan (Ashu),Indian National Congress,66627,36521,Ahbaab Singh Grewal
+Punjab,64,Ludhiana West,2012,Bharat Bhushan Ashu,Indian National Congress,69125,35922,Prof. Rajinder Bhandari
+Punjab,65,Ludhiana North,2022,Madan Lal Bagga,Aam Aadmi Party,51104,15282,Parveen Bansal
+Punjab,65,Ludhiana North,2017,Rakesh Pandey,Indian National Congress,44864,5132,Parveen Bansal
+Punjab,65,Ludhiana North,2012,Rakesh Panday,Indian National Congress,48216,2168,Parveen Bansal
+Punjab,66,Gill,2022,Jiwan Singh Sangowal,Aam Aadmi Party,92696,57644,Darshan Singh Shivalik
+Punjab,66,Gill,2017,Kuldeep Singh Vaid(Bulara),Indian National Congress,67927,8641,Jiwan Singh Sangowal
+Punjab,66,Gill,2012,Darshan Singh Shivalik,Shiromani Akali Dal,69131,5317,Malkiat Singh Dakha
+Punjab,67,Payal,2022,Manwinder Singh Giaspura,Aam Aadmi Party,63633,33009,Lakhvir Singh
+Punjab,67,Payal,2017,Lakhvir Singh Lakha,Indian National Congress,57776,21496,Gurpreet Singh Lapran
+Punjab,67,Payal,2012,Charanjit Singh Atwal,Shiromani Akali Dal,55240,630,Lakhvir Singh
+Punjab,68,Dakha,2022,Manpreet Singh Ayali,Shiromani Akali Dal,49909,5807,Capt. Sandeep Singh Sandhu
+Punjab,68,Dakha,2017,Harvinder Singh Phoolka,Aam Aadmi Party,58923,4169,Manpreet Singh Ayali
+Punjab,68,Dakha,2012,Manpreet Singh Ayali,Shiromani Akali Dal,72208,16388,Jasbir Singh Khangura(Jassi Khangura)
+Punjab,69,Raikot,2022,Hakam Singh Thekedar,Aam Aadmi Party,63659,27644,Kamil Amar Singh
+Punjab,69,Raikot,2017,Jagtar Singh Jagga Hissowal,Aam Aadmi Party,48245,10614,Amar Singh
+Punjab,69,Raikot,2012,Gurcharan Singh,Indian National Congress,49553,3893,Bikramjit Singh
+Punjab,70,Jagraon,2022,Sarvjit Kaur Manuke,Aam Aadmi Party,65195,39656,S.R. Kaler
+Punjab,70,Jagraon,2017,Saravjit Kaur Manuke,Aam Aadmi Party,61521,25576,Malkit Singh Dakha
+Punjab,70,Jagraon,2012,S R Kaler,Shiromani Akali Dal,53031,206,Ishar Singh
+Punjab,71,Nihal Singhwala,2022,Manjit Singh Bilaspur,Aam Aadmi Party,65156,37984,Bhupinder Singh Sahoke
+Punjab,71,Nihal Singhwala,2017,Manjit Singh,Aam Aadmi Party,67313,27574,Rajwinder Kaur
+Punjab,71,Nihal Singhwala,2012,Rajwinder Kaur,Shiromani Akali Dal,57652,591,Ajit Singh Shant
+Punjab,72,Bhagha Purana,2022,Amritpal Singh Sukhanand,Aam Aadmi Party,67143,33759,Tirath Singh Mahla
+Punjab,72,Bhagha Purana,2017,Darshan Singh Brar,Indian National Congress,48668,7250,Gurbinder Singh Kang
+Punjab,72,Bhagha Purana,2012,Maheshinder Singh,Shiromani Akali Dal,63703,10574,Darshan Singh Brar Khote
+Punjab,73,Moga,2022,Dr. Amandeep Kaur Arora,Aam Aadmi Party,59149,20915,Malvika Sood
+Punjab,73,Moga,2017,Harjot Kamal Singh,Indian National Congress,52357,1764,Ramesh Grover
+Punjab,73,Moga,2012,Joginder Pal Jain,Indian National Congress,62200,4625,Paramdeep Singh Gill
+Punjab,74,Dharamkot,2022,Devinderjeet Singh Laddi Dhose,Aam Aadmi Party,65378,29972,Sukhjit Singh Kaka Lohgarh
+Punjab,74,Dharamkot,2017,Sukhjit Singh,Indian National Congress,63238,22218,Tota Singh
+Punjab,74,Dharamkot,2012,Tota Singh,Shiromani Akali Dal,62887,4255,Sukhjit Singh
+Punjab,75,Zira,2022,Naresh Kataria,Aam Aadmi Party,64034,22776,Janmeja Singh Sekhon
+Punjab,75,Zira,2017,Kulbir Singh,Indian National Congress,69899,23071,Hari Singh Zira
+Punjab,75,Zira,2012,Hari Singh,Shiromani Akali Dal,71389,11967,Naresh Kumar
+Punjab,76,Firozpur City,2022,Ranbir Singh,Aam Aadmi Party,48443,19569,Parminder Singh Pinki
+Punjab,76,Firozpur City,2017,Parminder Singh Pinki,Indian National Congress,67559,29587,Sukhpal Singh
+Punjab,76,Firozpur City,2012,Parminder Singh Pinki,Indian National Congress,56173,21353,Sukhpal Singh
+Punjab,77,Firozpur Rural,2022,Rajneesh Kumar Dahiya,Aam Aadmi Party,75293,27746,Joginder Singh Jindu
+Punjab,77,Firozpur Rural,2017,Satkar Kaur,Indian National Congress,71037,21380,Joginder Singh Jindu
+Punjab,77,Firozpur Rural,2012,Joginder Singh alias Jindu,Shiromani Akali Dal,61830,162,Satkar Kaur
+Punjab,78,Guru Har Sahai,2022,Fauja Singh,Aam Aadmi Party,68343,10574,Vardev Singh
+Punjab,78,Guru Har Sahai,2017,Gurmeet Singh Sodhi,Indian National Congress,62787,5796,Vardev Singh
+Punjab,78,Guru Har Sahai,2012,Gurmeet Singh Sodhi,Indian National Congress,62054,3249,Vardev Singh
+Punjab,79,Jalalabad,2022,Jagdeep Kamboj,Aam Aadmi Party,91455,30930,Sukhbir Singh Badal
+Punjab,79,Jalalabad,2017,Sukhbir Singh Badal,Shiromani Akali Dal,75271,18500,Bhagwant Mann
+Punjab,79,Jalalabad,2012,Sukhbir Singh Badal,Shiromani Akali Dal,80647,50246,Hans Raj Josan
+Punjab,80,Fazilka,2022,Narinder Pal Singh Sawna,Aam Aadmi Party,63157,27720,Surjit Kumar Jyani
+Punjab,80,Fazilka,2017,Davinder Singh Ghubaya,Indian National Congress,39276,265,Surjit Kumar Jyani
+Punjab,80,Fazilka,2012,Surjit Kumar Jyani,Bharatiya Janata Party,40901,1692,Jaswinder Singh
+Punjab,81,Abohar,2022,Sandeep Jakhar,Indian National Congress,49924,5471,KULDEEP KUMAR alias DEEP KAMBOJ
+Punjab,81,Abohar,2017,Arun Narang,Bharatiya Janata Party,55091,3279,Sunil Jakhar
+Punjab,81,Abohar,2012,Sunil Kumar Jakhar,Indian National Congress,55613,9788,Shiv Lal Doda
+Punjab,82,Balluana,2022,Amandeep Singh Musafir,Aam Aadmi Party,58893,19173,Vandana Sangwal
+Punjab,82,Balluana,2017,Nathu Ram,Indian National Congress,65607,15449,Parkash Singh Bhatti
+Punjab,82,Balluana,2012,Gurtej Singh,Shiromani Akali Dal,49418,8227,Giriraj Rajora
+Punjab,83,Lambi,2022,Gurmeet Singh Khudian,Aam Aadmi Party,66313,11396,Parkash Singh Badal
+Punjab,83,Lambi,2017,Parkash Singh,Shiromani Akali Dal,66375,22770,Amarinder Singh
+Punjab,83,Lambi,2012,Parkash Singh Badal,Shiromani Akali Dal,67999,24739,Maheshinder Singh
+Punjab,84,Gidderbaha,2024,Hardeep Singh Dimpy Dhillon,Aam Aadmi Party (by-election),,,
+Punjab,84,Gidderbaha,2022,Amrinder Singh Raja Warring,Indian National Congress,50998,1349,Hardeep Singh Dimpy Dhillon
+Punjab,84,Gidderbaha,2017,Amrinder Singh @ Raja Warring,Indian National Congress,63500,16212,Hardeep Singh @ Dimpy Dhillon
+Punjab,84,Gidderbaha,2012,Amrinder Singh Raja Warring,Indian National Congress,50305,13652,Sant Singh Brar
+Punjab,85,Malout,2022,Dr. Baljit Kaur,Aam Aadmi Party,77370,40261,Harpreet Singh
+Punjab,85,Malout,2017,Ajaib Singh Bhatti,Indian National Congress,49098,4989,Darshan Singh
+Punjab,85,Malout,2012,Harpreet Singh,Shiromani Akali Dal,54170,2554,Nathu Ram
+Punjab,86,Muktsar,2022,Jagdeep Singh 'Kaka Brar',Aam Aadmi Party,76321,34194,Kanwarjit Singh
+Punjab,86,Muktsar,2017,Kanwarjit Singh,Shiromani Akali Dal,44894,7980,Karan Kaur
+Punjab,86,Muktsar,2012,Karan Kaur,Indian National Congress,55108,9255,Kanwarjit Singh Rozy Barkandi
+Punjab,87,Faridkot,2022,Gurdit Singh Sekhon,Aam Aadmi Party,53484,16797,Parambans Singh 'Bunty Romana'
+Punjab,87,Faridkot,2017,Kusaldeep Singh Kiki Dhillon,Indian National Congress,51026,11659,Gurdit Singh Sekhon
+Punjab,87,Faridkot,2012,Deep Malhotra,Shiromani Akali Dal,52062,2727,Avtar Singh Brar
+Punjab,88,Kotkapura,2022,Kultar Singh Sandhwan,Aam Aadmi Party,54009,21130,Ajaipal Singh Sandhu
+Punjab,88,Kotkapura,2017,Kultar Singh Sandhwan,Aam Aadmi Party,47401,10075,Bhai Harnirpal Singh Kukku
+Punjab,88,Kotkapura,2012,Mantar Singh Brar,Shiromani Akali Dal,49361,18186,Ripjeet Singh Brar
+Punjab,89,Jaitu,2022,Amolak Singh,Aam Aadmi Party,60242,32789,Manjit Singh alias Suba Singh
+Punjab,89,Jaitu,2017,Baldev Singh,Aam Aadmi Party,45344,9993,Mohammad Sadique
+Punjab,89,Jaitu,2012,Joginder Singh,Indian National Congress,49435,6342,Gurdev Singh
+Punjab,90,Rampura Phul,2022,Balkar Singh Sidhu,Aam Aadmi Party,56155,10410,Sikander Singh Maluka
+Punjab,90,Rampura Phul,2017,Gurpreet Singh Kangar,Indian National Congress,55269,10385,Sikander Singh Maluka
+Punjab,90,Rampura Phul,2012,Sikander Singh Maluka,Shiromani Akali Dal,58141,5136,Gurpreet Singh Kangar
+Punjab,91,Bhucho Mandi,2022,Jagsir Singh,Aam Aadmi Party,85778,50212,Darshan Singh Kotfatta
+Punjab,91,Bhucho Mandi,2017,Pritam Singh Kotbhai,Indian National Congress,51605,645,Jagsir Singh
+Punjab,91,Bhucho Mandi,2012,Ajaib Singh Bhatti,Indian National Congress,57515,1288,Pritam Singh
+Punjab,92,Bathinda Urban,2022,Jagroop Singh Gill,Aam Aadmi Party,93057,63581,Manpreet Singh Badal
+Punjab,92,Bathinda Urban,2017,Manpreet Singh Badal,Indian National Congress,63942,18480,Deepak Bansal
+Punjab,92,Bathinda Urban,2012,Sarup Chand Singla,Shiromani Akali Dal,62546,6645,Harminder Singh Jassi
+Punjab,93,Bathinda Rural,2022,Amit Rattan Kotfatta,Aam Aadmi Party,66096,35479,Parkash Singh Bhatti
+Punjab,93,Bathinda Rural,2017,Rupinder Kaur Ruby,Aam Aadmi Party,51572,10778,Er. Amit Rattan Kotfatta
+Punjab,93,Bathinda Rural,2012,Darshan Singh Kotfatta,Shiromani Akali Dal,45705,5308,Makhan Singh
+Punjab,94,Talwandi Sabo,2022,Prof. Baljinder Kaur,Aam Aadmi Party,48753,15252,Jeetmohinder Singh Sidhu
+Punjab,94,Talwandi Sabo,2017,Prof. Baljinder Kaur,Aam Aadmi Party,54553,19293,Khushbaz Singh Jatana
+Punjab,94,Talwandi Sabo,2012,Jeetmohinder Singh Sidhu,Indian National Congress,53730,8524,Amarjit Singh Sidhu
+Punjab,95,Maur,2022,Sukhveer Singh Maiserkhana,Aam Aadmi Party,63099,35008,Lakha Singh Sidhana
+Punjab,95,Maur,2017,Jagdev Singh,Aam Aadmi Party,62282,14677,Janmeja Singh Sekhon
+Punjab,95,Maur,2012,Janmeja Singh,Shiromani Akali Dal,45349,1387,Mangat Rai Bansal
+Punjab,96,Mansa,2022,Dr. Vijay Singla,Aam Aadmi Party,100023,63323,Shubhdeep Singh Sidhu Moose Wala
+Punjab,96,Mansa,2017,Nazar Singh Manshahia,Aam Aadmi Party,70586,20469,Manoj Bala
+Punjab,96,Mansa,2012,Prem Mittal,Shiromani Akali Dal,55714,1305,Gurpreet Kaur
+Punjab,97,Sardulgarh,2022,Gurpreet Singh Banawali,Aam Aadmi Party,75817,41371,Bikram Singh
+Punjab,97,Sardulgarh,2017,Dilraj Singh,Shiromani Akali Dal,59420,8857,Ajit Inder Singh
+Punjab,97,Sardulgarh,2012,Ajit Inder Singh,Indian National Congress,63167,2732,Dilraj Singh
+Punjab,98,Budhlada,2022,Budh Ram,Aam Aadmi Party,88282,51691,Dr. NISHAN SINGH HAKAMWALA
+Punjab,98,Budhlada,2017,Budh Ram,Aam Aadmi Party,52265,1276,Ranjit Kaur Bhatti
+Punjab,98,Budhlada,2012,Chatin Singh,Shiromani Akali Dal,51504,6448,Satpal Singh
+Punjab,99,Lehra,2022,Barinder Kumar Goyal Vakeel,Aam Aadmi Party,60058,26518,Parminder Singh Dhindsa
+Punjab,99,Lehra,2017,Parminder Singh Dhindsa,Shiromani Akali Dal,65550,26815,Rajinder Kaur Bhattal
+Punjab,99,Lehra,2012,Rajinder Kaur Bhattal,Indian National Congress,44706,3355,Sukhwant Singh
+Punjab,100,Dirba,2022,Harpal Singh Cheema,Aam Aadmi Party,82630,50655,Gulzar Singh Moonak
+Punjab,100,Dirba,2017,Harpal Singh Cheema,Aam Aadmi Party,46434,1645,Ajaib Singh Ratolan
+Punjab,100,Dirba,2012,Sant Balvir Singh Ghunas,Shiromani Akali Dal,60005,6874,Ajaib Singh
+Punjab,101,Sunam,2022,Aman Arora,Aam Aadmi Party,94794,75277,Jaswinder Singh Dhiman
+Punjab,101,Sunam,2017,Aman Arora,Aam Aadmi Party,72815,30307,Gobind Singh Longowal
+Punjab,101,Sunam,2012,Parminder Singh Dhindsa,Shiromani Akali Dal,67766,4654,Aman Arora
+Punjab,102,Bhadaur,2022,Labh Singh Ugoke,Aam Aadmi Party,63967,37558,Charanjit Singh Channi
+Punjab,102,Bhadaur,2017,Pirmal Singh Dhaula,Aam Aadmi Party,57095,20784,Sant Balvir Singh Ghunas
+Punjab,102,Bhadaur,2012,Mohammed Sadique,Indian National Congress,52825,6969,Darbara Singh Guru
+Punjab,103,Barnala,2024,Kuldeep Singh Dhillon,Indian National Congress (by-election),,,
+Punjab,103,Barnala,2022,Gurmeet Singh Meet Hayer,Aam Aadmi Party,64800,37622,Kulwant Singh Keetu
+Punjab,103,Barnala,2017,Gurmeet Singh Meet Haher,Aam Aadmi Party,47606,2432,Kewal Singh Dhillon
+Punjab,103,Barnala,2012,Kewal Singh Dhillon,Indian National Congress,54570,5522,Malkit Singh Kittu
+Punjab,104,Mehal Kalan,2022,Kulwant Singh Pandori,Aam Aadmi Party,53714,30347,Gurjant Singh Kattu
+Punjab,104,Mehal Kalan,2017,Kulwant Singh Pandori,Aam Aadmi Party,57551,27064,Ajit Singh Shant
+Punjab,104,Mehal Kalan,2012,Harchand Kaur,Indian National Congress,50188,7391,Gobind Singh
+Punjab,105,Malerkotla,2022,Mohammad Jamil Ur Rahman,Aam Aadmi Party,65948,21686,Razia Sultana
+Punjab,105,Malerkotla,2017,Razia Sultana,Indian National Congress,58982,12702,Mohammad Owais
+Punjab,105,Malerkotla,2012,F. Nesara Khatoon (Farzana Alam),Shiromani Akali Dal,56618,5200,Razia Sultana
+Punjab,106,Amargarh,2022,Prof. Jaswant Singh Gajjan Majra,Aam Aadmi Party,44523,6043,Simranjit Singh Mann
+Punjab,106,Amargarh,2017,Surjit Singh Dhiman,Indian National Congress,50994,11879,Iqbal Singh Jhundan
+Punjab,106,Amargarh,2012,Iqbal Singh Jhundan,Shiromani Akali Dal,38915,4426,Surjit Singh Dhiman
+Punjab,107,Dhuri,2022,Bhagwant Mann,Aam Aadmi Party,82592,58206,Dalvir Singh Goldy
+Punjab,107,Dhuri,2017,Dalvir Singh Goldy,Indian National Congress,49347,2811,Jasvir Singh Jassi Sekhon
+Punjab,107,Dhuri,2012,Arvind Khanna,Indian National Congress,51536,12473,Gobind Singh
+Punjab,108,Sangrur,2022,Narinder Kaur Bharaj,Aam Aadmi Party,74851,36430,Vijay Inder Singla
+Punjab,108,Sangrur,2017,Vijay Inder Singla,Indian National Congress,67310,30812,Dinesh Bansal
+Punjab,108,Sangrur,2012,Parkash Chand Garg,Shiromani Akali Dal,53302,4645,Surinder Pal Singh Sibia
+Punjab,109,Nabha,2022,Gurdev Singh Dev Maan,Aam Aadmi Party,82053,52600,Kabir Dass
+Punjab,109,Nabha,2017,Sadhu Singh,Indian National Congress,60861,18995,Gurdev Singh Dev Mann
+Punjab,109,Nabha,2012,Sadhu Singh,Indian National Congress,63350,22548,Balwant Singh
+Punjab,110,Patiala Rural,2022,Dr. Balbir Singh,Aam Aadmi Party,77155,53474,Mohit Mohindra
+Punjab,110,Patiala Rural,2017,Brahm Mohindra,Indian National Congress,68891,27229,Karanvir Singh Tiwana
+Punjab,110,Patiala Rural,2012,Brahm Mohindra,Indian National Congress,62077,27602,Kuldeep Kaur Tohra
+Punjab,111,Rajpura,2022,Neena Mittal,Aam Aadmi Party,54834,22493,Jagdish Kumar Jagga
+Punjab,111,Rajpura,2017,Hardial Singh Kamboj,Indian National Congress,59107,32565,Ashutosh Joshi
+Punjab,111,Rajpura,2012,Hardyal Singh Kamboj,Indian National Congress,64250,31510,Raj Khurana
+Punjab,112,Dera Bassi,2022,Kuljit Singh Randhawa,Aam Aadmi Party,70032,21721,Deepinder Singh Dhillon
+Punjab,112,Dera Bassi,2017,Narinder Kumar Sharma,Shiromani Akali Dal,70792,1921,Deepinder Singh
+Punjab,112,Dera Bassi,2012,N.K. Sharma,Shiromani Akali Dal,63285,12037,Deepinder Singh Dhillon
+Punjab,113,Ghanaur,2022,Gurlal Ghanaur,Aam Aadmi Party,62783,31765,Madan Lal
+Punjab,113,Ghanaur,2017,Thekedar Madan Lal Jalalpur,Indian National Congress,65965,36557,Harpreet Kaur Mukhmailpur
+Punjab,113,Ghanaur,2012,Harpreet Kaur Mukhmailpura,Shiromani Akali Dal,51627,1778,Madan Lal Jalalpur
+Punjab,114,Sanour,2022,Harmit Singh Pathanmajra,Aam Aadmi Party,83893,49122,Harinder Pal Singh Chandumajra
+Punjab,114,Sanour,2017,Harinder Pal Singh Chandumajra,Shiromani Akali Dal,58867,4870,Harinder Pal Singh Mann
+Punjab,114,Sanour,2012,Lal Singh,Indian National Congress,71029,3907,Tejinderpal Singh Sandhu
+Punjab,115,Patiala,2022,Ajit Pal Singh Kohli,Aam Aadmi Party,48104,19873,Amarinder Singh
+Punjab,115,Patiala,2017,Amarinder Singh,Indian National Congress,72586,52407,Dr. Balbir Singh
+Punjab,115,Patiala,2012,Amarinder Singh,Indian National Congress,66041,42318,Surjit Singh Kohli
+Punjab,116,Samana,2022,Chetan Singh Jouramajra,Aam Aadmi Party,74375,39713,Surjit Singh Rakhra
+Punjab,116,Samana,2017,Rajinder Singh,Indian National Congress,62551,9849,Surjit Singh Rakhra
+Punjab,116,Samana,2012,Surjit Singh Rakhra,Shiromani Akali Dal,64769,6930,Raninder Singh
+Punjab,117,Shutrana,2022,Kulwant Singh Bazigar,Aam Aadmi Party,81751,51554,Vaninder Kaur Loomba
+Punjab,117,Shutrana,2017,Nirmal Singh,Indian National Congress,58008,18520,Vaninder Kaur Loomba
+Punjab,117,Shutrana,2012,Vaninder Kaur Loomba,Shiromani Akali Dal,47764,772,Nirmal Singh

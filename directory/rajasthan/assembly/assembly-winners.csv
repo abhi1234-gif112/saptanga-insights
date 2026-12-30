@@ -1,0 +1,810 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Rajasthan,1,Sadulshahar,2023,Gurveer Singh,Bharatiya Janata Party,74433,15460,Om Bishnoi
+Rajasthan,1,Sadulshahar,2018,Jagdish Chander,Indian National Congress,73165,9667,Gurveer Singh Brar
+Rajasthan,1,Sadulshahar,2013,Gurjant Singh,Bharatiya Janata Party,47184,4808,Jagdish Chander
+Rajasthan,1,Sadulshahar,2008,Santosh Kumar Saharan,Indian National Congress,49174,2875,Gurjant Singh
+Rajasthan,2,Ganganagar,2023,Jaydeep Bihani,Bharatiya Janata Party,81001,29779,Karuna Ashok Chandak
+Rajasthan,2,Ganganagar,2018,Raj Kumar Gaur,Independent,44998,9180,Ashok Chandak
+Rajasthan,2,Ganganagar,2013,Kamini Jindal,National Unionist Zamindara Party,77860,37068,Radheshyam Ganganagar
+Rajasthan,2,Ganganagar,2008,Radhey Shyam Ganganagar,Bharatiya Janata Party,48453,12044,Rajkumar
+Rajasthan,3,Karanpur,2023,Rupinder Singh Kooner,Indian National Congress,94950,11283,Surenderpal Singh
+Rajasthan,3,Karanpur,2018,Gurmeet Singh Kooner,Indian National Congress,73896,28376,Prithipal Singh
+Rajasthan,3,Karanpur,2013,Surender Pal Singh,Bharatiya Janata Party,70147,3853,Gurmeet Singh
+Rajasthan,3,Karanpur,2008,Gurmeet Singh Kunnar,Independent,46032,6095,Surender Pal Singh
+Rajasthan,4,Suratgarh,2023,Dungarram Gedar,Indian National Congress,116841,50459,Rampratap Kasania
+Rajasthan,4,Suratgarh,2018,Rampratap Kasniyan,Bharatiya Janata Party,69032,10235,Hanuman Meel
+Rajasthan,4,Suratgarh,2013,Rajendar Singh Bhadu,Bharatiya Janata Party,66766,26779,Dungar Ram Gedar
+Rajasthan,4,Suratgarh,2008,Ganga Jal,Indian National Congress,43590,9809,Rajender Singh Bhadu
+Rajasthan,5,Raisinghnagar,2023,Sohan Lal Nayak,Indian National Congress,79586,14025,Balvir Singh Luthra
+Rajasthan,5,Raisinghnagar,2018,Balveer Singh Luthra,Bharatiya Janata Party,76935,33671,Shyopat Ram
+Rajasthan,5,Raisinghnagar,2013,Sonadevi,National Unionist Zamindara Party,65782,21238,Balveer Singh
+Rajasthan,5,Raisinghnagar,2008,Daulat Raj,Indian National Congress,66261,5042,Nihal Chand
+Rajasthan,6,Anupgarh,2023,Shimla Devi,Indian National Congress,102746,37881,Santosh Bawri
+Rajasthan,6,Anupgarh,2018,Santosh,Bharatiya Janata Party,79383,21124,Kuldeep Indora
+Rajasthan,6,Anupgarh,2013,Shimla Bawri,Bharatiya Janata Party,51145,11146,Shimla Devi Nayak
+Rajasthan,6,Anupgarh,2008,Pawan Kumar Duggal,Communist Party of India (Marxist),48467,21570,Kuldeep Indora
+Rajasthan,7,Sangaria,2023,Abhimanyu,Indian National Congress,98341,42010,Gurdeep Singh
+Rajasthan,7,Sangaria,2018,Gurdeep Singh,Bharatiya Janata Party,99064,6538,Shabnam Godara
+Rajasthan,7,Sangaria,2013,Krishan Kadva,Bharatiya Janata Party,55635,11601,Shabnam
+Rajasthan,7,Sangaria,2008,Param Navadeep,Indian National Congress,36802,8117,Damyanti Beniwal
+Rajasthan,8,Hanumangarh,2023,Ganeshraj Bansal,Independent,89323,9698,Amit Sahu
+Rajasthan,8,Hanumangarh,2018,Vinod Kumar,Indian National Congress,111207,15522,Rampratap
+Rajasthan,8,Hanumangarh,2013,Rampratap,Bharatiya Janata Party,88387,30487,Vinod Kumar
+Rajasthan,8,Hanumangarh,2008,"Vinod Kumar ""Lilawali""",Indian National Congress,61079,386,Rampratap
+Rajasthan,9,Pilibanga,2023,Vinod Kumar,Indian National Congress,143091,55273,Dharmendra Kumar
+Rajasthan,9,Pilibanga,2018,Dharmendra Kumar,Bharatiya Janata Party,106414,278,Vinod Kumar
+Rajasthan,9,Pilibanga,2013,Dropati,Bharatiya Janata Party,63845,10198,Vinod Kumar
+Rajasthan,9,Pilibanga,2008,Aad Ram,Indian National Congress,52745,6474,Dharmendra Kumar
+Rajasthan,10,Nohar,2023,Amit Chachan,Indian National Congress,103623,895,Abhishek Matoria
+Rajasthan,10,Nohar,2018,Amit Chachan,Indian National Congress,93851,13727,Abhishek Matoria
+Rajasthan,10,Nohar,2013,Abhishek Matoria,Bharatiya Janata Party,96637,26951,Rajendra
+Rajasthan,10,Nohar,2008,Abhishek Matoria,Bharatiya Janata Party,57023,10277,Suchitra Arya
+Rajasthan,11,Bhadra,2023,Sanjeev Kumar,Bharatiya Janata Party,102748,1132,Balwan Poonia
+Rajasthan,11,Bhadra,2018,Balwan Poonia,Communist Party of India (Marxist),82204,23153,Sanjeev Kumar
+Rajasthan,11,Bhadra,2013,Sanjeev Kumar,Bharatiya Janata Party,65040,26488,Balwan Singh Poonia
+Rajasthan,11,Bhadra,2008,Jaideep,Independent,76071,35275,Sanjeev Kumar
+Rajasthan,12,Khajuwala,2023,Dr Vishwanath Meghwal,Bharatiya Janata Party,91276,17374,Govindram Meghwal
+Rajasthan,12,Khajuwala,2018,Govind Ram,Indian National Congress,82994,31089,Dr. Vishwanath
+Rajasthan,12,Khajuwala,2013,Vishwanath,Bharatiya Janata Party,61833,8357,Govind Ram
+Rajasthan,12,Khajuwala,2008,Vishwanath,Bharatiya Janata Party,25985,867,Govind Ram
+Rajasthan,13,Bikaner West,2023,Jethanand Vyas,Bharatiya Janata Party,98648,20194,Bulaki Das Kalla
+Rajasthan,13,Bikaner West,2018,Bulaki Das Kalla,Indian National Congress,75128,6190,Gopal Krishn
+Rajasthan,13,Bikaner West,2013,Gopal Krishna,Bharatiya Janata Party,65129,6424,Dr. Bulaki Das Kalla
+Rajasthan,13,Bikaner West,2008,Gopal Krishan,Bharatiya Janata Party,56572,18861,Dr Bulakidas Kalla
+Rajasthan,14,Bikaner East,2023,Siddhi Kumari,Bharatiya Janata Party,89917,19303,Yashpal Gehlot
+Rajasthan,14,Bikaner East,2018,Siddhi Kumari,Bharatiya Janata Party,73174,7061,Kanhaiya Lal Jhanwar
+Rajasthan,14,Bikaner East,2013,Siddhi Kumari,Bharatiya Janata Party,77839,31677,Gopal Lal Gahlot
+Rajasthan,14,Bikaner East,2008,Sidhi Kumari,Bharatiya Janata Party,60591,37653,Dr. Tanveer Malawat
+Rajasthan,15,Kolayat,2023,Anshuman Singh Bhati,Bharatiya Janata Party,101093,32933,Bhanwar Singh Bhati
+Rajasthan,15,Kolayat,2018,Bhanwar Singh Bhati,Indian National Congress,89505,11016,Poonam Kanwar Bhati
+Rajasthan,15,Kolayat,2013,Bhanwar Singh,Indian National Congress,68029,1134,Devi Singh Bhati
+Rajasthan,15,Kolayat,2008,Devi Singh Bhati,Bharatiya Janata Party,62078,21346,Hukama Ram
+Rajasthan,16,Lunkaransar,2023,Sumit Godara,Bharatiya Janata Party,60452,8869,Dr. Rajendra Moond
+Rajasthan,16,Lunkaransar,2018,Sumit Godara,Bharatiya Janata Party,72822,10853,Virendra Beniwal
+Rajasthan,16,Lunkaransar,2013,Manik Chand Surana,Independent,52532,4817,Sumit Godara
+Rajasthan,16,Lunkaransar,2008,Virendra Beniwal,Indian National Congress,47050,23603,Laxminarayan
+Rajasthan,17,Dungargarh,2023,Tarachand,Bharatiya Janata Party,65690,8125,Manglaram Godara
+Rajasthan,17,Dungargarh,2018,Girdharilal,Communist Party of India (Marxist),72376,23896,Mangalaram
+Rajasthan,17,Dungargarh,2013,Kishana Ram,Bharatiya Janata Party,78278,16202,Mangla Ram Godara
+Rajasthan,17,Dungargarh,2008,Manglaram,Indian National Congress,54868,10618,Kishnaram
+Rajasthan,18,Nokha,2023,Sushila Rameshwar Dudi,Indian National Congress,83215,8149,Bihari Lal
+Rajasthan,18,Nokha,2018,Biharilal,Bharatiya Janata Party,86917,8663,Rameshwar Dudi
+Rajasthan,18,Nokha,2013,Rameshwar Lal Dudi,Indian National Congress,70801,30794,Kanhaya Lal Jhanwar
+Rajasthan,18,Nokha,2008,Kanhaiya Lal Jhanwar - Chhagan Lal,Independent,49796,2277,Rameshwar Lal Dudi - Jetha Ram
+Rajasthan,19,Sadulpur,2023,Manoj Kumar,Bahujan Samaj Party,64368,2574,Krishna Poonia
+Rajasthan,19,Sadulpur,2018,Krishna Poonia,Indian National Congress,70020,18084,Manoj Nyangali
+Rajasthan,19,Sadulpur,2013,Manoj Kumar,Bahujan Samaj Party,59624,4826,Kamla
+Rajasthan,19,Sadulpur,2008,Kamla Kaswan,Bharatiya Janata Party,47244,6595,Virendra Singh
+Rajasthan,20,Taranagar,2023,Narendra Budania,Indian National Congress,108236,10345,Rajendra Rathore
+Rajasthan,20,Taranagar,2018,Narendra Budaniya,Indian National Congress,56968,12555,Rakesh Jangir
+Rajasthan,20,Taranagar,2013,Jai Narayan Pooniya,Bharatiya Janata Party,65654,11136,Dr. Chandrashekhar Baid
+Rajasthan,20,Taranagar,2008,Rajendra Rathore,Bharatiya Janata Party,54517,17613,Dr. Chandrashekhar Baid
+Rajasthan,21,Sardarshahar,2023,Anil Kumar Sharma,Indian National Congress,99582,22332,Rajkaran Choudhary
+Rajasthan,21,Sardarshahar,2018,Bhanwarlal Sharma,Indian National Congress,95282,16816,Ashok Kumar
+Rajasthan,21,Sardarshahar,2013,Bhanwarlal,Indian National Congress,86732,7057,Ashok Kumar
+Rajasthan,21,Sardarshahar,2008,Ashok Kumar,Bharatiya Janata Party,73902,9774,Bhanwar Lal
+Rajasthan,22,Churu,2023,Harlal Saharan,Bharatiya Janata Party,99432,6874,Rafique Mandelia
+Rajasthan,22,Churu,2018,Rajendra Rathore,Bharatiya Janata Party,87233,1850,Rafique Mandelia
+Rajasthan,22,Churu,2013,Rajendra Rathore,Bharatiya Janata Party,84100,24002,Haji Maqbool Mandelia
+Rajasthan,22,Churu,2008,Hazi Maqbool,Indian National Congress,56458,8111,Harlal Saharan
+Rajasthan,23,Ratangarh,2023,Poosaram Godara,Indian National Congress,109383,29663,Abhinesh Maharshi
+Rajasthan,23,Ratangarh,2018,Abhinesh Maharshi,Bharatiya Janata Party,71201,11881,Poosaram Godara
+Rajasthan,23,Ratangarh,2013,Raj Kumar Rinwa,Bharatiya Janata Party,87289,25158,Pusaram Godara
+Rajasthan,23,Ratangarh,2008,Raj Kumar Rinwa,Bharatiya Janata Party,54860,17851,Abhinesh Maharshi
+Rajasthan,24,Sujangarh,2023,Manoj Kumar,Indian National Congress,86790,2453,Santosh Meghwal
+Rajasthan,24,Sujangarh,2018,Master Bhanwarlal Meghwal,Indian National Congress,83632,38749,Khemaram
+Rajasthan,24,Sujangarh,2013,Khemaram,Bharatiya Janata Party,78920,13649,Master Bhanwarlal
+Rajasthan,24,Sujangarh,2008,Master Bhanwarlal,Indian National Congress,56292,14061,Khemaram
+Rajasthan,25,Pilani,2023,Pitram Singh Kala,Indian National Congress,72835,14845,Rajesh Kumar Dahia
+Rajasthan,25,Pilani,2018,J.P. Chandelia,Indian National Congress,84715,13539,Kailash Chand
+Rajasthan,25,Pilani,2013,Sunderlal,Bharatiya Janata Party,72914,13996,J.P. Chandelia
+Rajasthan,25,Pilani,2008,Sundar Lal,Bharatiya Janata Party,43506,3246,Hanuman Prasaad
+Rajasthan,26,Surajgarh,2023,Sharwan Kumar,Indian National Congress,115684,37414,Santosh Ahalawat
+Rajasthan,26,Surajgarh,2018,Subhash Poonia,Bharatiya Janata Party,79913,3425,Sharwan Kumar
+Rajasthan,26,Surajgarh,2013,Santosh Ahlawat,Bharatiya Janata Party,108840,50219,Sharwan Kumar
+Rajasthan,26,Surajgarh,2008,Sharwan Kumar,Indian National Congress,44985,7214,Santosh Ahlawat
+Rajasthan,27,Jhunjhunu,2024,Rajendra Bhamboo,Bharatiya Janata Party (by-election),,,
+Rajasthan,27,Jhunjhunu,2023,Brijendra Singh Ola,Indian National Congress,86798,28863,Nisheet Kumar
+Rajasthan,27,Jhunjhunu,2018,Brijendra Singh Ola,Indian National Congress,76177,40565,Rajendra Singh Bhamboo
+Rajasthan,27,Jhunjhunu,2013,Brijendra Singh Ola,Indian National Congress,60929,18412,Rajiv Singh
+Rajasthan,27,Jhunjhunu,2008,Brijendra Singh Ola,Indian National Congress,38571,9316,Dr. Mool Singh Shekhawat
+Rajasthan,28,Mandawa,2023,Kumari Rita Chaudhary,Indian National Congress,98747,18717,Narendra Kumar
+Rajasthan,28,Mandawa,2018,Narendra Kumar,Bharatiya Janata Party,80599,2346,Kum. Rita Choudhary
+Rajasthan,28,Mandawa,2013,Narendra Kumar,Independent,58637,17118,Rita Choudhary
+Rajasthan,28,Mandawa,2008,Rita Choudhary,Indian National Congress,28502,405,Narendra Kumar
+Rajasthan,29,Nawalgarh,2023,Vikram Singh Jakhal,Bharatiya Janata Party,112037,23180,Dr. Rajkumar Sharma
+Rajasthan,29,Nawalgarh,2018,Dr. Rajkumar Sharma,Indian National Congress,79570,36500,Ravi Saini
+Rajasthan,29,Nawalgarh,2013,Dr. Rajkumar Sharma,Independent,76845,33566,Pratibha Singh
+Rajasthan,29,Nawalgarh,2008,Dr. Rajkumar Sharma,Bahujan Samaj Party,50273,14080,Pratibha Singh
+Rajasthan,30,Udaipurwati,2023,Bhagawana Ram Saini,Indian National Congress,68399,416,Subhkaran Choudhary
+Rajasthan,30,Udaipurwati,2018,Rajendrasingh Gudha,Bahujan Samaj Party,59362,5534,Shubhkaran Choudhary
+Rajasthan,30,Udaipurwati,2013,Shubhkaran Choudhary,Bharatiya Janata Party,57960,11871,Rajendra Singh Madhosingh
+Rajasthan,30,Udaipurwati,2008,Rajendra Singh,Bahujan Samaj Party,28478,7837,Vijendra Singh
+Rajasthan,31,Khetri,2023,Dharmpal,Bharatiya Janata Party,70597,9114,Manoj Ghumaria
+Rajasthan,31,Khetri,2018,Jitendra Singh,Indian National Congress,57153,957,Dharmpal
+Rajasthan,31,Khetri,2013,Pooranmal Saini,Bahujan Samaj Party,42432,7850,Jitendra Singh
+Rajasthan,31,Khetri,2008,Jitendra Singh,Indian National Congress,33639,11067,Dharmpal
+Rajasthan,32,Fatehpur,2023,Hakam Ali Khan,Indian National Congress,84194,25993,Sharawan Choudhary
+Rajasthan,32,Fatehpur,2018,Hakam Ali Khan,Indian National Congress,80354,860,Sunita Kumari
+Rajasthan,32,Fatehpur,2013,Nand Kishore Maharia,Independent,53884,3926,Bhanwaru Khan
+Rajasthan,32,Fatehpur,2008,Bhanwarukhan,Indian National Congress,47590,8264,Nand Kishore Maharia
+Rajasthan,33,Lachhmangarh,2023,Govind Singh Dotasra,Indian National Congress,113304,18970,Subhash Maharia
+Rajasthan,33,Lachhmangarh,2018,Govind Singh Dotasara,Indian National Congress,98227,22052,Dinesh Joshi
+Rajasthan,33,Lachhmangarh,2013,Govind Singh Dotasara,Indian National Congress,55730,10723,Subhash Maharia
+Rajasthan,33,Lachhmangarh,2008,Govind Singh Dotasra,Indian National Congress,31705,34,Dinesh Joshi
+Rajasthan,34,Dhod,2023,Gordhan,Bharatiya Janata Party,85543,13378,Pema Ram
+Rajasthan,34,Dhod,2018,Parasram Mordia,Indian National Congress,75142,14053,Pema Ram
+Rajasthan,34,Dhod,2013,Gordhan,Bharatiya Janata Party,88668,45071,Pema Ram
+Rajasthan,34,Dhod,2008,Pema Ram,Communist Party of India (Marxist),47840,3145,Parasram Mordiya
+Rajasthan,35,Sikar,2023,Rajendra Pareek,Indian National Congress,97161,30038,Ratanlal Jaldhari
+Rajasthan,35,Sikar,2018,Rajendra Pareek,Indian National Congress,83472,15180,Ratanlal Jaldhari
+Rajasthan,35,Sikar,2013,Ratan Lal Jaldhari,Bharatiya Janata Party,59587,13015,Rajendra Pareek
+Rajasthan,35,Sikar,2008,Rajendra Pareek,Indian National Congress,46976,7766,Mahesh Sharma
+Rajasthan,36,Danta Ramgarh,2023,Virendra Singh,Indian National Congress,99413,7997,Gajanand Kumawat
+Rajasthan,36,Danta Ramgarh,2018,Virendra Singh,Indian National Congress,64931,920,Harish Chand Kumawat
+Rajasthan,36,Danta Ramgarh,2013,Narayan Singh,Indian National Congress,60926,575,Harish Chandra
+Rajasthan,36,Danta Ramgarh,2008,Amra Ram,Communist Party of India (Marxist),45909,4919,Narayan Singh
+Rajasthan,37,Khandela,2023,Subhash Meel,Bharatiya Janata Party,114236,42639,Mahadev Singh
+Rajasthan,37,Khandela,2018,Mahadeo Singh,Independent,53864,4348,Banshidhar Bajiya
+Rajasthan,37,Khandela,2013,Banshidhar,Bharatiya Janata Party,81837,35394,Giriraj
+Rajasthan,37,Khandela,2008,Banshidhar,Bharatiya Janata Party,49398,9898,Mahadev Singh
+Rajasthan,38,Neem ka Thana,2023,Suresh Modi,Indian National Congress,105878,33090,Prem Singh Bajor
+Rajasthan,38,Neem ka Thana,2018,Suresh Modi,Indian National Congress,66287,12615,Prem Singh Bajore
+Rajasthan,38,Neem ka Thana,2013,Prem Singh Bajor,Bharatiya Janata Party,69613,34202,Ramesh Chand Khandelwal
+Rajasthan,38,Neem ka Thana,2008,Ramesh Chand Khandelwal,Indian National Congress,64075,22659,Prem Singh Bajor
+Rajasthan,39,Srimadhopur,2023,Jhabar Singh Kharra,Bharatiya Janata Party,81080,14459,Deependra Singh
+Rajasthan,39,Srimadhopur,2018,Deependra Singh,Indian National Congress,90941,11810,Jhabar Singh Kharra
+Rajasthan,39,Srimadhopur,2013,Jhabar Singh Kharra,Bharatiya Janata Party,75101,7902,Deependra Singh
+Rajasthan,39,Srimadhopur,2008,Deependra Singh,Indian National Congress,36590,7233,Harlal Singh Kharra
+Rajasthan,40,Kotputli,2023,Hansraj Patel,Bharatiya Janata Party,67716,321,Rajendra Singh Yadav
+Rajasthan,40,Kotputli,2018,Rajendra Singh Yadav,Indian National Congress,57114,13876,Mukesh Goyal
+Rajasthan,40,Kotputli,2013,Rajendra Singh Yadav,Indian National Congress,47973,24687,Banwari Lal Yadav
+Rajasthan,40,Kotputli,2008,Ramswaroop Kasana,Loktantrik Samajwadi Party,22328,893,Rajendra Singh
+Rajasthan,41,Viratnagar,2023,Kuldeep,Bharatiya Janata Party,83262,17589,Indraj Singh Gurjar
+Rajasthan,41,Viratnagar,2018,Indraj Singh Gurjar,Indian National Congress,59427,19367,Kuldeep Dhankad
+Rajasthan,41,Viratnagar,2013,Dr. Phoolchand Bhinda,Bharatiya Janata Party,57902,9398,Ramchandra
+Rajasthan,41,Viratnagar,2008,Dr. Phool Chand Bhinda,Bharatiya Janata Party,26660,4078,Ram Chandra
+Rajasthan,42,Shahpura (Jaipur),2023,Manish Yadav,Indian National Congress,124072,64908,Alok Beniwal
+Rajasthan,42,Shahpura (Jaipur),2018,Alok Beniwal,Independent,66538,3855,Manish Yadav
+Rajasthan,42,Shahpura (Jaipur),2013,Rao Rajendra Singh,Bharatiya Janata Party,57021,2397,Alok Beniwal
+Rajasthan,42,Shahpura (Jaipur),2008,Rao Rajendra Singh,Bharatiya Janata Party,44536,7215,Alok
+Rajasthan,43,Chomu,2023,Dr. Shikha Meel Barala,Indian National Congress,85746,5695,Ram Lal Sharma
+Rajasthan,43,Chomu,2018,Ramlal Sharma,Bharatiya Janata Party,70183,1288,Bhagwan Sahai Saini
+Rajasthan,43,Chomu,2013,Ramlal Sharma,Bharatiya Janata Party,93516,44473,Bhagwan Sahay Saini
+Rajasthan,43,Chomu,2008,Bhagwan Sahay Saini,Indian National Congress,45380,135,Ram Lal Sharma
+Rajasthan,44,Phulera,2023,Vidhyadhar Singh,Indian National Congress,112244,26898,Nirmal Kumawat
+Rajasthan,44,Phulera,2018,Nirmal Kumawat,Bharatiya Janata Party,73530,1132,Vidhyadhar Singh
+Rajasthan,44,Phulera,2013,Nirmal Kumawat,Bharatiya Janata Party,84722,24297,Bajrang
+Rajasthan,44,Phulera,2008,Nirmal Kumawat,Bharatiya Janata Party,59140,2710,Dr. Hari Singh
+Rajasthan,45,Dudu,2023,Dr. Prem Chand Bairwa,Bharatiya Janata Party,116561,35743,Babulal Nagar
+Rajasthan,45,Dudu,2018,Babulal Nagar,Independent,68769,14779,Dr. Prem Chand Bairwa
+Rajasthan,45,Dudu,2013,Dr. Premchand Bairwa,Bharatiya Janata Party,86239,33720,Hazari Lal Nagar
+Rajasthan,45,Dudu,2008,Babu Lal Nagar,Indian National Congress,63287,5313,Babu Lal Bachher
+Rajasthan,46,Jhotwara,2023,Col. Rajyavardhan Rathore,Bharatiya Janata Party,147913,50167,Abhishek Choudhary
+Rajasthan,46,Jhotwara,2018,Lalchand Kataria,Indian National Congress,127185,10747,Rajpal Singh Shekhawat
+Rajasthan,46,Jhotwara,2013,Rajpal Singh Shekhawat,Bharatiya Janata Party,83858,19602,Dr. Rekha Kataria
+Rajasthan,46,Jhotwara,2008,Rajpal Singh Shekhawat,Bharatiya Janata Party,68851,2455,Lal Chand Kataria
+Rajasthan,47,Amber,2023,Prashant Sharma,Indian National Congress,108914,9092,Satish Poonia
+Rajasthan,47,Amber,2018,Satish Poonia,Bharatiya Janata Party,93132,13276,Prashant Sharma
+Rajasthan,47,Amber,2013,Navin Pilania,National People's Party,51103,329,Satish Poonia
+Rajasthan,47,Amber,2008,Ganga Sahay,Indian National Congress,53179,3797,Naveen Pilania
+Rajasthan,48,Jamwa Ramgarh,2023,Mahendra Pal Meena,Bharatiya Janata Party,100041,38427,Gopal Lal Meena
+Rajasthan,48,Jamwa Ramgarh,2018,Gopal Lal Meena,Indian National Congress,89165,21684,Mahendra Pal Meena
+Rajasthan,48,Jamwa Ramgarh,2013,Jagdish Narayan,Bharatiya Janata Party,64162,31901,Shankar Lal
+Rajasthan,48,Jamwa Ramgarh,2008,Gopal Meena,Indian National Congress,36451,1553,Jagdish Narayan
+Rajasthan,49,Hawa Mahal,2023,Balmukundachary,Bharatiya Janata Party,95989,974,R.R. Tiwari
+Rajasthan,49,Hawa Mahal,2018,Dr. Mahesh Joshi,Indian National Congress,85474,9282,Surendra Pareek
+Rajasthan,49,Hawa Mahal,2013,Surendra Pareek,Bharatiya Janata Party,69924,12715,Brij Kishore Sharma
+Rajasthan,49,Hawa Mahal,2008,Brij Kishore Sharma,Indian National Congress,44926,580,Manju Sharma
+Rajasthan,50,Vidhyadhar Nagar,2023,Diya Kumari,Bharatiya Janata Party,158516,71368,Sitaram Agarwal
+Rajasthan,50,Vidhyadhar Nagar,2018,Narpat Singh Rajvi,Bharatiya Janata Party,95599,31232,Sitaram Agarwal
+Rajasthan,50,Vidhyadhar Nagar,2013,Narpat Singh Rajvi,Bharatiya Janata Party,107068,37913,Vikram Singh Shekhawat
+Rajasthan,50,Vidhyadhar Nagar,2008,Narpat Singh Rajvi,Bharatiya Janata Party,64263,9040,Vikram Singh
+Rajasthan,51,Civil Lines,2023,Gopal Sharma,Bharatiya Janata Party,98661,28329,Pratap Singh Khachariyavas
+Rajasthan,51,Civil Lines,2018,Pratap Singh Khachariyawas,Indian National Congress,87937,18078,Arun Chaturvedi
+Rajasthan,51,Civil Lines,2013,Arun Chaturvedi,Bharatiya Janata Party,77693,11129,Pratap Singh Khachariyawas
+Rajasthan,51,Civil Lines,2008,Pratap Singh Khachariyawas,Indian National Congress,58166,6961,Ashok Lahoti
+Rajasthan,52,Kishan Pole,2023,Amin Kagzi,Indian National Congress,76611,7056,Chandra Manohar Batwara Advocate
+Rajasthan,52,Kishan Pole,2018,Amin Kagzi,Indian National Congress,71189,8770,Mohan Lal Gupta
+Rajasthan,52,Kishan Pole,2013,Mohan Lal Gupta,Bharatiya Janata Party,68240,9685,Amin Kagzi
+Rajasthan,52,Kishan Pole,2008,Mohan Lal Gupta,Bharatiya Janata Party,56245,4739,Ask Ali Tak
+Rajasthan,53,Adarsh Nagar,2023,Rafeek Khan,Indian National Congress,103421,14073,Ravi Kumar Nayyar
+Rajasthan,53,Adarsh Nagar,2018,Rafeek Khan,Indian National Congress,88541,12553,Ashok Parnami
+Rajasthan,53,Adarsh Nagar,2013,Ashok Parnami,Bharatiya Janata Party,70201,3803,Mahir Azad
+Rajasthan,53,Adarsh Nagar,2008,Ashok Parnami,Bharatiya Janata Party,52983,1718,Mahir Azad
+Rajasthan,54,Malviya Nagar,2023,Kalicharan Saraf,Bharatiya Janata Party,92506,35494,Archana Sharma
+Rajasthan,54,Malviya Nagar,2018,Kalicharan Saraf,Bharatiya Janata Party,70221,1704,Dr. Archana Sharma
+Rajasthan,54,Malviya Nagar,2013,Kalicharan Saraf,Bharatiya Janata Party,89974,48718,Dr. Archana Sharma
+Rajasthan,54,Malviya Nagar,2008,Kali Charan Saraff,Bharatiya Janata Party,62011,17558,Rajiv Arora
+Rajasthan,55,Sanganer,2023,Bhajan Lal Sharma,Bharatiya Janata Party,145162,48081,Pushpendra Bhardwaj
+Rajasthan,55,Sanganer,2018,Ashok Lahoty,Bharatiya Janata Party,107947,35405,Pushpendra Bhardwaj
+Rajasthan,55,Sanganer,2013,Ghanshyam Tiwari,Bharatiya Janata Party,112465,65350,Sanjay Bapna
+Rajasthan,55,Sanganer,2008,Ghanshyam Tiwari,Bharatiya Janata Party,75729,32912,Suresh Mishra
+Rajasthan,56,Bagru,2023,Kailash Chand Verma,Bharatiya Janata Party,145170,45250,Ganga Devi
+Rajasthan,56,Bagru,2018,Ganga Devi,Indian National Congress,96635,5343,Kailash Chand Verma
+Rajasthan,56,Bagru,2013,Kailash Verma,Bharatiya Janata Party,100947,46356,Dr. Prahlad Raghu
+Rajasthan,56,Bagru,2008,Ganga Devi,Indian National Congress,57036,3517,Rakshpal Kuldeep
+Rajasthan,57,Bassi,2023,Laxman,Indian National Congress,88043,6314,Chandramohan Meena
+Rajasthan,57,Bassi,2018,Laxman Meena,Independent,79878,42764,Kanhaiyalal
+Rajasthan,57,Bassi,2013,Anju Devi Dhanka,Independent,48095,11339,Avanti Meena
+Rajasthan,57,Bassi,2008,Anju Devi Dhanka,Independent,54098,21932,Kanhaya Lal
+Rajasthan,58,Chaksu,2023,Ramavtar Bairwa,Bharatiya Janata Party,104064,49380,Ved Prakash Solanki
+Rajasthan,58,Chaksu,2018,Ved Prakash Solanki,Indian National Congress,70007,3431,Ramavatar Bairwa
+Rajasthan,58,Chaksu,2013,Laxminarain Bairwa,Bharatiya Janata Party,53977,12358,Prakash Chand Bairwa
+Rajasthan,58,Chaksu,2008,Promila,Bharatiya Janata Party,37562,4238,Ashok Tanwar
+Rajasthan,59,Tijara,2023,Mahant Balak Nath,Bharatiya Janata Party,110209,6173,Imran Khan
+Rajasthan,59,Tijara,2018,Sandeep Kumar,Bahujan Samaj Party,59468,4457,Aimaduddin Ahmad Khan urf Durru Mian
+Rajasthan,59,Tijara,2013,Master Maman Singh Yadav,Bharatiya Janata Party,69278,37994,Fazal Hussain
+Rajasthan,59,Tijara,2008,Aimaduddin urf Durru Miyan,Indian National Congress,27567,6831,Fazal Hussain
+Rajasthan,60,Kishangarh Bas,2023,Deepchand Khairiya,Indian National Congress,91916,10496,Ramhet Singh Yadav
+Rajasthan,60,Kishangarh Bas,2018,Deepchand,Bahujan Samaj Party,73799,9916,Ramhet Singh Yadav
+Rajasthan,60,Kishangarh Bas,2013,Ramhet Singh Yadav,Bharatiya Janata Party,71354,14816,Deep Chand Khairiya
+Rajasthan,60,Kishangarh Bas,2008,Ramhaet Singh,Bharatiya Janata Party,31594,2110,Deep Chand
+Rajasthan,61,Mundawar,2023,Lalit Yadav,Indian National Congress,105735,35624,Manjeet Dharampal Choudhary
+Rajasthan,61,Mundawar,2018,Manjeet Dharampal Choudhary,Bharatiya Janata Party,73191,17602,Lalit Yadav
+Rajasthan,61,Mundawar,2013,Dharam Pal Choudhary,Bharatiya Janata Party,81798,29417,Major O.P. Yadav
+Rajasthan,61,Mundawar,2008,Major O.P. Yadav,Indian National Congress,57190,3226,Dharmapal Choudhary
+Rajasthan,62,Behror,2023,Dr. Jaswant Singh Yadav,Bharatiya Janata Party,70400,17223,Baljeet Yadav
+Rajasthan,62,Behror,2018,Baljeet Yadav,Independent,55160,3836,Ramchandra Yadav
+Rajasthan,62,Behror,2013,Dr. Jaswant Singh Yadav,Bharatiya Janata Party,53835,18585,Baljeet Yadav (Batkhani)
+Rajasthan,62,Behror,2008,Dr. Jaswant Singh Yadav,Bharatiya Janata Party,56890,20004,Dr Karan Singh Yadav
+Rajasthan,63,Bansur,2023,Devi Singh Shekhawat,Bharatiya Janata Party,61605,7420,Rohitash Kumar
+Rajasthan,63,Bansur,2018,Shakuntala Rawat,Indian National Congress,65656,17920,Devi Singh Shekhawat
+Rajasthan,63,Bansur,2013,Shakuntla Rawat,Indian National Congress,71328,23916,Rohitash Kumar
+Rajasthan,63,Bansur,2008,Rohitash Kumar,Bharatiya Janata Party,41361,12979,Shakuntala
+Rajasthan,64,Thanagazi,2023,Kanti Prasad,Indian National Congress,67350,1939,Hemsingh
+Rajasthan,64,Thanagazi,2018,Kanti Prasad,Independent,64079,29350,Hem Singh
+Rajasthan,64,Thanagazi,2013,Hem Singh Bhadana,Bharatiya Janata Party,52583,3732,Kanti Prasad
+Rajasthan,64,Thanagazi,2008,Hemsingh Bhadana,Bharatiya Janata Party,35271,1295,Kanti Lal
+Rajasthan,65,Alwar Rural,2023,Tikaram Jully,Indian National Congress,108584,27333,Jairam Jatav
+Rajasthan,65,Alwar Rural,2018,Tika Ram Jully,Indian National Congress,85752,26477,Master Ramkishan
+Rajasthan,65,Alwar Rural,2013,Jairam Jatav,Bharatiya Janata Party,60066,26799,Tikaram Jully
+Rajasthan,65,Alwar Rural,2008,Tika Ram,Indian National Congress,35896,8525,Dr. Jagdish Prasad
+Rajasthan,66,Alwar Urban,2023,Sanjay Sharma,Bharatiya Janata Party,90504,9087,Ajay Agarwal
+Rajasthan,66,Alwar Urban,2018,Sanjay Sharma,Bharatiya Janata Party,85041,22008,Shweta Saini
+Rajasthan,66,Alwar Urban,2013,Banwari Lal Singhal,Bharatiya Janata Party,84791,62229,Narendra Sharma
+Rajasthan,66,Alwar Urban,2008,Banwari Lal Singhal,Bharatiya Janata Party,49075,13708,Narendra Sharma
+Rajasthan,67,Ramgarh,2024,Sukhavant Singh,Bharatiya Janata Party (by-election),,,
+Rajasthan,67,Ramgarh,2023,Zubair Khan,Indian National Congress,93765,19696,Sukhavant Singh
+Rajasthan,67,Ramgarh,2018,Shafia Zubair,Indian National Congress,83311,12228,Sukhwant Singh
+Rajasthan,67,Ramgarh,2013,Gyandev Ahuja,Bharatiya Janata Party,73842,4647,Zubair Khan
+Rajasthan,67,Ramgarh,2008,Gyan Dev Ahuja,Bharatiya Janata Party,61493,16082,Zubair Khan
+Rajasthan,68,Rajgarh-Laxmangarh,2023,Mangelal Meena,Indian National Congress,93459,22567,Banna Ram Meena
+Rajasthan,68,Rajgarh-Laxmangarh,2018,Johari Lal Meena,Indian National Congress,82876,30298,Vijay Samarth Lal
+Rajasthan,68,Rajgarh-Laxmangarh,2013,Golma,National People's Party,64926,8128,Surajbhan Dhanka
+Rajasthan,68,Rajgarh-Laxmangarh,2008,Suraj Bhan,Samajwadi Party,45002,937,Johri Lal
+Rajasthan,69,Kathumar,2023,Ramesh Khinchi,Bharatiya Janata Party,79756,409,Sanjna
+Rajasthan,69,Kathumar,2018,Babulal,Indian National Congress,54110,14168,Babulal Manager
+Rajasthan,69,Kathumar,2013,Mangal Ram,Bharatiya Janata Party,53483,15730,Ramesh Khinchi
+Rajasthan,69,Kathumar,2008,Babu Lal,Bharatiya Janata Party,49572,1693,Ramesh Khinchi
+Rajasthan,70,Kaman,2023,Nauksham,Bharatiya Janata Party,78646,13906,Mukhtyar Ahmad
+Rajasthan,70,Kaman,2018,Zahida Khan,Indian National Congress,110789,39621,Jawahar Singh Beadham
+Rajasthan,70,Kaman,2013,Ku. Jagat Singh,Bharatiya Janata Party,74415,3357,Zahida Khan
+Rajasthan,70,Kaman,2008,Zahida,Indian National Congress,57332,7865,Nasru Khan
+Rajasthan,71,Nagar,2023,Jawaharsingh Bedham,Bharatiya Janata Party,75579,1531,Wajib Ali
+Rajasthan,71,Nagar,2018,Wajib Ali,Bahujan Samaj Party,62644,25467,Nem Singh
+Rajasthan,71,Nagar,2013,Anita,Bharatiya Janata Party,44670,8113,Wajib Ali
+Rajasthan,71,Nagar,2008,Anita,Bharatiya Janata Party,22942,4584,Attar Singh Bhadana
+Rajasthan,72,Deeg-Kumher,2023,Dr. Shailesh Singh,Bharatiya Janata Party,89063,7895,Vishvendra Singh
+Rajasthan,72,Deeg-Kumher,2018,Vishvendra Singh,Indian National Congress,73730,8218,Dr. Shailesh Singh
+Rajasthan,72,Deeg-Kumher,2013,Vishvendra Singh,Indian National Congress,71407,11162,Dr. Digamber Singh
+Rajasthan,72,Deeg-Kumher,2008,Dr. Digamber Singh,Bharatiya Janata Party,52669,3524,Vishvendra Singh
+Rajasthan,73,Bharatpur,2023,Dr. Subhash Garg,Rashtriya Lok Dal,81878,5387,Vijay Bansal (Pappu Banda)
+Rajasthan,73,Bharatpur,2018,Dr. Subhash Garg,Rashtriya Lok Dal,52869,15710,Vijay Bansal(Pappu Banda)
+Rajasthan,73,Bharatpur,2013,Vijay Bansal (Pappu Banda),Bharatiya Janata Party,57515,22694,Dalveer Singh
+Rajasthan,73,Bharatpur,2008,Vijay Bansal (Pappu),Bharatiya Janata Party,52595,23486,Aditya Raj Sharma
+Rajasthan,74,Nadbai,2023,Jagat Singh,Bharatiya Janata Party,103795,15767,Joginder Singh Awana
+Rajasthan,74,Nadbai,2018,Joginder Singh Awana,Bahujan Samaj Party,50976,4094,Krishnendra Kaur (Deepa)
+Rajasthan,74,Nadbai,2013,Krishnendra Kaur (Deepa),Bharatiya Janata Party,60990,14556,Ghanshyam (Baba)
+Rajasthan,74,Nadbai,2008,Krishnendra Kaur (Deepa),Bharatiya Janata Party,45495,6180,Yashavant Singh Ramu
+Rajasthan,75,Weir,2023,Bahadur Singh,Bharatiya Janata Party,94056,6972,Bhajanlal Jatav
+Rajasthan,75,Weir,2018,Bhajan Lal Jatav,Indian National Congress,78716,15283,Ramswaroop Koli
+Rajasthan,75,Weir,2013,Bahadur Singh,Bharatiya Janata Party,53649,13423,Om Prakash Pahadiya
+Rajasthan,75,Weir,2008,Bahadur Singh,Bharatiya Janata Party,33981,4465,Atar Singh Pagariya
+Rajasthan,76,Bayana,2023,Dr. Ritu Banawat,Independent,105749,40642,Amar Singh
+Rajasthan,76,Bayana,2018,Amar Singh,Indian National Congress,86962,6695,Dr. Ritu Banawat
+Rajasthan,76,Bayana,2013,Bachchu Singh,Bharatiya Janata Party,43868,5811,Ritu Banavat
+Rajasthan,76,Bayana,2008,Gyarsaram,Bharatiya Janata Party,32016,8755,Munni Devi
+Rajasthan,77,Baseri,2023,Sanjay Kumar,Indian National Congress,86145,27110,Sukhram
+Rajasthan,77,Baseri,2018,Khiladi Lal Bairwa,Indian National Congress,54297,17556,Chhitriya Lal Jatav
+Rajasthan,77,Baseri,2013,Rani Silautia,Bharatiya Janata Party,38678,5748,Chhitaria
+Rajasthan,77,Baseri,2008,Sukhram,Bharatiya Janata Party,28109,7744,Usha
+Rajasthan,78,Bari,2023,Jaswant Singh Gurjar,Bahujan Samaj Party,106060,27424,"Girraj Singh ""malinga"""
+Rajasthan,78,Bari,2018,Girraj Singh,Indian National Congress,79712,19683,Jasvant Singh
+Rajasthan,78,Bari,2013,Girraj Singh,Indian National Congress,53482,2801,Jaswant
+Rajasthan,78,Bari,2008,Girraj Singh,Bahujan Samaj Party,35895,2930,Jaswant
+Rajasthan,79,Dholpur,2023,Shobharani Kushwah,Indian National Congress,69724,16789,Ritesh Sharma
+Rajasthan,79,Dholpur,2018,Shobharani Kushwah,Bharatiya Janata Party,67349,19360,Dr. Shiv Charan Singh Kushawah
+Rajasthan,79,Dholpur,2013,B. L . Kushwah,Bahujan Samaj Party,49892,9209,Banwari Lal Sharma
+Rajasthan,79,Dholpur,2008,Abdul Sageer Khan,Bharatiya Janata Party,28077,1554,Ashok Sharma
+Rajasthan,80,Rajakhera,2023,Rohit Bohra,Indian National Congress,89120,15557,Neerja Sharma
+Rajasthan,80,Rajakhera,2018,Rohit Bohra,Indian National Congress,76278,14991,Ashok Sharma
+Rajasthan,80,Rajakhera,2013,Pradhyumn Singh,Indian National Congress,58880,26012,Vivek Singh Bohara
+Rajasthan,80,Rajakhera,2008,Raveendra Singh Bohara,Bharatiya Janata Party,38237,2904,Pradhyumn Singh
+Rajasthan,81,Todabhim,2023,Ghanshyam,Indian National Congress,97389,28861,Ramniwas Meena
+Rajasthan,81,Todabhim,2018,Prithviraj,Indian National Congress,107691,73306,Ramesh Chand
+Rajasthan,81,Todabhim,2013,Ghanshyam,Indian National Congress,50955,7009,Prathviraj Meena
+Rajasthan,81,Todabhim,2008,Kirodi Lal,Independent,87239,33912,Matadeen
+Rajasthan,82,Hindaun,2023,Anita Jatav,Indian National Congress,91627,38276,Rajkumari Jatav
+Rajasthan,82,Hindaun,2018,Bharosi Lal,Indian National Congress,104694,26780,Manju Khairwal
+Rajasthan,82,Hindaun,2013,Rajkumari,Bharatiya Janata Party,59059,8111,Bharosilal
+Rajasthan,82,Hindaun,2008,Bharosi Lal,Indian National Congress,30374,1855,Rajkumari
+Rajasthan,83,Karauli,2023,Darshan Singh,Bharatiya Janata Party,89666,2183,Lakhan Singh
+Rajasthan,83,Karauli,2018,Lakhan Singh,Bahujan Samaj Party,61163,9562,Darshan Singh
+Rajasthan,83,Karauli,2013,Darshan Singh,Indian National Congress,52361,17167,Rohini Kumari
+Rajasthan,83,Karauli,2008,Rohini Kumari,Bharatiya Janata Party,44937,1256,Darshan Singh
+Rajasthan,84,Sapotra,2023,Hansraj Meena,Bharatiya Janata Party,111385,43834,Ramesh Chand Meena
+Rajasthan,84,Sapotra,2018,Ramesh Chand Meena,Indian National Congress,76399,14104,Golma
+Rajasthan,84,Sapotra,2013,Ramesh,Indian National Congress,52555,6232,Rishikesh
+Rajasthan,84,Sapotra,2008,Ramesh,Bahujan Samaj Party,37878,8329,Mukhraj
+Rajasthan,85,Bandikui,2023,Bhagchand Tankda,Bharatiya Janata Party,92067,12380,Gajraj Khatana
+Rajasthan,85,Bandikui,2018,Gajraj Khatana,Indian National Congress,56433,4764,Ram Kishor Saini
+Rajasthan,85,Bandikui,2013,Alka Singh,Bharatiya Janata Party,41136,5777,Shailendra Joshi
+Rajasthan,85,Bandikui,2008,Ram Kishor,Independent,42200,12950,Shailendra Joshi
+Rajasthan,86,Mahuwa,2023,Rajendra,Bharatiya Janata Party,66376,7917,Omprakash Hudla
+Rajasthan,86,Mahuwa,2018,Om Prakash Hudla,Independent,51310,9985,Rajendra
+Rajasthan,86,Mahuwa,2013,Omprakash,Bharatiya Janata Party,52378,15658,Golma
+Rajasthan,86,Mahuwa,2008,Golama,Independent,51610,24131,Vijay Shankar Bohara
+Rajasthan,87,Sikrai,2023,Vikram Bansiwal,Bharatiya Janata Party,91996,9428,Mamta Bhupesh
+Rajasthan,87,Sikrai,2018,Mamta Bhupesh,Indian National Congress,96454,33783,Vikram Bansiwal
+Rajasthan,87,Sikrai,2013,Geeta Verma,National People's Party,49053,3699,Nand Lal Bansiwal
+Rajasthan,87,Sikrai,2008,Mamta Bhupesh,Indian National Congress,54470,27147,Geeta Verma
+Rajasthan,88,Dausa,2024,Deen Dayal Bairwa,Indian National Congress (by-election),,,
+Rajasthan,88,Dausa,2023,Murari Lal Meena,Indian National Congress,98238,31204,Shankar Lal Sharma
+Rajasthan,88,Dausa,2018,Murari Lal,Indian National Congress,99004,50948,Shankar Lal Sharma
+Rajasthan,88,Dausa,2013,Shankar Lal Sharma,Bharatiya Janata Party,65904,25172,Murari Lal
+Rajasthan,88,Dausa,2008,Murari Lal Meena,Bahujan Samaj Party,43387,1102,Ram Avtar Choudhary
+Rajasthan,89,Lalsot,2023,Rambilas,Bharatiya Janata Party,120962,47068,Parsadilal
+Rajasthan,89,Lalsot,2018,Parsadi Lal,Indian National Congress,88828,9074,Rambilas
+Rajasthan,89,Lalsot,2013,Dr. Kirodi Lal,National People's Party,43887,491,Parsadi Lal
+Rajasthan,89,Lalsot,2008,Parsadi Lal,Independent,49263,17005,Babu Lal Dhanaka
+Rajasthan,90,Gangapur,2023,Ramkesh,Indian National Congress,83457,19268,Mansingh Gurjar
+Rajasthan,90,Gangapur,2018,Ramkesh,Independent,58744,10066,Mansingh Gurjar
+Rajasthan,90,Gangapur,2013,Man Singh,Bharatiya Janata Party,54228,28375,Ramkesh
+Rajasthan,90,Gangapur,2008,Ramkesh,Bahujan Samaj Party,42547,11371,Man Singh
+Rajasthan,91,Bamanwas,2023,Indra,Indian National Congress,80378,7865,Rajendra
+Rajasthan,91,Bamanwas,2018,Indra,Indian National Congress,73656,38513,Nawal Kishore Meena
+Rajasthan,91,Bamanwas,2013,Kunji Lal,Bharatiya Janata Party,45085,5662,Nawal Kishore
+Rajasthan,91,Bamanwas,2008,Nawalkishor,Indian National Congress,45204,18552,Sampat Lal
+Rajasthan,92,Sawai Madhopur,2023,Kirodi Lal,Bharatiya Janata Party,81087,22510,Danish Abrar
+Rajasthan,92,Sawai Madhopur,2018,Danish Abrar,Indian National Congress,85655,25199,Asha Meena
+Rajasthan,92,Sawai Madhopur,2013,Rajkumari Diyakumari,Bharatiya Janata Party,57384,7532,Dr. Kirodilal
+Rajasthan,92,Sawai Madhopur,2008,Alauddin Azad,Indian National Congress,37952,2954,Kirori Lal
+Rajasthan,93,Khandar,2023,Jitendra Kumar Gothwal,Bharatiya Janata Party,92059,14015,Ashok
+Rajasthan,93,Khandar,2018,Ashok,Indian National Congress,89028,27949,Jitendra Kumar Gothwal
+Rajasthan,93,Khandar,2013,Jitendra Kumar Gothwal,Bharatiya Janata Party,58609,19342,Ashok
+Rajasthan,93,Khandar,2008,Ashok,Indian National Congress,44440,10632,Hari Narayan
+Rajasthan,94,Malpura,2023,Kanhaiyalal,Bharatiya Janata Party,85915,16189,Ghasi Lal Choudhary
+Rajasthan,94,Malpura,2018,Kanhiya Lal,Bharatiya Janata Party,93237,29786,Ranveer Phalwan
+Rajasthan,94,Malpura,2013,Kanhiyalal,Bharatiya Janata Party,76799,40221,Rambilas Choudhary
+Rajasthan,94,Malpura,2008,Ranveer Pahalwan,Independent,31365,3813,Dr. Chandrabhan
+Rajasthan,95,Niwai,2023,Ram Sahay Varma (Regar),Bharatiya Janata Party,92775,12941,Prashant Bairwa
+Rajasthan,95,Niwai,2018,Prashant Bairwa,Indian National Congress,105784,43889,Ram Sahay Verma
+Rajasthan,95,Niwai,2013,Hira Lal,Bharatiya Janata Party,66764,5936,Prashant
+Rajasthan,95,Niwai,2008,Kamal Bairwa,Indian National Congress,40105,2438,Satish Chandel
+Rajasthan,96,Tonk,2023,Sachin Pilot,Indian National Congress,105812,29475,Ajit Singh Mehta
+Rajasthan,96,Tonk,2018,Sachin Pilot,Indian National Congress,109040,54179,Yoonus Khan
+Rajasthan,96,Tonk,2013,Ajit Singh,Bharatiya Janata Party,66845,30343,Saud Saidi
+Rajasthan,96,Tonk,2008,Zakiya,Indian National Congress,48452,10536,Mahaveer Prasad
+Rajasthan,97,Deoli-Uniara,2024,Rajendra Gurjar,Bharatiya Janata Party (by-election),,,
+Rajasthan,97,Deoli-Uniara,2023,Harish Chandra Meena,Indian National Congress,105001,19175,Vijay Singh Bainsla
+Rajasthan,97,Deoli-Uniara,2018,Harish Chandra Meena,Indian National Congress,95540,21476,Rajendra Gurjar
+Rajasthan,97,Deoli-Uniara,2013,Rajendra Gujar,Bharatiya Janata Party,85228,29635,Ramnarain Meena
+Rajasthan,97,Deoli-Uniara,2008,Ram Narayan Meena,Indian National Congress,55085,11104,Nathu Singh Gurjar
+Rajasthan,98,Kishangarh,2023,Vikash Choudhary,Indian National Congress,83645,3620,Suresh Tak
+Rajasthan,98,Kishangarh,2018,Suresh Tak,Independent,82678,17452,Vikash Choudhary
+Rajasthan,98,Kishangarh,2013,Bhagirath Choudhary,Bharatiya Janata Party,95384,31074,Nathu Ram Sinodiya
+Rajasthan,98,Kishangarh,2008,Nathu Ram Sinodiya,Indian National Congress,65042,9724,Bhagirath Choudhary
+Rajasthan,99,Pushkar,2023,Suresh Singh Rawat,Bharatiya Janata Party,84619,13869,Naseem Akhtar
+Rajasthan,99,Pushkar,2018,Suresh Singh Rawat,Bharatiya Janata Party,84860,9389,Nasim Akhtar Insaf
+Rajasthan,99,Pushkar,2013,Suresh Singh Rawat,Bharatiya Janata Party,90013,41290,Naseem Akhtar Insaf
+Rajasthan,99,Pushkar,2008,Naseem Akhtar Insaf,Indian National Congress,42881,6534,Bhanwar Singh Palara
+Rajasthan,100,Ajmer North,2023,Vasudev Devnani,Bharatiya Janata Party,57895,4644,Mahendra Singh Ralawata
+Rajasthan,100,Ajmer North,2018,Vasudev Devnani,Bharatiya Janata Party,67881,8630,Mahendra Singh Ralawata
+Rajasthan,100,Ajmer North,2013,Vasudev Devnani,Bharatiya Janata Party,68461,20479,Dr. Shrigopal Baheti
+Rajasthan,100,Ajmer North,2008,Vasudev Devnani,Bharatiya Janata Party,41907,688,Dr. Shrigopal Baheti
+Rajasthan,101,Ajmer South,2023,Anita Bhadel,Bharatiya Janata Party,71319,4446,Dr. Dropdi Koli
+Rajasthan,101,Ajmer South,2018,Anita Bhadel,Bharatiya Janata Party,69064,5700,Hemant Bhati
+Rajasthan,101,Ajmer South,2013,Anita Bhadel,Bharatiya Janata Party,70509,23158,Hemant Bhati
+Rajasthan,101,Ajmer South,2008,Anita Bhadel,Bharatiya Janata Party,44902,19306,Dr. Rajkumar Jaipal
+Rajasthan,102,Nasirabad,2023,Ramswaroop Lamba,Bharatiya Janata Party,79364,1135,Shivprakash Gurjar
+Rajasthan,102,Nasirabad,2018,Ramswaroop Lamba,Bharatiya Janata Party,89409,16684,Ramnarain
+Rajasthan,102,Nasirabad,2013,Sanwar Lal,Bharatiya Janata Party,84953,28900,Mahendra Singh
+Rajasthan,102,Nasirabad,2008,Mahendra Singh,Indian National Congress,52815,71,Sanwar Lal
+Rajasthan,103,Beawar,2023,Shankersingh Rawat,Bharatiya Janata Party,67623,8878,Parasmal Jain (Panch)
+Rajasthan,103,Beawar,2018,Shankar Singh Rawat,Bharatiya Janata Party,69932,4502,Parasmal Jain
+Rajasthan,103,Beawar,2013,Shankar Singh,Bharatiya Janata Party,80574,42909,Manoj Chauhan
+Rajasthan,103,Beawar,2008,Shankar Singh,Bharatiya Janata Party,57912,37414,K. C. Chaudhary
+Rajasthan,104,Masuda,2023,Virendra Singh,Bharatiya Janata Party,74266,26716,Rakesh
+Rajasthan,104,Masuda,2018,Rakesh Pareek,Indian National Congress,86008,3374,Sushil Kanwar
+Rajasthan,104,Masuda,2013,Sushil Kanwar,Bharatiya Janata Party,34011,4475,Brahmdev Kumawat
+Rajasthan,104,Masuda,2008,Brahmdev,Independent,42170,7678,Ram Chandra
+Rajasthan,105,Kekri,2023,Shatrughan Gautam,Bharatiya Janata Party,99671,7542,Dr. Raghu Sharma
+Rajasthan,105,Kekri,2018,Raghu Sharma,Indian National Congress,95795,19461,Rajendra Vinayaka
+Rajasthan,105,Kekri,2013,Shatrughan Gautam,Bharatiya Janata Party,71292,8867,Dr. Raghu Sharma
+Rajasthan,105,Kekri,2008,Raghunandan,Indian National Congress,47173,12659,Rinku Kanwar
+Rajasthan,106,Ladnun,2023,Mukesh Bhakar,Indian National Congress,97229,15954,Karni Singh
+Rajasthan,106,Ladnun,2018,Mukesh Kumar Bhakar,Indian National Congress,65041,12947,Manohar Singh
+Rajasthan,106,Ladnun,2013,Manohar Singh,Bharatiya Janata Party,73345,23051,Harjiram Burdak
+Rajasthan,106,Ladnun,2008,Haraji Ram,Independent,48875,8198,Manohar Singh
+Rajasthan,107,Deedwana,2023,Yoonus Khan,Independent,70952,2392,Chetan Singh Chaudhary
+Rajasthan,107,Deedwana,2018,Chetan Singh Choudhary,Indian National Congress,92981,40602,Jitendra Singh
+Rajasthan,107,Deedwana,2013,Yoonus Khan,Bharatiya Janata Party,68795,11444,Chetan Choudhary
+Rajasthan,107,Deedwana,2008,Rupa Ram,Indian National Congress,61529,16489,Yoonus Khan
+Rajasthan,108,Jayal,2023,Dr. Manju Baghmar,Bharatiya Janata Party,70468,1565,Dr. Manju Devi
+Rajasthan,108,Jayal,2018,Manju Devi,Indian National Congress,68415,18604,Anil
+Rajasthan,108,Jayal,2013,Dr. Manju Baghmar,Bharatiya Janata Party,72738,13109,Manju Devi
+Rajasthan,108,Jayal,2008,Manju Devi,Indian National Congress,43202,10004,Manju
+Rajasthan,109,Nagaur,2023,Harendra Mirdha,Indian National Congress,87110,14620,Jyoti Mirdha
+Rajasthan,109,Nagaur,2018,Mohan Ram Choudhary,Bharatiya Janata Party,86315,13008,Habibur Rehman Ashrafi Lamba
+Rajasthan,109,Nagaur,2013,Habibur Rahman Ashrafi Lamba,Bharatiya Janata Party,67143,5855,Harendra Mirdha
+Rajasthan,109,Nagaur,2008,Habibur Rahaman,Bharatiya Janata Party,53469,6900,Harendra Mirdha
+Rajasthan,110,Khinwsar,2024,Rewant Ram Danga,Bharatiya Janata Party (by-election),,,
+Rajasthan,110,Khinwsar,2023,Hanuman Beniwal,Rashtriya Loktantrik Party,79492,2059,Rewant Ram Danga
+Rajasthan,110,Khinwsar,2018,Hanuman Beniwal,Rashtriya Loktantrik Party,83096,16948,Savai Singh Chaudhary
+Rajasthan,110,Khinwsar,2013,Hanuman Beniwal,Independent,65399,23020,Durg Singh
+Rajasthan,110,Khinwsar,2008,Hanuman Bainiwal,Bharatiya Janata Party,58760,24443,Durgsingh
+Rajasthan,111,Merta,2023,Laxman Ram,Bharatiya Janata Party,77493,17515,Shivratan (Chiman Valmiki)
+Rajasthan,111,Merta,2018,Indira Devi,Rashtriya Loktantrik Party,57662,12835,Laxman Ram Meghwal
+Rajasthan,111,Merta,2013,Sukharam,Bharatiya Janata Party,78069,35549,Laxman Ram
+Rajasthan,111,Merta,2008,Sukharam,Bharatiya Janata Party,58476,24040,Pancharam Indawar
+Rajasthan,112,Degana,2023,Ajay Singh,Bharatiya Janata Party,88752,7755,Vijaypal Mirdha
+Rajasthan,112,Degana,2018,Vijaypal Mirdha,Indian National Congress,75362,21538,Ajay Singh Kilak
+Rajasthan,112,Degana,2013,Ajay Singh,Bharatiya Janata Party,79526,14482,Richhpal Singh
+Rajasthan,112,Degana,2008,Ajay Singh,Bharatiya Janata Party,49472,1174,Richhpal Singh
+Rajasthan,113,Makrana,2023,Jakir Hussain Gesawat,Indian National Congress,96544,29314,Sumita Bhinchar
+Rajasthan,113,Makrana,2018,Roopa Ram,Bharatiya Janata Party,87201,1488,Jakir Hussain Gesawat
+Rajasthan,113,Makrana,2013,Shreeram Bhinchar,Bharatiya Janata Party,74274,11778,Zakir Husain Gesawat
+Rajasthan,113,Makrana,2008,Zakir Hussain,Indian National Congress,42906,9755,Shriram
+Rajasthan,114,Parbatsar,2023,Ramniwas Gawriya,Indian National Congress,91530,10316,Mansingh Kinsariya
+Rajasthan,114,Parbatsar,2018,Ramniwas Gawriya,Indian National Congress,76373,14485,Man Singh Kinsariya
+Rajasthan,114,Parbatsar,2013,Mansingh Kinsariya,Bharatiya Janata Party,75236,16298,Lachchha Ram Badarda
+Rajasthan,114,Parbatsar,2008,Maan Singh,Bharatiya Janata Party,26704,1692,Lachha Ram
+Rajasthan,115,Nawan,2023,Vijay Singh,Bharatiya Janata Party,106159,23948,Mahendra Choudhary
+Rajasthan,115,Nawan,2018,Mahendra Choudhary,Indian National Congress,72168,2256,Vijay Singh
+Rajasthan,115,Nawan,2013,Vijay Singh,Bharatiya Janata Party,85008,29779,Mahendra Choudhary
+Rajasthan,115,Nawan,2008,Mahendra Choudhary,Indian National Congress,62963,21847,Harish Chand
+Rajasthan,116,Jaitaran,2023,Avinash Gehlot,Bharatiya Janata Party,66277,13526,Surendra Goyal
+Rajasthan,116,Jaitaran,2018,Avinash,Bharatiya Janata Party,65607,12188,Dilip Choudhary
+Rajasthan,116,Jaitaran,2013,Surendra Goyal,Bharatiya Janata Party,81066,34874,Dilip Choudhary
+Rajasthan,116,Jaitaran,2008,Dilip Choudhary,Independent,43077,6668,Surendra Goyal
+Rajasthan,117,Sojat,2023,Shobha Chauhan,Bharatiya Janata Party,94852,31772,Niranjan Arya
+Rajasthan,117,Sojat,2018,Shobha Chauhan,Bharatiya Janata Party,80645,32398,Shobha Solanki
+Rajasthan,117,Sojat,2013,Sanjna Agari,Bharatiya Janata Party,74595,20756,Dr. Sangeeta Arya
+Rajasthan,117,Sojat,2008,Sanjana Agri,Bharatiya Janata Party,32610,5901,Ratan Panwar
+Rajasthan,118,Pali,2023,Bheem Raj Bhati,Indian National Congress,95092,7888,Gyanchand Parakh
+Rajasthan,118,Pali,2018,Gyanchand Parakh,Bharatiya Janata Party,75480,19386,Bheemraj Bhati
+Rajasthan,118,Pali,2013,Gyanchand Parakh,Bharatiya Janata Party,79515,13673,Bheemraj Bhati
+Rajasthan,118,Pali,2008,Gyan Chand Parakh,Bharatiya Janata Party,49686,7690,Bheem Raj Bhati
+Rajasthan,119,Marwar Junction,2023,Kesaram Choudhary,Bharatiya Janata Party,99604,33021,Khushveer Singh
+Rajasthan,119,Marwar Junction,2018,Khushveer Singh,Independent,58921,251,Kesaram Choudhary
+Rajasthan,119,Marwar Junction,2013,Kesaram Choudhary,Bharatiya Janata Party,69809,13653,Khushveer Singh
+Rajasthan,119,Marwar Junction,2008,Kesa Ram Choudhary,Bharatiya Janata Party,54737,1782,Khushveer Singh
+Rajasthan,120,Bali,2023,Pushpendra Singh,Bharatiya Janata Party,107938,10493,Badriram Jakhar
+Rajasthan,120,Bali,2018,Pushpendra Singh,Bharatiya Janata Party,96238,28187,Ummed Singh
+Rajasthan,120,Bali,2013,Pushapendra Singh,Bharatiya Janata Party,92454,19588,Ratan Lal Choudhary
+Rajasthan,120,Bali,2008,Pushpendra Singh,Bharatiya Janata Party,61229,20746,Jaisingh
+Rajasthan,121,Sumerpur,2023,Joraram Kumawat,Bharatiya Janata Party,104044,27382,Harishankar
+Rajasthan,121,Sumerpur,2018,Joraram Kumawat,Bharatiya Janata Party,96617,32932,Ranju Ramawat
+Rajasthan,121,Sumerpur,2013,Madan Rathore,Bharatiya Janata Party,86210,42643,Bina Kak
+Rajasthan,121,Sumerpur,2008,Bina Kak,Indian National Congress,43268,8817,Shankar Singh Rajpurohit
+Rajasthan,122,Phalodi,2023,Pabba Ram Bishnoi,Bharatiya Janata Party,80243,10784,Prakash Chandra Chhangani
+Rajasthan,122,Phalodi,2018,Pabba Ram,Bharatiya Janata Party,60735,8737,Mahesh Kumar
+Rajasthan,122,Phalodi,2013,Pabba Ram,Bharatiya Janata Party,84465,34171,Om Joshi
+Rajasthan,122,Phalodi,2008,Om Joshi,Indian National Congress,51354,6902,Pabba Ram
+Rajasthan,123,Lohawat,2023,Gajendra Singh,Bharatiya Janata Party,81415,10549,Kishna Ram Vishnoi
+Rajasthan,123,Lohawat,2018,Kisana Ram Vishnoi,Indian National Congress,106084,40876,Gajendra Singh
+Rajasthan,123,Lohawat,2013,Gajendra Singh,Bharatiya Janata Party,83087,19814,Malaram
+Rajasthan,123,Lohawat,2008,Gajendra Singh Khinvsar,Bharatiya Janata Party,44437,7695,Malaram Vishnoi
+Rajasthan,124,Shergarh,2023,Babu Singh Rathor,Bharatiya Janata Party,102868,25044,Meena Kanwar
+Rajasthan,124,Shergarh,2018,Meena Kanwar,Indian National Congress,99916,24696,Babu Singh Rathore
+Rajasthan,124,Shergarh,2013,Babu Singh,Bharatiya Janata Party,81297,6327,Ummedsingh
+Rajasthan,124,Shergarh,2008,Babu Singh Rathore,Bharatiya Janata Party,55085,2302,Ummed Singh Rathore
+Rajasthan,125,Osian,2023,Bhera Ram Choudhary (Siyol),Bharatiya Janata Party,103746,2807,Divya Maderna
+Rajasthan,125,Osian,2018,Divya Maderna,Indian National Congress,83629,27590,Bhera Ram Choudhary
+Rajasthan,125,Osian,2013,Bhaira Ram Choudhary,Bharatiya Janata Party,75363,15396,Leela Maderana
+Rajasthan,125,Osian,2008,Mahipal Maderana,Indian National Congress,37212,3398,Shambhu Singh
+Rajasthan,126,Bhopalgarh,2023,Geeta Barwar,Indian National Congress,86224,24298,Pukhraj Garg
+Rajasthan,126,Bhopalgarh,2018,Pukhraj,Rashtriya Loktantrik Party,68386,4962,Bhanwarlal Balai
+Rajasthan,126,Bhopalgarh,2013,Kamasa,Bharatiya Janata Party,88521,35810,Omprakash
+Rajasthan,126,Bhopalgarh,2008,Kamsa,Bharatiya Janata Party,48311,4501,Heera Devi
+Rajasthan,127,Sardarpura,2023,Ashok Gehlot,Indian National Congress,96859,26396,Professor Dr. Mahendra Rathore
+Rajasthan,127,Sardarpura,2018,Ashok Gehlot,Indian National Congress,97081,45597,Shambhu Singh Khetasar
+Rajasthan,127,Sardarpura,2013,Ashok Gehlot,Indian National Congress,77835,18478,Sambhu Singh Khetasar
+Rajasthan,127,Sardarpura,2008,Ashok Gehlot,Indian National Congress,55516,15340,Rajendra Gehlot
+Rajasthan,128,Jodhpur,2023,Atul Bhansali,Bharatiya Janata Party,71192,13525,Manisha Panwar
+Rajasthan,128,Jodhpur,2018,Manisha Panwar,Indian National Congress,64172,5849,Atul Bhansali
+Rajasthan,128,Jodhpur,2013,Kailash Bhanshali,Bharatiya Janata Party,60928,14510,Suparas Bhandari
+Rajasthan,128,Jodhpur,2008,Kailash Bhansali,Bharatiya Janata Party,49122,8599,Jugal Kabra
+Rajasthan,129,Soorsagar,2023,Devendra Joshi,Bharatiya Janata Party,117065,38759,Er. Shahzad Aiyub Khan
+Rajasthan,129,Soorsagar,2018,Suryakanta Vyas,Bharatiya Janata Party,86885,5763,Professor Ayyub Khan
+Rajasthan,129,Soorsagar,2013,Suryakanta Vyas,Bharatiya Janata Party,78589,20745,Jaiphukhan
+Rajasthan,129,Soorsagar,2008,Suryakanta Vyas,Bharatiya Janata Party,49154,5497,Sayeed Ansari
+Rajasthan,130,Luni,2023,Jogaram Patel,Bharatiya Janata Party,123498,24678,Mahendra Bishnoi
+Rajasthan,130,Luni,2018,Mahendra Vishnoi,Indian National Congress,84979,9157,Jogaram Patel
+Rajasthan,130,Luni,2013,Jogaram Patel,Bharatiya Janata Party,96386,35940,Amridevi Bishnoi
+Rajasthan,130,Luni,2008,Malkhan Singh,Indian National Congress,63316,15499,Jogaram Patel
+Rajasthan,131,Bilara,2023,Arjun Lal,Bharatiya Janata Party,90766,10424,Mohanlal Katariya
+Rajasthan,131,Bilara,2018,Heeraram,Indian National Congress,75671,9618,Arjun Lal
+Rajasthan,131,Bilara,2013,Arjunlal,Bharatiya Janata Party,94743,35941,Heeraram
+Rajasthan,131,Bilara,2008,Arjun Lal,Bharatiya Janata Party,61462,14863,Shankar Lal
+Rajasthan,132,Jaisalmer,2023,Chhotusingh,Bharatiya Janata Party,104636,18687,Ruparam
+Rajasthan,132,Jaisalmer,2018,Rooparam,Indian National Congress,106531,29778,Sangsingh Bhati
+Rajasthan,132,Jaisalmer,2013,Chhotu Singh,Bharatiya Janata Party,78790,2867,Rooparam
+Rajasthan,132,Jaisalmer,2008,Chhotu Singh,Bharatiya Janata Party,34072,5775,Sunita
+Rajasthan,133,Pokaran,2023,Pratap Puri,Bharatiya Janata Party,112989,35481,Shale Mohmmad
+Rajasthan,133,Pokaran,2018,Shale Mohammad,Indian National Congress,82964,872,Pratappuri
+Rajasthan,133,Pokaran,2013,Shaitan Singh,Bharatiya Janata Party,85010,34444,Saleh Mohammd
+Rajasthan,133,Pokaran,2008,Saleh Mohammad,Indian National Congress,42756,339,Shaitan Singh
+Rajasthan,134,Sheo,2023,Ravindra Singh Bhati,Independent,79495,3950,Fateh Khan
+Rajasthan,134,Sheo,2018,Ameen Khan,Indian National Congress,84338,23554,Khangar Singh Sodha
+Rajasthan,134,Sheo,2013,Manvendra Singh,Bharatiya Janata Party,100934,31425,Ameen Khan
+Rajasthan,134,Sheo,2008,Ameen Khan,Indian National Congress,75787,29860,Jalam Singh
+Rajasthan,135,Barmer,2023,Dr. Priyanka Chowdhary,Independent,106948,13337,Mewaram Jain
+Rajasthan,135,Barmer,2018,Mewaram Jain,Indian National Congress,97874,33047,Col. Sonaram Choudhary (Retd)
+Rajasthan,135,Barmer,2013,Mewaram Jain,Indian National Congress,63955,5913,Dr. Priyanka Chowdhary
+Rajasthan,135,Barmer,2008,Mewaram Jain,Indian National Congress,62219,24044,Mradurekha Choudhary
+Rajasthan,136,Baytoo,2023,Harish Chaudhary,Indian National Congress,76821,910,Ummeda Ram Beniwal
+Rajasthan,136,Baytoo,2018,Harish Choudhary,Indian National Congress,57703,13803,Ummeda Ram
+Rajasthan,136,Baytoo,2013,Kailash Choudhary,Bharatiya Janata Party,73097,13974,Colonel Sona Ram
+Rajasthan,136,Baytoo,2008,Col. Sonaram,Indian National Congress,62207,36418,Kailash
+Rajasthan,137,Pachpadra,2023,Arun Choudhary,Bharatiya Janata Party,77997,2529,Madan Prajapat
+Rajasthan,137,Pachpadra,2018,Madan Prajapat,Indian National Congress,69393,2395,Amara Ram
+Rajasthan,137,Pachpadra,2013,Amra Ram,Bharatiya Janata Party,77476,23237,Madan Prajapat
+Rajasthan,137,Pachpadra,2008,Madan,Indian National Congress,51702,12125,Amraram
+Rajasthan,138,Siwana,2023,Hameer Singh Bhayal,Bharatiya Janata Party,62875,11807,Sunil Parihar
+Rajasthan,138,Siwana,2018,Hameer Singh Bhayal,Bharatiya Janata Party,50657,957,Balaram
+Rajasthan,138,Siwana,2013,Hameersingh Bhayal,Bharatiya Janata Party,69014,20701,Mahant Nirmaldas
+Rajasthan,138,Siwana,2008,Kansingh,Bharatiya Janata Party,32040,3982,Mahendra Kumar
+Rajasthan,139,Gudha Malani,2023,Krishan Kumar K.K. Vishnoi,Bharatiya Janata Party,107632,15217,Col. Sonaram Choudhary
+Rajasthan,139,Gudha Malani,2018,Hemaram Choudhary,Indian National Congress,93433,13564,Ladu Ram
+Rajasthan,139,Gudha Malani,2013,Ladu Ram,Bharatiya Janata Party,91619,33155,Hema Ram Choudhary
+Rajasthan,139,Gudha Malani,2008,Hemaram Choudhary,Indian National Congress,62166,9277,Laduram
+Rajasthan,140,Chohtan,2023,Adu Ram Meghwal,Bharatiya Janata Party,103205,1428,Padmaram
+Rajasthan,140,Chohtan,2018,Padmaram,Indian National Congress,83601,4262,Adu Ram Meghwal
+Rajasthan,140,Chohtan,2013,Tarun Rai Kaga,Bharatiya Janata Party,88647,23526,Padmaram
+Rajasthan,140,Chohtan,2008,Padmaram,Indian National Congress,69400,23903,Tarunrai Kaga
+Rajasthan,141,Ahore,2023,Chhagan Singh Rajpurohit,Bharatiya Janata Party,83259,11215,Saroj Choudhary
+Rajasthan,141,Ahore,2018,Chhagansingh,Bharatiya Janata Party,74928,31048,Savaram Patel
+Rajasthan,141,Ahore,2013,Shankar Singh Rajpurohit,Bharatiya Janata Party,57808,9152,Savaram Patel
+Rajasthan,141,Ahore,2008,Bhag Raj Chowdhary,Indian National Congress,36253,13751,Chiranji Lal
+Rajasthan,142,Jalore,2023,Jogeshwar Garg,Bharatiya Janata Party,84519,19536,Ramila Meghwal
+Rajasthan,142,Jalore,2018,Jogeshwar Garg,Bharatiya Janata Party,95086,35234,Manju Meghwal
+Rajasthan,142,Jalore,2013,Amrita Meghwal,Bharatiya Janata Party,84060,46800,Ramlal Meghwal
+Rajasthan,142,Jalore,2008,Ramlal Meghwal,Indian National Congress,52741,16265,Jogeshwar Garg
+Rajasthan,143,Bhinmal,2023,Samarjit Singh,Indian National Congress,97157,1027,Poora Ram
+Rajasthan,143,Bhinmal,2018,Pooraram Choudhary,Bharatiya Janata Party,78893,9646,Samarjit Singh
+Rajasthan,143,Bhinmal,2013,Poora Ram Choudhary,Bharatiya Janata Party,93141,40191,Um Singh
+Rajasthan,143,Bhinmal,2008,Poora Ram Choudhary,Bharatiya Janata Party,59669,21199,Samrjit Singh
+Rajasthan,144,Sanchore,2023,Jiva Ram Choudhary,Independent,95518,4671,Sukhram Vishnoi
+Rajasthan,144,Sanchore,2018,Sukhram Vishnoi,Indian National Congress,84689,25918,Dana Ram Choudhary
+Rajasthan,144,Sanchore,2013,Sukhram Vishnoi,Indian National Congress,103663,24055,Jeeva Ram
+Rajasthan,144,Sanchore,2008,Jeevaram Choudhary,Independent,55257,3614,Sukharam Vishnoi
+Rajasthan,145,Raniwara,2023,Ratan Devasi,Indian National Congress,112681,22362,Narayan Singh Dewal
+Rajasthan,145,Raniwara,2018,Narayan Singh Dewal,Bharatiya Janata Party,88887,3405,Ratan Devasi
+Rajasthan,145,Raniwara,2013,Narayan Singh Dewal,Bharatiya Janata Party,94234,32652,Ratan
+Rajasthan,145,Raniwara,2008,Ratan,Indian National Congress,46716,19802,Narayan Singh Dewal
+Rajasthan,146,Sirohi,2023,Ota Ram Dewasi,Bharatiya Janata Party,114729,35805,Sanyam Lodha
+Rajasthan,146,Sirohi,2018,Sanyam Lodha,Independent,81272,10253,Otaram Devasi
+Rajasthan,146,Sirohi,2013,Ota Ram,Bharatiya Janata Party,82098,24439,Sanyam Lodha
+Rajasthan,146,Sirohi,2008,Otaram,Bharatiya Janata Party,56400,8570,Sanyam Lodha
+Rajasthan,147,Pindwara abu,2023,Samaram,Bharatiya Janata Party,70647,13094,Leelaram Grasiya
+Rajasthan,147,Pindwara abu,2018,Sama Ram Grasiya,Bharatiya Janata Party,69360,26974,Lala Ram
+Rajasthan,147,Pindwara abu,2013,Samaram Grasiya,Bharatiya Janata Party,61453,30855,Gangaben Girasia
+Rajasthan,147,Pindwara abu,2008,Ganga,Indian National Congress,40018,3346,Durgaram
+Rajasthan,148,Reodar,2023,Motiram,Indian National Congress,93120,3564,Jagsi Ram
+Rajasthan,148,Reodar,2018,Jagasi Ram,Bharatiya Janata Party,87861,14604,Neeraj Dangi
+Rajasthan,148,Reodar,2013,Jagasi Ram,Bharatiya Janata Party,78818,32244,Lakhma Ram
+Rajasthan,148,Reodar,2008,Jagasi Ram,Bharatiya Janata Party,47402,3238,Neeraj Dangi
+Rajasthan,149,Gogunda,2023,Pratap Lal Bheel,Bharatiya Janata Party,87827,3665,Dr. Mangi Lal Garasiya
+Rajasthan,149,Gogunda,2018,Pratap Lal Bheel (Gameti),Bharatiya Janata Party,82599,4413,Dr. Mangi Lal Garasiya
+Rajasthan,149,Gogunda,2013,Pratap Lal Bheel,Bharatiya Janata Party,69210,3345,Mangi Lal Garasiya
+Rajasthan,149,Gogunda,2008,Mangi Lal Garasiya,Indian National Congress,56157,10112,Hunsa Ram Garasiya
+Rajasthan,150,Jhadol,2023,Babulal Kharadi,Bharatiya Janata Party,76537,6488,Heeralal Darangi
+Rajasthan,150,Jhadol,2018,Babu Lal,Bharatiya Janata Party,87527,12947,Sunil Kumar Bhajat
+Rajasthan,150,Jhadol,2013,Heeralal Darangi,Indian National Congress,67354,4684,Babu Lal Kharadi
+Rajasthan,150,Jhadol,2008,Babu Lal Kharadi,Bharatiya Janata Party,46654,7319,Heera Lal
+Rajasthan,151,Kherwara,2023,Dr. Dayaram Parmar,Indian National Congress,77342,17244,Nana Lal Ahari
+Rajasthan,151,Kherwara,2018,Dayaram Parmar,Indian National Congress,93155,24991,Nanalal Ahari
+Rajasthan,151,Kherwara,2013,Nana Lal Ahari,Bharatiya Janata Party,84845,11166,Dayaram Parmar
+Rajasthan,151,Kherwara,2008,Dayaram Parmar,Indian National Congress,68702,14757,Nana Lal Ahari
+Rajasthan,152,Udaipur Rural,2023,Phool Singh Meena,Bharatiya Janata Party,103039,27345,Dr. Vivek Katara
+Rajasthan,152,Udaipur Rural,2018,Phool Singh Meena,Bharatiya Janata Party,97382,18707,Vivek Katara
+Rajasthan,152,Udaipur Rural,2013,Phool Singh Meena,Bharatiya Janata Party,78561,13764,Sajjan Katara
+Rajasthan,152,Udaipur Rural,2008,Sajjan Katara,Indian National Congress,55494,10696,Vandana Meena
+Rajasthan,153,Udaipur,2023,Tarachand Jain,Bharatiya Janata Party,97466,32771,Prof. Gourav Vallabh
+Rajasthan,153,Udaipur,2018,Gulab Chand Kataria,Bharatiya Janata Party,74808,9324,Girija Vyas
+Rajasthan,153,Udaipur,2013,Gulab Chand Kataria,Bharatiya Janata Party,78446,24608,Dinesh Shrimali
+Rajasthan,153,Udaipur,2008,Gulab Chand Kataria,Bharatiya Janata Party,65706,24509,Trilok Purbia
+Rajasthan,154,Mavli,2023,Pushkar Lal Dangi,Indian National Congress,77696,1567,Krishnagopal Paliwal
+Rajasthan,154,Mavli,2018,Dharmnarayan Joshi,Bharatiya Janata Party,99723,26978,Pushkar Lal Dangi
+Rajasthan,154,Mavli,2013,Dali Chand Dangi,Bharatiya Janata Party,84558,23465,Pushkar Lal Dangi
+Rajasthan,154,Mavli,2008,Pushkar Lal,Indian National Congress,58289,4733,Dharmnarayan Joshi
+Rajasthan,155,Vallabhnagar,2023,Udailal Dangi,Bharatiya Janata Party,83227,20060,Preeti Gajendra Singh Shaktawat
+Rajasthan,155,Vallabhnagar,2018,Gajendra Singh Shaktawat,Indian National Congress,66306,3719,M. Randhir Singh Bhinder
+Rajasthan,155,Vallabhnagar,2013,M. Randhir Singh Bhinder,Independent,74899,13167,Gajendra Singh Shaktawat
+Rajasthan,155,Vallabhnagar,2008,Gajendra Singh Shaktawat,Indian National Congress,59995,6660,M Randheer Singh Bhindar
+Rajasthan,156,Salumber,2024,Shanta Amrit Lal Meena,Bharatiya Janata Party (by-election),,,
+Rajasthan,156,Salumber,2023,Amritlal Meena,Bharatiya Janata Party,80086,14691,Raghuvir Singh Meena
+Rajasthan,156,Salumber,2018,Amrit Lal Meena,Bharatiya Janata Party,87472,21918,Raguvir Singh
+Rajasthan,156,Salumber,2013,Amrit Lal,Bharatiya Janata Party,91930,36651,Basanti
+Rajasthan,156,Salumber,2008,Raguveer Singh,Indian National Congress,65140,23353,Narendrakumar
+Rajasthan,157,Dhariawad,2023,Thavar Chand,Bharat Adivasi Party,83655,6691,Kanhiya Lal
+Rajasthan,157,Dhariawad,2018,Gotam Lal,Bharatiya Janata Party,96457,23842,Nagraj
+Rajasthan,157,Dhariawad,2013,Gotam Lal,Bharatiya Janata Party,65954,7174,Nagraj
+Rajasthan,157,Dhariawad,2008,Nagraj,Indian National Congress,66147,17672,Goutam Lal Meena
+Rajasthan,158,Dungarpur,2023,Ganesh Ghogra,Indian National Congress,69338,19053,Kantilal Roat
+Rajasthan,158,Dungarpur,2018,Ganesh Ghogra,Indian National Congress,75482,27898,Madhavlal Varahat
+Rajasthan,158,Dungarpur,2013,Devendra Katara,Bharatiya Janata Party,58531,3845,Lalshankar Ghatiya
+Rajasthan,158,Dungarpur,2008,Lal Shanker Gatiya,Indian National Congress,48536,11621,Sushila Bhil
+Rajasthan,159,Aspur,2023,Umesh Meena,Bharat Adivasi Party,93742,28940,Gopichand
+Rajasthan,159,Aspur,2018,Gopichand Meena,Bharatiya Janata Party,57062,5330,Umesh
+Rajasthan,159,Aspur,2013,Gopi Chand Meena,Bharatiya Janata Party,69236,10504,Raiya Meena
+Rajasthan,159,Aspur,2008,Raiyaji,Indian National Congress,59159,14547,Prakrati Kharadi
+Rajasthan,160,Sagwara,2023,Shankarlal Decha,Bharatiya Janata Party,75175,11999,Mohanlal Roat
+Rajasthan,160,Sagwara,2018,Ramprasad,Bharatiya Tribal Party,58406,4582,Shankarlal
+Rajasthan,160,Sagwara,2013,Anita Katara,Bharatiya Janata Party,69065,640,Surendra Kumar
+Rajasthan,160,Sagwara,2008,Surendra Kumar,Indian National Congress,73408,32326,Kanakmal Katara
+Rajasthan,161,Chorasi,2024,Anil Kumar Katara,Bharat Adivasi Party (by-election),,,
+Rajasthan,161,Chorasi,2023,Rajkumar Roat,Bharat Adivasi Party,111150,69166,Sushil Katara
+Rajasthan,161,Chorasi,2018,Rajkumar Roat,Bharatiya Tribal Party,64119,12934,Sushil Katara
+Rajasthan,161,Chorasi,2013,Sushil Katara,Bharatiya Janata Party,72247,20313,Mahendra Kumar Barjod
+Rajasthan,161,Chorasi,2008,Shankar Lal Ahari,Indian National Congress,46023,6214,Sushil Katara
+Rajasthan,162,Ghatol,2023,Nanalal Ninama,Indian National Congress,88335,3691,Ashok Kumar
+Rajasthan,162,Ghatol,2018,Harendra Ninama,Bharatiya Janata Party,101121,4449,Nanalal Ninama
+Rajasthan,162,Ghatol,2013,Navanit Lal,Bharatiya Janata Party,93442,27198,Nanalal Ninama
+Rajasthan,162,Ghatol,2008,Nanalal,Independent,53262,20622,Navneetlal
+Rajasthan,163,Garhi,2023,Kailash Chandra Meena,Bharatiya Janata Party,87607,15168,Shankarlal Charpota
+Rajasthan,163,Garhi,2018,Kailash Chandra Meena,Bharatiya Janata Party,99350,24401,Kanta Bhil
+Rajasthan,163,Garhi,2013,Jeetmal Khant,Bharatiya Janata Party,91929,24450,Kanta Bheel
+Rajasthan,163,Garhi,2008,Kanta Garasiya,Indian National Congress,63360,25433,Dharmendra Rathore
+Rajasthan,164,Banswara,2023,Arjun Singh Bamaniya,Indian National Congress,93017,1400,Dhan Singh Rawat
+Rajasthan,164,Banswara,2018,Arjun Singh Bamniya,Indian National Congress,88447,18366,Hakru Maida
+Rajasthan,164,Banswara,2013,Dhan Singh Rawat,Bharatiya Janata Party,86620,30061,Arjun Singh Bamaniya
+Rajasthan,164,Banswara,2008,Arjun Singh Bamaniya,Indian National Congress,47753,15849,Dhansingh Rawat
+Rajasthan,165,Bagidora,2024,Jaikrishn Patel,Bharat Adivasi Party (by-election),,,
+Rajasthan,165,Bagidora,2023,Mahendra Jeet Singh Malviya,Indian National Congress,101742,41355,Jaikrishn Patel
+Rajasthan,165,Bagidora,2018,Mahendrajeet Singh Malviya,Indian National Congress,97638,21310,Khemraj Garasiya
+Rajasthan,165,Bagidora,2013,Mahendrajeet Singh Malviya,Indian National Congress,81016,14325,Khemraj Garasiya
+Rajasthan,165,Bagidora,2008,Mahendrajeet Singh,Indian National Congress,76113,44689,Jeetmalkhant
+Rajasthan,166,Kushalgarh,2023,Ramila Khadiya,Indian National Congress,97480,9804,Bheema Bhai
+Rajasthan,166,Kushalgarh,2018,Ramila Khadiya,Independent,94344,18950,Bhima Bhai
+Rajasthan,166,Kushalgarh,2013,Bhima Bhai,Bharatiya Janata Party,63979,708,Hurting Khadiya
+Rajasthan,166,Kushalgarh,2008,Fateh Singh,Janata Dal (United),37610,957,Savlal
+Rajasthan,167,Kapasan,2023,Arjun Lal Jingar,Bharatiya Janata Party,84778,21344,Shankar Lal Berwa
+Rajasthan,167,Kapasan,2018,Arjun Lal Jingar,Bharatiya Janata Party,81470,7002,Anandi Ram
+Rajasthan,167,Kapasan,2013,Arjun Lal Jeengar,Bharatiya Janata Party,96190,30246,R.D. Jawa
+Rajasthan,167,Kapasan,2008,Shankar,Indian National Congress,50147,6654,Arjun Lal
+Rajasthan,168,Begun,2023,Dr. Suresh Dhakar,Bharatiya Janata Party,136714,50661,Gurjar Rajender Singh Bidhuri
+Rajasthan,168,Begun,2018,Bidhuri Rajendra Singh,Indian National Congress,99259,1661,Dr. Suresh Dhaker
+Rajasthan,168,Begun,2013,Suresh Dhaker,Bharatiya Janata Party,84676,21298,Rajendra Singh Bidhuri
+Rajasthan,168,Begun,2008,Rajendra Singh,Indian National Congress,59106,643,Chunni Lal Dhakar
+Rajasthan,169,Chittorgarh,2023,Chandrabhan Singh Chouhan,Independent,98446,6823,Surendra Singh Jadawat
+Rajasthan,169,Chittorgarh,2018,Chandrabhan Singh Aakya,Bharatiya Janata Party,106563,23894,Surendra Singh Jadawat
+Rajasthan,169,Chittorgarh,2013,Chandrabhan Singh (Akya),Bharatiya Janata Party,85391,11850,Surendra Singh
+Rajasthan,169,Chittorgarh,2008,Surendra Singh,Indian National Congress,67959,11551,Shrichand Kripalani
+Rajasthan,170,Nimbahera,2023,Shrichand Kriplani,Bharatiya Janata Party,116640,3845,Anjana Udayalal
+Rajasthan,170,Nimbahera,2018,Anjana Udailal,Indian National Congress,110037,11908,Shrichand Kriplani
+Rajasthan,170,Nimbahera,2013,Shrichand Kriplani,Bharatiya Janata Party,88833,3370,Anjana Udailal
+Rajasthan,170,Nimbahera,2008,Anjana Udailal,Indian National Congress,95622,38510,Ashokkumar Navlakha
+Rajasthan,171,Bari Sadri,2023,Gautam Kumar,Bharatiya Janata Party,103940,11832,Badri Lal Jat
+Rajasthan,171,Bari Sadri,2018,Lalit Kumar Ostwal,Bharatiya Janata Party,97111,8810,Prakash Chaudhary
+Rajasthan,171,Bari Sadri,2013,Gautam Kumar,Bharatiya Janata Party,90161,17261,Prakash Chand Chaudhary
+Rajasthan,171,Bari Sadri,2008,Prakash Chandra Chaudhary,Indian National Congress,80402,26589,Bheru Singh Chauhan
+Rajasthan,172,Pratapgarh,2023,Hemant Meena,Bharatiya Janata Party,87644,25109,Ramlal Meena
+Rajasthan,172,Pratapgarh,2018,Ramlal Meena,Indian National Congress,100625,16680,Hemant Meena
+Rajasthan,172,Pratapgarh,2013,Nandlal Meena,Bharatiya Janata Party,82452,31938,Veluram Meena
+Rajasthan,172,Pratapgarh,2008,Nandlal,Bharatiya Janata Party,65134,13843,Bhadurlal Meena
+Rajasthan,173,Bhim,2023,Harisingh Rawat,Bharatiya Janata Party,93905,31768,Sudarshan Singh Rawat
+Rajasthan,173,Bhim,2018,Sudarshan Singh Rawat,Indian National Congress,49355,3714,Hari Singh Chouhan (Rawat)
+Rajasthan,173,Bhim,2013,Hari Singh Rawat (Panna Singh),Bharatiya Janata Party,62550,18451,Lakshman Singh Rawat (Fateh Sing)
+Rajasthan,173,Bhim,2008,Hari Singh Rawat(Panna Singh),Bharatiya Janata Party,38262,730,Laxman Singh Rawat(Fateh Singh)
+Rajasthan,174,Kumbhalgarh,2023,Surendra Singh Rathore,Bharatiya Janata Party,78133,22060,Yogendra Singh Parmar
+Rajasthan,174,Kumbhalgarh,2018,Surendra Singh Rathore,Bharatiya Janata Party,70803,18443,Ganesh Singh
+Rajasthan,174,Kumbhalgarh,2013,Surendra Singh Rathore,Bharatiya Janata Party,73402,27606,Ganesh Singh Parmar
+Rajasthan,174,Kumbhalgarh,2008,Ganesh Singh Parmar,Indian National Congress,50193,4174,Surendra Singh Rathore
+Rajasthan,175,Rajsamand,2023,Deepti Kiran Maheshwari,Bharatiya Janata Party,94043,31962,Narayan Singh Bhati
+Rajasthan,175,Rajsamand,2018,Kiran Maheshwari,Bharatiya Janata Party,89709,24623,Narayan Singh Bhati
+Rajasthan,175,Rajsamand,2013,Kiran Maheshwari,Bharatiya Janata Party,84263,30575,Hari Singh Rathor
+Rajasthan,175,Rajsamand,2008,Kiran Maheshwari,Bharatiya Janata Party,54275,5458,Hari Singh Rathore
+Rajasthan,176,Nathdwara,2023,Vishvaraj Singh Mewar,Bharatiya Janata Party,94950,7504,C. P. Joshi
+Rajasthan,176,Nathdwara,2018,C. P. Joshi,Indian National Congress,88384,16940,Mahesh Pratap Singh
+Rajasthan,176,Nathdwara,2013,Kalyansingh Chouhan,Bharatiya Janata Party,81450,12472,Devkinandan Gurjar
+Rajasthan,176,Nathdwara,2008,Kalyan Singh Chouhan,Bharatiya Janata Party,62216,1,C. P. Joshi
+Rajasthan,177,Asind,2023,Jabbar Singh Sankhala,Bharatiya Janata Party,74586,1526,Hagamilal Mewara
+Rajasthan,177,Asind,2018,Jabbar Singh Sankhala,Bharatiya Janata Party,70249,154,Manish Mewara
+Rajasthan,177,Asind,2013,Ram Lal Gurjar,Bharatiya Janata Party,73774,27309,Ram Lal Jat
+Rajasthan,177,Asind,2008,Ramlal Gurjar,Bharatiya Janata Party,63325,4112,Hagamilal
+Rajasthan,178,Mandal,2023,Udai Lal Bhadana,Bharatiya Janata Party,126291,35878,Ram Lal Jat
+Rajasthan,178,Mandal,2018,Ramlal Jat,Indian National Congress,59645,8065,Pradhyuman Singh (Happy Banna)
+Rajasthan,178,Mandal,2013,Kalu Lal Gujar,Bharatiya Janata Party,91813,41434,Ram Pal Sharma
+Rajasthan,178,Mandal,2008,Ram Lal,Indian National Congress,58696,2316,Kalu Lal Gurjar
+Rajasthan,179,Sahara,2023,Ladu Lal Pitliya,Bharatiya Janata Party,117203,62519,Rajendra Trivedi
+Rajasthan,179,Sahara,2018,Kailash Chandra Trivedi,Indian National Congress,65420,7006,Roop Lal Jat
+Rajasthan,179,Sahara,2013,Dr. Balu Ram Chaudhary,Bharatiya Janata Party,82470,20756,Kailash Trivedi
+Rajasthan,179,Sahara,2008,Kailash Chandra Trivedi,Indian National Congress,59874,13506,Dr. Ratan Lal Jat
+Rajasthan,180,Bhilwara,2023,Ashok Kumar Kothari,Independent,70095,10778,Om Prakash Naraniwal
+Rajasthan,180,Bhilwara,2018,Vitthal Shankar Awasthi,Bharatiya Janata Party,93198,49578,Om Prakash Naraniwal
+Rajasthan,180,Bhilwara,2013,Vitthal Shankar Avasthi,Bharatiya Janata Party,91582,46116,Rampal Soni
+Rajasthan,180,Bhilwara,2008,Vitthal Shankar Avasthi,Bharatiya Janata Party,59490,17277,Om Prakash Naraniwal
+Rajasthan,181,Shahpura (Bhilwara),2023,Lalaram Bairwa,Bharatiya Janata Party,100135,59298,Narendra Kumar Regar
+Rajasthan,181,Shahpura (Bhilwara),2018,Kailash Chandra Meghwal,Bharatiya Janata Party,101451,74542,Mahaveer Prasad
+Rajasthan,181,Shahpura (Bhilwara),2013,Kailash Chandra Meghwal,Bharatiya Janata Party,93953,43666,Rajkumar Bairwa
+Rajasthan,181,Shahpura (Bhilwara),2008,Mahaveer Prasad Mochi,Indian National Congress,53233,6378,Shrikishan Songara
+Rajasthan,182,Jahazpur,2023,Gopichand Meena,Bharatiya Janata Party,96933,580,Dhiraj Gurjar
+Rajasthan,182,Jahazpur,2018,Gopi Chand Meena,Bharatiya Janata Party,94970,13253,Dheeraj Gurjar
+Rajasthan,182,Jahazpur,2013,Dhiraj Gurjar,Indian National Congress,75753,4262,Shivjiram Meena
+Rajasthan,182,Jahazpur,2008,Shivjiram Meena,Bharatiya Janata Party,56339,1865,Dhiraj Gurjar
+Rajasthan,183,Mandalgarh,2023,Gopal Lal Sharma,Bharatiya Janata Party,93119,8194,Vivek Dhakar
+Rajasthan,183,Mandalgarh,2018,Gopal Lal Sharma,Bharatiya Janata Party,68481,10333,Vivek Dhakar
+Rajasthan,183,Mandalgarh,2013,Kirtikumari,Bharatiya Janata Party,83084,18540,Vivek Dhakar
+Rajasthan,183,Mandalgarh,2008,Pradeep Kumar Singh,Indian National Congress,35675,1488,Kirti Kumari
+Rajasthan,184,Hindoli,2023,Ashok,Indian National Congress,127354,45004,Prabhu Lal Saini
+Rajasthan,184,Hindoli,2018,Ashok,Indian National Congress,109958,30541,Omendra Singh Hada
+Rajasthan,184,Hindoli,2013,Ashok,Indian National Congress,77463,18453,Mahipat Singh
+Rajasthan,184,Hindoli,2008,Prabhu Lal,Bharatiya Janata Party,46123,6080,Harimohan
+Rajasthan,185,Keshoraipatan,2023,Chunnilal C.L. Premi Bairwa,Indian National Congress,101541,17087,Chandrakanta Meghwal
+Rajasthan,185,Keshoraipatan,2018,Chandrakanta Meghwal,Bharatiya Janata Party,72596,7119,Rakesh Boyat
+Rajasthan,185,Keshoraipatan,2013,Baboo Lal Verma,Bharatiya Janata Party,63293,12731,Chunni Lal urf C.L. Premi
+Rajasthan,185,Keshoraipatan,2008,C L Premi,Indian National Congress,49047,3416,Gopal Pacherwal
+Rajasthan,186,Bundi,2023,Harimohan Sharma,Indian National Congress,100107,18814,Ashok Dogra
+Rajasthan,186,Bundi,2018,Ashok Dogra,Bharatiya Janata Party,97370,713,Harimohan Sharma
+Rajasthan,186,Bundi,2013,Ashok Dogra,Bharatiya Janata Party,91142,27636,Mamta Sharma
+Rajasthan,186,Bundi,2008,Ashok Dogara,Bharatiya Janata Party,56992,10743,Mamta Sharma
+Rajasthan,187,Pipalda,2023,Chetan Patel Kolana,Indian National Congress,89281,21005,Premchand Gochar
+Rajasthan,187,Pipalda,2018,Ramnarain Meena,Indian National Congress,72690,14905,Mamta Sharma
+Rajasthan,187,Pipalda,2013,Vidhyashankar Nandwana,Bharatiya Janata Party,47089,7749,Ramgopal Bairawa
+Rajasthan,187,Pipalda,2008,Premchand,Indian National Congress,38709,10873,Manvendra Singh
+Rajasthan,188,Sangod,2023,Heeralal Nagar,Bharatiya Janata Party,93435,25586,Bhanu Pratap Singh
+Rajasthan,188,Sangod,2018,Bharat Singh Kundanpur,Indian National Congress,74154,1868,Heera Lal Nagar
+Rajasthan,188,Sangod,2013,Heeralal Nagar,Bharatiya Janata Party,70495,19232,Bharat Singh Kundanpur
+Rajasthan,188,Sangod,2008,Bharat Singh Kundanpur,Indian National Congress,52294,9364,Heera Lal Nagar
+Rajasthan,189,Kota North,2023,Shanti Dhariwal,Indian National Congress,94899,2486,Prahlad Gunjal
+Rajasthan,189,Kota North,2018,Shanti Kumar Dhariwal,Indian National Congress,94728,17945,Prahlad Gunjal
+Rajasthan,189,Kota North,2013,Prahlad Gunjal,Bharatiya Janata Party,79295,14861,Shanti Kumar Dhariwal
+Rajasthan,189,Kota North,2008,Shanti Kumar Dhariwal,Indian National Congress,68560,21731,Suman Shringi
+Rajasthan,190,Kota South,2023,Sandeep Sharma,Bharatiya Janata Party,95393,11962,Rakhi Gautam
+Rajasthan,190,Kota South,2018,Sandeep Sharma,Bharatiya Janata Party,82739,7534,Rakhi Gautam
+Rajasthan,190,Kota South,2013,Om Birla,Bharatiya Janata Party,103369,49439,Pankaj Mehta
+Rajasthan,190,Kota South,2008,Om Birla,Bharatiya Janata Party,74381,24252,Ramkishan
+Rajasthan,191,Ladpura,2023,Kalpana Devi,Bharatiya Janata Party,121248,25522,Naimuddin Guddu
+Rajasthan,191,Ladpura,2018,Kalpana Devi,Bharatiya Janata Party,104912,21656,Gulanaj Guddu
+Rajasthan,191,Ladpura,2013,Bhawani Singh Rajawat,Bharatiya Janata Party,83396,16206,Naimuddin(Guddu)
+Rajasthan,191,Ladpura,2008,Bhawani Singh Rajawat,Bharatiya Janata Party,58395,750,Naimuddin (Guddu)
+Rajasthan,192,Ramganj Mandi,2023,Madan Dilawar,Bharatiya Janata Party,103504,18422,Mahendra Rajoriya
+Rajasthan,192,Ramganj Mandi,2018,Madan Dilawar,Bharatiya Janata Party,90817,12879,Ramgopal
+Rajasthan,192,Ramganj Mandi,2013,Chandrakanta Meghwal,Bharatiya Janata Party,81351,36919,Babulal
+Rajasthan,192,Ramganj Mandi,2008,Chandrakanta Meghwal,Bharatiya Janata Party,45106,1874,Ramgopal
+Rajasthan,193,Anta,2025,Pramod Jain Bhaya,Indian National Congress (by-election),,,
+Rajasthan,193,Anta,2023,Kanwarlal,Bharatiya Janata Party,87390,5861,Pramod Jain
+Rajasthan,193,Anta,2018,Pramod Bhaya,Indian National Congress,97160,34063,Prabhu Lal Saini
+Rajasthan,193,Anta,2013,Prabhu Lal Saini,Bharatiya Janata Party,69960,3399,Pramod Bhaya
+Rajasthan,193,Anta,2008,Pramod Kumar (Bhaya),Indian National Congress,56519,29668,Raghuveer Singh Kaushal
+Rajasthan,194,Kishanganj,2023,Lalit Meena,Bharatiya Janata Party,101857,22281,Nirmala
+Rajasthan,194,Kishanganj,2018,Nirmala Sahariya,Indian National Congress,87765,14136,Lalit Meena
+Rajasthan,194,Kishanganj,2013,Lalit Kumar,Bharatiya Janata Party,64442,12982,Chatri Bai
+Rajasthan,194,Kishanganj,2008,Nirmala,Indian National Congress,52578,16378,Hemraj
+Rajasthan,195,Baran Atru,2023,Radheyshyam Bairwa,Bharatiya Janata Party,101538,19754,Panachand Meghwal
+Rajasthan,195,Baran Atru,2018,Pana Chand Meghwal,Indian National Congress,86986,12248,Baboo Lal Verma
+Rajasthan,195,Baran Atru,2013,Rampal,Bharatiya Janata Party,77087,20600,Panachand Meghwal
+Rajasthan,195,Baran Atru,2008,Panachand,Indian National Congress,64697,16574,Madan Dilawar
+Rajasthan,196,Chhabra,2023,Pratap Singh Singhvi,Bharatiya Janata Party,65000,5108,Karansingh
+Rajasthan,196,Chhabra,2018,Pratap Singh,Bharatiya Janata Party,79707,3744,Karan Singh
+Rajasthan,196,Chhabra,2013,Pratap Singh,Bharatiya Janata Party,88193,61385,Mansingh Dhanoriya
+Rajasthan,196,Chhabra,2008,Karan Singh,Indian National Congress,58771,6948,Pratap Singh
+Rajasthan,197,Dag,2023,Kaluram,Bharatiya Janata Party,99251,22261,Chetraj
+Rajasthan,197,Dag,2018,Kaluram,Bharatiya Janata Party,103665,19513,Madan Lal
+Rajasthan,197,Dag,2013,Ramchandra,Bharatiya Janata Party,103113,50397,Madanlal
+Rajasthan,197,Dag,2008,Madanlal,Indian National Congress,58537,1709,Ramlal
+Rajasthan,198,Jhalrapatan,2023,Vasundhara Raje,Bharatiya Janata Party,138831,53193,Ramlal
+Rajasthan,198,Jhalrapatan,2018,Vasundhara Raje,Bharatiya Janata Party,116484,34980,Manvendra Singh
+Rajasthan,198,Jhalrapatan,2013,Vasundhra Raje,Bharatiya Janata Party,114384,60896,Meenakshi Chandrawat
+Rajasthan,198,Jhalrapatan,2008,Vasundhara Raje,Bharatiya Janata Party,81593,32581,Mohan Lal
+Rajasthan,199,Khanpur,2023,Suresh Gurjar,Indian National Congress,101045,8425,Narendra Nagar
+Rajasthan,199,Khanpur,2018,Narendra Nagar,Bharatiya Janata Party,85984,2265,Suresh
+Rajasthan,199,Khanpur,2013,Narendra Nagar,Bharatiya Janata Party,73955,30956,Sanjay Gurjar
+Rajasthan,199,Khanpur,2008,Anil Kumar,Bharatiya Janata Party,63664,4955,Meenakshee Chandrawat
+Rajasthan,200,Manohar Thana,2023,Govind Prasad,Bharatiya Janata Party,85304,24865,Kailash Chand
+Rajasthan,200,Manohar Thana,2018,Govind Prasad,Bharatiya Janata Party,110215,21869,Kailash Chand
+Rajasthan,200,Manohar Thana,2013,Kanwar Lal,Bharatiya Janata Party,83846,34666,Kailash Chand
+Rajasthan,200,Manohar Thana,2008,Kailash Chand Meena,Indian National Congress,70151,13104,Shyam Sunder

@@ -1,0 +1,162 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Mizoram,1,Hachhek,2023,Robert Romawia Royte,Mizo National Front,5705,306,K J Lalbiakngheta
+Mizoram,1,Hachhek,2018,Lalrindika Ralte,Indian National Congress,6202,366,Lalrinenga Sailo
+Mizoram,1,Hachhek,2013,Lalrinmawia Ralte,Indian National Congress,7852,2333,Saikapthianga
+Mizoram,1,Hachhek,2008,Lalrinmawia Ralte,Indian National Congress,6990,2617,H. Lalenvela
+Mizoram,2,Dampa,2025,R. Lalthangliana,Mizo National Front (by-election),,,
+Mizoram,2,Dampa,2023,Lalrintluanga Sailo,Mizo National Front,6218,292,Vanlalsailova
+Mizoram,2,Dampa,2018,Lalrintluanga Sailo,Mizo National Front,5840,1657,Lalrobiaka
+Mizoram,2,Dampa,2013,Lalrobiaka,Indian National Congress,6172,1161,Liansuama
+Mizoram,2,Dampa,2008,Lalrobiaka,Indian National Congress,5004,680,Lalrintluanga Sailo
+Mizoram,3,Mamit,2023,H. Lalzirliana,Mizo National Front,7167,1792,K. Lalthanzama
+Mizoram,3,Mamit,2018,H. Lalzirliana,Mizo National Front,6874,407,John Rotluangliana
+Mizoram,3,Mamit,2013,John Rotluangliana,Indian National Congress,7798,2490,H.B. Lianmunga
+Mizoram,3,Mamit,2008,John Rotluangliana,Indian National Congress,4421,2147,Lalthlengliana
+Mizoram,4,Tuirial,2023,K. Laldawngliana,Mizo National Front,6610,13,Laltlanmawia
+Mizoram,4,Tuirial,2018,Andrew H Thangliana,Independent,4387,204,Sailothanga Sailo
+Mizoram,4,Tuirial,2013,Hmingdailova Khiangte,Indian National Congress,5119,239,Joseph L. Ralte
+Mizoram,4,Tuirial,2008,Hmingdailova Khiangte,Indian National Congress,4717,1022,Sailothanga Sailo
+Mizoram,5,Kolasib,2023,Lalfamkima,Zoram People's Movement,8657,1169,K. Lalrinliana
+Mizoram,5,Kolasib,2018,K. Lalrinliana,Mizo National Front,5940,279,Lalfamkima
+Mizoram,5,Kolasib,2013,P.C. Zoram Sangliana,Indian National Congress,6078,595,Lalchamliana
+Mizoram,5,Kolasib,2008,P.C. Zoram Sangliana,Indian National Congress,5510,1048,K. Lalrinliana
+Mizoram,6,Serlui,2023,Lalrinsanga Ralte,Mizo National Front,7242,906,Lalhmachhuana
+Mizoram,6,Serlui,2018,Lalrinsanga Ralte,Mizo National Front,6128,927,Lalhmachhuana
+Mizoram,6,Serlui,2013,K. Lalrinthanga,Indian National Congress,5664,1406,Lalhmingliana
+Mizoram,6,Serlui,2008,K. Lalrinthanga,Indian National Congress,4536,924,D. Thangliana
+Mizoram,7,Tuivawl,2023,Lalchhandama Ralte,Mizo National Front,6501,2019,Jms Dawngliana
+Mizoram,7,Tuivawl,2018,Lalchhandama Ralte,Mizo National Front,5207,3,R. L. Pianmawia
+Mizoram,7,Tuivawl,2013,R. L. Pianmawia,Indian National Congress,5668,1371,Gogo Lalremtluanga
+Mizoram,7,Tuivawl,2008,R.L. Pianmawia,Indian National Congress,4276,473,Gogo Lalremtluanga
+Mizoram,8,Chalfilh,2023,Lalbiakzama,Zoram People's Movement,6637,1833,K. Lalhmangaiha
+Mizoram,8,Chalfilh,2018,Lalrinliana Sailo,Mizo National Front,5541,1007,F. Rualhleia
+Mizoram,8,Chalfilh,2013,Dr. Ngurdingliana,Indian National Congress,7174,3728,L. T. Kima Fanai
+Mizoram,8,Chalfilh,2008,Chawngtinthanga,Indian National Congress,4924,543,Lalvenhima Hmar
+Mizoram,9,Tawi,2023,Prof. Lalnilawma,Zoram People's Movement,6991,1552,Lalrinenga Sailo
+Mizoram,9,Tawi,2018,R. Lalzirliana,Mizo National Front,4940,184,R. Lalthatluanga
+Mizoram,9,Tawi,2013,R Lalzirliana,Indian National Congress,5757,947,Lalmalsawmi
+Mizoram,9,Tawi,2008,R. Lalzirliana,Indian National Congress,4710,1211,Lalchhandama Ralte
+Mizoram,10,Aizawl North-I,2023,Vanlalhlana,Zoram People's Movement,10772,5485,R. Lalzirliana
+Mizoram,10,Aizawl North-I,2018,Vanlalhlana,Independent,7094,1165,Lalringliana
+Mizoram,10,Aizawl North-I,2013,R. Romawia,Indian National Congress,5970,657,Vanlalhlana
+Mizoram,10,Aizawl North-I,2008,R. Romawia,Indian National Congress,4948,1037,Dr. Lalzama
+Mizoram,11,Aizawl North-II,2023,Dr. Vanlalthlana,Zoram People's Movement,11040,6507,Vanlalsawma
+Mizoram,11,Aizawl North-II,2018,Vanlalthlana,Independent,7775,1801,Laltlanzova Khiangte
+Mizoram,11,Aizawl North-II,2013,Lalthanliana,Mizoram People's Conference,6875,311,H. Liansailova
+Mizoram,11,Aizawl North-II,2008,H. Liansailova,Indian National Congress,5207,266,Lalthanliana
+Mizoram,12,Aizawl North-III,2023,K. Sapdanga,Zoram People's Movement,6783,1870,C. Lalmuanpuia
+Mizoram,12,Aizawl North-III,2018,C Lalmuanpuia,Mizo National Front,5166,434,Lal Thanzara
+Mizoram,12,Aizawl North-III,2013,Lal Thanzara,Indian National Congress,6262,750,Lalchhandama Ralte
+Mizoram,12,Aizawl North-III,2008,Lal Thanzara,Indian National Congress,4109,506,K. Sangthuama
+Mizoram,13,Aizawl East-I,2023,Lalthansanga,Zoram People's Movement,10727,2101,Zoramthanga
+Mizoram,13,Aizawl East-I,2018,Zoramthanga,Mizo National Front,8358,2504,K Sapdanga
+Mizoram,13,Aizawl East-I,2013,R. Lalrinawma,Indian National Congress,6221,422,Lalhmangaiha Sailo
+Mizoram,13,Aizawl East-I,2008,R. Lalrinawma,Indian National Congress,5084,1089,F. Malsawma
+Mizoram,14,Aizawl East-II,2023,B. Lalchhanzova,Zoram People's Movement,7289,2756,B. Lalawmpuii
+Mizoram,14,Aizawl East-II,2018,Robert Romawia Royte,Mizo National Front,5869,1492,B Lalchhanzova
+Mizoram,14,Aizawl East-II,2013,Lalsawta,Indian National Congress,4992,177,Sailothanga Sailo
+Mizoram,14,Aizawl East-II,2008,Lalsawta,Indian National Congress,4794,1349,H. Vanlalauva
+Mizoram,15,Aizawl West-I,2023,Tbc Lalvenchhunga,Zoram People's Movement,11872,4667,Zothantluanga
+Mizoram,15,Aizawl West-I,2018,Lalduhoma,Independent,7889,1060,K. Sangthuama
+Mizoram,15,Aizawl West-I,2013,K Sangthuama,Mizo National Front,6387,462,Tlangthanmawii
+Mizoram,15,Aizawl West-I,2008,Lalduhawma,Zoram Nationalist Party,5705,742,R. Tlanghmingthanga
+Mizoram,16,Aizawl West-II,2023,Lalnghinglova Hmar,Zoram People's Movement,10770,4853,Lalruatkima
+Mizoram,16,Aizawl West-II,2018,Lalruatkima,Mizo National Front,7626,2720,Dr. Lalmalsawma Nghaka
+Mizoram,16,Aizawl West-II,2013,Lalruatkima,Mizo National Front,6575,630,Dr. Lalmalsawma Nghaka
+Mizoram,16,Aizawl West-II,2008,Brig. T. Sailo,Mizoram People's Conference,4654,498,Zothankimi
+Mizoram,17,Aizawl West-III,2023,V. L. Zaithanzama,Zoram People's Movement,9202,4582,K. Lalsawmvela
+Mizoram,17,Aizawl West-III,2018,V.L. Zaithanzama,Independent,6934,1026,Vanlalzawma
+Mizoram,17,Aizawl West-III,2013,Vanlalzawma,Mizo National Front,5765,978,R. Selthuama
+Mizoram,17,Aizawl West-III,2008,R. Selthuama,Indian National Congress,5233,1113,Col. Lalchungnunga Sailo
+Mizoram,18,Aizawl South-I,2023,C. Lalsawivunga,Zoram People's Movement,9124,3625,K. Vanlalvena
+Mizoram,18,Aizawl South-I,2018,C. Lalsawivunga,Independent,6808,1049,K. Liantlinga
+Mizoram,18,Aizawl South-I,2013,R. Vanlalvena,Indian National Congress,6463,1296,R. K. Lianzuala
+Mizoram,18,Aizawl South-I,2008,K. Liantlinga,Zoram Nationalist Party,4498,28,R. Vanlalvena
+Mizoram,19,Aizawl South-II,2023,Lalchhuanthanga,Zoram People's Movement,9117,1639,Dr. Lalmalsawma Nghaka
+Mizoram,19,Aizawl South-II,2018,Lalchhuanthanga,Independent,7294,179,Denghmingthanga
+Mizoram,19,Aizawl South-II,2013,Lt. Col. Zosangzuala,Indian National Congress,6878,1043,R. Tlanghmingthanga
+Mizoram,19,Aizawl South-II,2008,Lt. Col. Zosangzuala,Indian National Congress,5159,489,Denghmingthanga
+Mizoram,20,Aizawl South-III,2023,Baryl Vanneihsangi,Zoram People's Movement,9370,1414,F. Lalnunmawia
+Mizoram,20,Aizawl South-III,2018,F. Lalnunmawia,Mizo National Front,7558,2088,K.S Thanga
+Mizoram,20,Aizawl South-III,2013,K. S. Thanga,Indian National Congress,6594,667,Tawnluia
+Mizoram,20,Aizawl South-III,2008,K.S. Thanga,Indian National Congress,5284,350,Tawnluia
+Mizoram,21,Lengteng,2023,F. Rodingliana,Zoram People's Movement,6171,47,Dr. L. Thangmawia
+Mizoram,21,Lengteng,2018,L. Thangmawia,Mizo National Front,6430,1772,H. Rohluna
+Mizoram,21,Lengteng,2013,H . Rohluna,Indian National Congress,5682,167,L . Thangmawia
+Mizoram,21,Lengteng,2008,H. Rohluna,Indian National Congress,4776,786,L. Thangmawia
+Mizoram,22,Tuichang,2023,W Chhuanawma,Zoram People's Movement,6988,909,Tawnluia
+Mizoram,22,Tuichang,2018,Tawnluia,Mizo National Front,5146,739,W. Chhuanawma
+Mizoram,22,Tuichang,2013,Lalrinliana Sailo,Indian National Congress,6258,2985,Dr. H . Lallungmuana
+Mizoram,22,Tuichang,2008,Lalrinliana Sailo,Indian National Congress,4428,881,Rualkhuma Hmar
+Mizoram,23,Champhai North,2023,H. Ginzalala,Zoram People's Movement,7134,710,Dr. Zr Thiamsanga
+Mizoram,23,Champhai North,2018,Dr Zr. Thiamsanga,Mizo National Front,6057,1093,T.T. Zothansanga
+Mizoram,23,Champhai North,2013,T.T. Zothansanga,Indian National Congress,5934,1470,T.C. Kaphmingthanga
+Mizoram,23,Champhai North,2008,T.T. Zothansanga,Indian National Congress,5699,1256,Zoramthanga
+Mizoram,24,Champhai South,2023,Lt Col. Clement Lalhmingthanga,Zoram People's Movement,7323,329,T.J Lalnuntluanga
+Mizoram,24,Champhai South,2018,T.J Lalnuntluanga,Mizo National Front,5212,1049,Lal Thanhawla
+Mizoram,24,Champhai South,2013,Jh. Rothuama,Indian National Congress,5203,1650,Rosiamngheta
+Mizoram,24,Champhai South,2008,J.H. Rothuama,Indian National Congress,5345,1058,Zoramthanga
+Mizoram,25,East Tuipui,2023,Ramthanmawia,Mizo National Front,6075,160,Dr.C. Lalrammawia
+Mizoram,25,East Tuipui,2018,Ramthanmawia,Mizo National Front,4384,587,C. Laltanpuia
+Mizoram,25,East Tuipui,2013,T. Sangkunga,Indian National Congress,4926,798,Zoramthanga
+Mizoram,25,East Tuipui,2008,B. Lalthlengliana,Mizo National Front,3787,467,H. Thangchuanga
+Mizoram,26,Serchhip,2023,Lalduhoma,Zoram People's Movement,8314,2982,J. Malsawmzuala Vanchhawng
+Mizoram,26,Serchhip,2018,Lalduhoma,Independent,5481,410,Lal Thanhawla
+Mizoram,26,Serchhip,2013,Lal Thanhawla,Indian National Congress,5719,734,C. Lalramzauva
+Mizoram,26,Serchhip,2008,Lal Thanhawla,Indian National Congress,4744,952,C. Lalramzauva
+Mizoram,27,Tuikum,2023,P.C. Vanlalruata,Zoram People's Movement,7136,2161,Er. Lalrinawma
+Mizoram,27,Tuikum,2018,Er. Lalrinawma,Mizo National Front,5439,1397,Sangzela Tlau
+Mizoram,27,Tuikum,2013,Er. Lalrinawma,Mizo National Front,4467,14,K. Lianzuala
+Mizoram,27,Tuikum,2008,K. Lianzuala,Indian National Congress,4265,402,Vanlalhlana
+Mizoram,28,Hrangturzo,2023,Lalmuanpuia Punte,Zoram People's Movement,6280,1255,Lalremruata Chhangte
+Mizoram,28,Hrangturzo,2018,Lalchamliana,Mizo National Front,4572,757,Vanlalawmpuii Chawngthu
+Mizoram,28,Hrangturzo,2013,Lal Thanhawla,Indian National Congress,5173,1628,Lalthansanga
+Mizoram,28,Hrangturzo,2008,Lalthansanga,Mizoram People's Conference,4431,452,Ronald Sapa Tlau
+Mizoram,29,South Tuipui,2023,Jeje Lalpekhlua,Zoram People's Movement,5468,135,Dr. R. Lalthangliana
+Mizoram,29,South Tuipui,2018,Dr R Lalthangliana,Mizo National Front,6126,1469,John Siamkunga
+Mizoram,29,South Tuipui,2013,John Siamkunga,Indian National Congress,4912,1568,J. Lalchhuana
+Mizoram,29,South Tuipui,2008,Lalthanhawla,Indian National Congress,3772,96,J. Lalchhuana
+Mizoram,30,Lunglei North,2023,V. Malsawmtluanga,Zoram People's Movement,7369,1975,Dr. Vanlaltanpuia
+Mizoram,30,Lunglei North,2018,Vanlaltanpuia,Mizo National Front,5022,395,V Malsawmtluanga
+Mizoram,30,Lunglei North,2013,P.C. Lalthanliana,Indian National Congress,6168,870,Dr. K. Vanlallawma
+Mizoram,30,Lunglei North,2008,Pc Lalthanliana,Indian National Congress,4914,705,C. Lalrinsanga
+Mizoram,31,Lunglei East,2023,Lalrinpuii,Zoram People's Movement,5641,1646,Joseph Lalhimpuia
+Mizoram,31,Lunglei East,2018,Lawmawma Tochhawng,Mizo National Front,4063,72,Lalrinpuii
+Mizoram,31,Lunglei East,2013,Joseph Lalhimpuia,Indian National Congress,5367,1611,Lalrinzuala
+Mizoram,31,Lunglei East,2008,Joseph Lalhimpuia,Indian National Congress,3898,423,Samson Zoramthanga
+Mizoram,32,Lunglei West,2023,T. Lalhlimpuia,Zoram People's Movement,5029,1282,C. Lalrinsanga
+Mizoram,32,Lunglei West,2018,C. Lalrinsanga,Mizo National Front,4093,77,Chalrosanga Ralte
+Mizoram,32,Lunglei West,2013,Chalrosanga Ralte,Indian National Congress,5174,94,Dr. R. Lalthangliana
+Mizoram,32,Lunglei West,2008,Dr. R. Lalthangliana,Mizo National Front,4156,723,J. Lawmzuala
+Mizoram,33,Lunglei South,2023,Lalramliana Papuia,Zoram People's Movement,6531,1226,Dr K. Pachhunga
+Mizoram,33,Lunglei South,2018,K Pachhunga,Mizo National Front,6245,2441,R Lalnunthara
+Mizoram,33,Lunglei South,2013,S. Laldingliana,Indian National Congress,6230,450,Dr. K Pachhunga
+Mizoram,33,Lunglei South,2008,S. Laldingliana,Indian National Congress,5276,1041,Z.H Ropuia
+Mizoram,34,Thorang,2023,R. Rohmingliana,Mizo National Front,4141,62,Zodintluanga Ralte
+Mizoram,34,Thorang,2018,Zodintluanga Ralte,Indian National Congress,4549,1273,R. Rohmingliana
+Mizoram,34,Thorang,2013,Zodintluanga,Indian National Congress,6423,2504,Joseph Lalzawmliana
+Mizoram,34,Thorang,2008,Zodintluanga,Indian National Congress,4442,1829,Lalnuntluanga Sailo
+Mizoram,35,West Tuipui,2023,Prova Chakma,Mizo National Front,7167,711,Nihar Kanti Chakma
+Mizoram,35,West Tuipui,2018,Nihar Kanti Chakma,Indian National Congress,5943,2385,Kina Ranjan Chakma
+Mizoram,35,West Tuipui,2013,Nihar Kanti Chakma,Indian National Congress,6914,3334,Priti Ranjan Chakma
+Mizoram,35,West Tuipui,2008,Nihar Kanti,Indian National Congress,5052,1540,Alak Bikash Chakma
+Mizoram,36,Tuichawng,2023,Rasik Mohan Chakma,Mizo National Front,13346,651,Durjya Dhan Chakma
+Mizoram,36,Tuichawng,2018,Buddha Dhan Chakma,Bharatiya Janata Party,11419,1594,Rasik Mohan Chakma
+Mizoram,36,Tuichawng,2013,Buddha Dhan Chakma,Indian National Congress,14626,8726,Rasik Mohan Chakma
+Mizoram,36,Tuichawng,2008,Nirupam Chakma,Indian National Congress,10421,3112,Rasik Mohan Chakma
+Mizoram,37,Lawngtlai West,2023,C. Ngunlianchunga,Indian National Congress,11296,432,V. Zirsanga
+Mizoram,37,Lawngtlai West,2018,C. Ngunlianchunga,Indian National Congress,10681,796,C. Ramhluna
+Mizoram,37,Lawngtlai West,2013,C. Ngunlianchunga,Indian National Congress,10323,1535,C. Ramhluna
+Mizoram,37,Lawngtlai West,2008,C. Ramhluna,Mizo National Front,6086,800,Lh. Chhuanawma
+Mizoram,38,Lawngtlai East,2023,Dr. Lorrain Lalpekliana Chinzah,Zoram People's Movement,10072,2101,H. Biakzaua
+Mizoram,38,Lawngtlai East,2018,H. Biakzaua,Mizo National Front,8656,944,H. Zothangliana
+Mizoram,38,Lawngtlai East,2013,H. Zothangliana,Indian National Congress,8191,273,Vanupa Zathang
+Mizoram,38,Lawngtlai East,2008,H. Zothangliana,Indian National Congress,6294,911,H. Rammawi
+Mizoram,39,Saiha,2023,Dr. K. Beichhua,Bharatiya Janata Party,6740,616,H.C Lalmalsawma Zasai
+Mizoram,39,Saiha,2018,Dr. K. Beichhua,Mizo National Front,8109,2468,S. Hiato
+Mizoram,39,Saiha,2013,Dr. K. Beichhua,Mizo National Front,7324,222,S. Hiato
+Mizoram,39,Saiha,2008,S. Hiato,Indian National Congress,4772,103,H.C. Lalmalsawma Zasai
+Mizoram,40,Palak,2023,K. Hrahmo,Bharatiya Janata Party,6064,1241,Kt Rokhaw
+Mizoram,40,Palak,2018,M. Chakhu,Mizo National Front,5492,844,Hiphei
+Mizoram,40,Palak,2013,Hiphei,Indian National Congress,7256,1823,Pp. Thawla
+Mizoram,40,Palak,2008,P.P. Thawla,Maraland Democratic Front,4206,84,T.T. Vakhu

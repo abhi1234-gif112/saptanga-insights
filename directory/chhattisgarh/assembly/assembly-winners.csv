@@ -1,0 +1,362 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Chhattisgarh,1,Bharatpur-Sonhat,2023,Renuka Singh Saruta,Bharatiya Janata Party,55809,4919,Gulab Kamro
+Chhattisgarh,1,Bharatpur-Sonhat,2018,Gulab Kamro,Indian National Congress,51732,16533,Champadevi Pawle
+Chhattisgarh,1,Bharatpur-Sonhat,2013,Champa Devi Pawle,Bharatiya Janata Party,42968,4608,Gulab Kamro
+Chhattisgarh,1,Bharatpur-Sonhat,2008,Phoolchand Singh,Bharatiya Janata Party,35443,7298,Gulab Singh
+Chhattisgarh,2,Manendragarh,2023,Shyam Bihari Jaiswal,Bharatiya Janata Party,48503,11880,Ramesh Singh Vakil
+Chhattisgarh,2,Manendragarh,2018,Dr. Vinay Jaiswal,Indian National Congress,34803,4011,Shyam Bihari Jaiswal
+Chhattisgarh,2,Manendragarh,2013,Shyam Bihari Jaiswal,Bharatiya Janata Party,32613,4178,Gulab Singh
+Chhattisgarh,2,Manendragarh,2008,Deepak Kumar Patel,Bharatiya Janata Party,30912,14282,Ramanuj (Ramu Bhaiya )
+Chhattisgarh,3,Baikunthpur,2023,Bhaiya Lal Rajwade,Bharatiya Janata Party,66866,25413,Ambica Singhdeo
+Chhattisgarh,3,Baikunthpur,2018,Ambica Singh Deo,Indian National Congress,48885,5339,Bhaiyalal Rajwade
+Chhattisgarh,3,Baikunthpur,2013,Bhaiyalal Rajwade,Bharatiya Janata Party,45471,1069,Bedanti Tivari
+Chhattisgarh,3,Baikunthpur,2008,Bhaiya Lal Rajwade,Bharatiya Janata Party,36215,5536,Bedanti Tiwari
+Chhattisgarh,4,Premnagar,2023,Bhulan Singh Marabi,Bharatiya Janata Party,99957,33290,Khel Sai Singh
+Chhattisgarh,4,Premnagar,2018,Khel Sai Singh,Indian National Congress,66475,15340,Vijay Pratap Singh
+Chhattisgarh,4,Premnagar,2013,Khelsai Singh,Indian National Congress,77318,18327,Renuka Singh
+Chhattisgarh,4,Premnagar,2008,Renuka Singh,Bharatiya Janata Party,56652,16109,Naresh Kumar Rajwade
+Chhattisgarh,5,Bhatgaon,2023,Laxmi Rajwade,Bharatiya Janata Party,105162,43962,Parasnath Rajwade
+Chhattisgarh,5,Bhatgaon,2018,Paras Nath Rajwade,Indian National Congress,74623,15734,Rajni Ravishankar Tripathi
+Chhattisgarh,5,Bhatgaon,2013,Paras Nath Rajwade,Indian National Congress,67339,7368,Rajni Ravishankar Tripathi
+Chhattisgarh,5,Bhatgaon,2008,Ravi Shankar Tripathi,Bharatiya Janata Party,35943,17433,Shyam Lal Jaiswal
+Chhattisgarh,6,Pratappur,2023,Shakuntala Singh Portey,Bharatiya Janata Party,83796,11708,Rajkumari Shivbhajan Marabi
+Chhattisgarh,6,Pratappur,2018,Dr. Premsai Singh Tekam,Indian National Congress,90148,44105,Ramsewak Paikra
+Chhattisgarh,6,Pratappur,2013,Ramsevak Paikra,Bharatiya Janata Party,66550,8143,Dr. Premsai Singh Tekam
+Chhattisgarh,6,Pratappur,2008,Dr. Premsai Singh Tekam,Indian National Congress,54108,4245,Ramsevak Paikra
+Chhattisgarh,7,Ramanujganj,2023,Ram Vichar Netam,Bharatiya Janata Party,99574,29663,Dr. Ajay Kumar Tirkey
+Chhattisgarh,7,Ramanujganj,2018,Brihaspat Singh,Indian National Congress,64580,32916,Ramkishun Singh
+Chhattisgarh,7,Ramanujganj,2013,Brihaspat Singh,Indian National Congress,73174,11592,Ram Vichar Netam
+Chhattisgarh,7,Ramanujganj,2008,Ram Vichar Netam,Bharatiya Janata Party,54562,4210,Vrihaspat Singh
+Chhattisgarh,8,Samri,2023,Udhheshwari Paikra,Bharatiya Janata Party,83483,13943,Vijay Paikra
+Chhattisgarh,8,Samri,2018,Chintamani Mahraj,Indian National Congress,80620,21923,Sidhnath Paikra
+Chhattisgarh,8,Samri,2013,Dr. Preetam Ram,Indian National Congress,82585,31823,Siddhnath Paikra
+Chhattisgarh,8,Samri,2008,Siddha Nath Paikra,Bharatiya Janata Party,49972,30498,Chintamani Maharaj
+Chhattisgarh,9,Lundra,2023,Prabodh Minz,Bharatiya Janata Party,87463,24128,Dr. Pritam Ram
+Chhattisgarh,9,Lundra,2018,Dr. Pritam Ram (E),Indian National Congress,77773,22179,Vijaynath Singh
+Chhattisgarh,9,Lundra,2013,Chintamani Maharaj,Indian National Congress,64771,9946,Vijay Baba
+Chhattisgarh,9,Lundra,2008,Ramdev Ram,Indian National Congress,51558,8174,Kamalbhan Singh
+Chhattisgarh,10,Ambikapur,2023,Rajesh Agrawal,Bharatiya Janata Party,90780,94,T. S. Baba
+Chhattisgarh,10,Ambikapur,2018,T.S. Baba (E),Indian National Congress,100439,39624,Anurag Singh Deo
+Chhattisgarh,10,Ambikapur,2013,T.S. Baba,Indian National Congress,84668,19558,Anurag Singh Deo
+Chhattisgarh,10,Ambikapur,2008,T S Baba,Indian National Congress,56043,980,Anurag Singh Dev
+Chhattisgarh,11,Sitapur,2023,Poorv Sainik Ramkumar Toppo,Bharatiya Janata Party,83088,17160,Amarjeet Bhagat
+Chhattisgarh,11,Sitapur,2018,Amarjeet Bhagat (E),Indian National Congress,86670,36137,Professor Gopal Ram
+Chhattisgarh,11,Sitapur,2013,Amarjeet Bhagat,Indian National Congress,70217,17855,Raja Ram Bhagat
+Chhattisgarh,11,Sitapur,2008,Amarjeet Bhagat,Indian National Congress,36281,1737,Ganesh Ram Bhagat
+Chhattisgarh,12,Jashpur,2023,Raymuni Bhagat,Bharatiya Janata Party,89103,17645,Vinay Bhagat
+Chhattisgarh,12,Jashpur,2018,Vinay Kumar Bhagat,Indian National Congress,71963,8026,Govind Ram Bhagat
+Chhattisgarh,12,Jashpur,2013,Rajsharan Bhagat,Bharatiya Janata Party,79419,34349,Sarhul Ram Bhagat
+Chhattisgarh,12,Jashpur,2008,Jageswar Ram Bhagat,Bharatiya Janata Party,64553,15770,Vinay Kumar Bhagat
+Chhattisgarh,13,Kunkuri,2023,Vishnu Deo Sai,Bharatiya Janata Party,87604,25541,U.D. Minj
+Chhattisgarh,13,Kunkuri,2018,U. D. Minj,Indian National Congress,69896,4293,Bharat Sai
+Chhattisgarh,13,Kunkuri,2013,Rohit Kumar Sai,Bharatiya Janata Party,76593,28866,Abraham Tirkey
+Chhattisgarh,13,Kunkuri,2008,Bharat Sai,Bharatiya Janata Party,57113,9592,Uttamdan Minj
+Chhattisgarh,14,Pathalgaon,2023,Gomati Sai,Bharatiya Janata Party,82320,255,Rampukar Singh Thakur
+Chhattisgarh,14,Pathalgaon,2018,Rampukar Singh Thakur,Indian National Congress,96599,36686,Shivshankar Painkara
+Chhattisgarh,14,Pathalgaon,2013,Shivshankar Painkra,Bharatiya Janata Party,71485,3909,Rampukar Singh
+Chhattisgarh,14,Pathalgaon,2008,Rampukar Singh,Indian National Congress,64543,9916,Vishnu Deo Sai
+Chhattisgarh,15,Lailunga,2023,Vidyawati Sidar,Indian National Congress,84666,4176,Suniti Satyanand Rathiya
+Chhattisgarh,15,Lailunga,2018,Chakradhar Singh Sidar,Indian National Congress,81770,24483,Satyanand Rathiya
+Chhattisgarh,15,Lailunga,2013,Suniti Satyanand Rathia,Bharatiya Janata Party,75093,14201,Hridaya Ram Rathiya
+Chhattisgarh,15,Lailunga,2008,Hriday Ram Rathiya,Indian National Congress,62107,14081,Satyanand Rathiya
+Chhattisgarh,16,Raigarh,2023,Omprakash Choudhary(O.P. Choudhary),Bharatiya Janata Party,129134,64443,Prakash Shakrajeet Naik
+Chhattisgarh,16,Raigarh,2018,Prakash Shakrajeet Naik,Indian National Congress,69062,14580,Roshanlal
+Chhattisgarh,16,Raigarh,2013,Roshan Lal,Bharatiya Janata Party,91045,20592,Shakrajit Naik
+Chhattisgarh,16,Raigarh,2008,Doctor Shakrajeet Nayak,Indian National Congress,72054,12944,Vijay Agrawal
+Chhattisgarh,17,Sarangarh,2023,Uttari Ganpat Jangde,Indian National Congress,109484,29695,Shivkumari Saradhan Chouhan
+Chhattisgarh,17,Sarangarh,2018,Uttari Ganpat Jangde,Indian National Congress,101834,52389,Kera Bai Manahar
+Chhattisgarh,17,Sarangarh,2013,Kerabai Manhar,Bharatiya Janata Party,81971,15844,Padma Ghanshyam Manhar
+Chhattisgarh,17,Sarangarh,2008,Smt. Padma Ghanshaym Manher,Indian National Congress,61659,10845,Shamsher Singh
+Chhattisgarh,18,Kharsia,2023,Umesh Patel,Indian National Congress,100988,21656,Mahesh Sahu
+Chhattisgarh,18,Kharsia,2018,Umesh Patel,Indian National Congress,94201,16967,Op Choudhary
+Chhattisgarh,18,Kharsia,2013,Umesh Patel,Indian National Congress,95470,38888,Dr. Jawahar Lal Naik
+Chhattisgarh,18,Kharsia,2008,Nand Kumar Patel,Indian National Congress,81497,33428,Laxmi Devi Patel
+Chhattisgarh,19,Dharamjaigarh,2023,Laljeet Singh Rathia,Indian National Congress,90493,9637,Harishchandra Rathia
+Chhattisgarh,19,Dharamjaigarh,2018,Laljeet Singh Rathia,Indian National Congress,95173,40335,Leenav Birju Rathia
+Chhattisgarh,19,Dharamjaigarh,2013,Laljeet Singh Rathia,Indian National Congress,79276,19988,Om Prakash Rathia
+Chhattisgarh,19,Dharamjaigarh,2008,Om Prakash Rathiya,Bharatiya Janata Party,52435,3367,Chanesh Ram Rathiya
+Chhattisgarh,20,Rampur,2023,Phoolsingh Rathiya,Indian National Congress,93647,22859,Nanki Ram Kanwar
+Chhattisgarh,20,Rampur,2018,Nanki Ram Kanwar,Bharatiya Janata Party,65048,18175,Phool Singh Rathiya
+Chhattisgarh,20,Rampur,2013,Shyam Lal Kanwar,Indian National Congress,67868,9915,Nanki Ram Kanwar
+Chhattisgarh,20,Rampur,2008,Nankiram Kanwar,Bharatiya Janata Party,58415,8321,Pyarelal Kanwar
+Chhattisgarh,21,Korba,2023,Lakhanlal Devangan,Bharatiya Janata Party,92029,25629,Jaisingh Agrawal (Jaisingh Bhaiya)
+Chhattisgarh,21,Korba,2018,Jaisingh Agrawal(Jaisingh Bhaiya),Indian National Congress,70119,11806,Vikas Mahto
+Chhattisgarh,21,Korba,2013,Jai Singh Agrawal (Jai Singh Bhaiyya),Indian National Congress,72386,14449,Jogesh Lamba
+Chhattisgarh,21,Korba,2008,Jai Singh Bhaiya,Indian National Congress,48277,587,Banwari Lal Agrawal (Banwari Bhaiya)
+Chhattisgarh,22,Katghora,2023,Premchand Patel,Bharatiya Janata Party,73680,16900,Purushottam Kanwar
+Chhattisgarh,22,Katghora,2018,Purushottam Kanwar,Indian National Congress,59227,11511,Lakhanlal Dewangan
+Chhattisgarh,22,Katghora,2013,Lakhan Dewangan,Bharatiya Janata Party,61646,13130,Bodhram Kanwar
+Chhattisgarh,22,Katghora,2008,Bodhram Kanwar,Indian National Congress,38929,6966,Jyotinand Dubey
+Chhattisgarh,23,Pali-Tanakhar,2023,Tuleshwar Hira Singh Markam,Gondwana Gantantra Party,60862,714,Duleshwari Sidar
+Chhattisgarh,23,Pali-Tanakhar,2018,Mohit Ram,Indian National Congress,66971,9656,Hira Singh Markam
+Chhattisgarh,23,Pali-Tanakhar,2013,Uike Ramdayal,Indian National Congress,69450,28813,Hirasingh Markam
+Chhattisgarh,23,Pali-Tanakhar,2008,Ram Dayal Uike,Indian National Congress,56676,29443,Hira Singh Markam
+Chhattisgarh,24,Marwahi,2023,Pranav Kumar Marpachi,Bharatiya Janata Party,51960,12078,Gulab Raj
+Chhattisgarh,24,Marwahi,2018,Ajit Jogi,Janta Congress Chhattisgarh (J),74041,46462,Archana Porte
+Chhattisgarh,24,Marwahi,2013,Amit Ajit Jogi,Indian National Congress,82909,46250,Samira Paikra
+Chhattisgarh,24,Marwahi,2008,Ajit Jogi,Indian National Congress,67523,42092,Dhyan Singh Porte
+Chhattisgarh,25,Kota,2023,Atal Shrivastava,Indian National Congress,73479,7957,Prabal Pratap Singh Judev
+Chhattisgarh,25,Kota,2018,Renu Ajit Jogi,Janta Congress Chhattisgarh (J),48800,3026,Kashi Ram Sahu
+Chhattisgarh,25,Kota,2013,Dr. Renu Jogi,Indian National Congress,58390,5089,Kashi Ram Sahu
+Chhattisgarh,25,Kota,2008,Dr. Renu Jogi,Indian National Congress,55317,9811,Mool Chand Khandelwal
+Chhattisgarh,26,Lormi,2023,Arun Sao,Bharatiya Janata Party,75070,45891,Thaneshvar Sahu
+Chhattisgarh,26,Lormi,2018,Dharmjeet Singh,Janta Congress Chhattisgarh (J),67742,25553,Tokhan Sahu
+Chhattisgarh,26,Lormi,2013,Tokhan Sahu,Bharatiya Janata Party,52302,6241,Dharmjeet Singh
+Chhattisgarh,26,Lormi,2008,Dharamjeet Singh,Indian National Congress,48569,4989,Jawahar Sahu
+Chhattisgarh,27,Mungeli,2023,Punnulal Mohle,Bharatiya Janata Party,85429,11781,Sanjeet Banarjee
+Chhattisgarh,27,Mungeli,2018,Punnulal Mohale,Bharatiya Janata Party,60469,8487,Rakesh Patre
+Chhattisgarh,27,Mungeli,2013,Punnulal Mohle,Bharatiya Janata Party,61026,2745,Chandrabhan Barmate
+Chhattisgarh,27,Mungeli,2008,Punnulal Mohle,Bharatiya Janata Party,52074,10325,Churawan Mangeshkar
+Chhattisgarh,28,Takhatpur,2023,Dharmjeet Singh,Bharatiya Janata Party,90978,14892,Rashmi Ashish Singh
+Chhattisgarh,28,Takhatpur,2018,Rashmi Ashish Singh,Indian National Congress,52616,2991,Santosh Kaushik (Guruji)
+Chhattisgarh,28,Takhatpur,2013,Raju Singh Kshatri,Bharatiya Janata Party,44735,608,Ashish Singh Thakur
+Chhattisgarh,28,Takhatpur,2008,Raju Singh,Bharatiya Janata Party,43431,5593,Balram Singh
+Chhattisgarh,29,Bilha,2023,Dharam Lal Kaushik,Bharatiya Janata Party,100346,8957,Siyaram Kaushik
+Chhattisgarh,29,Bilha,2018,Dharam Lal Kaushik,Bharatiya Janata Party,84431,26524,Rajendra Shukla
+Chhattisgarh,29,Bilha,2013,Siyaram Kaushik,Indian National Congress,83598,10968,Dharam Lal Kaoushik
+Chhattisgarh,29,Bilha,2008,Dharam Lal Kaushik,Bharatiya Janata Party,62517,6070,Siyaram Kaushik
+Chhattisgarh,30,Bilaspur,2023,Amar Agrawal,Bharatiya Janata Party,83022,28959,Shailesh Pandey
+Chhattisgarh,30,Bilaspur,2018,Shailesh Pandey,Indian National Congress,67896,11221,Amar Agrawal
+Chhattisgarh,30,Bilaspur,2013,Amar Agrawal,Bharatiya Janata Party,72255,15599,Vani Rao
+Chhattisgarh,30,Bilaspur,2008,Amar Agrawal,Bharatiya Janata Party,60784,9376,Anil Tah
+Chhattisgarh,31,Beltara,2023,Sushant Shukla,Bharatiya Janata Party,79528,16963,Vijay Kesharwani
+Chhattisgarh,31,Beltara,2018,Rajnish Kumar Singh,Bharatiya Janata Party,49601,6259,Rajendra Sahu(Dabbu)
+Chhattisgarh,31,Beltara,2013,Badridhar Diwan,Bharatiya Janata Party,50890,5728,Bhuwaneshwar Yadav
+Chhattisgarh,31,Beltara,2008,Badridhar Diwan,Bharatiya Janata Party,38867,4976,Bhuvneshwar Prasad Yadav
+Chhattisgarh,32,Masturi,2023,Dilip Lahariya,Indian National Congress,95497,20141,Dr. Krishna Murti Bandhi
+Chhattisgarh,32,Masturi,2018,Dr. Krishna Murti Bandhi,Bharatiya Janata Party,67950,14107,Jayendra Singh Patle
+Chhattisgarh,32,Masturi,2013,Dilip Lahariya,Indian National Congress,86509,24146,Dr. Krishanmurti Bandhi
+Chhattisgarh,32,Masturi,2008,Dr. Krishna Murti Bandhi,Bharatiya Janata Party,54002,9208,Madan Singh Dahariya
+Chhattisgarh,33,Akaltara,2023,Raghavendra Kumar Singh,Indian National Congress,80043,22758,Saurabh Singh
+Chhattisgarh,33,Akaltara,2018,Saurabh Singh,Bharatiya Janata Party,60502,1854,Richa Jogi
+Chhattisgarh,33,Akaltara,2013,Chunnilal Sahu,Indian National Congress,69355,21693,Dinesh Singh
+Chhattisgarh,33,Akaltara,2008,Saurabh Singh,Bahujan Samaj Party,37393,2888,Chunnilal Sahu
+Chhattisgarh,34,Janjgir-Champa,2023,Byas Kashyap,Indian National Congress,72900,6971,Narayan Chandel
+Chhattisgarh,34,Janjgir-Champa,2018,Narayan Chandel,Bharatiya Janata Party,54040,4188,Motilal Dewangan
+Chhattisgarh,34,Janjgir-Champa,2013,Moti Lal Devangan,Indian National Congress,54291,10211,Narayan Prasad Chandel
+Chhattisgarh,34,Janjgir-Champa,2008,Narayan Chandel,Bharatiya Janata Party,42006,1190,Motilal Dewangan
+Chhattisgarh,35,Sakti,2023,Charan Das Mahant,Indian National Congress,81519,12395,Dr. Khilawan Sahu
+Chhattisgarh,35,Sakti,2018,Charan Das Mahant,Indian National Congress,78058,30046,Medha Ram Sahu
+Chhattisgarh,35,Sakti,2013,Doctor Khilawan Sahu,Bharatiya Janata Party,51577,9033,Saroja Manharan Rathore
+Chhattisgarh,35,Sakti,2008,Smt. Saroja Manharan Rathore,Indian National Congress,47368,9392,Medharam Sahu
+Chhattisgarh,36,Chandrapur,2023,Ramkumar Yadav,Indian National Congress,85525,15976,Sanyogita Yudhvir Singh Judev
+Chhattisgarh,36,Chandrapur,2018,Ram Kumar Yadav,Indian National Congress,51717,4418,Gitanjali Patel
+Chhattisgarh,36,Chandrapur,2013,Yudhvir Singh Judev,Bharatiya Janata Party,51295,6217,Ram Kumar Yadav
+Chhattisgarh,36,Chandrapur,2008,Yuddhveer Singh Judev,Bharatiya Janata Party,48843,17290,Novel Kumar Verma (Gabel)
+Chhattisgarh,37,Jaijaipur,2023,Baleshwar Sahu,Indian National Congress,76747,25922,Krishna Kant Chandra
+Chhattisgarh,37,Jaijaipur,2018,Keshav Prasad Chandra,Bahujan Samaj Party,64774,21687,Kailash Sahu
+Chhattisgarh,37,Jaijaipur,2013,Keshav Chandra,Bahujan Samaj Party,47188,2579,Dr. Kailash Sahu
+Chhattisgarh,37,Jaijaipur,2008,Mahant Ramsunder Das,Indian National Congress,43346,9439,Keshav Prasad Chandra
+Chhattisgarh,38,Pamgarh,2023,Sheshraj Harvansh,Indian National Congress,63963,16174,Santosh Kumar Lahare
+Chhattisgarh,38,Pamgarh,2018,Indu Banjare,Bahujan Samaj Party,50129,3061,Gorelal Barman
+Chhattisgarh,38,Pamgarh,2013,Ambesh Jangre,Bharatiya Janata Party,45342,8125,Dujram Bouddh
+Chhattisgarh,38,Pamgarh,2008,Dujram Bouddh,Bahujan Samaj Party,39534,5955,Ambesh Jangde
+Chhattisgarh,39,Saraipali,2023,Chaturi Nand,Indian National Congress,100503,41888,Sarla Kosariya
+Chhattisgarh,39,Saraipali,2018,Kismat Lal Nand,Indian National Congress,100302,52288,Shyam Tandi
+Chhattisgarh,39,Saraipali,2013,Ramlal Chouhan,Bharatiya Janata Party,82064,28832,Dr. Haridas Bhardwaj
+Chhattisgarh,39,Saraipali,2008,Dr. Haridas Bhardwaj,Indian National Congress,64456,16222,Nira Chauhan
+Chhattisgarh,40,Basna,2023,Sampat Agrawal,Bharatiya Janata Party,108871,36793,Devendra Bahadur Singh
+Chhattisgarh,40,Basna,2018,Devendra Bahadur Singh,Indian National Congress,67535,17508,Sampat Agrawal
+Chhattisgarh,40,Basna,2013,Rupkumari Choudhary,Bharatiya Janata Party,77137,6239,Devendra Bahadur Singh
+Chhattisgarh,40,Basna,2008,Devendra Bahadur Singh,Indian National Congress,52145,15907,Premshankar Patel
+Chhattisgarh,41,Khallari,2023,Dwarikadhish Yadav,Indian National Congress,104052,37119,Alka Chandrakar
+Chhattisgarh,41,Khallari,2018,Dwarikadhish Yadav,Indian National Congress,96108,56978,Monika Dilip Sahu
+Chhattisgarh,41,Khallari,2013,Chunni Lal Sahu,Bharatiya Janata Party,58652,5999,Paresh Bagbahra
+Chhattisgarh,41,Khallari,2008,Paresh Bagbahara,Indian National Congress,66074,22505,Preetam Singh Deewan
+Chhattisgarh,42,Mahasamund,2023,Yogeshwar Raju Sinha,Bharatiya Janata Party,84594,16152,Dr. Rashmi Chandrakar
+Chhattisgarh,42,Mahasamund,2018,Vinod Sevan Lal Chandrakar,Indian National Congress,49356,23066,Poonam Chandrakar
+Chhattisgarh,42,Mahasamund,2013,Dr. Vimal Chopra,Independent,47416,4722,Agni Chandrakar
+Chhattisgarh,42,Mahasamund,2008,Agni Chandrakar,Indian National Congress,52667,5044,Moti Lal Sahu
+Chhattisgarh,43,Bilaigarh,2023,Kavita Pran Lahrey,Indian National Congress,81647,17939,Dr. Dinesh Lal Jangdey
+Chhattisgarh,43,Bilaigarh,2018,Chandradev Prasad Rai,Indian National Congress,71936,9847,Shyam Kumar Tandan
+Chhattisgarh,43,Bilaigarh,2013,Dr. Sanam Jangre,Bharatiya Janata Party,71364,12695,Dr. Shiv Kumar Dahariya
+Chhattisgarh,43,Bilaigarh,2008,Dr Shiv Kumar Dahriya,Indian National Congress,55863,13622,Dr Sanam Jangade
+Chhattisgarh,44,Kasdol,2023,Sandeep Sahu,Indian National Congress,136362,33765,Dhani Ram Dhiwar
+Chhattisgarh,44,Kasdol,2018,Shakuntala Sahu,Indian National Congress,121422,48418,Gaurishankar Agrawal
+Chhattisgarh,44,Kasdol,2013,Gauri Shankar Agrawal,Bharatiya Janata Party,93629,22928,Rajkamal Singhaniya
+Chhattisgarh,44,Kasdol,2008,Raj Kamal Singhaniya,Indian National Congress,77661,27206,Yogesh Chandrakar
+Chhattisgarh,45,Baloda Bazar,2023,Tank Ram Verma,Bharatiya Janata Party,108381,14746,Shailesh Nitin Trivedi
+Chhattisgarh,45,Baloda Bazar,2018,Pramod Kumar Sharma,Janta Congress Chhattisgarh (J),65251,2129,Janak Ram Verma
+Chhattisgarh,45,Baloda Bazar,2013,Janak Ram Verma,Indian National Congress,76549,9977,Laxmi Baghel
+Chhattisgarh,45,Baloda Bazar,2008,Laxmi Baghel,Bharatiya Janata Party,56788,5182,Ganesh Shankar Bajpai
+Chhattisgarh,46,Bhatapara,2023,Indra Sao,Indian National Congress,94066,11316,Shivratan Sharma
+Chhattisgarh,46,Bhatapara,2018,Shivratan Sharma,Bharatiya Janata Party,63399,11909,Sunil Maheshwari
+Chhattisgarh,46,Bhatapara,2013,Shivratan Sharma,Bharatiya Janata Party,76137,12340,Chaitram Sahu
+Chhattisgarh,46,Bhatapara,2008,Chaitram Sahu,Indian National Congress,58242,6232,Shiv Ratan Sharma
+Chhattisgarh,47,Dharsiwa,2023,Anuj Sharma,Bharatiya Janata Party,107283,44343,Chhaya Verma
+Chhattisgarh,47,Dharsiwa,2018,Anita Yogendra Sharma,Indian National Congress,78989,19400,Devji Bhai Patel
+Chhattisgarh,47,Dharsiwa,2013,Devji Bhai Patel,Bharatiya Janata Party,69419,2390,Anita Yogendra Sharma
+Chhattisgarh,47,Dharsiwa,2008,Devji Bhai Patel,Bharatiya Janata Party,51396,6339,Chhatrapal Sirmour
+Chhattisgarh,48,Raipur Rural,2023,Motilal Sahu,Bharatiya Janata Party,113032,35750,Pankaj Sharma
+Chhattisgarh,48,Raipur Rural,2018,Satyanarayan Sharma,Indian National Congress,78468,10453,Nand Kumar Sahu (Nande Bhaiya)
+Chhattisgarh,48,Raipur Rural,2013,Satyanarayan Sharma,Indian National Congress,70774,1861,Nande Sahu
+Chhattisgarh,48,Raipur Rural,2008,Nand Kumar Sahu,Bharatiya Janata Party,46535,2979,Satyanarayan Sharma
+Chhattisgarh,49,Raipur City West,2023,Rajesh Munat,Bharatiya Janata Party,98938,41229,Vikas Upadhyay
+Chhattisgarh,49,Raipur City West,2018,Vikas Upadhyay,Indian National Congress,76359,12212,Rajesh Munat
+Chhattisgarh,49,Raipur City West,2013,Rajesh Munat,Bharatiya Janata Party,64611,6160,Vikas Upadhyay
+Chhattisgarh,49,Raipur City West,2008,Rajesh Moonat,Bharatiya Janata Party,51391,14845,Santosh Agrawal
+Chhattisgarh,50,Raipur City North,2023,Purandar Mishra,Bharatiya Janata Party,54279,23054,Kuldeep Singh Juneja
+Chhattisgarh,50,Raipur City North,2018,Kuldeep Juneja,Indian National Congress,59843,16341,Shri Chand Sundrani
+Chhattisgarh,50,Raipur City North,2013,Shrichand Sundrani,Bharatiya Janata Party,52164,3476,Kuldeep Singh Juneja
+Chhattisgarh,50,Raipur City North,2008,Kuldeep Singh Juneja,Indian National Congress,46982,1436,Sachhidanand Upasne
+Chhattisgarh,51,Raipur City South,2024,Sunil Kumar Soni,Bharatiya Janata Party (by-election),,,
+Chhattisgarh,51,Raipur City South,2023,Brijmohan Agrawal,Bharatiya Janata Party,109263,67719,Dr. Mahant Ramsundar Das
+Chhattisgarh,51,Raipur City South,2018,Brijmohan Agrawal,Bharatiya Janata Party,77589,17496,Kanhaiya Agrawal
+Chhattisgarh,51,Raipur City South,2013,Brijmohan Agrawal,Bharatiya Janata Party,81429,34799,Dr. Kiranmayee Nayak
+Chhattisgarh,51,Raipur City South,2008,Brijmohan Agrawal,Bharatiya Janata Party,65686,24939,Yogesh Tiwari
+Chhattisgarh,52,Arang,2023,Guru Khushwant Saheb,Bharatiya Janata Party,94039,16538,Dr. Shivkumar Dahariya
+Chhattisgarh,52,Arang,2018,Dr. Shivkumar Dahariya,Indian National Congress,69900,25077,Sanjay Dhidhi
+Chhattisgarh,52,Arang,2013,Naveen Markandey,Bharatiya Janata Party,59067,13774,Rudra Kumar Guru
+Chhattisgarh,52,Arang,2008,Guru Rudra Kumar,Indian National Congress,34655,1337,Sanjay Dheedhee
+Chhattisgarh,53,Abhanpur,2023,Indra Kumar Sahu,Bharatiya Janata Party,93295,15553,Dhanendra Sahu
+Chhattisgarh,53,Abhanpur,2018,Dhanendra Sahu,Indian National Congress,76761,23471,Chandrashekhar Sahu - Champu Bhaiyya
+Chhattisgarh,53,Abhanpur,2013,Dhanendra Sahu,Indian National Congress,67926,8354,Chandrashekhar Sahu “Champu”
+Chhattisgarh,53,Abhanpur,2008,"Chandrashekar Sahu ""Champu""",Bharatiya Janata Party,56249,1490,Dhanendra Sahu
+Chhattisgarh,54,Rajim,2023,Rohit Sahu,Bharatiya Janata Party,96423,11911,Amitesh Shukla
+Chhattisgarh,54,Rajim,2018,Amitesh Shukla,Indian National Congress,99041,58132,Santosh Upadhyay
+Chhattisgarh,54,Rajim,2013,Santosh Upadhyay,Bharatiya Janata Party,69625,2441,Amitesh Shukla
+Chhattisgarh,54,Rajim,2008,Amitesh Shukl,Indian National Congress,55803,3916,Santosh Upadhyay
+Chhattisgarh,55,Bindranawagarh,2023,Janak Dhruw,Indian National Congress,92639,816,Gowardhan Singh Manjhi
+Chhattisgarh,55,Bindranawagarh,2018,Damarudhar Pujari,Bharatiya Janata Party,79619,10430,Sanjay Netam
+Chhattisgarh,55,Bindranawagarh,2013,Govardhan Singh Manjhi,Bharatiya Janata Party,85843,30536,Janak Dhruw
+Chhattisgarh,55,Bindranawagarh,2008,Damru Dhar Pujari,Bharatiya Janata Party,67505,16704,Onkar Shah
+Chhattisgarh,56,Sihawa,2023,Ambika Markam,Indian National Congress,84891,13166,Shrawan Markam
+Chhattisgarh,56,Sihawa,2018,Dr. Lakshmi Dhruw,Indian National Congress,88451,45436,Pinky Shivraj Shah
+Chhattisgarh,56,Sihawa,2013,Shravan Markam,Bharatiya Janata Party,53894,7487,Ambika Markam
+Chhattisgarh,56,Sihawa,2008,Ambika Markam,Indian National Congress,56048,14896,Pinky Shivraj Shah
+Chhattisgarh,57,Kurud,2023,Ajay Chandrakar,Bharatiya Janata Party,94712,8090,Tarni Neelam Chandrakar
+Chhattisgarh,57,Kurud,2018,Ajay Chandrakar,Bharatiya Janata Party,72922,12317,Neelam Chandrakar
+Chhattisgarh,57,Kurud,2013,Ajay Chandrakar,Bharatiya Janata Party,83190,27177,Lekhram Sahu
+Chhattisgarh,57,Kurud,2008,Lekhram Sahu,Indian National Congress,64299,6205,Ajay Chandrakar (Dala)
+Chhattisgarh,58,Dhamtari,2023,Onkar Sahu,Indian National Congress,88544,2606,Ranjna Dipendra Sahu
+Chhattisgarh,58,Dhamtari,2018,Ranjana Dipendra Sahu,Bharatiya Janata Party,63198,464,Gurumukh Singh Hora
+Chhattisgarh,58,Dhamtari,2013,Gurumukh Singh Hora,Indian National Congress,70960,10500,Inder Chopra
+Chhattisgarh,58,Dhamtari,2008,Gurumukh Singh Hora,Indian National Congress,76746,27007,Vipin Kumar Sahu
+Chhattisgarh,59,Sanjari Balod,2023,Sangeeta Sinha,Indian National Congress,84649,17046,Rakesh Kumar Yadav
+Chhattisgarh,59,Sanjari Balod,2018,Sangeeta Sinha,Indian National Congress,90428,27488,Pawan Sahu
+Chhattisgarh,59,Sanjari Balod,2013,Bhaiya Ram Sinha,Indian National Congress,88874,30433,Pritam Sahu
+Chhattisgarh,59,Sanjari Balod,2008,Madan Lal Sahu,Bharatiya Janata Party,56620,6636,Mohan Patel
+Chhattisgarh,60,Dondi Lohara,2023,Anila Bhendia,Indian National Congress,102762,35579,Devlal Thakur
+Chhattisgarh,60,Dondi Lohara,2018,Anila Bhendia,Indian National Congress,67448,33103,Lal Mahendra Singh Tekam
+Chhattisgarh,60,Dondi Lohara,2013,Anila Bhendia,Indian National Congress,66026,19735,Horilal Rawate
+Chhattisgarh,60,Dondi Lohara,2008,Neelima Singh Tekam,Bharatiya Janata Party,41534,3987,Anita Kumeti
+Chhattisgarh,61,Gunderdehi,2023,Kunwer Singh Nishad,Indian National Congress,103191,14863,Virendra Sahu
+Chhattisgarh,61,Gunderdehi,2018,Kunwer Singh Nishad,Indian National Congress,110369,55394,Deepak Tarachand Sahu
+Chhattisgarh,61,Gunderdehi,2013,Rajendra Kumar Rai,Indian National Congress,72770,21280,Virendra Kumar Sahu
+Chhattisgarh,61,Gunderdehi,2008,Virendra Kumar Sahu,Bharatiya Janata Party,64010,2585,Ghana Ram Sahu
+Chhattisgarh,62,Patan,2023,Bhupesh Baghel,Indian National Congress,95438,19723,Vijay Baghel (Sansad)
+Chhattisgarh,62,Patan,2018,Bhupesh Baghel,Indian National Congress,84352,27477,Motilal Sahu
+Chhattisgarh,62,Patan,2013,Bhupesh Baghel,Indian National Congress,68185,9343,Vijay Baghel
+Chhattisgarh,62,Patan,2008,Vijay Baghel,Bharatiya Janata Party,59000,7842,Bhupesh Baghel
+Chhattisgarh,63,Durg-Rural,2023,Lalit Chandrakar,Bharatiya Janata Party,87175,16642,Tamradhwaj Sahu
+Chhattisgarh,63,Durg-Rural,2018,Tamradhwaj Sahu,Indian National Congress,76208,27112,Jageshwar Sahu
+Chhattisgarh,63,Durg-Rural,2013,Smt. Ramshila Sahu,Bharatiya Janata Party,50327,2979,Pratima Chandrakar
+Chhattisgarh,63,Durg-Rural,2008,Pratima Chandrakar,Indian National Congress,49710,1557,Preetpal Belchandan
+Chhattisgarh,64,Durg City,2023,Gajendra Yadav,Bharatiya Janata Party,97906,48697,Arun Vora
+Chhattisgarh,64,Durg City,2018,Arun Vora,Indian National Congress,64981,21081,Chandrika Chandrakar
+Chhattisgarh,64,Durg City,2013,Arun Vora,Indian National Congress,58645,5621,Hemchand Yadav
+Chhattisgarh,64,Durg City,2008,Hemchand Yadav,Bharatiya Janata Party,53803,702,Arun Vora
+Chhattisgarh,65,Bhilai Nagar,2023,Devendra Yadav,Indian National Congress,54405,1264,Prem Prakash Pandey
+Chhattisgarh,65,Bhilai Nagar,2018,Devendra Yadav,Indian National Congress,51044,2849,Prem Prakash Pandey
+Chhattisgarh,65,Bhilai Nagar,2013,Prem Prakash Pandey,Bharatiya Janata Party,55654,17106,Badruddin Qureshi
+Chhattisgarh,65,Bhilai Nagar,2008,Badruddin Quraishi,Indian National Congress,52848,8863,Prem Prakash Pandey
+Chhattisgarh,66,Vaishali Nagar,2023,Rikesh Sen,Bharatiya Janata Party,98272,40074,Mukesh Chandrakar
+Chhattisgarh,66,Vaishali Nagar,2018,Vidya Ratan Bhasin,Bharatiya Janata Party,72920,18080,Badruddin Qureshi
+Chhattisgarh,66,Vaishali Nagar,2013,Vidyaratan Bhasin,Bharatiya Janata Party,72594,24448,Bhajan Singh Nirankari
+Chhattisgarh,66,Vaishali Nagar,2008,Saroj Pandey,Bharatiya Janata Party,63078,21267,Brij Mohan Singh
+Chhattisgarh,67,Ahiwara,2023,Domanlal Korsewada,Bharatiya Janata Party,96717,25263,Nirmal Kosre
+Chhattisgarh,67,Ahiwara,2018,Guru Rudra Kumar,Indian National Congress,88735,31687,Rajmahant Sanwla Ram Dahre
+Chhattisgarh,67,Ahiwara,2013,Rajmahnt Sanwla Ram Dahre,Bharatiya Janata Party,75337,31676,Ashok Dongre
+Chhattisgarh,67,Ahiwara,2008,Doman Lal Korsewada,Bharatiya Janata Party,57795,12651,Oni Kumar Mahilang
+Chhattisgarh,68,Saja,2023,Ishwar Sahu,Bharatiya Janata Party,101789,5196,Ravindra Choubey
+Chhattisgarh,68,Saja,2018,Ravindra Chaube,Indian National Congress,95658,31535,Labhchand Bafna
+Chhattisgarh,68,Saja,2013,Labh Chand Bafna,Bharatiya Janata Party,81707,9620,Ravindra Choubey
+Chhattisgarh,68,Saja,2008,Ravindra Choubey,Indian National Congress,63775,5055,Labhchand Baphna
+Chhattisgarh,69,Bemetara,2023,Dipesh Sahu,Bharatiya Janata Party,97731,9134,Ashish Chhabda
+Chhattisgarh,69,Bemetara,2018,Ashish Kumar Chhabra,Indian National Congress,74914,25131,Awadhesh Singh Chandel
+Chhattisgarh,69,Bemetara,2013,Awadhesh Singh Chandel,Bharatiya Janata Party,74162,15114,Tamradhwaj Sahu
+Chhattisgarh,69,Bemetara,2008,Tamradhwaj Sahu,Indian National Congress,57082,6473,Awadhesh Singh Chandel
+Chhattisgarh,70,Nawagarh,2023,Dayaldas Baghel,Bharatiya Janata Party,101631,15177,Guru Rudra Kumar
+Chhattisgarh,70,Nawagarh,2018,Gurudayal Singh Banjare,Indian National Congress,86779,33200,Dayaldas Baghel
+Chhattisgarh,70,Nawagarh,2013,Dayaldas Baghel,Bharatiya Janata Party,69447,27193,Derhu Prashad Ghritlahare
+Chhattisgarh,70,Nawagarh,2008,Dyaldas Baghel,Bharatiya Janata Party,53519,6507,Derhu Prasad Ghritlahre
+Chhattisgarh,71,Pandariya,2023,Bhawna Bohra,Bharatiya Janata Party,120847,26398,Neelu Chandravanshi
+Chhattisgarh,71,Pandariya,2018,Mamta Chandrakar,Indian National Congress,100907,36487,Motiram Chandravanshi
+Chhattisgarh,71,Pandariya,2013,Moti Ram Chandravanshi,Bharatiya Janata Party,81685,7273,Lalji Chandravanshi
+Chhattisgarh,71,Pandariya,2008,Akbar Bhai,Indian National Congress,72397,1861,Lalji Chandravanshi
+Chhattisgarh,72,Kawardha,2023,Vijay Sharma,Bharatiya Janata Party,144257,39592,Akbar Bhai
+Chhattisgarh,72,Kawardha,2018,Akbar Bhai,Indian National Congress,136320,59284,Ashok Sahu
+Chhattisgarh,72,Kawardha,2013,Ashok Sahu,Bharatiya Janata Party,93645,2558,Akbar Bhai
+Chhattisgarh,72,Kawardha,2008,Dr. Siyaram Sahu,Bharatiya Janata Party,78817,10408,Yogeshwarraj Singh
+Chhattisgarh,73,Khairagarh,2023,Yashoda Nilamber Verma,Indian National Congress,89704,5634,"Vikrant Singh ""chinku Bhaiya"""
+Chhattisgarh,73,Khairagarh,2018,Devwrat Singh,Janta Congress Chhattisgarh (J),61516,870,Komal Janghel
+Chhattisgarh,73,Khairagarh,2013,Girwar Janghel,Indian National Congress,70133,2190,Komal Janghel
+Chhattisgarh,73,Khairagarh,2008,Komal Janghel,Bharatiya Janata Party,62437,19544,Motilal Janghel
+Chhattisgarh,74,Dongargarh,2023,Harshita Swami Baghel,Indian National Congress,89145,14367,Vinod Khandekar
+Chhattisgarh,74,Dongargarh,2018,Bhuneshwar Shobharam Baghel,Indian National Congress,86949,35418,Sarojani Banjare
+Chhattisgarh,74,Dongargarh,2013,Sarojani Banjare,Bharatiya Janata Party,67158,4684,Dr. Thaneshwar Patila
+Chhattisgarh,74,Dongargarh,2008,Ramji Bharti,Bharatiya Janata Party,57315,7415,Dhanesh Patila
+Chhattisgarh,75,Rajnandgaon,2023,Dr. Raman Singh,Bharatiya Janata Party,102499,45084,Girish Dewangan
+Chhattisgarh,75,Rajnandgaon,2018,Dr. Raman Singh,Bharatiya Janata Party,80589,16933,Karuna Shukla
+Chhattisgarh,75,Rajnandgaon,2013,Dr. Raman,Bharatiya Janata Party,86797,35866,Alka Uday Mudliyar
+Chhattisgarh,75,Rajnandgaon,2008,Dr. Raman,Bharatiya Janata Party,77230,32389,Udai Mudliyar
+Chhattisgarh,76,Dongargaon,2023,Daleshwar Sahu,Indian National Congress,81479,2789,Bharat Lal Varma
+Chhattisgarh,76,Dongargaon,2018,Daleshwar Sahu,Indian National Congress,84581,19083,Madhusudan Yadav
+Chhattisgarh,76,Dongargaon,2013,Daleshwar Sahu,Indian National Congress,67755,1698,Dinesh Gandhi
+Chhattisgarh,76,Dongargaon,2008,Kheduram Sahu,Bharatiya Janata Party,61344,9407,Shrimati Geeta Devi Singh
+Chhattisgarh,77,Khujji,2023,Bholaram Sahu,Indian National Congress,80465,25944,Geeta Ghasi Sahu
+Chhattisgarh,77,Khujji,2018,Chhanni Chandu Sahu,Indian National Congress,71733,27497,Hirendra Kumar Sahu
+Chhattisgarh,77,Khujji,2013,Bholaram Sahu,Indian National Congress,51873,8694,Rajindar Bhatiya
+Chhattisgarh,77,Khujji,2008,Bhola Ram Sahu,Indian National Congress,57594,16119,Smt. Januma Devi Thakur
+Chhattisgarh,78,Mohla-Manpur,2023,Indrashah Mandavi,Indian National Congress,77454,31741,Sanjeev Shah
+Chhattisgarh,78,Mohla-Manpur,2018,Indrashah Mandavi,Indian National Congress,50576,21048,Kanchan Mala Bhuarya
+Chhattisgarh,78,Mohla-Manpur,2013,Tej Kunwar Gowardhan Netam,Indian National Congress,42648,956,Bhojesh Shah Mandavi
+Chhattisgarh,78,Mohla-Manpur,2008,Shivraj Singh Usare,Indian National Congress,43890,6441,Darbar Singh Mandavi
+Chhattisgarh,79,Antagarh,2023,Vikram Usendi,Bharatiya Janata Party,59547,23710,Roopsingh Potai 'moddu'
+Chhattisgarh,79,Antagarh,2018,Anoop Nag,Indian National Congress,57061,13414,Vikram Usendi
+Chhattisgarh,79,Antagarh,2013,Vikram Usendi,Bharatiya Janata Party,53477,5171,Manturam Pawar
+Chhattisgarh,79,Antagarh,2008,Vikram Usendi,Bharatiya Janata Party,37255,109,Mantu Ram Pawar
+Chhattisgarh,80,Bhanupratappur,2023,Savitri Manoj Mandavi,Indian National Congress,83931,30932,Gautam Uike
+Chhattisgarh,80,Bhanupratappur,2018,Manoj Singh Mandavi,Indian National Congress,72520,26693,Deo Lal Dugga
+Chhattisgarh,80,Bhanupratappur,2013,Manoj Singh Mandavi,Indian National Congress,64837,14896,Satish Latiya
+Chhattisgarh,80,Bhanupratappur,2008,Bramhanand,Bharatiya Janata Party,41384,15479,Manoj Mandavi
+Chhattisgarh,81,Kanker,2023,Asha Ram Netam,Bharatiya Janata Party,67980,16,Shankar Dhruwa
+Chhattisgarh,81,Kanker,2018,Shishupal Shori,Indian National Congress,69053,19804,Hira Markam
+Chhattisgarh,81,Kanker,2013,Shanker Dhruwa,Indian National Congress,50586,4625,Sanjay Kodopi
+Chhattisgarh,81,Kanker,2008,Sumitra Markole,Bharatiya Janata Party,46793,17503,Dr. Preeti Netam
+Chhattisgarh,82,Keshkal,2023,Neelkanth Tekam,Bharatiya Janata Party,77438,5560,Sant Ram Netam
+Chhattisgarh,82,Keshkal,2018,Sant Ram Netam,Indian National Congress,73470,16972,Harishankar Netam
+Chhattisgarh,82,Keshkal,2013,Santram Netam,Indian National Congress,53867,8689,Sevakram Netam
+Chhattisgarh,82,Keshkal,2008,Sewakram Netam,Bharatiya Janata Party,46006,8614,Dhannu Markam
+Chhattisgarh,83,Kondagaon,2023,Lata Usendi,Bharatiya Janata Party,80465,18572,Mohan Markam
+Chhattisgarh,83,Kondagaon,2018,Mohan Markam,Indian National Congress,61582,1796,Lata Usendi
+Chhattisgarh,83,Kondagaon,2013,Mohan Markam,Indian National Congress,54290,5135,Lata Usendi
+Chhattisgarh,83,Kondagaon,2008,Lata Usendi,Bharatiya Janata Party,44691,2771,Mohan Markam
+Chhattisgarh,84,Narayanpur,2023,Kedar Kashyap,Bharatiya Janata Party,69110,19188,Chandan Kashyap
+Chhattisgarh,84,Narayanpur,2018,Chandan Kashyap,Indian National Congress,58652,2647,Kedar Kashyap
+Chhattisgarh,84,Narayanpur,2013,Kedar Kashyap,Bharatiya Janata Party,54874,12800,Chandan Singh Kashyap
+Chhattisgarh,84,Narayanpur,2008,Kedarnath Kashyap,Bharatiya Janata Party,48459,21635,Rajnuram Netam
+Chhattisgarh,85,Bastar,2023,Baghel Lakheshwar,Indian National Congress,68401,6434,Maniram Kashyap
+Chhattisgarh,85,Bastar,2018,Baghel Lakheshwar [E],Indian National Congress,74378,33471,Dr. Subhau Kashyap
+Chhattisgarh,85,Bastar,2013,Baghel Lakheshwar,Indian National Congress,57942,19168,Dr. Subhaoo Kashyap
+Chhattisgarh,85,Bastar,2008,Dr Subhau Kashyap,Bharatiya Janata Party,39991,1201,Lakheshwar Baghel
+Chhattisgarh,86,Jagdalpur,2023,Kiran Deo,Bharatiya Janata Party,90336,29834,Jateen Jaiswal
+Chhattisgarh,86,Jagdalpur,2018,Rekhchand Jain [E],Indian National Congress,76556,27440,Santosh Bafna
+Chhattisgarh,86,Jagdalpur,2013,Santosh Bafna,Bharatiya Janata Party,64803,16658,Shamu Kashyap
+Chhattisgarh,86,Jagdalpur,2008,Santosh Bafna,Bharatiya Janata Party,55003,17524,Rekhchand Jain
+Chhattisgarh,87,Chitrakot,2023,Vinayak Goyal,Bharatiya Janata Party,63954,8370,Deepak Kumar Baij
+Chhattisgarh,87,Chitrakot,2018,Deepak Baij [E],Indian National Congress,62616,17770,Lachhuram Kashyap
+Chhattisgarh,87,Chitrakot,2013,Deepak Kumar Baij,Indian National Congress,50303,12329,Baiduram Kashyap
+Chhattisgarh,87,Chitrakot,2008,Baiduram Kashyap,Bharatiya Janata Party,31642,9231,Pratibha Shah
+Chhattisgarh,88,Dantewada,2023,Chaitram Atami,Bharatiya Janata Party,57739,16803,Chhavindra Karma
+Chhattisgarh,88,Dantewada,2018,Bhima Mandavi,Bharatiya Janata Party,37990,2172,Devati Karma
+Chhattisgarh,88,Dantewada,2013,Devati Karma,Indian National Congress,41417,5987,Bhimaram Mandavi
+Chhattisgarh,88,Dantewada,2008,Bhima Mandavi,Bharatiya Janata Party,36813,12008,Manish Kunjam
+Chhattisgarh,89,Bijapur,2023,Vikram Mandavi,Indian National Congress,35739,2706,Mahesh Gagda
+Chhattisgarh,89,Bijapur,2018,Vikram Mandavi,Indian National Congress,44011,21584,Mahesh Gagda
+Chhattisgarh,89,Bijapur,2013,Mahesh Gagda,Bharatiya Janata Party,29578,9487,Vikram Mandavi
+Chhattisgarh,89,Bijapur,2008,Mahesh Gagda,Bharatiya Janata Party,20049,10521,Rajendra Pambhoi
+Chhattisgarh,90,Konta,2023,Kawasi Lakhma,Indian National Congress,32776,1981,Soyam Muka
+Chhattisgarh,90,Konta,2018,Kawasi Lakhma,Indian National Congress,31933,6709,Dhaniram Barse
+Chhattisgarh,90,Konta,2013,Kawasi Lakhma,Indian National Congress,27610,5786,Dhani Ram Barse
+Chhattisgarh,90,Konta,2008,Lakhma Kawasi,Indian National Congress,21630,192,Padam Nanda

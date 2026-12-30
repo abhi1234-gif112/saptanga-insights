@@ -1,0 +1,418 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Arunachal Pradesh,1,Lumla,2024,Tsering Lhamu,Bharatiya Janata Party,5040,1531,Jampa Thirnly Kunkhap
+Arunachal Pradesh,1,Lumla,2019,Jambey Tashi,Bharatiya Janata Party,4567,1288,Jampa Thirnly Kunkhap
+Arunachal Pradesh,1,Lumla,2009,Jambey Tashi,Indian National Congress,0,,
+Arunachal Pradesh,1,Lumla,2004,T.G. Rinpoche,Indian National Congress,3318,467,Jambey Wangdi
+Arunachal Pradesh,1,Lumla,1999,T.G. Rinpoche,Indian National Congress,3282,706,Sange Nawang
+Arunachal Pradesh,1,Lumla,1995,R.G. Rinpoche,Independent,3031,1197,Jambey Wangdi
+Arunachal Pradesh,1,Lumla,1990,Karma Wangchu,Indian National Congress,2798,1163,Rinchin Norbu Gengla
+Arunachal Pradesh,2,Tawang,2024,Namgey Tsering,National People's Party,4667,996,Tsering Dorjee
+Arunachal Pradesh,2,Tawang,2019,Tsering Tashi,Bharatiya Janata Party,5547,3592,Thupten Tempa
+Arunachal Pradesh,2,Tawang,2009,Tsewang Dhondup,Indian National Congress,0,,
+Arunachal Pradesh,2,Tawang,2004,Tsewang Dhondup,Indian National Congress,3786,1345,Thupten Tempa
+Arunachal Pradesh,2,Tawang,1999,Thupten Tempa,Indian National Congress,0,,
+Arunachal Pradesh,2,Tawang,1995,Thupten Tempa,Indian National Congress,3024,209,Theg Tse Rinpoche
+Arunachal Pradesh,2,Tawang,1990,Thupten Tempa (Uncontested),Indian National Congress,0,,
+Arunachal Pradesh,3,Mukto,2024,Pema Khandu,Bharatiya Janata Party,0,,
+Arunachal Pradesh,3,Mukto,2019,Pema Khandu,Bharatiya Janata Party,4304,2619,Thupten Kunphen
+Arunachal Pradesh,3,Mukto,2009,Dorjee Khandu,Indian National Congress,0,,
+Arunachal Pradesh,3,Mukto,1999,Dorjee Khandu,Indian National Congress,2777,672,Theg Tse Rinpoche
+Arunachal Pradesh,3,Mukto,1995,Dorjee Khandu,Indian National Congress,3532,2317,Rinchen Dorjee
+Arunachal Pradesh,3,Mukto,1990,Dorjee Khandu (Uncontested),Indian National Congress,0,,
+Arunachal Pradesh,4,Dirang,2024,Phurpa Tsering,Bharatiya Janata Party,7430,1202,Yeshi Tsewang
+Arunachal Pradesh,4,Dirang,2019,Shri Phurpa Tsering,Bharatiya Janata Party,0,,
+Arunachal Pradesh,4,Dirang,2009,Phurpa Tsering,People's Party of Arunachal,6618,1533,Tsering Gyurme
+Arunachal Pradesh,4,Dirang,1999,Tsering Gyurme,Indian National Congress,4472,1523,Tongchen Jomba Khrimey
+Arunachal Pradesh,4,Dirang,1995,Tsering Gyurme,Indian National Congress,4054,1263,Lobsang Tsering
+Arunachal Pradesh,4,Dirang,1990,Lobsang Tsering,Independent,3252,1027,Tsering Gyurme
+Arunachal Pradesh,5,Kalaktang,2024,Tseten Chombay Kee,Bharatiya Janata Party,6030,2869,Wangdi Dorjee Khrimey
+Arunachal Pradesh,5,Kalaktang,2019,Shri Dorjee Wangdi Kharma,Janata Dal (United),5026,1772,Shri Tenzing Norbu Thongdok
+Arunachal Pradesh,5,Kalaktang,2009,Tenzing Norbu Thongdok,Indian National Congress,4189,1231,Rinchin Khandu Khrimey
+Arunachal Pradesh,5,Kalaktang,2004,Shri Rinchin Khandu Khrimey,Independent,3149,629,Shri D.K. Thongdok
+Arunachal Pradesh,5,Kalaktang,1999,D.K. Thongdok,Indian National Congress,2630,271,Rinchin Khandu Khrimey
+Arunachal Pradesh,5,Kalaktang,1995,Rinchin Khandu Khrimey,Indian National Congress,4071,1486,Nima Tsering Khrime
+Arunachal Pradesh,5,Kalaktang,1990,Rinchin Khandu Khrimey,Indian National Congress,3388,1617,Dorjee Tsering
+Arunachal Pradesh,6,Thrizino-Buragaon,2024,Tenzin Nyima Glow,Independent,5593,400,Kumsi Sidisow
+Arunachal Pradesh,6,Thrizino-Buragaon,2019,Kumsi Sidisow,Bharatiya Janata Party,8772,7135,Kalo Dususow
+Arunachal Pradesh,6,Thrizino-Buragaon,2009,Kumsi Sidisow,People's Party of Arunachal,8279,4998,Naresh Glow
+Arunachal Pradesh,6,Thrizino-Buragaon,2004,Shri Naresh Glow,Indian National Congress,3366,47,Shri Govardhan Nimasow
+Arunachal Pradesh,6,Thrizino-Buragaon,1999,Naresh Glow,Indian National Congress,3334,75,Govardhon Nimasow
+Arunachal Pradesh,6,Thrizino-Buragaon,1995,Naresh Glow,Independent,2493,930,Sinam Dususow
+Arunachal Pradesh,6,Thrizino-Buragaon,1990,Sinam Dususow,Indian National Congress,2578,932,Nima Tsering Khrime
+Arunachal Pradesh,7,Bomdila,2024,Dongru Siongju,Bharatiya Janata Party,0,,
+Arunachal Pradesh,7,Bomdila,2019,Shri Dongru Siongju,Janata Dal (United),2994,233,Shri Japu Deru
+Arunachal Pradesh,7,Bomdila,2009,R. T. Khunjuju,Indian National Congress,4062,392,Japu Deru
+Arunachal Pradesh,7,Bomdila,2004,R.T. Khunjuju,Bharatiya Janata Party,2955,538,Japu Deru
+Arunachal Pradesh,7,Bomdila,1999,Japu Deru,Indian National Congress,2515,360,R.T. Khunjuju
+Arunachal Pradesh,7,Bomdila,1995,Japu Deru,Indian National Congress,3358,821,R.T. Khunjuju
+Arunachal Pradesh,7,Bomdila,1990,Japu Deru,Indian National Congress,2839,831,Rinchin Kharu
+Arunachal Pradesh,8,Bameng,2024,Kumar Waii,Indian National Congress,6554,635,Doba Lamnio
+Arunachal Pradesh,8,Bameng,2019,Goruk Pordung,Bharatiya Janata Party,5043,393,Kumar Waii
+Arunachal Pradesh,8,Bameng,2009,Kumar Waii,Indian National Congress,5647,3364,Tagung Neri
+Arunachal Pradesh,8,Bameng,2004,Kumar Waii,Indian National Congress,3860,432,Mekup Dolo
+Arunachal Pradesh,8,Bameng,1999,Mekup Dolo,Independent,2916,884,Medi Ram Dodum
+Arunachal Pradesh,8,Bameng,1995,Medhi Dodum,Indian National Congress,4525,2867,Donglo Sonam
+Arunachal Pradesh,8,Bameng,1990,Dongle Sonam,Independent,2895,394,Mai Sonam
+Arunachal Pradesh,9,Chayangtajo,2024,Hayeng Mangfi,Bharatiya Janata Party,8809,6685,Kompu Dolo
+Arunachal Pradesh,9,Chayangtajo,2019,Hayeng Mangfi,Janata Dal (United),5435,634,Laching Kacha Yangfo
+Arunachal Pradesh,9,Chayangtajo,2009,Karya Bagang,All India Trinamool Congress,3674,342,Kameng Dolo
+Arunachal Pradesh,9,Chayangtajo,2004,Kameng Dolo,Bharatiya Janata Party,4068,697,Tara Bagang
+Arunachal Pradesh,9,Chayangtajo,1999,Kameng Dolo,Indian National Congress,3569,1247,Sama Yangfo
+Arunachal Pradesh,9,Chayangtajo,1995,Kameng Dolo,Indian National Congress,3849,679,Tame Phassang
+Arunachal Pradesh,9,Chayangtajo,1990,Kameng Dolo,Indian National Congress,3364,19,Ropo Yangfo
+Arunachal Pradesh,10,Seppa East,2024,Ealing Tallang,Bharatiya Janata Party,7412,5600,Tame Gyadi
+Arunachal Pradesh,10,Seppa East,2019,Tapuk Taku,National People's Party,4184,29,Ealing Tallang
+Arunachal Pradesh,10,Seppa East,2009,Tapuk Taku,All India Trinamool Congress,4666,292,Tame Phassang
+Arunachal Pradesh,10,Seppa East,2004,Atum Welly,Indian National Congress,3939,463,Tame Phassang
+Arunachal Pradesh,10,Seppa East,1999,Atum Velly,Nationalist Congress Party,3491,425,Bida Tako
+Arunachal Pradesh,10,Seppa East,1995,Bida Taku,Janata Party,3193,1131,Atum Welly
+Arunachal Pradesh,10,Seppa East,1990,Mepe Dada,Janata Dal,2461,195,Atum Welly
+Arunachal Pradesh,11,Seppa West,2024,Mama Natung,Bharatiya Janata Party,4430,1249,Tani Loffa
+Arunachal Pradesh,11,Seppa West,2019,Mama Natung,Bharatiya Janata Party,4059,1554,Tani Loffa
+Arunachal Pradesh,11,Seppa West,2009,Tani Loffa,All India Trinamool Congress,2783,311,Hari Notung
+Arunachal Pradesh,11,Seppa West,2004,Tani Loffa,Bharatiya Janata Party,3123,691,Hari Notung
+Arunachal Pradesh,11,Seppa West,1999,Hari Notung,Indian National Congress,2594,676,Tani Loffa
+Arunachal Pradesh,11,Seppa West,1995,Hari Notung,Indian National Congress,1620,294,Rachob Taba
+Arunachal Pradesh,11,Seppa West,1990,Hari Natung,Independent,1800,537,Matum Rime
+Arunachal Pradesh,12,Pakke-Kasang,2024,Biyuram Wahge,Bharatiya Janata Party,3933,813,Techi Hemu
+Arunachal Pradesh,12,Pakke-Kasang,2019,Biyuram Wahge,Bharatiya Janata Party,4506,2222,Atum Welly
+Arunachal Pradesh,12,Pakke-Kasang,2009,Atum Welly,Indian National Congress,2885,67,Techi Hemu
+Arunachal Pradesh,12,Pakke-Kasang,2004,Techi Hemu,Bharatiya Janata Party,2898,854,Niani Natung
+Arunachal Pradesh,12,Pakke-Kasang,1999,Dera Natung,Indian National Congress,2421,323,Techi Hemu
+Arunachal Pradesh,12,Pakke-Kasang,1995,Dera Natung,Indian National Congress,2838,1123,Techi Hemu
+Arunachal Pradesh,12,Pakke-Kasang,1990,Dera Natung,Indian National Congress,1680,440,Natung Tacheng
+Arunachal Pradesh,13,Itanagar,2024,Techi Kaso,Bharatiya Janata Party,0,,
+Arunachal Pradesh,13,Itanagar,2019,Techi Kaso,Janata Dal (United),12162,302,Kipa Babu
+Arunachal Pradesh,13,Itanagar,2009,Shri Techi Kaso,Nationalist Congress Party,13443,3386,Shri Kipa Babu
+Arunachal Pradesh,13,Itanagar,2004,Shri Kipa Babu,Bharatiya Janata Party,9575,1625,Shri Lichi Legi
+Arunachal Pradesh,13,Itanagar,1999,Lichi Legi,Indian National Congress,6766,2154,Mallo Tarin
+Arunachal Pradesh,13,Itanagar,1995,Lechi Legi,Indian National Congress,11740,5023,Nabum Rebia
+Arunachal Pradesh,13,Itanagar,1990,Lichi Legi,Janata Dal,6494,1516,Techi Takur
+Arunachal Pradesh,14,Doimukh,2024,Nabam Vivek,People's Party of Arunachal,11409,2530,Tana Hali Tara
+Arunachal Pradesh,14,Doimukh,2019,Tana Hali Tara,Bharatiya Janata Party,8403,2385,Nabam Vivek
+Arunachal Pradesh,14,Doimukh,2009,Shri Nabam Rebia,Indian National Congress,6752,598,Shri Ngurang Pinch
+Arunachal Pradesh,14,Doimukh,2004,Shri Ngurang Pinch,Independent,5243,1255,Shri T.C. Teli
+Arunachal Pradesh,14,Doimukh,1999,T.C. Teli,Indian National Congress,3864,1234,Ngurang Pinch
+Arunachal Pradesh,14,Doimukh,1995,T.C. Teli,Janata Dal,4814,878,Ngurang Tazap
+Arunachal Pradesh,14,Doimukh,1990,Ngurang Tazap,Indian National Congress,2595,143,T.C. Teli
+Arunachal Pradesh,15,Sagalee,2024,Ratu Techi,Bharatiya Janata Party,0,,
+Arunachal Pradesh,15,Sagalee,2019,Nabam Tuki,Indian National Congress,4886,1321,Tarh Hari
+Arunachal Pradesh,15,Sagalee,2009,Shri Nabam Tuki,Indian National Congress,6646,3692,Sri Tad Tana
+Arunachal Pradesh,15,Sagalee,1999,Nabam Tuki,Indian National Congress,5699,4232,Nabam Nikia
+Arunachal Pradesh,15,Sagalee,1995,Nabam Tuki,Indian National Congress,4579,2107,Taba Haniya
+Arunachal Pradesh,15,Sagalee,1990,Taba Haniya,Janata Dal,3210,243,Nabam Tuki
+Arunachal Pradesh,16,Yachuli,2024,Toko Tatung,Nationalist Congress Party,8255,228,Taba Tedir
+Arunachal Pradesh,16,Yachuli,2019,Taba Tedir,Bharatiya Janata Party,0,,
+Arunachal Pradesh,16,Yachuli,2009,Shri Likha Saaya,Indian National Congress,5638,42,Shri Nikh Kamin
+Arunachal Pradesh,16,Yachuli,2004,Nikh Kamin,Nationalist Congress Party,6191,1092,Likha Maj
+Arunachal Pradesh,16,Yachuli,1999,Jotom Toko Takam,Nationalist Congress Party,3816,458,Neelam Taram
+Arunachal Pradesh,16,Yachuli,1995,Neelam Taram,Indian National Congress,5933,4359,Bida Taba Goyee
+Arunachal Pradesh,16,Yachuli,1990,Neelam Taram,Indian National Congress,5683,3992,Joram Tajing
+Arunachal Pradesh,17,Ziro-Hapoli,2024,Hage Appa,Bharatiya Janata Party,0,,
+Arunachal Pradesh,17,Ziro-Hapoli,2019,Tage Taki,Bharatiya Janata Party,9853,1774,Nani Ribia
+Arunachal Pradesh,17,Ziro-Hapoli,2009,Shri Padi Richo,Indian National Congress,9569,2872,Nani Ribia
+Arunachal Pradesh,17,Ziro-Hapoli,2004,Nani Ribia,Independent,7125,1365,Padi Richo
+Arunachal Pradesh,17,Ziro-Hapoli,1999,Padi Richo,Indian National Congress,5536,2941,Nani Ribia
+Arunachal Pradesh,17,Ziro-Hapoli,1995,Tapi Batt,Janata Party,3894,213,Kuru Hasang
+Arunachal Pradesh,17,Ziro-Hapoli,1990,Padi Yubbe,Independent,4237,1337,Nani Ribya
+Arunachal Pradesh,18,Palin,2024,Balo Raja,Bharatiya Janata Party,10029,5040,Mayu Taring
+Arunachal Pradesh,18,Palin,2019,Balo Raja,Bharatiya Janata Party,5727,730,Takam Pario
+Arunachal Pradesh,18,Palin,2009,Takam Tagar,People's Party of Arunachal,6015,689,Balo Raja
+Arunachal Pradesh,18,Palin,2004,Balo Raja,Bharatiya Janata Party,5545,892,Takam Sanjoy
+Arunachal Pradesh,18,Palin,1999,Takam Sanjoy,Indian National Congress,6471,5205,Charu Tuglo
+Arunachal Pradesh,18,Palin,1995,Takam Sanjoy,Janata Dal,4072,1267,Dugi Tajik
+Arunachal Pradesh,18,Palin,1990,Dugi Tajik,Janata Dal,2513,549,Dolang Taging
+Arunachal Pradesh,19,Nyapin,2024,Tai Nikio,Bharatiya Janata Party,7896,1182,Tadar Mangku
+Arunachal Pradesh,19,Nyapin,2019,Bamang Felix,Bharatiya Janata Party,5517,154,Tai Nikio
+Arunachal Pradesh,19,Nyapin,2009,Bamang Felix,Nationalist Congress Party,4865,739,Tatar Kipa
+Arunachal Pradesh,19,Nyapin,2004,Tatar Kipa,Indian National Congress,3794,179,Bamang Felix
+Arunachal Pradesh,19,Nyapin,1999,Tatar Kipa,Indian National Congress,5231,2866,Tako Changriang
+Arunachal Pradesh,19,Nyapin,1995,Tadar Taniang,Indian National Congress,3062,524,Tattar Kipa
+Arunachal Pradesh,19,Nyapin,1990,Tadar Taniang,Indian National Congress,2241,100,Kamen Ringu
+Arunachal Pradesh,20,Tali,2024,Jikke Tako,Bharatiya Janata Party,0,,
+Arunachal Pradesh,20,Tali,2019,Jikke Tako,Janata Dal (United),5518,105,Thaji Gichak Kiogi
+Arunachal Pradesh,20,Tali,2009,Markio Tado,People's Party of Arunachal,5261,2713,Takam Sorang
+Arunachal Pradesh,20,Tali,2004,Takam Sorang,Indian National Congress,3155,510,Gichak Thaji Kiogi
+Arunachal Pradesh,20,Tali,1999,Takam Sorang,Indian National Congress,2919,1372,Tarang Tagru
+Arunachal Pradesh,20,Tali,1995,Zara Tata,Indian National Congress,2182,430,Rigio Tache
+Arunachal Pradesh,20,Tali,1990,Zara Tata,Janata Party (Jp),2095,849,Sorom Tatup
+Arunachal Pradesh,21,Koloriang,2024,Pani Taram,Bharatiya Janata Party,11594,10550,Kahfa Bengia
+Arunachal Pradesh,21,Koloriang,2019,Lokam Tassar,Bharatiya Janata Party,5748,456,Pani Taram
+Arunachal Pradesh,21,Koloriang,2009,Lokam Tassar,Indian National Congress,5095,1099,Kahfa Bengia
+Arunachal Pradesh,21,Koloriang,2004,Lokam Tasar,Independent,3823,229,Kahfa Bengia
+Arunachal Pradesh,21,Koloriang,1999,Kahfa Bengia,Indian National Congress,6658,6499,Lokam Tasar
+Arunachal Pradesh,21,Koloriang,1995,Kahfa Bengia,Independent,3286,89,Chera Talo
+Arunachal Pradesh,21,Koloriang,1990,Chera Talo (Uncontested),Indian National Congress,0,,
+Arunachal Pradesh,22,Nacho,2024,Nakap Nalo,Bharatiya Janata Party,5415,1373,Tanga Byaling
+Arunachal Pradesh,22,Nacho,2019,Nakap Nalo,Bharatiya Janata Party,5053,698,Tanga Byaling
+Arunachal Pradesh,22,Nacho,2009,Shri Tanga Byaling,Indian National Congress,4878,3826,Shri Ajit Nacho
+Arunachal Pradesh,22,Nacho,2004,Tanga Byaling,Indian National Congress,3235,1716,Tarik Rava
+Arunachal Pradesh,22,Nacho,1999,Tanga Byaling,Indian National Congress,2646,811,Taring Dui
+Arunachal Pradesh,22,Nacho,1995,Tarik Rava,Indian National Congress,1940,316,Tanga Byaling
+Arunachal Pradesh,22,Nacho,1990,Tanga Byaling,Independent,2337,303,Taring Dui
+Arunachal Pradesh,23,Taliha,2024,Nyato Rigia,Bharatiya Janata Party,0,,
+Arunachal Pradesh,23,Taliha,2019,Nyato Rigia,Bharatiya Janata Party,5024,1203,Rudham Sindhu
+Arunachal Pradesh,23,Taliha,2009,Shri Punji Mara,Indian National Congress,3570,406,Shri Nyato Rigia
+Arunachal Pradesh,23,Taliha,2004,Nyato Rigia,Indian National Congress,2881,847,Taning Tasiring
+Arunachal Pradesh,23,Taliha,1999,Nyato Rigia,Indian National Congress,1829,443,Punji Mara
+Arunachal Pradesh,23,Taliha,1995,Punji Mara,Independent,1677,646,Tara Payeng
+Arunachal Pradesh,23,Taliha,1990,Tara Payeng,Janata Dal,2784,95,Punji Mara
+Arunachal Pradesh,24,Daporijo,2024,Taniya Soki,Bharatiya Janata Party,6671,228,Dikto Yekar
+Arunachal Pradesh,24,Daporijo,2019,Taniya Soki,Bharatiya Janata Party,6019,122,Dikto Yekar
+Arunachal Pradesh,24,Daporijo,2009,Shri Tapen Siga,Bharatiya Janata Party,5009,1203,Smti Yari Dulom
+Arunachal Pradesh,24,Daporijo,2004,Daklo Nidak,Arunachal Congress,3652,392,Yari Dulom
+Arunachal Pradesh,24,Daporijo,1999,Tadak Dulom,Indian National Congress,4116,1677,Daklo Nidak
+Arunachal Pradesh,24,Daporijo,1995,Daklo Nidak,Independent,3911,209,Tadak Dulom
+Arunachal Pradesh,24,Daporijo,1990,Tadak Dulom,Indian National Congress,4128,1931,Daklo Nidak
+Arunachal Pradesh,25,Raga,2024,Rotom Tebin,Bharatiya Janata Party,8791,2934,Ajay Murtem
+Arunachal Pradesh,25,Raga,2019,Tarin Dakpe,National People's Party,3385,166,Nido Pavitra
+Arunachal Pradesh,25,Raga,2009,Sri Nido Pavitra,Indian National Congress,5460,1186,Shri Aath Tacho Kabak
+Arunachal Pradesh,25,Raga,2004,Nido Pavitra,Independent,4258,1229,Talo Mugli
+Arunachal Pradesh,25,Raga,1999,Talo Mugli,Indian National Congress,4939,2195,Kabak Tacho
+Arunachal Pradesh,25,Raga,1995,Talo Mugli,Indian National Congress,5147,3076,Lonku Tania
+Arunachal Pradesh,25,Raga,1990,Talo Mugli,Indian National Congress,4155,1737,Boa Tamo
+Arunachal Pradesh,26,Damporijo,2024,Rode Bui,Bharatiya Janata Party,6400,1591,Tabe Doni
+Arunachal Pradesh,26,Damporijo,2019,Rode Bui,Bharatiya Janata Party,4635,978,Paknga Bage
+Arunachal Pradesh,26,Damporijo,2009,Shri Takar Marde,Indian National Congress,7493,5758,Shri Lompak Paksok
+Arunachal Pradesh,26,Damporijo,2004,Takar Marde,Indian National Congress,3379,155,Takar Doni
+Arunachal Pradesh,26,Damporijo,1999,Takar Marde,Indian National Congress,5006,1892,Takar Doni
+Arunachal Pradesh,26,Damporijo,1995,Takar Doni,Indian National Congress,3405,763,Tadam Lida
+Arunachal Pradesh,26,Damporijo,1990,Larbin Nasi,Independent,3247,1131,Tomo Riba
+Arunachal Pradesh,27,Liromoba,2024,Pesi Jilen,National People's Party,7206,1698,Nyamar Karbak
+Arunachal Pradesh,27,Liromoba,2019,Nyamar Karbak,Bharatiya Janata Party,5616,746,Jarpum Gamlin
+Arunachal Pradesh,27,Liromoba,2009,Jarbom Gamlin,Indian National Congress,6640,3892,Bai Gadi
+Arunachal Pradesh,27,Liromoba,2004,Jarbom Gamlin,Indian National Congress,4404,439,Lijum Ronya
+Arunachal Pradesh,27,Liromoba,1999,Lijum Ronya,Indian National Congress,4316,1486,Gegong Apang
+Arunachal Pradesh,27,Liromoba,1995,Lijum Ronya,Indian National Congress,3566,1571,Libi Yomgam
+Arunachal Pradesh,27,Liromoba,1990,Lijum Ronya,Indian National Congress,3194,299,Jarbom Gamlin
+Arunachal Pradesh,28,Likabali,2024,Kardo Nyigyor,Bharatiya Janata Party,6607,2605,Moli Riba
+Arunachal Pradesh,28,Likabali,2019,Kardo Nyigyor,People's Party of Arunachal,3714,178,Tapak Lendo
+Arunachal Pradesh,28,Likabali,2009,Jomde Kena,Indian National Congress,3420,893,Yai Mara
+Arunachal Pradesh,28,Likabali,2004,Jomde Kena,Independent,4081,1064,Rima Taipodia
+Arunachal Pradesh,28,Likabali,1999,Rima Taipodia,Indian National Congress,1920,145,Jomde Kena
+Arunachal Pradesh,28,Likabali,1995,Kardu Taipodia,Indian National Congress,3774,1954,Rima Taipodia
+Arunachal Pradesh,28,Likabali,1990,Rima Taipodia,Janata Dal,2735,317,Kardu Taipodia
+Arunachal Pradesh,29,Basar,2024,Nyabi Jini Dirchi,Bharatiya Janata Party,9174,1791,Gokar Basar
+Arunachal Pradesh,29,Basar,2019,Gokar Basar,National People's Party,6626,240,Gojen Gadi
+Arunachal Pradesh,29,Basar,2009,Gojen Gadi,Indian National Congress,8438,3121,Dakter Basar
+Arunachal Pradesh,29,Basar,2004,Sri Gojen Gadi,Independent,7755,3464,Sri Eken Riba
+Arunachal Pradesh,29,Basar,1999,Eken Riba,Indian National Congress,3760,388,Gojen Gadi
+Arunachal Pradesh,29,Basar,1995,Tomo Riba,Independent,5138,778,Gojen Gadi
+Arunachal Pradesh,29,Basar,1990,Todak Basar,Indian National Congress,5969,2137,Tomo Riba
+Arunachal Pradesh,30,Along West,2024,Topin Ete,Bharatiya Janata Party,7629,1951,Nyamo Ete
+Arunachal Pradesh,30,Along West,2019,Tumke Bagra,Bharatiya Janata Party,6000,966,Topin Ete
+Arunachal Pradesh,30,Along West,2009,Gadam Ete,Indian National Congress,5113,31,Duter Padu
+Arunachal Pradesh,30,Along West,2004,Gadam Ete,Indian National Congress,3926,290,Jumbi Bagra
+Arunachal Pradesh,30,Along West,1999,Kento Ete,Indian National Congress,4647,2185,Kirge Eshi
+Arunachal Pradesh,30,Along West,1995,Kento Ete,Indian National Congress,3086,976,Kirge Eshi
+Arunachal Pradesh,30,Along West,1990,Kirge Eshi,Janata Dal,3313,484,Kento Ette
+Arunachal Pradesh,31,Along East,2024,Kento Jini,Bharatiya Janata Party,7380,3158,Jarkar Gamlin
+Arunachal Pradesh,31,Along East,2019,Kento Jini,Bharatiya Janata Party,0,,
+Arunachal Pradesh,31,Along East,2009,Jarkar Gamlin,Indian National Congress,5175,599,Yomto Jini
+Arunachal Pradesh,31,Along East,2004,Kito Sora,Indian National Congress,4604,666,Yomto Jini
+Arunachal Pradesh,31,Along East,1999,Kito Sora,Indian National Congress,3009,552,Gumli Lollen
+Arunachal Pradesh,31,Along East,1995,Doi Ado,Indian National Congress,2815,353,Gumli Lollen
+Arunachal Pradesh,31,Along East,1990,Doi Ado,Indian National Congress,3296,485,Togum Lollen
+Arunachal Pradesh,32,Rumgong,2024,Talem Taboh,Bharatiya Janata Party,5862,1182,Taja Bonung
+Arunachal Pradesh,32,Rumgong,2019,Talem Taboh,Janata Dal (United),4949,85,Tamiyo Taga
+Arunachal Pradesh,32,Rumgong,2009,Tamiyo Taga,Bharatiya Janata Party,3658,743,Karma Jerang
+Arunachal Pradesh,32,Rumgong,2004,Dibang Tatak,Indian National Congress,3742,488,Tamiyo Taga
+Arunachal Pradesh,32,Rumgong,1999,Tamiyo Taga,Indian National Congress,4031,1358,Dibang Tatak
+Arunachal Pradesh,32,Rumgong,1995,Dibang Tatak,Indian National Congress,2901,192,Tamiyo Taga
+Arunachal Pradesh,32,Rumgong,1990,Tamiyo Taga,Indian National Congress,2778,824,Karma Jerang
+Arunachal Pradesh,33,Mechuka,2024,Pasang Dorjee Sona,Bharatiya Janata Party,6320,2558,Aju Chije
+Arunachal Pradesh,33,Mechuka,2019,Pasang Dorjee Sona,Bharatiya Janata Party,4261,68,Tori Ragyor
+Arunachal Pradesh,33,Mechuka,2009,Pasang Dorjee Sona,Indian National Congress,3973,1550,Tsering Naksang
+Arunachal Pradesh,33,Mechuka,2004,Tadik Chije,Indian National Congress,3680,679,Pasang Wangchuk Sona
+Arunachal Pradesh,33,Mechuka,1999,Tadik Chije,Indian National Congress,3791,1619,Pasang Wangchuk Sona
+Arunachal Pradesh,33,Mechuka,1995,Pasang Wangchuk Sona,Indian National Congress,1843,211,Tadik Chije
+Arunachal Pradesh,33,Mechuka,1990,Pasang Wangchuk Sona,Independent,2395,270,Tadik Chije
+Arunachal Pradesh,34,Tuting-Yingkiong,2024,Alo Libang,Bharatiya Janata Party,6095,915,Nobeng Burang
+Arunachal Pradesh,34,Tuting-Yingkiong,2019,Alo Libang,Bharatiya Janata Party,5800,1609,Gegong Apang
+Arunachal Pradesh,34,Tuting-Yingkiong,2009,Alo Libang,Nationalist Congress Party,4827,1370,Gegong Apang
+Arunachal Pradesh,34,Tuting-Yingkiong,2004,Gegong Apang,Indian National Congress,6286,4632,Ojing Komboh
+Arunachal Pradesh,34,Tuting-Yingkiong,1999,Gegong Apang,Arunachal Congress,4591,1613,Anong Jongkey
+Arunachal Pradesh,34,Tuting-Yingkiong,1995,Gegong Apang,Indian National Congress,6189,4671,Oteng Jongkey
+Arunachal Pradesh,34,Tuting-Yingkiong,1990,Gegong Apang,Indian National Congress,6346,4859,Bani Danggen
+Arunachal Pradesh,35,Pangin,2024,Ojing Tasing,Bharatiya Janata Party,7500,2594,Tapang Taloh
+Arunachal Pradesh,35,Pangin,2019,Ojing Tasing,Bharatiya Janata Party,7647,4052,Tapang Taloh
+Arunachal Pradesh,35,Pangin,2009,Tapang Taloh,Indian National Congress,6826,2781,Kaling Jerang
+Arunachal Pradesh,35,Pangin,2004,Tapang Taloh,Bharatiya Janata Party,5163,888,Tanyong Tatak
+Arunachal Pradesh,35,Pangin,1999,Tanyong Tatak,Indian National Congress,4173,969,Tapang Taloh
+Arunachal Pradesh,35,Pangin,1995,Tahung Tatak,Indian National Congress,3358,1021,Tanyong Tatak
+Arunachal Pradesh,35,Pangin,1990,Tahung Tatak,Indian National Congress,2520,19,Tanyong Tatak
+Arunachal Pradesh,36,Nari-Koyu,2024,Tojir Kadu,Bharatiya Janata Party,4545,1649,Gegong Apang
+Arunachal Pradesh,36,Nari-Koyu,2019,Kento Rina,Bharatiya Janata Party,2489,216,Tojir Kadu
+Arunachal Pradesh,36,Nari-Koyu,2009,Tako Dabi,Indian National Congress,3398,742,Kenyir Ringu
+Arunachal Pradesh,36,Nari-Koyu,2004,Tako Dabi,Indian National Congress,1969,215,Karto Kaye
+Arunachal Pradesh,36,Nari-Koyu,1999,Tako Dabi,Indian National Congress,2994,1591,Tajum Ringu
+Arunachal Pradesh,36,Nari-Koyu,1995,Tako Dabi,Indian National Congress,1947,221,Tanya Dabi
+Arunachal Pradesh,36,Nari-Koyu,1990,Tako Eabi,Janata Dal,1460,6,Tanya Dabi
+Arunachal Pradesh,37,Pasighat West,2024,Ninong Ering,Bharatiya Janata Party,8049,2871,Tapyam Pada
+Arunachal Pradesh,37,Pasighat West,2019,Ninong Ering,Indian National Congress,5210,571,Er. TATUNG JAMOH
+Arunachal Pradesh,37,Pasighat West,2009,Dr. Tangor Tapak,Bharatiya Janata Party,5529,661,Omak Apang
+Arunachal Pradesh,37,Pasighat West,2004,Omak Apang,Indian National Congress,4894,1243,Tangor Tapak
+Arunachal Pradesh,37,Pasighat West,1999,Tangor Tapak,Indian National Congress,3759,1463,Yadap Apang
+Arunachal Pradesh,37,Pasighat West,1995,Yadap Apang,Indian National Congress,4165,304,Tatong Padung
+Arunachal Pradesh,37,Pasighat West,1990,Tarung Pabin,Indian National Congress,3147,390,Tatong Padung
+Arunachal Pradesh,38,Pasighat East,2024,Tapi Darang,National People's Party,9070,321,Kaling Moyong
+Arunachal Pradesh,38,Pasighat East,2019,Kaling Moyong,Bharatiya Janata Party,8851,1242,Bosiram Siram
+Arunachal Pradesh,38,Pasighat East,2009,Bosiram Siram,Indian National Congress,8908,3225,Kaling Moyong
+Arunachal Pradesh,38,Pasighat East,2004,Bosiram Siram,Bharatiya Janata Party,5267,1122,Ninong Ering
+Arunachal Pradesh,38,Pasighat East,1999,Ninong Ering,Indian National Congress,6302,1952,Bosiram Siram
+Arunachal Pradesh,38,Pasighat East,1995,Tobar Jamoh,Indian National Congress,5410,1503,Ninong Ering
+Arunachal Pradesh,38,Pasighat East,1990,Ninong Ering,Independent,2830,84,Bakin Pertin
+Arunachal Pradesh,39,Mebo,2024,Oken Tayeng,People's Party of Arunachal,6287,1017,Lombo Tayeng
+Arunachal Pradesh,39,Mebo,2019,Lombo Tayeng,Indian National Congress,5238,372,Dr. DANGI PERME
+Arunachal Pradesh,39,Mebo,2009,Ralom Borang,Nationalist Congress Party,5142,587,Lombo Tayeng
+Arunachal Pradesh,39,Mebo,2004,Lombo Tayeng,Indian National Congress,3607,117,Ralom Borang
+Arunachal Pradesh,39,Mebo,1999,Lombo Tayeng,Indian National Congress,3612,1220,Katon Borang
+Arunachal Pradesh,39,Mebo,1995,Lombo Tayeng,Indian National Congress,2772,900,Bakin Pertin
+Arunachal Pradesh,39,Mebo,1990,Lombo Tayeng,Indian National Congress,2232,416,Maliyang Perme
+Arunachal Pradesh,40,Mariyang-Geku,2024,Oni Panyang,National People's Party,6115,673,Olom Panyang
+Arunachal Pradesh,40,Mariyang-Geku,2019,Kanggong Taku,Janata Dal (United),5366,1260,Anong Perme
+Arunachal Pradesh,40,Mariyang-Geku,2009,J K Panggeng,Indian National Congress,4165,1280,Raising Perme
+Arunachal Pradesh,40,Mariyang-Geku,2004,J.K. Panggeng,Arunachal Congress,4376,1885,Kabang Borang
+Arunachal Pradesh,40,Mariyang-Geku,1999,Kabang Borang,Indian National Congress,3178,365,J.K. Panggeng
+Arunachal Pradesh,40,Mariyang-Geku,1995,Kabang Borang,Indian National Congress,3684,1183,J.K. Panggeng
+Arunachal Pradesh,40,Mariyang-Geku,1990,Kabang Borang,Indian National Congress,3737,690,Bakin Pertin
+Arunachal Pradesh,41,Anini,2024,Mopi Mihu,Bharatiya Janata Party,2711,1173,Eri Tayu
+Arunachal Pradesh,41,Anini,2019,Mopi Mihu,Bharatiya Janata Party,2416,1134,Singe Milli
+Arunachal Pradesh,41,Anini,2009,Rajesh Tacho,Indian National Congress,1730,81,Eri Tayu
+Arunachal Pradesh,41,Anini,2004,Rajesh Tacho,Indian National Congress,1263,260,Paro Molo
+Arunachal Pradesh,41,Anini,1999,Rajesh Tacho,Indian National Congress,0,,
+Arunachal Pradesh,41,Anini,1995,Tade Tacho,Indian National Congress,1274,59,Rajesh Tacho
+Arunachal Pradesh,41,Anini,1990,Rajesh Tacho,Indian National Congress,970,134,Tade Tacho
+Arunachal Pradesh,42,Dambuk,2024,Puinnyo Apum,Bharatiya Janata Party,6009,222,Raju Tayeng
+Arunachal Pradesh,42,Dambuk,2019,Gum Tayeng,Bharatiya Janata Party,5584,873,Tony Pertin
+Arunachal Pradesh,42,Dambuk,2009,Jomin Tayeng,Nationalist Congress Party,4967,130,Roding Pertin
+Arunachal Pradesh,42,Dambuk,2004,Roding Pertin,Independent,3513,51,Jomin Tayeng
+Arunachal Pradesh,42,Dambuk,1999,Roding Pertin,Indian National Congress,4064,1389,Tony Pertin
+Arunachal Pradesh,42,Dambuk,1995,Roding Pertin,Independent,3513,246,Bidi Lego
+Arunachal Pradesh,42,Dambuk,1990,Bassu Perme,Janata Dal,3314,402,Makpel Pertin
+Arunachal Pradesh,43,Roing,2024,Mutchu Mithi,Bharatiya Janata Party,0,,
+Arunachal Pradesh,43,Roing,2019,Mutchu Mithi,National People's Party,4950,400,Laeta Umbrey
+Arunachal Pradesh,43,Roing,2009,Shri Laeta Umbrey,All India Trinamool Congress,5170,833,Smti Pomaya Mithi
+Arunachal Pradesh,43,Roing,2004,Mukut Mithi,Indian National Congress,3837,1337,Laeta Umbrey
+Arunachal Pradesh,43,Roing,1999,Mukut Mithi,Indian National Congress,0,,
+Arunachal Pradesh,43,Roing,1995,Mukut Mithi,Indian National Congress,4258,1837,Akane Linggi
+Arunachal Pradesh,43,Roing,1990,Mukut Mithi,Indian National Congress,3781,1745,Namo Lingi
+Arunachal Pradesh,44,Tezu,2024,Dr. Mohesh Chai,Bharatiya Janata Party,8535,2805,Karikho Kri
+Arunachal Pradesh,44,Tezu,2019,Karikho Kri,Independent,7538,155,Dr. Mohesh Chai
+Arunachal Pradesh,44,Tezu,2009,Karikho Kri,Indian National Congress,8397,3845,Nakul Chai
+Arunachal Pradesh,44,Tezu,2004,Karikho Kri,Independent,5684,2412,Nakul Chai
+Arunachal Pradesh,44,Tezu,1999,Nakul Chai,Indian National Congress,3313,224,Karikho Kri
+Arunachal Pradesh,44,Tezu,1995,Sobeng Tayang,Indian National Congress,4694,1925,Sotai Kri
+Arunachal Pradesh,44,Tezu,1990,Nakul Chai,Janata Dal,3850,551,Sobeng Tayang
+Arunachal Pradesh,45,Hayuliang,2024,Dasanglu Pul,Bharatiya Janata Party,0,,
+Arunachal Pradesh,45,Hayuliang,2019,Dasanglu Pul,Bharatiya Janata Party,6149,1332,Lupalum Kri
+Arunachal Pradesh,45,Hayuliang,2009,Shri Kalikho Pul,Indian National Congress,7788,6790,Shri Baritlum Ama
+Arunachal Pradesh,45,Hayuliang,2004,Kalikho Pul,Indian National Congress,4658,1600,Khapriso Krong
+Arunachal Pradesh,45,Hayuliang,1999,Kalikho Pul,Indian National Congress,6778,6212,Khuje Drai
+Arunachal Pradesh,45,Hayuliang,1995,Kalikho Pul,Indian National Congress,5261,2698,Khapriso Krong
+Arunachal Pradesh,45,Hayuliang,1990,Khapriso Krong,Independent,2869,861,Piola Kri
+Arunachal Pradesh,46,Chowkham,2024,Chowna Mein,Bharatiya Janata Party,0,,
+Arunachal Pradesh,46,Chowkham,2019,Chowna Mein,Bharatiya Janata Party,8908,7291,Khunang Kri
+Arunachal Pradesh,46,Chowkham,2009,Chow Tewa Mein,Indian National Congress,6279,2256,Chow Chinakong Namchoom
+Arunachal Pradesh,46,Chowkham,2004,Chow Tewa Mein,Bharatiya Janata Party,2431,635,Chow Indrajit Namchoom
+Arunachal Pradesh,46,Chowkham,1999,Indrajit Namchoom,Independent,4429,1229,Chow Tewa Mein
+Arunachal Pradesh,46,Chowkham,1995,Chow Tewa Mein,Indian National Congress,3793,844,Indrajit Namchoom
+Arunachal Pradesh,46,Chowkham,1990,Sokio Dellang,Independent,1762,340,Chow Tewa Mein
+Arunachal Pradesh,47,Namsai,2024,Chau Zingnu Namchoom,Bharatiya Janata Party,14540,8556,Likha Saaya
+Arunachal Pradesh,47,Namsai,2019,Chau Zingnu Namchoom,Bharatiya Janata Party,13392,10755,Shri Mualin Agan
+Arunachal Pradesh,47,Namsai,2009,Nang Sati Mein,Independent,10477,5699,Chow Pingthika Namchoom
+Arunachal Pradesh,47,Namsai,2004,Chow Pingthika Namchoom,Independent,6069,510,C.P. Namchoom
+Arunachal Pradesh,47,Namsai,1999,C.P. Namchoom,Indian National Congress,6609,4390,Chow Empu Chowpoo
+Arunachal Pradesh,47,Namsai,1995,Chow Rajingda Namshum,Indian National Congress,6791,730,C.P. Namchoom
+Arunachal Pradesh,47,Namsai,1990,C.P. Namchoom,Indian National Congress,5479,2225,Chau Khouk Manpoong
+Arunachal Pradesh,48,Lekang,2024,Likha Soni,Nationalist Congress Party,7804,654,Chow Sujana Namchoom
+Arunachal Pradesh,48,Lekang,2019,Jummum Ete Deori,Bharatiya Janata Party,8980,5493,Takam Sanjoy
+Arunachal Pradesh,48,Lekang,2009,Chowna Mein,Indian National Congress,6896,2946,James Techi Tara
+Arunachal Pradesh,48,Lekang,2004,Chowna Mein,Indian National Congress,5091,3018,Chow Naching Loongchot
+Arunachal Pradesh,48,Lekang,1999,Chow Na Mein,Indian National Congress,5482,752,Sotai Kri
+Arunachal Pradesh,48,Lekang,1995,Chowna Mein,Janata Dal,5913,1990,Omem Moyong Deori
+Arunachal Pradesh,48,Lekang,1990,Omem Moyong Deori,Indian National Congress,4176,180,Chowna Mein
+Arunachal Pradesh,49,Bordumsa-Diyun,2024,Nikh Kamin,Nationalist Congress Party,10497,1352,Somlung Mossang
+Arunachal Pradesh,49,Bordumsa-Diyun,2019,Somlung Mossang,Independent,6330,2379,Jawra Maio
+Arunachal Pradesh,49,Bordumsa-Diyun,2009,C.C Singpho,Indian National Congress,6193,955,Khumral Lungphi
+Arunachal Pradesh,49,Bordumsa-Diyun,2004,C.C. Singpho,Indian National Congress,3816,544,Mayong Maio
+Arunachal Pradesh,49,Bordumsa-Diyun,1999,C.C. Singpho,Indian National Congress,2604,452,Khumral Lungphi
+Arunachal Pradesh,49,Bordumsa-Diyun,1995,C.C. Singpho,Indian National Congress,3811,1267,Singdunong Singpho
+Arunachal Pradesh,49,Bordumsa-Diyun,1990,C.C. Singpho,Indian National Congress,2500,861,Innem Gam Singpho
+Arunachal Pradesh,50,Miao,2024,Kamlung Mosang,Bharatiya Janata Party,11021,3127,Chatu Longri
+Arunachal Pradesh,50,Miao,2019,Kamlung Mosang,Bharatiya Janata Party,9760,3856,Chatu Longri
+Arunachal Pradesh,50,Miao,2009,Kamlung Mosang,Indian National Congress,9151,2971,Samchom Ngemu
+Arunachal Pradesh,50,Miao,2004,Kamlung Mossang,Indian National Congress,5587,651,K.K. Moklom
+Arunachal Pradesh,50,Miao,1999,Samchom Ngemu,Indian National Congress,5334,361,Kamlung Mosang
+Arunachal Pradesh,50,Miao,1995,Samchom Ngemu,Indian National Congress,6140,1930,Kamlung Mosang
+Arunachal Pradesh,50,Miao,1990,Samchom Ngemu,Indian National Congress,3582,803,Kittang Kitnal Muklom
+Arunachal Pradesh,51,Nampong,2024,Laisam Simai,Independent,3180,68,Izmir Tikhak
+Arunachal Pradesh,51,Nampong,2019,Laisam Simai,Bharatiya Janata Party,3761,1510,Tainan James Jugli
+Arunachal Pradesh,51,Nampong,2009,Setong Sena,Indian National Congress,5432,3850,Tosham Mossang
+Arunachal Pradesh,51,Nampong,2004,Setong Sena,Indian National Congress,3910,1235,Komoli Mosang
+Arunachal Pradesh,51,Nampong,1999,Setong Sena,Indian National Congress,3024,16,Komoli Mosang
+Arunachal Pradesh,51,Nampong,1995,Setong Sena,Independent,4054,1462,Komoli Mosang
+Arunachal Pradesh,51,Nampong,1990,Komoli Mosang,Indian National Congress,1828,220,Izmir Tikhak
+Arunachal Pradesh,52,Changlang South,2024,Hamjong Tangha,Bharatiya Janata Party,3654,1482,Timpu Ngemu
+Arunachal Pradesh,52,Changlang South,2019,Phosum Khimhun,Bharatiya Janata Party,2848,583,Latlang Tangha
+Arunachal Pradesh,52,Changlang South,2009,Phosum Khimhun,Indian National Congress,2904,1954,Tengam Ngemu
+Arunachal Pradesh,52,Changlang South,2004,Phosum Khimhun,Independent,1994,3,Ngungtim Changmi
+Arunachal Pradesh,52,Changlang South,1999,Phosum Khimhun,Indian National Congress,2122,710,Ngungtim Changmi
+Arunachal Pradesh,52,Changlang South,1995,Tengam Ngemu,Indian National Congress,1774,377,Ngungtim Changmi
+Arunachal Pradesh,52,Changlang South,1990,Tengam Ngemu,Indian National Congress,1860,990,Khongmat Tangha
+Arunachal Pradesh,53,Changlang North,2024,Tesam Pongte,Bharatiya Janata Party,4524,2002,Dihom Kitnya
+Arunachal Pradesh,53,Changlang North,2019,Tesam Pongte,Bharatiya Janata Party,5417,3015,Thinghaap Taiju
+Arunachal Pradesh,53,Changlang North,2009,Thinghaap Taiju,Indian National Congress,4088,1254,Wangnia Pongte
+Arunachal Pradesh,53,Changlang North,2004,Wangnia Pongte,Indian National Congress,3356,803,Thinghap Taiju
+Arunachal Pradesh,53,Changlang North,1999,Thinghap Taiju,Indian National Congress,3516,994,Wangnia Pongte
+Arunachal Pradesh,53,Changlang North,1995,Thinghap Taiju,Independent,3373,82,Wangnia Pongte
+Arunachal Pradesh,53,Changlang North,1990,Wangnia Pongte,Indian National Congress,2028,554,Thinghap Taiju
+Arunachal Pradesh,54,Namsang,2024,Wangki Lowang,Bharatiya Janata Party,3781,56,Ngonglin Boi
+Arunachal Pradesh,54,Namsang,2019,Wangki Lowang,Bharatiya Janata Party,3202,1682,Ngonglin Boi
+Arunachal Pradesh,54,Namsang,2009,Wangki Lowang,Indian National Congress,4968,2693,Wanglong Rajkumar
+Arunachal Pradesh,54,Namsang,2004,Wangki Lowang,Indian National Congress,3449,2165,Wangpha Lowang
+Arunachal Pradesh,54,Namsang,1999,Wangki Lowang,Nationalist Congress Party,2623,221,Changkom Hondik
+Arunachal Pradesh,54,Namsang,1995,Wangcha Rajkumar,Independent,3842,1340,Wangpha Lowang
+Arunachal Pradesh,54,Namsang,1990,Wangpha Lowang,Indian National Congress,1772,144,Ngongbey Kanglom
+Arunachal Pradesh,55,Khonsa East,2024,Wanglam Sawin,Independent,4544,2216,Kamrang Tesia
+Arunachal Pradesh,55,Khonsa East,2019,Wanglam Sawin,Bharatiya Janata Party,5051,3381,Danhang Phuksa
+Arunachal Pradesh,55,Khonsa East,2009,Kamthok Lowang,All India Trinamool Congress,3475,455,T L Rajkumar
+Arunachal Pradesh,55,Khonsa East,2004,Kamthok Lowang,Independent,4459,3399,Chopnei Chimyang
+Arunachal Pradesh,55,Khonsa East,1999,T.L. Rajkumar,Indian National Congress,0,,
+Arunachal Pradesh,55,Khonsa East,1995,T.L. Rajkumar,Indian National Congress,3062,29,Kamthok Lowang
+Arunachal Pradesh,55,Khonsa East,1990,Tl. Rajkuma,Indian National Congress,3245,1430,Tonhangtongluk
+Arunachal Pradesh,56,Khonsa West,2024,Chakat Aboh,Bharatiya Janata Party,4093,804,Yang Sen Matey
+Arunachal Pradesh,56,Khonsa West,2019,Tirong Aboh,National People's Party,5366,1055,Phawang Lowang
+Arunachal Pradesh,56,Khonsa West,2009,Yumsem Matey,Indian National Congress,4030,468,Thajam Aboh
+Arunachal Pradesh,56,Khonsa West,2004,Thajam Aboh,Indian National Congress,3239,105,Yumsem Matey
+Arunachal Pradesh,56,Khonsa West,1999,Thajam Aboh,Indian National Congress,2754,546,Hangliam Sumnyan
+Arunachal Pradesh,56,Khonsa West,1995,Sijen Kongkang,Indian National Congress,3506,1070,Wangdi Hakhun
+Arunachal Pradesh,56,Khonsa West,1990,S. Kongkang,Indian National Congress,2361,618,Hangliam Sumnyan
+Arunachal Pradesh,57,Borduria-Bogapani,2024,Wanglin Lowangdong,Bharatiya Janata Party,4731,1452,Jowang Hosai
+Arunachal Pradesh,57,Borduria-Bogapani,2019,Wanglin Lowangdong,Indian National Congress,2499,97,Jowang Hosai
+Arunachal Pradesh,57,Borduria-Bogapani,2009,Wanglin Lowangdong,Indian National Congress,4034,2126,Tonhang Tongluk
+Arunachal Pradesh,57,Borduria-Bogapani,2004,Wanglin Lowangdong,Independent,2909,930,Lowangcha Wanglat
+Arunachal Pradesh,57,Borduria-Bogapani,1999,Lowangcha Wanglat,Indian National Congress,2289,13,Wanglin Lowangdong
+Arunachal Pradesh,57,Borduria-Bogapani,1995,Lowangcha Wanglat,Indian National Congress,3653,2199,Dinwang Lowang
+Arunachal Pradesh,57,Borduria-Bogapani,1990,L. Wanglat,Janata Dal,2932,1165,W. Ajay Rajkumar
+Arunachal Pradesh,58,Kanubari,2024,Gabriel Denwang Wangsu,Bharatiya Janata Party,5584,2059,Panjam Wangsa
+Arunachal Pradesh,58,Kanubari,2019,Gabriel Denwang Wangsu,Bharatiya Janata Party,6707,4236,Nokchai Boham
+Arunachal Pradesh,58,Kanubari,2009,Newlai Tingkhatra,Indian National Congress,4859,670,Gabriel Denwang Wangsu
+Arunachal Pradesh,58,Kanubari,2004,Newlai Tingkhatra,Indian National Congress,2194,139,Laichoi Wangpan
+Arunachal Pradesh,58,Kanubari,1999,Newlai Tingkhatra,Indian National Congress,2386,1263,Laichoi Wangpan
+Arunachal Pradesh,58,Kanubari,1995,Noksong Boham,Indian National Congress,2351,493,Hejam Ponglaham
+Arunachal Pradesh,58,Kanubari,1990,Noksong Boham,Indian National Congress,1368,101,Nokram Wangham
+Arunachal Pradesh,59,Longding-Pumao,2024,Thangwang Wangham,National People's Party,6702,169,Tanpho Wangnaw
+Arunachal Pradesh,59,Longding-Pumao,2019,Tanpho Wangnaw,Bharatiya Janata Party,4463,695,Thangwang Wangham
+Arunachal Pradesh,59,Longding-Pumao,2009,Thangwang Wangham,Indian National Congress,4763,585,Tanpho Wangnaw
+Arunachal Pradesh,59,Longding-Pumao,2004,Thanwang Wangham,Nationalist Congress Party,2567,379,Tingpong Wangham
+Arunachal Pradesh,59,Longding-Pumao,1999,Tingpong Wangham,Indian National Congress,2567,675,Thangwang Wangham
+Arunachal Pradesh,59,Longding-Pumao,1995,Tingpong Wangham,Independent,4256,1770,Langfu Lukham
+Arunachal Pradesh,59,Longding-Pumao,1990,Langfu Lukham,Independent,1692,20,Tingpong Wanghan
+Arunachal Pradesh,60,Pongchao-Wakka,2024,Honchun Ngandam,Bharatiya Janata Party,9623,4662,Holai Wangsa
+Arunachal Pradesh,60,Pongchao-Wakka,2019,Honchun Ngandam,Bharatiya Janata Party,6837,3738,Thangkai Khusumchai
+Arunachal Pradesh,60,Pongchao-Wakka,2009,Honchun Ngandam,Indian National Congress,7531,4555,Anok Wangsa
+Arunachal Pradesh,60,Pongchao-Wakka,2004,Honchun Ngandam,Indian National Congress,4821,1497,Anok Wangsa
+Arunachal Pradesh,60,Pongchao-Wakka,1999,Anok Wangsa,Nationalist Congress Party,4902,449,Honchun Ngandam
+Arunachal Pradesh,60,Pongchao-Wakka,1995,Honchun Ngandam,Independent,4136,228,Anok Wangsa
+Arunachal Pradesh,60,Pongchao-Wakka,1990,Anok Wangsa,Indian National Congress,2016,142,Wangma Wangsa

@@ -1,0 +1,375 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Gujarat,1,Abdasa,2022,Jadeja Pradhyumansinh Mahipatsinh,Bharatiya Janata Party,80195,9431,Jat Mamad Jung
+Gujarat,1,Abdasa,2017,Jadeja Pradhyumansinh Mahipatsinh,Indian National Congress,73312,9746,Chhabilbhai Naranbhai Patel
+Gujarat,2,Mandvi (Kachchh),2022,Aniruddha Bhailal Dave,Bharatiya Janata Party,90303,48297,Rajendrasinh A. Jadeja
+Gujarat,2,Mandvi (Kachchh),2017,Jadeja Virendrasinh Bahadursinh,Bharatiya Janata Party,79469,9046,Gohil Shaktisinhji Harichandrasinhji
+Gujarat,3,Bhuj,2022,Keshubhai Shivdas Patel,Bharatiya Janata Party,96582,59814,Arjan Bhudia
+Gujarat,3,Bhuj,2017,Acharya Dr. Nimaben Bhaveshbhai,Bharatiya Janata Party,86532,14022,Chaki Adambhai Budhabhai
+Gujarat,4,Anjar,2022,Chhanga Trikam Bijal,Bharatiya Janata Party,99076,37709,Dangar Rameshbhai Shamjibhai
+Gujarat,4,Anjar,2017,Ahir Vasanbhai Gopalbhai,Bharatiya Janata Party,75331,11313,V. K. Humbal
+Gujarat,5,Gandhidham,2022,Malti Kishor Maheshwari,Bharatiya Janata Party,83760,37831,Bharatbhai Veljibhai Solanki
+Gujarat,5,Gandhidham,2017,Maheshwari Malti Kishor,Bharatiya Janata Party,79713,20270,Kishor Gangjibhai Pingol
+Gujarat,6,Rapar,2022,Virendrasinh Bahadursinh Jadeja,Bharatiya Janata Party,66961,577,Bhachubhai Dharamshi Aarethiya
+Gujarat,6,Rapar,2017,Aarethiya Santokben Bhachubhai,Indian National Congress,63814,15209,Pankajbhai Anopchand Maheta
+Gujarat,7,Vav,2024,Swarupji Thakor,Bharatiya Janata Party (by-election),,,
+Gujarat,7,Vav,2022,Thakor Geniben Nagaji,Indian National Congress,102513,15601,Thakor Swarupji Sardarji
+Gujarat,7,Vav,2017,Thakor Geniben Nagaji,Indian National Congress,102328,6655,Chaudhary Shankarbhai Lagdhirbhai
+Gujarat,8,Tharad,2022,Shankarbhai Lagdhirbhai Chaudhary,Bharatiya Janata Party,117891,26506,Gulabsinh Pirabhai Rajput
+Gujarat,8,Tharad,2017,Patel Parbatbhai Savabhai,Bharatiya Janata Party,69789,11733,Rajput Damraji Devjibhai
+Gujarat,9,Dhanera,2022,Mavjibhai Maganbhai Desai,Independent,96053,35696,Patel Bhagvanbhai Hajabhai
+Gujarat,9,Dhanera,2017,Patel Nathabhai Hegolabhai,Indian National Congress,82909,2093,Desai Mavjibhai Maganbhai
+Gujarat,10,Danta,2022,Kantibhai Kalabhai Kharadi,Indian National Congress,85134,6327,Parghi Latubhai Chandabhai
+Gujarat,10,Danta,2017,Kantibhai Kalabhai Kharadi,Indian National Congress,86129,24652,Kodarvi Maljibhai Narayanbhai
+Gujarat,11,Vadgam,2022,Jignesh Mevani,Indian National Congress,94765,4928,Manibhai Jethabhai Vaghela
+Gujarat,11,Vadgam,2017,Jigneshkumar Natvarlal Mevani,Independent,95497,19696,Chakravarti Vijaykumar Harkhabhai
+Gujarat,12,Palanpur,2022,Aniket Girishbhai Thaker,Bharatiya Janata Party,95588,26980,Maheshkumar Amrutlal Patel
+Gujarat,12,Palanpur,2017,Patel Maheshkumar Amrutlal,Indian National Congress,91512,17593,Prajapati Laljibhai Kanjibhai
+Gujarat,13,Deesa,2022,Pravinkumar Gordhanji Mali,Bharatiya Janata Party,98006,42647,Sanjaykumar Govabhai Rabari
+Gujarat,13,Deesa,2017,Pandya Shashikant Mahobatram,Bharatiya Janata Party,85411,14531,Govabhai Hamirabhai Rabari
+Gujarat,14,Deodar,2022,Keshaji Shivaji Chauhan,Bharatiya Janata Party,109123,38414,Shivabhai Amarabhai Bhuriya
+Gujarat,14,Deodar,2017,Bhuriya Shivabhai Amrabhai,Indian National Congress,80432,972,Chauhan Keshaji Shivaji
+Gujarat,15,Kankrej,2022,Amrutji Motiji Thakor,Indian National Congress,96624,5295,Vaghela Kirtisinh Prabhatsinh
+Gujarat,15,Kankrej,2017,Kirtisinh Prabhatsinh Vaghela,Bharatiya Janata Party,95131,8588,Jalera Dineshji Dharsiji
+Gujarat,16,Radhanpur,2022,Lavingji Muljiji Solanki,Bharatiya Janata Party,104512,22467,Raghubhai Merajbhai Desai
+Gujarat,16,Radhanpur,2017,Alpesh Khodaji Thakor,Indian National Congress,85777,14857,Solanki Lavingji Muljiji Thakor
+Gujarat,17,Chanasma,2022,Thakor Dineshbhai Ataji,Indian National Congress,86406,1404,Dilipkumar Virajibhai Thakor
+Gujarat,17,Chanasma,2017,Dilipkumar Viraji Thakor,Bharatiya Janata Party,73771,8234,Desai Raghubhai Merajbhai
+Gujarat,18,Patan,2022,Kiritkumar Chimanlal Patel,Indian National Congress,103505,17177,Dr. Rajulben Desai
+Gujarat,18,Patan,2017,Kiritkumar Chimanlal Patel,Indian National Congress,103273,25279,Desai Ranchhodbhai Mahijibhai
+Gujarat,19,Sidhpur,2022,Balvantsinh Chandansinh Rajput,Bharatiya Janata Party,91187,2814,Chandanji Talaji Thakor
+Gujarat,19,Sidhpur,2017,Thakor Chandanjii Talaji,Indian National Congress,88268,17260,Jaynarayan Vyas
+Gujarat,20,Kheralu,2022,Sardarbhai Shamalbhai Chaudhary,Bharatiya Janata Party,55460,3964,Desai Mukeshkumar Monghjibhai
+Gujarat,20,Kheralu,2017,Dabhi Bharatsinhji Shankarji,Bharatiya Janata Party,59847,21415,Desai Mukeshkumar Moghjibhai
+Gujarat,21,Unjha,2022,Patel Kiritkumar Keshavlal (K K Patel),Bharatiya Janata Party,88561,51468,Patel Arvind Amrutlal (Bhuro)
+Gujarat,21,Unjha,2017,Dr. Asha Patel,Indian National Congress,81797,19529,Patel Narayanbhai Lalludas (Kaka)
+Gujarat,22,Visnagar,2022,Rushikesh Ganeshbhai Patel,Bharatiya Janata Party,88356,34405,Kiritbhai Ishvarbhai Patel
+Gujarat,22,Visnagar,2017,Patel Rushikesh Ganeshbhai,Bharatiya Janata Party,77496,2869,Patel Mahendrakumar S. (Mahesh Patel)
+Gujarat,23,Becharaji,2022,Thakor Sukhaji Somaji,Bharatiya Janata Party,69872,11286,Thakor Amrutji(Bhopaji) Babuji
+Gujarat,23,Becharaji,2017,Thakor Bharatji Sonaji,Indian National Congress,80894,15811,Patel Rajnikant Somabhai
+Gujarat,24,Kadi,2025,Rajendra Chavda,Bharatiya Janata Party (by-election),,,
+Gujarat,24,Kadi,2022,Karsanbhai Punjabhai Solanki,Bharatiya Janata Party,107052,28194,Pravinbhai Ganapatbhai Parmar
+Gujarat,24,Kadi,2017,Karshanbhai Punjabhai Solanki,Bharatiya Janata Party,96651,7746,Chavda Rameshbhai Maganbhai
+Gujarat,25,Mahesana,2022,Patel Mukeshkumar D.,Bharatiya Janata Party,98816,45794,P.K. Patel
+Gujarat,25,Mahesana,2017,Patel Nitinbhai Ratilal,Bharatiya Janata Party,90235,7137,Patel Jivabhai Ambalal
+Gujarat,26,Vijapur,2024,C. J. Chavda,Bharatiya Janata Party (by-election),,,
+Gujarat,26,Vijapur,2022,Dr. C. J. Chavda,Indian National Congress,78749,7053,Ramanbhai D. Patel(Starline)
+Gujarat,26,Vijapur,2017,Patel Ramanbhai Dhulabhai,Bharatiya Janata Party,72326,1164,Patel Nathabhai Prabhudas
+Gujarat,27,Himatnagar,2022,Vinendrasinh Dilipsinh Zala,Bharatiya Janata Party,98792,8860,Kamleshkumar Jayantibhai Patel
+Gujarat,27,Himatnagar,2017,Rajendrasinh Ranjitsinh Chavda(Rajubhai Chavda),Bharatiya Janata Party,94340,1712,Kamleshkumar Jayantibhai Patel
+Gujarat,28,Idar,2022,Ramanlal Ishwarlal Vora,Bharatiya Janata Party,113921,39440,Ramabhai Virchandbhai Solanki
+Gujarat,28,Idar,2017,Kanodiya Hitu,Bharatiya Janata Party,98815,14813,Manibhai Jethabhai Vaghela
+Gujarat,29,Khedbrahma,2022,Dr. Tushar Amarsinh Chaudhary,Indian National Congress,67349,1664,Ashvin Kotval
+Gujarat,29,Khedbrahma,2017,Kotwal Ashvinbhai Laxmanbhai,Indian National Congress,85916,11131,Ramilaben Bara
+Gujarat,30,Bhiloda,2022,P.C. Baranda,Bharatiya Janata Party,90396,28768,Rupsibhai Babubhai Bhagora
+Gujarat,30,Bhiloda,2017,Dr. Anil Joshiyara,Indian National Congress,95719,12417,P.C. Baranda
+Gujarat,31,Modasa,2022,Bhikhusinhji Chatursinhji Parmar,Bharatiya Janata Party,98475,34788,Thakor Rajendrasinh Shivsinh
+Gujarat,31,Modasa,2017,Thakor Rajendrasinh Shivsinh,Indian National Congress,83411,1640,Parmar Bhikhusinhji Chatursinhji
+Gujarat,32,Bayad,2022,Dhavalsinh Narendrasinh Zala,Independent,67078,5818,Bhikhiben Girvatsinh Parmar
+Gujarat,32,Bayad,2017,Zala Dhavalsinh Narendrasinh,Indian National Congress,79556,7901,Chauhan Adesinh Mansinh
+Gujarat,33,Prantij,2022,Gajendrasinh Udesinh Parmar,Bharatiya Janata Party,105324,64622,Bahecharsinh Harisinh Rathod
+Gujarat,33,Prantij,2017,Parmar Gajendrasinh Udesinh,Bharatiya Janata Party,83482,2551,Baraiya Mahendrasinh Kacharsinh (Advocate)
+Gujarat,34,Dahegam,2022,Chauhan Balrajsinh Kalyansinh,Bharatiya Janata Party,75133,16173,Chauhan Vakhatsinh Amarasinh
+Gujarat,34,Dahegam,2017,Chauhan Balrajsinh Kalyansinh,Bharatiya Janata Party,74445,10860,Rathod Kaminiba Bhupendrasinh
+Gujarat,35,Gandhinagar South,2022,Alpesh Khodaji Thakor,Bharatiya Janata Party,134051,43064,Dr. Himanshu Patel (Adalaj)
+Gujarat,35,Gandhinagar South,2017,Thakor Shambhuji Chelaji,Bharatiya Janata Party,107480,11538,Govindji Hiraji Solanki
+Gujarat,36,Gandhinagar North,2022,Ritaben Ketankumar Patel,Bharatiya Janata Party,80623,26111,Virendrasinh Mafaji Vaghela (Ajitsinh-Vasan)
+Gujarat,36,Gandhinagar North,2017,Dr. C. J. Chavda,Indian National Congress,78206,4774,Ashokkumar Ranchhodbhai Patel
+Gujarat,37,Mansa,2022,Jayantibhai Somabhai Patel (J.S. Patel),Bharatiya Janata Party,98144,39266,Babusinhji Mohansinhji Thakor
+Gujarat,37,Mansa,2017,Patel Sureshkumar Chaturdas,Indian National Congress,77902,524,Amitbhai Harisingbhai Chaudhary
+Gujarat,38,Kalol (Gandhinagar),2022,Thakor Laxmanji Punjaji (Bakaji),Bharatiya Janata Party,86102,5733,Baldevji Chanduji Thakor
+Gujarat,38,Kalol (Gandhinagar),2017,Baldevji Chanduji Thakor,Indian National Congress,82886,7965,Dr. Atulbhai K. Patel
+Gujarat,39,Viramgam,2022,Patel Hardik Bharatbhai,Bharatiya Janata Party,99157,51708,Amarsinh Anadaji Thakor
+Gujarat,39,Viramgam,2017,Bharwad Lakhabhai Bhikhabhai,Indian National Congress,76178,6548,Dr. Tejshriben Dilipkumar Patel
+Gujarat,40,Sanand,2022,Kanubhai Karamshibhai Patel,Bharatiya Janata Party,100083,35369,Patel Rameshbhai Balabhai
+Gujarat,40,Sanand,2017,Kanubhai Karamshibhai Patel,Bharatiya Janata Party,67692,7721,Dabhi Pushpaben Jorubhai
+Gujarat,41,Ghatlodia,2022,Patel Bhupendrabhai Rajnikant,Bharatiya Janata Party,213530,192263,Dr. Amee Yajnik
+Gujarat,41,Ghatlodia,2017,Patel Bhupendrabhai Rajnikant,Bharatiya Janata Party,175652,117750,Patel Shashikant (Bhurabhai)
+Gujarat,42,Vejalpur,2022,Amit Thaker,Bharatiya Janata Party,128049,59651,Rajendra Patel (Rajubhai Makaraba)
+Gujarat,42,Vejalpur,2017,Chauhan Kishor Babulal,Bharatiya Janata Party,117748,22567,Shah Mihirbhai Subodhbhai
+Gujarat,43,Vatva,2022,Babusinh Sarabhai Jadav,Bharatiya Janata Party,151710,100046,Balvantsinh Hemantsang Gadhavi
+Gujarat,43,Vatva,2017,Pradipsinh Bhagvatsinh Jadeja,Bharatiya Janata Party,131133,62380,Patel Bipinchandra Rugnathbhai (Bipinkaka)
+Gujarat,44,Ellisbridge,2022,Amit Shah,Bharatiya Janata Party,119323,104796,Bhikhubhai Hargovindbhai Dave (Bhikhu Dave -108)
+Gujarat,44,Ellisbridge,2017,Shah Rakeshbhai Jasvantlal (Rakesh Shah),Bharatiya Janata Party,116811,85205,Dave Vijaykumar Ratilal
+Gujarat,45,Naranpura,2022,Jitendrakumar Ramanlal Patel (Jitu Bhagat),Bharatiya Janata Party,108160,92800,Sonal Ramanbhai Patel
+Gujarat,45,Naranpura,2017,Kaushikbhai Jamnadas Patel (Kaushik Patel),Bharatiya Janata Party,106458,66215,Nitinbhai Kantibhai Patel
+Gujarat,46,Nikol,2022,Jagdish Vishwakarma,Bharatiya Janata Party,93714,55198,Ranjitsinh Barad
+Gujarat,46,Nikol,2017,Jagdish Panchal,Bharatiya Janata Party,87764,24880,Gohil Indravijaysinh
+Gujarat,47,Naroda,2022,Kukrani Payal Manojkumar,Bharatiya Janata Party,112767,83513,Omprakash Darogaprasad Tiwari
+Gujarat,47,Naroda,2017,Thawani Balram Khubchand,Bharatiya Janata Party,108168,60142,Tiwari Omprakash Darogaprasad
+Gujarat,48,Thakkarbapa Nagar,2022,Kanchanben Vinubhai Radadiya,Bharatiya Janata Party,89409,63799,Vijaykumar C. Brahmabhatt (Vijay Barot)
+Gujarat,48,Thakkarbapa Nagar,2017,Kakadiya Vallabhbhai Gobarbhai,Bharatiya Janata Party,88124,34088,Babubhai Mavjibhai Mangukiya
+Gujarat,49,Bapunagar,2022,Dineshsinh Rajendrasinh Kushwaha,Bharatiya Janata Party,59465,12070,Himmatsinh Patel
+Gujarat,49,Bapunagar,2017,Patel Himmatsinh Prahladsinh,Indian National Congress,58785,3067,Rajput Jagrupsinh Girdansinh
+Gujarat,50,Amraiwadi,2022,Dr. Hasmukh Patel,Bharatiya Janata Party,93994,43272,Dharmendrabhai Shantilal Patel (Dhambhai)
+Gujarat,50,Amraiwadi,2017,Patel Hasmukhbhai Somabhai ( H. S. Patel ),Bharatiya Janata Party,105694,49732,Chauhan Arvindsinh Vishvanathsinh ( Arvind Chauhan )
+Gujarat,51,Dariapur,2022,Kaushikbhai Sukhlal Jain (Kaushik Jain),Bharatiya Janata Party,61490,5485,Gyasuddin Habibuddeen Shaikh
+Gujarat,51,Dariapur,2017,Shaikh Gyasuddin Habibuddeen,Indian National Congress,63712,6187,Bharat Barot
+Gujarat,52,Jamalpur-Khadia,2022,Imran Khedawala,Indian National Congress,58487,13658,Bhushan Ashok Bhatt
+Gujarat,52,Jamalpur-Khadia,2017,Imran Yusufbhai Khedawala,Indian National Congress,75346,29339,Bhushan Ashok Bhatt
+Gujarat,53,Maninagar,2022,Amul Bhatt,Bharatiya Janata Party,113083,90728,C.M. Rajput
+Gujarat,53,Maninagar,2017,Patel Sureshbhai Dhanjibhai (Suresh Patel),Bharatiya Janata Party,116113,75199,Brahmbhatt Shwetaben Narendrabhai
+Gujarat,54,Danilimda,2022,Shailesh Manubhai Parmar,Indian National Congress,69130,13487,Nareshbhai Shankarbhai Vyas( Satish Vyas)
+Gujarat,54,Danilimda,2017,Parmar Shailesh Manharbhai,Indian National Congress,90691,32510,Vaghela Jitendra Umakant (Jitubhai Vaghela)
+Gujarat,55,Sabarmati,2022,Patel Harshadbhai Ranchhodbhai (Harshad Patel),Bharatiya Janata Party,120202,98684,Dineshsinh Ganpatsinh Mahida
+Gujarat,55,Sabarmati,2017,Arvidkumar Gandabhai Patel (Dalal),Bharatiya Janata Party,113503,68810,Dr. Jitubhai Patel
+Gujarat,56,Asarwa,2022,Darshna M. Vaghela,Bharatiya Janata Party,80155,54173,Vipul Parmar
+Gujarat,56,Asarwa,2017,Parmar Pradipbhai Khanabhai,Bharatiya Janata Party,87238,49264,Vaghela Kanubhai Atmaram
+Gujarat,57,Daskroi,2022,Babubhai Jamnadas Patel (B.J.P.),Bharatiya Janata Party,159107,91637,Umedji Budhaji Zala
+Gujarat,57,Daskroi,2017,Babubhai Jamnadas Patel,Bharatiya Janata Party,127432,45065,Patel Pankajbhai Chimanbhai
+Gujarat,58,Dholka,2022,Kiritsinh Sardarsang Dabhi,Bharatiya Janata Party,84773,13405,Ashvinbhai Kamshubhai Rathod
+Gujarat,58,Dholka,2017,Bhupendrasinh Manubha Chudasama,Bharatiya Janata Party,71530,327,Rathod Ashvinbhai Kamsubhai
+Gujarat,59,Dhandhuka,2022,Kalubhai Rupabhai Dabhi,Bharatiya Janata Party,91528,34326,Harpalsinh Jagdevsinh Chudasama
+Gujarat,59,Dhandhuka,2017,Gohil Rajeshkumar Harjibhai,Indian National Congress,67477,5920,Dabhi Kalubhai Rupabhai
+Gujarat,60,Dasada,2022,P.K. Parmar,Bharatiya Janata Party,76344,2179,Naushad Solanki
+Gujarat,60,Dasada,2017,Solanki Naushadji Bhalajibhai,Indian National Congress,74009,3728,Ramanlal Ishvarlal Vora
+Gujarat,61,Limbdi,2022,Kiritsinh Jitubha Rana,Bharatiya Janata Party,81765,23146,Mayurbhai Merabhai Sakariya
+Gujarat,61,Limbdi,2017,Kolipatel Somabhai Gandalal,Indian National Congress,83909,14651,Kiritsinh Jitubha Rana
+Gujarat,62,Wadhwan,2022,Jagdishbhai Prabhubhai Makwana,Bharatiya Janata Party,105903,65489,"""bajrang"" Hitendrakumar Bhagvanajibhai Patel"
+Gujarat,62,Wadhwan,2017,Dhanjibhai Patel (Makson),Bharatiya Janata Party,89595,19524,Patel Mohanbhai Dahyabhai
+Gujarat,63,Chotila,2022,Chauhan Shamajibhai Bhimajibhai,Bharatiya Janata Party,71039,25642,Karpada Rajubhai Merambhai
+Gujarat,63,Chotila,2017,Makwana Rutvikbhai Lavjibhai,Indian National Congress,79960,23887,Dervaliya Zinabhai Najabhai
+Gujarat,64,Dhrangadhra,2022,Prakashbhai Parsotambhai Varmora,Bharatiya Janata Party,102844,32973,Gunjariya Chhatrasinh Shankarbhai
+Gujarat,64,Dhrangadhra,2017,Parsotam Ukabhai Sabariya,Indian National Congress,97135,13916,Sonagra Jerambhai Dhanjibhai
+Gujarat,65,Morbi,2022,Amrutiya Kantilal Shivlal,Bharatiya Janata Party,114538,62079,Patel Jayantilal Jerajbhai
+Gujarat,65,Morbi,2017,Brijesh Merja,Indian National Congress,89396,3419,Amrutiya Kantilal Shivlal
+Gujarat,66,Tankara,2022,Durlabhjibhai Harakhjibhai Dethariya,Bharatiya Janata Party,83274,10256,Kagathara Lalitbhai
+Gujarat,66,Tankara,2017,Kagathara Lalitbhai,Indian National Congress,94090,29770,Raghavajibhai Jivarajbhai Gadara
+Gujarat,67,Wankaner,2022,Jitendra Kantilal Somani (Jitu Somani),Bharatiya Janata Party,80680,19956,Mahmadjavid Abdulmutlib Pirzada
+Gujarat,67,Wankaner,2017,Pirzada Mahamadjavid Abdulmutalib,Indian National Congress,72588,1361,Jitendra Kantilal Somani (Jitu Somani)
+Gujarat,68,Rajkot East,2022,Uday Kangad,Bharatiya Janata Party,86194,28635,Indranil Rajguru
+Gujarat,68,Rajkot East,2017,Arvind Raiyani,Bharatiya Janata Party,93087,22782,Mitul Donga
+Gujarat,69,Rajkot West,2022,Dr. Darshita Shah,Bharatiya Janata Party,138687,105975,Kalariya Mansukhbhai Jadavbhai
+Gujarat,69,Rajkot West,2017,Vijay Rupani,Bharatiya Janata Party,131586,53755,Indranil Rajguru
+Gujarat,70,Rajkot South,2022,Rameshbhai Virjibhai Tilala,Bharatiya Janata Party,101734,78864,Shivlal Barasia
+Gujarat,70,Rajkot South,2017,Govindbhai Patel,Bharatiya Janata Party,98951,47121,Dr. Dinesh Chovatiya
+Gujarat,71,Rajkot Rural,2022,Bhanuben Manoharbhai Babariya,Bharatiya Janata Party,119695,48494,Vashrambhai Sagathiya
+Gujarat,71,Rajkot Rural,2017,Lakhabhai Sagathiya,Bharatiya Janata Party,92114,2179,Vashrambhai Alabhai Sagathiya
+Gujarat,72,Jasdan,2022,Kunvarjibhai Mohanbhai Bavaliya,Bharatiya Janata Party,63808,16172,Tejasbhai Bhikhabhai Gajipara
+Gujarat,72,Jasdan,2017,Bavaliya Kunvarjibhai Mohanbhai,Indian National Congress,84321,9277,Dr. Bharat Khodabhai Boghara
+Gujarat,73,Gondal,2022,Geetaba Jayrajsinh Jadeja,Bharatiya Janata Party,86062,43313,Desai Yatish Govindlal
+Gujarat,73,Gondal,2017,Jadeja Geetaba Jayrajsinh,Bharatiya Janata Party,70506,15397,Khatariya Arjunbhai Ghanshyambhai
+Gujarat,74,Jetpur (Rajkot),2022,Jayeshbhai Vitthalbhai Radadiya,Bharatiya Janata Party,106471,76926,Rohitbhai Vinubhai Bhuva
+Gujarat,74,Jetpur (Rajkot),2017,Radadiya Jayeshbhai Vitthalbhai,Bharatiya Janata Party,98948,25581,Ambaliya Ravibhai Jamanadas
+Gujarat,75,Dhoraji,2022,Dr. Mahendrabhai Padalia,Bharatiya Janata Party,66430,12248,Lalit Vasoya
+Gujarat,75,Dhoraji,2017,Lalit Vasoya,Indian National Congress,85070,25085,Patel Haribhai
+Gujarat,76,Kalavad,2022,Chavda Meghjibhai Amarabhai,Bharatiya Janata Party,59292,15850,Dr. Jignesh Solanki
+Gujarat,76,Kalavad,2017,Musadiya Pravinbhai Narashibhai,Indian National Congress,78085,32951,Ghaiyada Muljibhai Dayabhai
+Gujarat,77,Jamnagar Rural,2022,Patel Raghavjibhai Hansrajbhai,Bharatiya Janata Party,79439,47500,Prakash Dhirubhai Donga
+Gujarat,77,Jamnagar Rural,2017,Dharaviya Vallabhbhai Veljibhai,Indian National Congress,70750,6397,Patel Raghavjibhai Hansarajbhai
+Gujarat,78,Jamnagar North,2022,Rivasinh Hardevsinh Solanki (Rivaba Ravindrasinh Jadeja),Bharatiya Janata Party,88835,53570,Karshanbhai Karmur (Ahir Karshanbhai Parbatbhai Karmur)
+Gujarat,78,Jamnagar North,2017,Jadeja Dharmendrasinh Merubha (Hakubha),Bharatiya Janata Party,84327,40963,Ahir Jivanbhai Karubhai Kumbharvadiya
+Gujarat,79,Jamnagar South,2022,Akbari Divyeshbhai Ranchhodbhai,Bharatiya Janata Party,86492,62697,Kathiriya Manojbhai Gordhanbhai
+Gujarat,79,Jamnagar South,2017,Ranchhodbhai Chanabhai Faldu (R.C. Faldu),Bharatiya Janata Party,71718,16349,Ashok Lal
+Gujarat,80,Jamjodhpur,2022,Ahir Hemantbhai Hardasbhai,Aam Aadmi Party,71397,10403,Chimanbhai Sapariya
+Gujarat,80,Jamjodhpur,2017,Kalariya Chiragbhai Rameshbhai,Indian National Congress,64212,2518,Chimanbhai Dharamshibhai Sapariya
+Gujarat,81,Khambhalia,2022,Ayar Mulubhai Hardasbhai Bera,Bharatiya Janata Party,77834,18745,Isudan Gadhvi
+Gujarat,81,Khambhalia,2017,Ahir Vikrambhai Arjanbhai Madam,Indian National Congress,79779,11046,Kalubhai Naranbhai Chavda
+Gujarat,82,Dwarka,2022,Pabubha Virambha Manek,Bharatiya Janata Party,74018,5327,Ahir Mulubhai Ranmalbhai Kandoriya
+Gujarat,82,Dwarka,2017,Pabubha Virambha Manek,Bharatiya Janata Party,73431,5739,Ahir Meraman Markhi
+Gujarat,83,Porbandar,2024,Arjun Modhwadia,Bharatiya Janata Party (by-election),,,
+Gujarat,83,Porbandar,2022,Arjunbhai Devabhai Modhwadia,Indian National Congress,82056,8181,Babubhai Bhimabhai Bokhiriya
+Gujarat,83,Porbandar,2017,Babubhai Bhimabhai Bokhiriya,Bharatiya Janata Party,72430,1855,Arjunbhai Devabhai Modhvadiya
+Gujarat,84,Kutiyana,2022,Kandhalbhai Sarmanbhai Jadeja,Samajwadi Party,60744,26712,Dheliben Maldebhai Odedara
+Gujarat,84,Kutiyana,2017,Jadeja Kandhalbhai Sarmanbhai,Nationalist Congress Party,59406,23709,Odedra Lakhamanbhai Bhimabhai
+Gujarat,85,Manavadar,2024,Arvindbhai Ladani,Bharatiya Janata Party (by-election),,,
+Gujarat,85,Manavadar,2022,Arvindbhai Jinabhai Ladani,Indian National Congress,64690,3453,Jawaharbhai Pethaljibhai Chavda
+Gujarat,85,Manavadar,2017,Chavda Jawaharbhai Pethaljibhai,Indian National Congress,88570,29763,Nitinkumar (Tinubhai) Valjibhai Fadadu
+Gujarat,86,Junagadh,2022,Sanjay Sukhabhai Koradia,Bharatiya Janata Party,84616,40256,Joshi Bhikhabhai Galabhai
+Gujarat,86,Junagadh,2017,Joshi Bhikhabhai Galabhai,Indian National Congress,76850,6084,Mashru Mahendrabhai Liladharbhai
+Gujarat,87,Visavadar,2025,Gopal Italia,Aam Aadmi Party (by-election),,,
+Gujarat,87,Visavadar,2022,Bhupendrabhai Gandubhai Bhayani,Aam Aadmi Party,66210,7063,Harshadkumar Madhavjibhai Ribadiya
+Gujarat,87,Visavadar,2017,Ribadiya Harshadkumar Madhavajibhai,Indian National Congress,81882,23101,Patel Kirit Balubhai
+Gujarat,88,Keshod,2022,Devabhai Punjabhai Malam,Bharatiya Janata Party,55802,4208,Hirabhai Arjanbhai Jotva
+Gujarat,88,Keshod,2017,Devabhai Punjabhai Malam,Bharatiya Janata Party,71425,10806,Jayeshkumar Valjibhai Ladani
+Gujarat,89,Mangrol (Junagadh),2022,Kargatiya Bhagvanjibhai Lakhabhai,Bharatiya Janata Party,60896,22501,Babubhai Kalabhai Vaja
+Gujarat,89,Mangrol (Junagadh),2017,Vaja Babubhai Kalabhai,Indian National Congress,71654,13914,Kargatiya Bhagvanjibhai Lakhabhai
+Gujarat,90,Somnath,2022,Chudasama Vimalbhai Kanabhai,Indian National Congress,73819,922,Mansinghbhai Meramanbhai Parmar
+Gujarat,90,Somnath,2017,Chudasama Vimalbhai Kanabhai,Indian National Congress,94914,20450,Jashabhai Bhanabhai Barad
+Gujarat,91,Talala,2022,Bhagabhai Dhanabhai Barad,Bharatiya Janata Party,64788,20055,Solanki Devendrabhai Kanjibhai
+Gujarat,91,Talala,2017,Ahir Bhagabhai Dhanabhai Barad,Indian National Congress,85897,31730,Parmar Govindbhai Varjangbhai
+Gujarat,92,Kodinar,2022,Pradyuman Ganubhai Vaja,Bharatiya Janata Party,77794,19386,Makvana Maheshbhai Jethabhai
+Gujarat,92,Kodinar,2017,Mohanlal Malabhai Vala,Indian National Congress,72408,14535,Vadher Rambhai Mepabhai
+Gujarat,93,Una,2022,Kalubhai Chanabhai Rathod,Bharatiya Janata Party,95860,43526,Vansh Punjabhai Bhimabhai
+Gujarat,93,Una,2017,Vansh Punjabhai Bhimabhai,Indian National Congress,72775,4928,Haribhai Boghabhai Solanki
+Gujarat,94,Dhari,2022,Kakadiya Jaysukhbhai Vallabhbhai (Kakadiya J.V.),Bharatiya Janata Party,46466,8717,Satasiya Kantibhai Shambhubhai
+Gujarat,94,Dhari,2017,J V Kakadiya,Indian National Congress,66644,15336,Dilip Sanghani
+Gujarat,95,Amreli,2022,Kaushik Kantibhai Vekariya,Bharatiya Janata Party,89034,46657,Dhanani Pareshkumar Dhirajlal
+Gujarat,95,Amreli,2017,Paresh Dhanani,Indian National Congress,87032,12029,Bavkubhai Undhad
+Gujarat,96,Lathi,2022,Janakbhai Talaviya,Bharatiya Janata Party,64866,29274,Virjibhai Thummar
+Gujarat,96,Lathi,2017,Virajibhai Thummar,Indian National Congress,64743,9343,Gopalbhai (Chamardi)
+Gujarat,97,Savarkundla,2022,Kaswala Mahesh,Bharatiya Janata Party,63757,3492,Pratap Dudhat
+Gujarat,97,Savarkundla,2017,Pratap Dudhat,Indian National Congress,66366,8531,Kamlesh Rasikbhai Kanani
+Gujarat,98,Rajula,2022,Hirabhai Odhavjibhai Solanki,Bharatiya Janata Party,78482,10463,Ambarishkumar Jivabhai Der
+Gujarat,98,Rajula,2017,Der Amarishbhai Jivabhai,Indian National Congress,83818,12719,Solanki Hirabhai Odhavjibhai
+Gujarat,99,Mahuva (Bhavnagar),2022,Gohil Shivabhai Jerambhai,Bharatiya Janata Party,86463,30472,Dr. Kanubhai V. Kalsaria
+Gujarat,99,Mahuva (Bhavnagar),2017,Makwana Raghavbhai Chondabhai,Bharatiya Janata Party,44410,5009,Dr. Kanubhai V. Kalsaria
+Gujarat,100,Talaja,2022,Gautambhai Gopabhai Chauhan,Bharatiya Janata Party,90255,43306,Kanubhai Mathurambhai Baraiya (Kanubhai Baraiya)
+Gujarat,100,Talaja,2017,Kanubhai Mathurambhai Baraiya,Indian National Congress,66862,1779,Chauhan Gautambhai Gopabhai
+Gujarat,101,Gariadhar,2022,Sudhirbhai Vaghani (Sudhir Vaghani),Aam Aadmi Party,60944,4819,Nakrani Keshubhai Hirjibhai
+Gujarat,101,Gariadhar,2017,Nakrani Keshubhai Hirjibhai,Bharatiya Janata Party,50635,1876,Kheni Pareshbhai Manjibhai
+Gujarat,102,Palitana,2022,Bhikhabhai Ravajibhai Baraiya,Bharatiya Janata Party,81568,27577,Rathod Pravinbhai Jinabhai
+Gujarat,102,Palitana,2017,Baraiya Bhikhabhai Ravajibhai,Bharatiya Janata Party,69479,14189,Rathod Pravinbhai Jinabhai
+Gujarat,103,Bhavnagar Rural,2022,Parshottambhai O. Solanki,Bharatiya Janata Party,116034,73484,Gohil Revatsinh Batukbha(Hoidad)
+Gujarat,103,Bhavnagar Rural,2017,Parsottambhai Odhavjibhai Solanki,Bharatiya Janata Party,89555,30993,Kantibhai Tapubhai Chauhan
+Gujarat,104,Bhavnagar East,2022,Sejalben Rajivkumar Pandya,Bharatiya Janata Party,98707,62554,Baldev Mavjibhai Solanki
+Gujarat,104,Bhavnagar East,2017,Dave Vibhavari,Bharatiya Janata Party,87323,22442,Rathod Nitaben Babubhai
+Gujarat,105,Bhavnagar West,2022,Jitendrabhai Savajibhai Vaghani (Jitu Vaghani),Bharatiya Janata Party,85188,41922,Kishorsinh Kumbhajibhai Gohil (K. K. Gohil)
+Gujarat,105,Bhavnagar West,2017,Jitendrabhai Savajibhai Vaghani (Jitu Vaghani),Bharatiya Janata Party,83701,27185,Gohil Dilipsinh Ajitsinh
+Gujarat,106,Gadhada,2022,Mahant Shambhunath Tundiya,Bharatiya Janata Party,64386,26694,Parmar Rameshbhai Parbhubhai
+Gujarat,106,Gadhada,2017,Maru Pravinbhai Tidabhai,Indian National Congress,69457,9424,Atmaram Makanbhai Parmar
+Gujarat,107,Botad,2022,Makwana Umeshbhai Naranbhai,Aam Aadmi Party,80581,2779,Ghanshyambhai Pragjibhai Virani
+Gujarat,107,Botad,2017,Saurabh Patel (Dalal),Bharatiya Janata Party,79623,906,Kalathiya Dhirajlal Madhavjibhai (D.M. Patel)
+Gujarat,108,Khambhat,2024,Chirag Patel,Bharatiya Janata Party (by-election),,,
+Gujarat,108,Khambhat,2022,Chiragkumar Arvindbhai Patel,Indian National Congress,69069,3711,Maheshkumar Kanaiyalal Raval (Mayur Raval)
+Gujarat,108,Khambhat,2017,Maheshkumar Kanaiyalal Raval (Mayur Raval),Bharatiya Janata Party,71459,2318,Patel Khushmanbhai Shantilal
+Gujarat,109,Borsad,2022,Solanki Ramanbhai Bhikhabhai,Bharatiya Janata Party,91772,11165,Parmar Rajendrasinh Dhirsinh
+Gujarat,109,Borsad,2017,Parmar Rajendrasinh Dhirsinh,Indian National Congress,86254,11468,Ramanbhai Bhikhabhai Solanki
+Gujarat,110,Anklav,2022,Amit Chavda,Indian National Congress,81512,2729,Gulabsinh Ratansinh Padhiyar
+Gujarat,110,Anklav,2017,Amit Chavda,Indian National Congress,90603,33629,Hansakuvarba Janaksinh Raj
+Gujarat,111,Umreth,2026,Harshad Parmar,Bharatiya Janata Party (by-election),,,
+Gujarat,111,Umreth,2022,Govindbhai Raijibhai Parmar,Bharatiya Janata Party,95639,26717,Jayant Patel(Boskey)
+Gujarat,111,Umreth,2017,Govindbhai Raijibhai Parmar,Bharatiya Janata Party,68326,1883,Kapilaben Gopalsinh Chavda
+Gujarat,112,Anand,2022,Yogesh R. Patel (Bapji),Bharatiya Janata Party,111859,41623,Kantibhai Sodha Parmar (Bhagat)
+Gujarat,112,Anand,2017,Kantibhai Sodhaparmar (Bhagat),Indian National Congress,98168,5286,Yogesh Patel (Bapaji)
+Gujarat,113,Petlad,2022,Kamleshbhai Rameshbhai Patel (Master),Bharatiya Janata Party,89166,17954,Dr. Prakash Budhabhai Parmar (Doctor)
+Gujarat,113,Petlad,2017,Niranjan Patel,Indian National Congress,81127,10644,Chandrakant Dahyabhai Patel (C.D. Patel)
+Gujarat,114,Sojitra,2022,Patel Vipulkumar Vinubhai,Bharatiya Janata Party,87300,29519,Poonambhai Madhabhai Parmar
+Gujarat,114,Sojitra,2017,Punambhai Madhabhai Parmar,Indian National Congress,72423,2388,Patel Vipulkumar Vinubhai
+Gujarat,115,Matar,2022,Kalpeshbhai Ashabhai Parmar,Bharatiya Janata Party,84295,15851,Sanjaybhai Haribhai Patel
+Gujarat,115,Matar,2017,Kesarisinh Jesangbhai Solanki,Bharatiya Janata Party,81509,2406,Patel Sanjaybhai Haribhai
+Gujarat,116,Nadiad,2022,Desai Pankajbhai Vinubhai (Gotiyo),Bharatiya Janata Party,104369,53871,Dhruval Patel
+Gujarat,116,Nadiad,2017,Desai Pankajbhai Vinubhai(Gotiyo),Bharatiya Janata Party,90221,20838,Jitendra Suryakantbhai Patel (Azad)
+Gujarat,117,Mehmedabad,2022,Arjunsinh Udesinh Chauhan,Bharatiya Janata Party,108541,45604,Juvansinh Gandabhai Chauhan
+Gujarat,117,Mehmedabad,2017,Chauhan Arjunsinh Udesinh,Bharatiya Janata Party,88913,20918,Gautambhai Ravjibhai Chauhan
+Gujarat,118,Mahudha,2022,Sanjaysinh Vijaysinh Mahida,Bharatiya Janata Party,91900,25689,Indrajitsinh Natvarsinh Parmar
+Gujarat,118,Mahudha,2017,Indrajitsinh Natvarsinh Parmar,Indian National Congress,78006,13601,Bharatsinh Raysingbhai Parmar
+Gujarat,119,Thasra,2022,Yogendrasinh Parmar (Bakabhai),Bharatiya Janata Party,121348,61919,Parmar Kantibhai Shabhaibhai
+Gujarat,119,Thasra,2017,Kantibhai Shabhaibhai Parmar,Indian National Congress,87567,7028,Ramsinh Parmar
+Gujarat,120,Kapadvanj,2022,Zala Rajeshkumar Maganbhai,Bharatiya Janata Party,112036,31878,Kalabhai Raijibhai Dabhi
+Gujarat,120,Kapadvanj,2017,Dabhi Kalabhai Raijibhai,Indian National Congress,85195,27226,Dabhi Kanubhai Bhulabhai
+Gujarat,121,Balasinor,2022,Mansinh Kohyabhai Chauhan,Bharatiya Janata Party,92501,51422,Ajitsinh Parvatsinh Chauhan
+Gujarat,121,Balasinor,2017,Ajitsinh Parvatsinh Chauhan,Indian National Congress,84620,10602,Chauhan Mansinh Kohyabhai
+Gujarat,122,Lunawada,2022,Gulabsinh Somsinh Chauhan,Indian National Congress,72087,26620,Sevak Jigneshkumar Ambalal
+Gujarat,122,Lunawada,2017,Rathod Ratansinh Magansinh,Independent,55098,3200,Patel Manojkumar Rayajibhai
+Gujarat,123,Santrampur,2022,Dr. Kuberbhai Mansukhbhai Dindor,Bharatiya Janata Party,49964,15577,Gendalbhai Motibhai Damor
+Gujarat,123,Santrampur,2017,Dindor Kuberbhai Mansukhbhai,Bharatiya Janata Party,68362,6424,Damor Gendalbhai Motibhai
+Gujarat,124,Shehra,2022,Ahir(Bharvad) Jethabhai Ghelabhai,Bharatiya Janata Party,107775,47281,Khatubhai Gulabbhai Pagi
+Gujarat,124,Shehra,2017,Ahir(Bharwad) Jethabhai Ghelabhai,Bharatiya Janata Party,100383,41069,Chauhan Dushyantsinh Narvatsinh
+Gujarat,125,Morva Hadaf,2022,Suthar Nimishaben Manharsinh,Bharatiya Janata Party,81897,48877,Bhanabhai Mansukhbhai Damor
+Gujarat,125,Morva Hadaf,2017,Khant Bhupendrasinh Vechatbhai,Independent,58513,4366,Dindor Vikramsinh Ramsinh
+Gujarat,126,Godhra,2022,C.K. Raulji,Bharatiya Janata Party,96223,35198,Rashmitaben Dushyantsinh Chauhan
+Gujarat,126,Godhra,2017,C. K. Raulji,Bharatiya Janata Party,75149,258,Parmar Rajendrasinh Balvantsinh (Lalabhai)
+Gujarat,127,Kalol (Panch Mahals),2022,Fatesinh Vakhatsinh Chauhan,Bharatiya Janata Party,141686,115679,Prabhatsinh Pratapsinh Chauhan
+Gujarat,127,Kalol (Panch Mahals),2017,Chauhan Sumanben Pravinsinh,Bharatiya Janata Party,103028,49277,Parmar Pradhyumansinh Vijaysinh (Panchmahal Zeroxwala)
+Gujarat,128,Halol,2022,Jaydrathsinhji Parmar,Bharatiya Janata Party,100753,42705,Ramchandra Baria
+Gujarat,128,Halol,2017,Jaydrathsinhji Parmar,Bharatiya Janata Party,115457,57034,Udesinh Baria
+Gujarat,129,Fatepura,2022,Katara Rameshbhai Bhurabhai,Bharatiya Janata Party,59581,19531,Govindbhai Dalabhai Parmar
+Gujarat,129,Fatepura,2017,Katara Rameshbhai Bhurabhai,Bharatiya Janata Party,60250,2711,Machhar Raghubhai Ditabhai
+Gujarat,130,Jhalod,2022,Maheshbhai Somjibhai Bhuriya,Bharatiya Janata Party,82745,35222,Anilbhai Somabhai Garasiya
+Gujarat,130,Jhalod,2017,Katara Bhaveshbhai Babubhai,Indian National Congress,86077,25410,Bhuriya Maheshbhai Somjibhai
+Gujarat,131,Limkheda,2022,Bhabhor Shaileshbhai Sumanbhai,Bharatiya Janata Party,69417,3663,Baria Nareshbhai Punabhai
+Gujarat,131,Limkheda,2017,Bhabhor Shaileshbhai Sumanbhai,Bharatiya Janata Party,74078,19314,Tadvi Maheshbhai Ratansing
+Gujarat,132,Dahod,2022,Kanaiyalal Bachubhai Kishori,Bharatiya Janata Party,72660,29350,Harshadbhai Valchandbhai Ninama
+Gujarat,132,Dahod,2017,Panada Vajesingbhai Parsingbhai,Indian National Congress,79850,15503,Kishori Kanaiyalal Bachubhai
+Gujarat,133,Garbada,2022,Bhabhor Mahendrabhai Rameshbhai,Bharatiya Janata Party,62427,27825,Chandrikaben Chhaganbhai Bariya
+Gujarat,133,Garbada,2017,Bariya Chandrikaben Chhaganbhai,Indian National Congress,64280,16128,Bhabhor Mahendrabhai Rameshbhai
+Gujarat,134,Devgadhbaria,2022,Khabad Bachubhai Maganbhai,Bharatiya Janata Party,113527,44201,Vakhala Bharatsinh Pratapbhai
+Gujarat,134,Devgadhbaria,2017,Khabad Bachubhai Maganbhai,Bharatiya Janata Party,103873,45694,Vakhala Bharatsinh Pratapbhai
+Gujarat,135,Savli,2022,Inamdar Ketanbhai Mahendrabhai,Bharatiya Janata Party,102004,36926,Kuldipsinh Udesinh Raulji(Vakil)
+Gujarat,135,Savli,2017,Inamdar Ketanbhai Mahendrabhai,Bharatiya Janata Party,97646,41633,Brahmbhatt Sagar Prakash Koko
+Gujarat,136,Vaghodia,2024,Dharmendrasinh Vaghela,Bharatiya Janata Party (by-election),,,
+Gujarat,136,Vaghodia,2022,Dharmendrasinh Ranubha Vaghela (Bapu),Independent,77905,14006,Ashvinbhai Natvarbhai Patel (Kaka)
+Gujarat,136,Vaghodia,2017,Shrivastav Madhubhai Babubhai,Bharatiya Janata Party,62913,10271,Vaghela Dharmendrasingh Ranubha (Bapu)
+Gujarat,137,Chhota Udaipur,2022,Rajendrasinh Mohansinh Rathva,Bharatiya Janata Party,75129,29450,Rathwa Sangramsinh Naranbhai
+Gujarat,137,Chhota Udaipur,2017,Mohansinh Chhotubhai Rathava,Indian National Congress,75141,1093,Jashubhai Bhilubhai Rathwa
+Gujarat,138,Jetpur (Chhotaudepur),2022,Rathwa Jayantibhai Savjibhai,Bharatiya Janata Party,86041,37779,Rathwa Radhikaben Amarsinghbhai
+Gujarat,138,Jetpur (Chhotaudepur),2017,Rathva Sukhrambhai Hariyabhai,Indian National Congress,77701,3052,Rathva Jayantibhai Savajibhai
+Gujarat,139,Sankheda,2022,Abhesinh Motibhai Tadvi,Bharatiya Janata Party,99387,30674,Dhirubhai Chunilal Bhil
+Gujarat,139,Sankheda,2017,Abhesinh Motibhai Tadvi,Bharatiya Janata Party,90669,13088,Bhil Dhirubhai Chunilal
+Gujarat,140,Dabhoi,2022,Shaileshbhai Kanaiyalal Mehta (Shailesh Sotta),Bharatiya Janata Party,88846,20476,Balkrishnabhai Naranbhai Patel (Dholar)
+Gujarat,140,Dabhoi,2017,Mehta Shaileshbhai Kanaiyalal (Shailesh Sotta),Bharatiya Janata Party,77945,2839,Patel Siddharth Chimanbhai
+Gujarat,141,Vadodara City,2022,Manisha Vakil,Bharatiya Janata Party,130705,98597,Gunvantray Parmar
+Gujarat,141,Vadodara City,2017,Manisha Vakil,Bharatiya Janata Party,116367,52383,Anil Parmar
+Gujarat,142,Sayajigunj,2022,Keyur Narayandas Rokadia,Bharatiya Janata Party,122066,84013,Ami Ravat
+Gujarat,142,Sayajigunj,2017,Jitendra Ratilal Sukhadia (Jitubhai),Bharatiya Janata Party,99957,59132,Narendra Ravat
+Gujarat,143,Akota,2022,Chaitanya Makarandbhai Desai,Bharatiya Janata Party,113312,77753,Rutvij Dilipbhai Joshi
+Gujarat,143,Akota,2017,Seemaben Akshaykumar Mohile,Bharatiya Janata Party,109244,57139,Ranjit Sharadchandra Chavan
+Gujarat,144,Raopura,2022,Balkrushna Khanderao Shukla (Balu Shukla),Bharatiya Janata Party,119301,81035,Patel Sanjaybhai Ishwarbhai Sp(Sanjay Patel)
+Gujarat,144,Raopura,2017,"Rajendra Trivedi ""Rajubhai Vakil""",Bharatiya Janata Party,107225,36696,"Chandrakant R. Shrivastav ""Bhatthubhai"""
+Gujarat,145,Manjalpur,2026,Satish Patel,Bharatiya Janata Party (by-election),,,
+Gujarat,145,Manjalpur,2022,Yogeshbhai Narandas Patel,Bharatiya Janata Party,120133,100754,Dr. Tashveen Singh
+Gujarat,145,Manjalpur,2017,Yogesh Patel,Bharatiya Janata Party,105036,56362,Chirag Hanskumar Zaveri (Chirag Zaveri )
+Gujarat,146,Padra,2022,Chaitanyasinh Pratapsinh Zala,Bharatiya Janata Party,66226,6178,Jashpalsinh Mahendrasinh Padhiyar
+Gujarat,146,Padra,2017,Thakor Jashpalsinh Mahendrasinh (Padhiyar),Indian National Congress,92998,19027,Patel Dineshbhai Balubhai (Dinumama)
+Gujarat,147,Karjan,2022,Akshaykumar Ishvarbhai Patel,Bharatiya Janata Party,83748,26306,Priteshkumar Janakbhai Patel (Pintu Patel Vemardi)
+Gujarat,147,Karjan,2017,Akshay Kumar Iswarbhai Patel,Indian National Congress,74087,3564,Satishbhai Motibhai Patel
+Gujarat,148,Nandod,2022,Dr. Darshna Chandubhai Deshmukh(Vasava),Bharatiya Janata Party,70543,28202,Hareshbhai Jayantibhai Vasava
+Gujarat,148,Nandod,2017,Vasava Premsinhbhai Devjibhai,Indian National Congress,81849,6329,Tadvi Shabdasharan Bhailalbhai
+Gujarat,149,Dediapada,2022,Chaitarbhai Damjibhai Vasava,Aam Aadmi Party,103433,40282,Hiteshkumar Devjibhai Vasava
+Gujarat,149,Dediapada,2017,Vasava Maheshbhai Chhotubhai,Bharatiya Tribal Party,83026,21751,Vasava Motilal Puniyabhai
+Gujarat,150,Jambusar,2022,D.K. Swami,Bharatiya Janata Party,91533,27380,Sanjaybhai Jesangbhai Solanki
+Gujarat,150,Jambusar,2017,Sanjaybhai Jesangbhai Solanki,Indian National Congress,73216,6412,Chhatrasinhji Poojabhai Mori
+Gujarat,151,Vagra,2022,Arunsinh Ajitsinh Rana,Bharatiya Janata Party,83036,13452,Suleman Patel
+Gujarat,151,Vagra,2017,Arunsinh Ajitsinh Rana,Bharatiya Janata Party,72331,2628,Patel Sulemanbhai Musabhai
+Gujarat,152,Jhagadia,2022,Riteshkumar Ramanbhai Vasava (Kalabhai),Bharatiya Janata Party,89933,23500,Chhotubhai Amarsinh Vasava
+Gujarat,152,Jhagadia,2017,Vasava Chhotubhai Amarsinh,Bharatiya Tribal Party,113854,48948,Ravjibhai Ishvarbhai Vasava
+Gujarat,153,Bharuch,2022,Rameshbhai Narandas Mistry,Bharatiya Janata Party,108655,64473,Jaykantbhai Bahecharbhai Patel
+Gujarat,153,Bharuch,2017,Patel Dushyantbhai Rajneekant,Bharatiya Janata Party,99699,33099,Patel Jayeshbhai Ambalal
+Gujarat,154,Ankleshwar,2022,Ishwarsinh Thakorbhai Patel,Bharatiya Janata Party,96405,40441,Vijaysinh Thakorbhai Patel (Vallabhdas)
+Gujarat,154,Ankleshwar,2017,Ishwarsinh Thakorbhai Patel,Bharatiya Janata Party,99050,46912,Anilkumar Chhitubhai Bhagat
+Gujarat,155,Olpad,2022,Mukeshbhai Zinabhai Patel,Bharatiya Janata Party,172424,115136,Darshankumar Amrutlal Nayak
+Gujarat,155,Olpad,2017,Patel Mukeshbhai Zinabhai,Bharatiya Janata Party,147828,61578,Bakrola Yogendrasinh Chandrasinh
+Gujarat,156,Mangrol (Surat),2022,Ganpatsinh Vestabhai Vasava,Bharatiya Janata Party,93669,51423,Snehalkumar Ramsing Vasava
+Gujarat,156,Mangrol (Surat),2017,Vasava Ganpatsinh Vestabhai,Bharatiya Janata Party,91114,40799,Vasava Nansingbhai Nandariabhai
+Gujarat,157,Mandvi (Surat),2022,Kunvarjibhai Narsinhbhai Halpati,Bharatiya Janata Party,74502,18109,Anandbhai Mohanbhai Chaudhari
+Gujarat,157,Mandvi (Surat),2017,Chaudhari Anandbhai Mohanbhai,Indian National Congress,96483,50776,Pravinbhai Merjibhai Chaudhari
+Gujarat,158,Kamrej,2022,Praful Pansheriya,Bharatiya Janata Party,185585,74697,Ram Dhaduk
+Gujarat,158,Kamrej,2017,V.D. Zalavadiya,Bharatiya Janata Party,147371,28191,Ashok (Jiravala)
+Gujarat,159,Surat East,2022,Arvind Shantilal Rana,Bharatiya Janata Party,73142,14017,Aslam Firozbhai Cyclewala
+Gujarat,159,Surat East,2017,Arvind Shantilal Rana,Bharatiya Janata Party,72638,13347,Bharucha Nitinkumar Thakordas
+Gujarat,160,Surat North,2022,Kantibhai Himmatbhai Balar,Bharatiya Janata Party,57117,34293,Mahendra Navadiya
+Gujarat,160,Surat North,2017,Balar Kantibhai Himmatbhai,Bharatiya Janata Party,58788,20022,Kachhadiya Dineshbhai Manubhai
+Gujarat,161,Varachha Road,2022,Kishor Kanani (Kumar),Bharatiya Janata Party,67206,16834,Alpesh Kathiriya
+Gujarat,161,Varachha Road,2017,Kishor Kanani (Kumar),Bharatiya Janata Party,68472,13998,Gajera Dhirubhai Haribhai
+Gujarat,162,Karanj,2022,Pravinbhai Manjibhai Ghoghari,Bharatiya Janata Party,60493,35974,Manoj Sorathiya
+Gujarat,162,Karanj,2017,Ghoghari Pravinbhai Manjibhai,Bharatiya Janata Party,58673,35598,Bhumbhaliya Bhaveshbhai Govindbhai (Advocate)
+Gujarat,163,Limbayat,2022,Sangitaben Rajendra Patil,Bharatiya Janata Party,95696,58009,Pankajbhai Tayade
+Gujarat,163,Limbayat,2017,Patil Sangitaben Rajendrabhai,Bharatiya Janata Party,93585,31951,Dr. Ravindra Suklal Patil
+Gujarat,164,Udhna,2022,Manubhai M. Patel (Fogwa),Bharatiya Janata Party,93999,69896,Dhansukhbhai Bhagvatiprasad Rajput
+Gujarat,164,Udhna,2017,Patel Vivek Narottambhai,Bharatiya Janata Party,87884,42528,Patel Satishbhai Champakbhai
+Gujarat,165,Majura,2022,Harsh Ramesh Sanghvi,Bharatiya Janata Party,133335,116675,P V S Sarma
+Gujarat,165,Majura,2017,Harsh Rameshkumar Sanghavi,Bharatiya Janata Party,116741,85827,Kothari Ashok Mohanlal
+Gujarat,166,Katargam,2022,Vinodbhai Amarshibhai Moradiya,Bharatiya Janata Party,120505,64627,Gopal Italia
+Gujarat,166,Katargam,2017,Vinodbhai Amarshibhai Moradiya (Vinubhai Ningala),Bharatiya Janata Party,125387,79230,Jignesh Jivani (Mevasa)
+Gujarat,167,Surat West,2022,Purnesh Modi,Bharatiya Janata Party,122981,104312,Sanjay R. Shah (Patva)
+Gujarat,167,Surat West,2017,Purnesh Modi,Bharatiya Janata Party,111615,77882,Patel Iqbal Daud
+Gujarat,168,Choryasi,2022,Sandip Desai,Bharatiya Janata Party,236033,186418,Prakashbhai Vinodbhai Contractor
+Gujarat,168,Choryasi,2017,Patel Zankhana Hiteshkumar,Bharatiya Janata Party,173882,110819,Patel Yogesh Bhagwan
+Gujarat,169,Bardoli,2022,Ishvarbhai Alias Anilbhai Ramanbhai Parmar,Bharatiya Janata Party,118527,89948,Pannaben Anilbhai Patel
+Gujarat,169,Bardoli,2017,Ishwarbhai (Anil) Ramanbhai Parmar,Bharatiya Janata Party,94774,34854,Tarunkumar Jagubhai Vaghela
+Gujarat,170,Mahuva (Surat),2022,Mohanbhai Dhanjibhai Dhodiya,Bharatiya Janata Party,81383,31508,Garasiya Hemangini Dipakkumar
+Gujarat,170,Mahuva (Surat),2017,Dhodiya Mohanbhai Dhanjibhai,Bharatiya Janata Party,82607,6433,Chaudhari Dr. Tusharbhai Amarsinhbhai
+Gujarat,171,Vyara,2022,Kokani Mohanbhai Dhedabhai,Bharatiya Janata Party,69633,22120,Bipinchandra Khushalbhai Chaudhari
+Gujarat,171,Vyara,2017,Gamit Punabhai Dhedabhai,Indian National Congress,88576,24414,Chaudhari Arvindbhai Rumsibhai
+Gujarat,172,Nizar,2022,Dr. Jayrambhai Chemabhai Gamit,Bharatiya Janata Party,97461,23160,Sunilbhai Ratanjibhai Gamit
+Gujarat,172,Nizar,2017,Sunilbhai Ratanjibhai Gamit,Indian National Congress,106234,23129,Kantilalbhai Reshmabhai Gamit
+Gujarat,173,Dangs,2022,Vijaybhai Rameshbhai Patel,Bharatiya Janata Party,62533,19674,Patel Mukeshbhai Chandarbhai
+Gujarat,173,Dangs,2017,Gavit Mangalbhai Gangajibhai,Indian National Congress,57820,768,Patel Vijaybhai Rameshbhai
+Gujarat,174,Jalalpore,2022,R.C. Patel,Bharatiya Janata Party,106244,68699,Ranjit (Munnabhai) Panchal
+Gujarat,174,Jalalpore,2017,R.C. Patel,Bharatiya Janata Party,86411,25664,Parimal Nanubhai Patel
+Gujarat,175,Navsari,2022,Desai Rakesh Gunvantbhai,Bharatiya Janata Party,106875,72313,Dipak Barot
+Gujarat,175,Navsari,2017,Piyushbhai Dinkerbhai Desai,Bharatiya Janata Party,100060,46095,Bhavnaben Anilbhai Patel
+Gujarat,176,Gandevi,2022,Nareshbhai Maganbhai Patel,Bharatiya Janata Party,131116,93166,Ashokbhai Lallubhai Patel (Karate)
+Gujarat,176,Gandevi,2017,Patel Nareshbhai Maganbhai,Bharatiya Janata Party,124010,57261,Sureshbhai Maganbhai Halpati
+Gujarat,177,Bansda,2022,Anantkumar Hasmukhbhai Patel,Indian National Congress,124477,35033,Piyushkumar Kantilal Patel
+Gujarat,177,Bansda,2017,Anantkumar Hasmukhbhai Patel,Indian National Congress,110756,18393,Mahla Ganpatbhai Ulukbhai
+Gujarat,178,Dharampur,2022,Arvind Chhotubhai Patel,Bharatiya Janata Party,83544,33327,Kamleshbhai Ghelabhai Patel
+Gujarat,178,Dharampur,2017,Arvind Chhotubhai Patel,Bharatiya Janata Party,94944,22246,Ishvarbhai Dhedabhai Patel
+Gujarat,179,Valsad,2022,Bharatbhai Kikubhai Patel,Bharatiya Janata Party,126323,103776,Rajeshbhai Mangubhai Patel
+Gujarat,179,Valsad,2017,Bharatbhai Kikubhai Patel,Bharatiya Janata Party,101736,43092,Tandel Narendrakumar Jagubhai
+Gujarat,180,Pardi,2022,Kanubhai Mohanlal Desai,Bharatiya Janata Party,121968,97164,Jayshreeben Patel
+Gujarat,180,Pardi,2017,Desai Kanubhai Mohanlal,Bharatiya Janata Party,98379,52086,Bharatbhai Mohanbhai Patel
+Gujarat,181,Kaprada,2022,Jitubhai Harjibhai Chaudhari,Bharatiya Janata Party,90999,32968,Vasantbhai Barjulbhai Patel
+Gujarat,181,Kaprada,2017,Chaudhari Jitubhai Harjibhai,Indian National Congress,93000,170,Raut Madhubhai Bapubhai
+Gujarat,182,Umbergaon,2022,Patkar Ramanlal Nanubhai,Bharatiya Janata Party,110088,64786,Nareshbhai Vajirbhai Vadvi
+Gujarat,182,Umbergaon,2017,Patkar Ramanlal Nanubhai,Bharatiya Janata Party,96004,41690,Patel Ashokbhai Mohnabhai

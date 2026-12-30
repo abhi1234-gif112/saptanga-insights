@@ -1,0 +1,925 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Madhya Pradesh,1,Sheopur,2023,Babu Jandel,Indian National Congress,96844,11130,Durgalal Vijay (Vakeel Saab)
+Madhya Pradesh,1,Sheopur,2018,Babu Jandel,Indian National Congress,98580,41710,Durga Lal Vijay (Vakil)
+Madhya Pradesh,1,Sheopur,2013,Durgalal Vijay,Bharatiya Janata Party,65211,16427,Babu Jandail
+Madhya Pradesh,1,Sheopur,2008,Brijraj Singh,Indian National Congress,39472,9452,Durgalal Vijay
+Madhya Pradesh,2,Vijaypur,2024,Mukesh Malhotra,Indian National Congress (by-election),,,
+Madhya Pradesh,2,Vijaypur,2023,Ramniwas Rawat,Indian National Congress,69646,18059,Baboo Lal Mewra
+Madhya Pradesh,2,Vijaypur,2018,Seetaram,Bharatiya Janata Party,63331,2840,Ramniwas Rawat
+Madhya Pradesh,2,Vijaypur,2013,Ramniwas Rawat,Indian National Congress,67358,2149,Sitaram Adiwashi
+Madhya Pradesh,2,Vijaypur,2008,Ramniwas Rawat,Indian National Congress,42705,3011,Sitaram Adiwasi
+Madhya Pradesh,3,Sabalgarh,2023,Smt. Sarla Vijendra Rawat,Bharatiya Janata Party,66787,9805,Baij Nath Kushwah
+Madhya Pradesh,3,Sabalgarh,2018,Baijnath Kushwah,Indian National Congress,54606,8737,Lal Singh Kewat
+Madhya Pradesh,3,Sabalgarh,2013,Meharban Singh Rawat,Bharatiya Janata Party,55950,22504,Suresh Chaudhary
+Madhya Pradesh,3,Sabalgarh,2008,Suresh Chowdhary,Indian National Congress,40015,9041,Meharwan Singh Rawat
+Madhya Pradesh,4,Joura,2023,Pankaj Upadhyay,Indian National Congress,89253,30281,Subedar Singh Sikarwar Rajoudha
+Madhya Pradesh,4,Joura,2018,Banavareelal Sharma (Japthap),Indian National Congress,56187,15173,Maneeram Dhakad
+Madhya Pradesh,4,Joura,2013,Subedar Singh,Bharatiya Janata Party,42421,2498,Banwari Lal
+Madhya Pradesh,4,Joura,2008,Maniram Dhakad,Bahujan Samaj Party,36485,8595,Brandavan Singh
+Madhya Pradesh,5,Sumawali,2023,Aidal Singh Kansana,Bharatiya Janata Party,72508,16008,Kuldeep Singh Sikarwar
+Madhya Pradesh,5,Sumawali,2018,Adal Singh Kansana,Indian National Congress,65455,13313,Ajab Singh Kushwah
+Madhya Pradesh,5,Sumawali,2013,Neetu Satyapal Singh,Bharatiya Janata Party,61557,14076,Ajab Singh Kushwah
+Madhya Pradesh,5,Sumawali,2008,Adal Singh Kansana,Indian National Congress,46490,9651,Ajab Singh Kushwah
+Madhya Pradesh,6,Morena,2023,Dinesh Gurjar,Indian National Congress,73695,19871,Raghuraj Singh Kansana
+Madhya Pradesh,6,Morena,2018,Raghuraj Singh Kansana,Indian National Congress,68965,20849,Rustam Singh
+Madhya Pradesh,6,Morena,2013,Rustam Singh,Bharatiya Janata Party,56744,1704,Ramprakash
+Madhya Pradesh,6,Morena,2008,Paras Ram Mudgal,Bahujan Samaj Party,39242,5336,Sobran Singh Mavai
+Madhya Pradesh,7,Dimani,2023,Narendra Singh Tomar,Bharatiya Janata Party,79137,24461,Balveer Singh Dandotiya
+Madhya Pradesh,7,Dimani,2018,Girraj Dandotiya,Indian National Congress,69597,18477,Shiv Mangal Singh Tomar
+Madhya Pradesh,7,Dimani,2013,Balveer Singh Dandotiya,Bahujan Samaj Party,44718,2106,Ravindra Singh Tomar Bhidausa
+Madhya Pradesh,7,Dimani,2008,Shiv Mangal Singh Tomar,Bharatiya Janata Party,24777,256,Ravindra Singh Tomar
+Madhya Pradesh,8,Ambah,2023,Devendra Ramnarayan Sakhwar,Indian National Congress,80373,22627,Kamlesh Jatav
+Madhya Pradesh,8,Ambah,2018,Kamlesh Jatav,Indian National Congress,37343,7547,Neha Kinnar
+Madhya Pradesh,8,Ambah,2013,Satyaprakash,Bahujan Samaj Party,49574,11288,Banshi Lal Jatav
+Madhya Pradesh,8,Ambah,2008,Kamalesh Jatav,Bharatiya Janata Party,29156,3927,Satya Prakash
+Madhya Pradesh,9,Ater,2023,Hemant Satyadev Katare,Indian National Congress,69542,20228,Arvind Bhadoria
+Madhya Pradesh,9,Ater,2018,Arvind Singh Bhadoria,Bharatiya Janata Party,58928,4978,Hemant Satyadev Katare
+Madhya Pradesh,9,Ater,2013,Satyadev Katare,Indian National Congress,45592,11426,Arvind Singh Bhadoriya
+Madhya Pradesh,9,Ater,2008,Arvind Singh Bhadouria,Bharatiya Janata Party,33669,1851,Satyadev Katare
+Madhya Pradesh,10,Bhind,2023,Narendra Singh Kushwah,Bharatiya Janata Party,66420,14146,Chaudhary Rakesh Singh Chaturvedi
+Madhya Pradesh,10,Bhind,2018,Sanjeev Singh (Sanju),Bahujan Samaj Party,69107,35896,Chaudhary Rakesh Singh Chaturvedi
+Madhya Pradesh,10,Bhind,2013,Narendra Singh Kushwah,Bharatiya Janata Party,51170,5993,Sanjeev Singh (Sanju)
+Madhya Pradesh,10,Bhind,2008,Chaudhri Rakesh Singh Chaturvedi,Indian National Congress,34602,9096,Narendra Singh Kushwah
+Madhya Pradesh,11,Lahar,2023,"Ambrish Sharma ""guddu""",Bharatiya Janata Party,75347,12397,Dr. Govind Singh
+Madhya Pradesh,11,Lahar,2018,Dr. Govind Singh,Indian National Congress,62113,9073,Rasal Singh
+Madhya Pradesh,11,Lahar,2013,Dr. Govind Singh,Indian National Congress,53012,6273,Rasal Singh
+Madhya Pradesh,11,Lahar,2008,Govind Singh,Indian National Congress,57745,4878,Romesh Mahant
+Madhya Pradesh,12,Mehgaon,2023,Rakesh Shukla,Bharatiya Janata Party,87153,22010,Rahul Singh Bhadouria
+Madhya Pradesh,12,Mehgaon,2018,O.P.S. Bhadoria,Indian National Congress,61560,25814,Rakesh Shukla
+Madhya Pradesh,12,Mehgaon,2013,Choudhary Mukesh Singh Chaturvedi,Bharatiya Janata Party,29733,1273,O.P.S. Bhadouriya
+Madhya Pradesh,12,Mehgaon,2008,Rakesh Shukla,Bharatiya Janata Party,33634,5344,Ray Singh Bhadoriya (Baba)
+Madhya Pradesh,13,Gohad,2023,Keshav Desai,Indian National Congress,69941,607,Lal Singh Arya
+Madhya Pradesh,13,Gohad,2018,Ranvir Jatav,Indian National Congress,62981,23989,Lalsingh Arya
+Madhya Pradesh,13,Gohad,2013,Lal Singh Arya,Bharatiya Janata Party,51711,19814,Mevaram Jatav
+Madhya Pradesh,13,Gohad,2008,Makhan Lal Jatav,Indian National Congress,27751,1553,Lal Singh Arya
+Madhya Pradesh,14,Gwalior Rural,2023,Sahab Singh Gurjar,Indian National Congress,79841,3282,Bharat Singh Kushwah
+Madhya Pradesh,14,Gwalior Rural,2018,Bharat Singh Kushwah,Bharatiya Janata Party,51033,1517,Sahab Singh Gurjar
+Madhya Pradesh,14,Gwalior Rural,2013,Bharat Singh Kushwah,Bharatiya Janata Party,47944,11938,Ram Sevak Singh (Babuji)
+Madhya Pradesh,14,Gwalior Rural,2008,Madan Kushwah,Bahujan Samaj Party,29608,9777,Mahendra Singh Yadav
+Madhya Pradesh,15,Gwalior,2023,Pradhuman Singh Tomar,Bharatiya Janata Party,104775,19140,Sunil Sharma
+Madhya Pradesh,15,Gwalior,2018,Pradhuman Singh Tomar,Indian National Congress,92055,21044,Jai Bhan Singh Pawaiya
+Madhya Pradesh,15,Gwalior,2013,Jai Bhan Singh Pawaiya,Bharatiya Janata Party,74769,15561,Pradhuman Singh Tomar
+Madhya Pradesh,15,Gwalior,2008,Pradyumn Singh Tomar,Indian National Congress,38454,2090,Jai Bhan Singh
+Madhya Pradesh,16,Gwalior East,2023,Dr Satish Sikarwar,Indian National Congress,100301,15353,Maya Singh (Mami Ji)
+Madhya Pradesh,16,Gwalior East,2018,Munnalal Goyal (Munna Bhaiya),Indian National Congress,90133,17819,Satish Singh Sikarwar
+Madhya Pradesh,16,Gwalior East,2013,Maya Singh (Mami),Bharatiya Janata Party,59824,1147,Munnalal Goyal (Munna Bhaiya)
+Madhya Pradesh,16,Gwalior East,2008,Anup Mishra,Bharatiya Janata Party,37105,1538,Munnalal Goyal (Munna Bhaiya)
+Madhya Pradesh,17,Gwalior South,2023,Narayan Singh Kushwah,Bharatiya Janata Party,82317,2536,Praveen Pathak
+Madhya Pradesh,17,Gwalior South,2018,Praveen Pathak,Indian National Congress,56369,121,Narayan Singh Kushwah
+Madhya Pradesh,17,Gwalior South,2013,Narayan Singh Kushwah,Bharatiya Janata Party,68627,16267,Ramesh Agrawal
+Madhya Pradesh,17,Gwalior South,2008,Narayan Singh Kushwah,Bharatiya Janata Party,40061,7745,Rashmi Pawar Sharma
+Madhya Pradesh,18,Bhitarwar,2023,Mohan Singh Rathore,Bharatiya Janata Party,97000,22354,Lakhan Singh Yadav
+Madhya Pradesh,18,Bhitarwar,2018,Lakhan Singh Yadav,Indian National Congress,66439,12130,Anoop Mishra
+Madhya Pradesh,18,Bhitarwar,2013,Lakhan Singh Yadav,Indian National Congress,40578,6548,Anoop Mishra
+Madhya Pradesh,18,Bhitarwar,2008,Lakhan Singh Yadav,Indian National Congress,34886,10488,Brijendra Tiwari
+Madhya Pradesh,19,Dabra,2023,Suresh Raje,Indian National Congress,84717,2267,Imarti Devi
+Madhya Pradesh,19,Dabra,2018,Imarti Devi,Indian National Congress,90598,57446,Kaptan Singh Sehsari
+Madhya Pradesh,19,Dabra,2013,Imarti Devi,Indian National Congress,67764,33278,Suresh Rajey
+Madhya Pradesh,19,Dabra,2008,Imarti Devi,Indian National Congress,29134,10630,Hargovind Jauhari
+Madhya Pradesh,20,Sewda,2023,Pradeep Agrawal,Bharatiya Janata Party,43834,2558,Ghanshyam Singh
+Madhya Pradesh,20,Sewda,2018,Ghanshyam Singh,Indian National Congress,64810,33268,Radhelal Baghel
+Madhya Pradesh,20,Sewda,2013,Pradeep Agarwal,Bharatiya Janata Party,32423,8809,Ghanshyam Singh
+Madhya Pradesh,20,Sewda,2008,Radhelal Baghel,Bahujan Samaj Party,22797,3276,Pradeep Agrawal
+Madhya Pradesh,21,Bhander,2023,Phool Singh Baraiya,Indian National Congress,82043,29438,Ghanshyam Pironiya
+Madhya Pradesh,21,Bhander,2018,Raksha Santram Saroniya,Indian National Congress,73578,39896,Rajni Prajapati
+Madhya Pradesh,21,Bhander,2013,Ghanshyam Pironiya,Bharatiya Janata Party,36878,7651,Arun Kumar (Annu Bharti)
+Madhya Pradesh,21,Bhander,2008,Asha Ram Ahirwar,Bharatiya Janata Party,36461,20098,Phool Singh Baraiya
+Madhya Pradesh,22,Datia,2026,Ghanshyam Singh,Indian National Congress (by-election),,,
+Madhya Pradesh,22,Datia,2023,Bharti Rajendra,Indian National Congress,88977,7742,Dr. Narottam Mishra
+Madhya Pradesh,22,Datia,2018,Dr. Narottam Mishra,Bharatiya Janata Party,72209,2656,Bharti Rajendra
+Madhya Pradesh,22,Datia,2013,Dr. Narottam Mishra,Bharatiya Janata Party,57438,12081,Rajendra Bharti
+Madhya Pradesh,22,Datia,2008,Dr. Narottam Mishra,Bharatiya Janata Party,34489,11233,Rajendra Bharti
+Madhya Pradesh,23,Karera,2023,Khatik Ramesh Prasad,Bharatiya Janata Party,99304,3103,Pragilal Jatav
+Madhya Pradesh,23,Karera,2018,Jasmant Jatave Chitree,Indian National Congress,64201,14824,Rajkumar Omprakash Khatik
+Madhya Pradesh,23,Karera,2013,Smt Shakuntla Khatik,Indian National Congress,59371,10320,Omprakash Khatik
+Madhya Pradesh,23,Karera,2008,Khatik Ramesh Prasad,Bharatiya Janata Party,35846,12816,Pragilal Jatav
+Madhya Pradesh,24,Pohari,2023,Kailash Kushwah,Indian National Congress,99739,49481,Suresh Dhakad Ranthkheda
+Madhya Pradesh,24,Pohari,2018,Suresh Dhakad [Rathkheda],Indian National Congress,60654,7918,Kailash Kushwah
+Madhya Pradesh,24,Pohari,2013,Prahlad Bharti,Bharatiya Janata Party,53068,3625,Harivallabh Shukla
+Madhya Pradesh,24,Pohari,2008,Prahlad Bharti,Bharatiya Janata Party,45209,19390,Hariballabh Shukla
+Madhya Pradesh,25,Shivpuri,2023,Devendra Kumar Jain 'patte Wale',Bharatiya Janata Party,112324,43030,K. P. Singh 'kakka Joo'
+Madhya Pradesh,25,Shivpuri,2018,Yashodhara Raje Scindia,Bharatiya Janata Party,84570,28748,Siddharth Ladha
+Madhya Pradesh,25,Shivpuri,2013,Yashodhara Raje Scindhiya,Bharatiya Janata Party,76330,11145,Birendra Raghuwanshi
+Madhya Pradesh,25,Shivpuri,2008,Makhan Lal Rathore,Bharatiya Janata Party,25760,1751,Birendra Raghuvansi
+Madhya Pradesh,26,Pichhore,2023,Preetam Lodhi,Bharatiya Janata Party,121228,21882,Arvind Singh Lodhi
+Madhya Pradesh,26,Pichhore,2018,K. P. Singh,Indian National Congress,91463,2675,Preetam Lodhi
+Madhya Pradesh,26,Pichhore,2013,K.P. Singh Kakkaju,Indian National Congress,78995,7113,Bhaiya Pritam Lodhi
+Madhya Pradesh,26,Pichhore,2008,K.P. Singh Kakkajoo,Indian National Congress,55081,26835,Bhaiya Sahab Lodhi
+Madhya Pradesh,27,Kolaras,2023,Mahendra Ramsingh Yadav Khatora,Bharatiya Janata Party,108685,50973,Baijnath Singh Yadav Dada Ji
+Madhya Pradesh,27,Kolaras,2018,Birendra Raghuvanshi,Bharatiya Janata Party,72450,720,Mahendra Ramsingh Yadav
+Madhya Pradesh,27,Kolaras,2013,Ram Singh Yadav,Indian National Congress,73942,24953,Devendra Kumar Jain Patte Wale
+Madhya Pradesh,27,Kolaras,2008,Devendra Kumar Jain (Patte Wale),Bharatiya Janata Party,31199,238,Ram Singh
+Madhya Pradesh,28,Bamori,2023,Rishi Agrawal,Indian National Congress,93708,14796,Mahendra Singh Sisodia (Sanju Bhaiya)
+Madhya Pradesh,28,Bamori,2018,Mahendra Singh Sisodiya (Sanju Bhaiya),Indian National Congress,64598,27920,"Brijmohan Singh ""Azad"""
+Madhya Pradesh,28,Bamori,2013,Mahendra Singh Sisodia (Sanju Bhaiya),Indian National Congress,71804,18561,Kanhaiya Lal Rameswar Agrawal
+Madhya Pradesh,28,Bamori,2008,Kanhaiyalal Rameswar Agrawal,Bharatiya Janata Party,28767,4778,Mahendra Singh Sisodia (Sanju Bhaiyo)
+Madhya Pradesh,29,Guna,2023,Panna Lal Shakya,Bharatiya Janata Party,114801,66454,Pankaj Kaneriya
+Madhya Pradesh,29,Guna,2018,Gopilal Jatav,Bharatiya Janata Party,84149,33667,Chandra Prakash Ahirwar (Banti)
+Madhya Pradesh,29,Guna,2013,Pannalal Shakya,Bharatiya Janata Party,81444,45111,Neeraj Nigam
+Madhya Pradesh,29,Guna,2008,Rajendra Singh Saluja,Bharatiya Jan Shakti,29540,12934,Sangeeta Mohan Rajak
+Madhya Pradesh,30,Chachoura,2023,Priyanka Penchi,Bharatiya Janata Party,110254,61570,Lakshman Singh
+Madhya Pradesh,30,Chachoura,2018,Lakshman Singh,Indian National Congress,81908,9797,Mamta Meena
+Madhya Pradesh,30,Chachoura,2013,Mamta Meena,Bharatiya Janata Party,82779,34901,Shivnarayan Meena
+Madhya Pradesh,30,Chachoura,2008,Shivnarayan Meena,Indian National Congress,34063,8022,Mamta Meena
+Madhya Pradesh,31,Raghogarh,2023,Jaivardhan Singh,Indian National Congress,95738,4505,Heerendra Singh Bunty Peelaghata
+Madhya Pradesh,31,Raghogarh,2018,Jaivardhan Singh,Indian National Congress,98268,46697,Bhupendra Singh Raghuwanshi
+Madhya Pradesh,31,Raghogarh,2013,Jaivardhan Singh,Indian National Congress,98041,58204,Radhe Shyam Dhakad Son Of Amarlal Dhakad
+Madhya Pradesh,31,Raghogarh,2008,Mool Singh (Dada Bhai),Indian National Congress,40019,7688,Bhupendra Singh Raghuwanshi
+Madhya Pradesh,32,Ashok Nagar,2023,Haribaboo Rai,Indian National Congress,86180,8373,Jajpal Singh
+Madhya Pradesh,32,Ashok Nagar,2018,"Jajpal Singh ""Jajji""",Indian National Congress,65750,9730,Er. Ladduram Kori
+Madhya Pradesh,32,Ashok Nagar,2013,Gopilal Jatav,Bharatiya Janata Party,55976,3348,Jajpalsingh Jajji
+Madhya Pradesh,32,Ashok Nagar,2008,Engineer Ladduram Kori,Bharatiya Janata Party,41977,21019,Gopal Kaul
+Madhya Pradesh,33,Chanderi,2023,Jagannath Singh Raghuwanshi,Bharatiya Janata Party,85064,21768,Gopal Singh Chauhan (Daggi Raja)
+Madhya Pradesh,33,Chanderi,2018,Gopal Singh Chauhan (Daggi Raja),Indian National Congress,45106,4175,Bhupendra Dwivedi
+Madhya Pradesh,33,Chanderi,2013,Gopal Singh Chauhan Daggi Raja,Indian National Congress,73484,30318,Rao Rajkumar Singh Yadav
+Madhya Pradesh,33,Chanderi,2008,Rao Rajkumar Singh Mahuan,Bharatiya Janata Party,33130,4548,Gopal Singh Chauhan (Daggi Raja)
+Madhya Pradesh,34,Mungaoli,2023,Brajendra Singh Yadav,Bharatiya Janata Party,77062,5422,Rao Yadvendra Singh
+Madhya Pradesh,34,Mungaoli,2018,Brajendra Singh Yadav,Indian National Congress,55346,2136,Dr. Krishna Pal Singh (Dr.K.P.)
+Madhya Pradesh,34,Mungaoli,2013,Mahendra Singh Kalukheda,Indian National Congress,70675,20765,Rao Deshraj Singh
+Madhya Pradesh,34,Mungaoli,2008,Rao Deshraj Singh Yadav,Bharatiya Janata Party,45991,21045,Arvind Kumar Abbi
+Madhya Pradesh,35,Bina,2023,Adv. Nirmla Sapre,Indian National Congress,72458,6155,Mahesh Rai
+Madhya Pradesh,35,Bina,2018,Mahesh Rai,Bharatiya Janata Party,57929,460,Shashi Kathoria
+Madhya Pradesh,35,Bina,2013,Mahesh Rai,Bharatiya Janata Party,61356,18769,Nirmala Sapre
+Madhya Pradesh,35,Bina,2008,Dr. Smt. Vinod Panthi,Bharatiya Janata Party,30106,6409,Dr. Om Prakash Kathoria
+Madhya Pradesh,36,Khurai,2023,Bhoopendra Singh,Bharatiya Janata Party,106436,47325,Bahen Raksha Singh Rajput
+Madhya Pradesh,36,Khurai,2018,Bhupendra Bhaiya,Bharatiya Janata Party,78156,15295,Arunodaya Choubey (Annu Bhaiya)
+Madhya Pradesh,36,Khurai,2013,Bhoopendra Bhaiya,Bharatiya Janata Party,62127,6084,Arunoday Choubey Annu Bhaiya
+Madhya Pradesh,36,Khurai,2008,Arunodaya Choubey,Indian National Congress,45777,17317,Bhoopendra Singh Amol Singh
+Madhya Pradesh,37,Surkhi,2023,Govind Singh Rajput,Bharatiya Janata Party,83551,2178,Neeraj Sharma
+Madhya Pradesh,37,Surkhi,2018,Govind Singh Rajput,Indian National Congress,80806,21418,Sudheer Yadav
+Madhya Pradesh,37,Surkhi,2013,Parul Sahu Kesari,Bharatiya Janata Party,59513,141,Govind Singh Rajpoot
+Madhya Pradesh,37,Surkhi,2008,Govindsingh Rajput,Indian National Congress,54966,12438,Rajendrasingh Mokalpur
+Madhya Pradesh,38,Deori,2023,"Brijbihari Pateriya""gudda Bhaiya""",Bharatiya Janata Party,94932,27223,Harsh Yadav
+Madhya Pradesh,38,Deori,2018,Harsh Yadav,Indian National Congress,70099,4304,Teji Singh Rajpoot
+Madhya Pradesh,38,Deori,2013,Harsh Yadav,Indian National Congress,71185,22080,Ratansingh Silarpur
+Madhya Pradesh,38,Deori,2008,Dr. Bhanu Rana,Bharatiya Janata Party,40810,11505,Brijbihari Pateriya
+Madhya Pradesh,39,Rehli,2023,Gopal Bhargava,Bharatiya Janata Party,130916,72800,Er. Jyoti Patel
+Madhya Pradesh,39,Rehli,2018,Gopal Bhargava,Bharatiya Janata Party,94305,27242,Kamlesh Sahu
+Madhya Pradesh,39,Rehli,2013,Gopal Bhargava,Bharatiya Janata Party,101899,51765,Brijbihari Pateriya (Gudda Bhaiya)
+Madhya Pradesh,39,Rehli,2008,Gopal Bhargav,Bharatiya Janata Party,71143,25608,Jeevan Patel
+Madhya Pradesh,40,Naryoli,2023,Er. Pradeep Lariya,Bharatiya Janata Party,88202,14412,Advocate Surendra Choudhary
+Madhya Pradesh,40,Naryoli,2018,Eng. Pradeep Lariya,Bharatiya Janata Party,74360,8900,Advocate Surendra Choudhary
+Madhya Pradesh,40,Naryoli,2013,Engg Pradeep Lariya,Bharatiya Janata Party,69195,16046,Advocate Surendra Choudhary
+Madhya Pradesh,40,Naryoli,2008,Eng Pradeep Laria,Bharatiya Janata Party,38708,14805,Advocate Madhavi Choudhary
+Madhya Pradesh,41,Sagar,2023,Shalendra Kumar Jain,Bharatiya Janata Party,74769,15021,Smt. Nidhi Sunil Jain
+Madhya Pradesh,41,Sagar,2018,Shailendra Jain,Bharatiya Janata Party,67227,17366,Navy Jain
+Madhya Pradesh,41,Sagar,2013,Shailendra Jain,Bharatiya Janata Party,64351,8223,Sushil Tiwari
+Madhya Pradesh,41,Sagar,2008,Shailendra Kumar Jain,Bharatiya Janata Party,46000,20851,Prakash Jain
+Madhya Pradesh,42,Banda,2023,Veerendra Singh Lodhi,Bharatiya Janata Party,90911,34751,"Tarvar Singh Lodhi ""bantu Bhaiya"""
+Madhya Pradesh,42,Banda,2018,Tarbar Singh (Bantu Bhaiya),Indian National Congress,84456,24164,Harvansh Singh Rathore (Sukku Bhaiya)
+Madhya Pradesh,42,Banda,2013,Harvansh (Sukku Bhaiya),Bharatiya Janata Party,66203,17880,Narayan Prajapati
+Madhya Pradesh,42,Banda,2008,Naryan Prajapati,Indian National Congress,32348,1925,Ram Rakshpal Singh Ram Bhaiya
+Madhya Pradesh,43,Tikamgarh,2023,Yadvendra Singh (Jaggu Bhaiya),Indian National Congress,83397,9118,Rakesh Giri
+Madhya Pradesh,43,Tikamgarh,2018,Rakesh Giri,Bharatiya Janata Party,66958,4175,"Yadvendra Singh ""Jaggu Bhaiya"""
+Madhya Pradesh,43,Tikamgarh,2013,K K Shrivastava,Bharatiya Janata Party,57968,16889,Yadvendra Singh
+Madhya Pradesh,43,Tikamgarh,2008,Yadvendra Singh,Indian National Congress,36890,9828,Uma Bharti
+Madhya Pradesh,44,Jatara,2023,Khatik Harishankar,Bharatiya Janata Party,75943,11216,Ahirwar Kiran
+Madhya Pradesh,44,Jatara,2018,Khatik Harishankar,Bharatiya Janata Party,63315,36715,R.R. Bansal
+Madhya Pradesh,44,Jatara,2013,Ahirwar Dinesh Kumar,Indian National Congress,51149,233,Harishankar Khatik
+Madhya Pradesh,44,Jatara,2008,Khatik Harishankar,Bharatiya Janata Party,20389,847,Dinesh Ahirwar
+Madhya Pradesh,45,Prithvipur,2023,Nitendra Brajendra Singh Rathore,Indian National Congress,85739,1831,Dr. Shishupal Yadav
+Madhya Pradesh,45,Prithvipur,2018,Brajendra Singh Rathore,Indian National Congress,52436,7620,Dr. Shishupal Yadav
+Madhya Pradesh,45,Prithvipur,2013,Anita-Sunil Nayak,Bharatiya Janata Party,51147,8627,Brajendra Singh Rathore
+Madhya Pradesh,45,Prithvipur,2008,Brajendra Singh,Indian National Congress,35062,5239,Sunil Nayak
+Madhya Pradesh,46,Niwari,2023,Anil Jain,Bharatiya Janata Party,54186,17157,Amit Rai Jijoura
+Madhya Pradesh,46,Niwari,2018,Anil Jain,Bharatiya Janata Party,49738,8837,Meera Deepak Yadav
+Madhya Pradesh,46,Niwari,2013,Anil Jain,Bharatiya Janata Party,60395,27209,Meera Deepak Yadav
+Madhya Pradesh,46,Niwari,2008,Meera Deepak Yadav,Samajwadi Party,34745,15174,Anil Jain
+Madhya Pradesh,47,Khargapur,2023,Chanda-Surendra Singh Gour,Indian National Congress,83739,8117,Rahul Singh Lodhi
+Madhya Pradesh,47,Khargapur,2018,Rahul Singh Lodhi,Bharatiya Janata Party,63066,11665,Chanda-Surendra Singh Gour
+Madhya Pradesh,47,Khargapur,2013,Chanda - Surendra Singh Gaur,Indian National Congress,59771,5677,Rahul Singh Lodhi
+Madhya Pradesh,47,Khargapur,2008,Ajay Yadav,Bharatiya Jan Shakti,23775,1006,Surendra Singh Gour ( Dadda)
+Madhya Pradesh,48,Maharajpur,2023,Kamakhya Pratap Singh (Teeka Raja),Bharatiya Janata Party,76969,26617,Dixit Neeraj Vinod
+Madhya Pradesh,48,Maharajpur,2018,Neeraj Vinod Dixit,Indian National Congress,52461,14005,Manavendra Singh
+Madhya Pradesh,48,Maharajpur,2013,Manvendra Singh,Bharatiya Janata Party,45816,15721,Aapke Rakesh Pathak
+Madhya Pradesh,48,Maharajpur,2008,Bhanwar Raja Manavendra Singh,Independent,19413,1391,Guddan Pathak (Pushpendra Nath)
+Madhya Pradesh,49,Chandla,2023,Ahirwar Dileep,Bharatiya Janata Party,69668,15491,Anuragi Harprasad (Gopi Master)
+Madhya Pradesh,49,Chandla,2018,Rajesh Kumar Prajapati,Bharatiya Janata Party,41227,1177,Anuragi Harprasad (Gopi Master)
+Madhya Pradesh,49,Chandla,2013,R D Prajapati,Bharatiya Janata Party,65959,37397,Harprasad
+Madhya Pradesh,49,Chandla,2008,Ahirwar Ramdayal,Bharatiya Janata Party,18868,958,R.D. Prajapati
+Madhya Pradesh,50,Rajnagar,2023,Arvind Pateriya,Bharatiya Janata Party,69698,5867,Vikram Singh (Naati Raja)
+Madhya Pradesh,50,Rajnagar,2018,Vikram Singh (Nati Raja),Indian National Congress,40362,732,Arvind Pateriya
+Madhya Pradesh,50,Rajnagar,2013,Kun. Vikram Singh urf. Nati Raja,Indian National Congress,54643,8607,"Dr. Ramkrishn Kusmariya ""Baba Ji"""
+Madhya Pradesh,50,Rajnagar,2008,Kun. Vikram Singh Nati Raja,Indian National Congress,33621,3032,Shankar Pratap Singh (Munna Raja)
+Madhya Pradesh,51,Chhatarpur,2023,Lalita Yadav,Bharatiya Janata Party,77687,6967,Alok Chaturvedi (Pajjan Bhaiya)
+Madhya Pradesh,51,Chhatarpur,2018,Alok Chaturvedi (Pajjan Bhaiya),Indian National Congress,65774,3495,Archna Guddu Singh
+Madhya Pradesh,51,Chhatarpur,2013,Lalita Yadav,Bharatiya Janata Party,44623,2217,Alok Chaturvedi (Pajjan Bhaiya)
+Madhya Pradesh,51,Chhatarpur,2008,Lalita Yadav,Bharatiya Janata Party,30446,7855,Deelmani@ Babbu Raja
+Madhya Pradesh,52,Bijawar,2023,Bablu Rajesh Shukla,Bharatiya Janata Party,88223,32462,Advocate- Charan Singh Yadav
+Madhya Pradesh,52,Bijawar,2018,Rajesh Shukla (Bablu Bhaiya),Samajwadi Party,67623,36714,Guddan Bhaiya Pushpendra Nath Pathak
+Madhya Pradesh,52,Bijawar,2013,Guddan Pathak (Pushpendra Nath),Bharatiya Janata Party,50576,10379,Bablu Rajesh Shukla
+Madhya Pradesh,52,Bijawar,2008,Asharani,Bharatiya Janata Party,24589,2071,Rajesh Shukla (Bablu Bhaiya)
+Madhya Pradesh,53,Malhara,2023,Bahin Ramsiya Bharti,Indian National Congress,89053,21532,Kunwar Pradyumna Singh Lodhi
+Madhya Pradesh,53,Malhara,2018,Kunwar Pradyumna Singh Lodhi (Munna Bhaiya),Indian National Congress,67184,15779,Lalita Yadav
+Madhya Pradesh,53,Malhara,2013,Ahir Rekha Yadav,Bharatiya Janata Party,41779,1514,Tilak Singh Lodhi
+Madhya Pradesh,53,Malhara,2008,Rekha,Bharatiya Jan Shakti,27875,6522,Manjula Sheel Dewdiya
+Madhya Pradesh,54,Pathariya,2023,Lakhan Patel,Bharatiya Janata Party,82603,18159,Rao Brajendra Singh
+Madhya Pradesh,54,Pathariya,2018,Rambai Govind Singh,Bahujan Samaj Party,39267,2205,Lakhan Patel
+Madhya Pradesh,54,Pathariya,2013,Lakhan Patel,Bharatiya Janata Party,60083,7315,Kunvar Pushpendra Singh Hazari
+Madhya Pradesh,54,Pathariya,2008,Dr. Ramkrishna Kusmariya Babaji,Bharatiya Janata Party,30058,621,Ku. Pushpendra Singh Hajari
+Madhya Pradesh,55,Damoh,2023,Jayant Malaiya,Bharatiya Janata Party,112278,51351,Ajay Kumar Tandon
+Madhya Pradesh,55,Damoh,2018,Rahul Singh,Indian National Congress,78997,798,Jayant Malaiya
+Madhya Pradesh,55,Damoh,2013,Jayant Malaiya,Bharatiya Janata Party,72534,4953,Chandra Bhan Bhaiya
+Madhya Pradesh,55,Damoh,2008,Jayant Malaiya,Bharatiya Janata Party,50481,130,Chandbhan Bhaiya
+Madhya Pradesh,56,Jabera,2023,Dharmendra Bhav Singh Lodhi,Bharatiya Janata Party,72249,15883,Pratap Singh
+Madhya Pradesh,56,Jabera,2018,Dharmendra Bhav Singh Lodhi,Bharatiya Janata Party,48901,3485,Pratap Singh
+Madhya Pradesh,56,Jabera,2013,Pratap Singh,Indian National Congress,68511,11896,Dashrath Singh Lodhi Dassu Bhaiya
+Madhya Pradesh,56,Jabera,2008,Ratnesh Saloman,Indian National Congress,41379,1762,Dashrath Singh Lodhi (Dassu Bhaiya)
+Madhya Pradesh,57,Hatta,2023,Smt Umadevi Lalchand Khatik,Bharatiya Janata Party,106546,57021,Pradeep Khatik
+Madhya Pradesh,57,Hatta,2018,Purusottam/Ramkali Tantuway Hatta,Bharatiya Janata Party,76607,19905,Harishankar Choudhri
+Madhya Pradesh,57,Hatta,2013,Umadevi-Lalchand Khatik,Bharatiya Janata Party,59231,2852,Hari Shankar Chodhri
+Madhya Pradesh,57,Hatta,2008,Umadevi Khateek,Bharatiya Janata Party,38239,10898,Khoobchand Tantuway
+Madhya Pradesh,58,Pawai,2023,Prahlad Lodhi,Bharatiya Janata Party,106411,22043,Pandit Mukesh Nayak
+Madhya Pradesh,58,Pawai,2018,Prahlad Lodhi,Bharatiya Janata Party,79647,23680,Pandit Mukesh Nayak
+Madhya Pradesh,58,Pawai,2013,Pandit Mukesh Nayak,Indian National Congress,78949,11695,Brijendra Pratap Singh
+Madhya Pradesh,58,Pawai,2008,Brijendra Pratap Singh,Bharatiya Janata Party,40205,1090,Mukesh Nayak
+Madhya Pradesh,59,Gunnaor,2023,Rajesh Kumar Verma,Bharatiya Janata Party,77196,1160,Jeevan Lal Siddharth
+Madhya Pradesh,59,Gunnaor,2018,Shivdayal Bagri,Indian National Congress,57658,1984,Rajesh Kumar Verma
+Madhya Pradesh,59,Gunnaor,2013,Mahendra Singh,Bharatiya Janata Party,41980,1337,Shiv Dayal
+Madhya Pradesh,59,Gunnaor,2008,Rajesh Kumar Verma,Bharatiya Janata Party,33012,4828,Engineer Jeewan Lal Siddharth
+Madhya Pradesh,60,Panna,2023,Brijendra Pratap Singh,Bharatiya Janata Party,96668,17910,Bharat Milan Pandey
+Madhya Pradesh,60,Panna,2018,Brijendra Pratap Singh,Bharatiya Janata Party,68359,20708,"Shivjeet Singh ""Bhaiya Raja"""
+Madhya Pradesh,60,Panna,2013,Kusum Singh Mahdele,Bharatiya Janata Party,54778,29036,Lodhi Mahendra Pal Varma
+Madhya Pradesh,60,Panna,2008,Shrikant Dubey,Indian National Congress,22583,42,Kusum Singh Mahdele
+Madhya Pradesh,61,Chitrakoot,2023,Surendra Singh Gaharwar,Bharatiya Janata Party,58009,6670,Neelanshu
+Madhya Pradesh,61,Chitrakoot,2018,Neelanshu Chaturvedi,Indian National Congress,58465,10198,Surendra Singh Gaharwar
+Madhya Pradesh,61,Chitrakoot,2013,Prem Singh,Indian National Congress,45913,10970,Surendra Singh Gaharwar
+Madhya Pradesh,61,Chitrakoot,2008,Surendra Singh Gaharwar,Bharatiya Janata Party,24955,722,Prem Singh
+Madhya Pradesh,62,Raigaon,2023,Pratima Bagri,Bharatiya Janata Party,77626,36060,Kalpana Verma
+Madhya Pradesh,62,Raigaon,2018,Jugul Kishor Bagri,Bharatiya Janata Party,65910,17421,Kalpana Verma
+Madhya Pradesh,62,Raigaon,2013,Usha Choudhary,Bahujan Samaj Party,42610,4109,Pushpraj Bagri
+Madhya Pradesh,62,Raigaon,2008,Jugul Kishor,Bharatiya Janata Party,31936,3851,Usha Chawdhari
+Madhya Pradesh,63,Satna,2023,Dabbu Siddharth Sukhlal Kushwaha,Indian National Congress,70638,4041,Ganesh Singh
+Madhya Pradesh,63,Satna,2018,Dabbu Siddharth Sukhlal Kushwaha,Indian National Congress,60105,12558,Shankarlal Tiwari
+Madhya Pradesh,63,Satna,2013,Shankarlal Tiwari,Bharatiya Janata Party,56160,15332,Rajaram Tripathi
+Madhya Pradesh,63,Satna,2008,Shankar Lal Tiwari,Bharatiya Janata Party,38682,10800,Sayeed Ahmad
+Madhya Pradesh,64,Nagod,2023,Nagendra Singh,Bharatiya Janata Party,70712,17369,Yadvendra Singh
+Madhya Pradesh,64,Nagod,2018,Nagendra Singh,Bharatiya Janata Party,54637,1234,Yadvendra Singh
+Madhya Pradesh,64,Nagod,2013,Yadavendra Singh,Indian National Congress,55879,10064,Gaganendra Pratap Singh
+Madhya Pradesh,64,Nagod,2008,Nagendra Singh,Bharatiya Janata Party,36249,6982,Yadvendra Singh
+Madhya Pradesh,65,Maihar,2023,Shrikant Chaturvedi,Bharatiya Janata Party,76870,21394,Dharmesh Ghai (Romi)
+Madhya Pradesh,65,Maihar,2018,Narayan Tripathi,Bharatiya Janata Party,54877,2984,Shrikant Chaturvedi
+Madhya Pradesh,65,Maihar,2013,Narayan Prasad,Indian National Congress,48306,6975,Ramesh Prasad
+Madhya Pradesh,65,Maihar,2008,Moti Lal Tiwari,Bharatiya Janata Party,34385,14306,Mathura Prasad Patel
+Madhya Pradesh,66,Amarpatan,2023,Dr. Rajendra Kumar Singh,Indian National Congress,80949,6490,Ramkhelawan Patel
+Madhya Pradesh,66,Amarpatan,2018,Ramkhelawan Patel,Bharatiya Janata Party,59836,3747,"Dr. Rajendra Kumar Singh ""Dada Bhai"""
+Madhya Pradesh,66,Amarpatan,2013,Rajendra Kumar Singh Dadabhai,Indian National Congress,48341,11739,Ramkhelawan Patel
+Madhya Pradesh,66,Amarpatan,2008,Ramkhelawan Patel,Bharatiya Janata Party,41049,4701,Dr. Rajendra Kuamr Singh
+Madhya Pradesh,67,Rampur-Baghelan,2023,Vikram Singh (Vicky),Bharatiya Janata Party,85287,22581,Ram Shankar Payasi
+Madhya Pradesh,67,Rampur-Baghelan,2018,Vikram Singh(Vikki),Bharatiya Janata Party,68816,15687,Ramlakhan Singh Patel
+Madhya Pradesh,67,Rampur-Baghelan,2013,Harsh Singh,Bharatiya Janata Party,71818,24255,Ram Lakhan Singh
+Madhya Pradesh,67,Rampur-Baghelan,2008,Ram Lakhan Singh,Bahujan Samaj Party,37635,10718,Harsh Singh
+Madhya Pradesh,68,Sirmour,2023,Divyaraj Singh,Bharatiya Janata Party,54875,13790,V. D. Pandey
+Madhya Pradesh,68,Sirmour,2018,Divyaraj Singh,Bharatiya Janata Party,49443,13401,Dr. Aruna Vivek Tiwari
+Madhya Pradesh,68,Sirmour,2013,Divyaraj Singh,Bharatiya Janata Party,40018,5288,Dr. Vivek Tiwari (Babla)
+Madhya Pradesh,68,Sirmour,2008,Rajkumar Urmaliya,Bahujan Samaj Party,25913,309,Sriniwas Tiwari
+Madhya Pradesh,69,Semariya,2023,Abhay Mishra,Indian National Congress,56024,637,K. P. Tripathi
+Madhya Pradesh,69,Semariya,2018,K.P. Tripathi,Bharatiya Janata Party,47889,7776,Triyugi Narayan Shukla (Bhagat)
+Madhya Pradesh,69,Semariya,2013,Neelam Abhey Mishra,Bharatiya Janata Party,36173,5977,Pankaj Singh
+Madhya Pradesh,69,Semariya,2008,Abhay Kumar Mishra,Bharatiya Janata Party,25873,5783,Lalmani Pandey
+Madhya Pradesh,70,Teonthar,2023,Siddharth Tiwari 'raj',Bharatiya Janata Party,61082,4746,Rama Shankar Singh
+Madhya Pradesh,70,Teonthar,2018,Shyam Lal Dwivedi,Bharatiya Janata Party,52729,5343,Ramashankar Singh
+Madhya Pradesh,70,Teonthar,2013,Pd. Ramakant Tiwari,Bharatiya Janata Party,44347,9757,Ramashankar Singh
+Madhya Pradesh,70,Teonthar,2008,Ram Garib Kol,Bahujan Samaj Party,25987,6387,Kaushlesh Dwivedi
+Madhya Pradesh,71,Mauganj,2023,Pradeep Patel,Bharatiya Janata Party,70119,7174,Sukhendra Singh Banna
+Madhya Pradesh,71,Mauganj,2018,Pradeep Patel,Bharatiya Janata Party,47753,11092,"Sukhendra Singh ""Banna"""
+Madhya Pradesh,71,Mauganj,2013,Sukhendra Singh (Banna),Indian National Congress,38898,10766,Laxman Tiwari
+Madhya Pradesh,71,Mauganj,2008,Laxman Tiwari,Bharatiya Jan Shakti,24149,4879,Akhand Pratap Singh
+Madhya Pradesh,72,Deotalab,2023,Girish Gautam,Bharatiya Janata Party,63722,24386,Padmesh Gautam
+Madhya Pradesh,72,Deotalab,2018,Girish Gautam,Bharatiya Janata Party,45043,1080,Seema Jaiveer Singh Sengar
+Madhya Pradesh,72,Deotalab,2013,Girish Gautam,Bharatiya Janata Party,36495,3885,Ad. Vidhya Wati Patel
+Madhya Pradesh,72,Deotalab,2008,Girish Gautam,Bharatiya Janata Party,20632,3759,Adv. Bidyawati Patel
+Madhya Pradesh,73,Mangawan,2023,Engineer Narendra Prajapati,Bharatiya Janata Party,78754,31912,Smt. Babita Saket
+Madhya Pradesh,73,Mangawan,2018,Panchu Lal Prajapati,Bharatiya Janata Party,64488,18530,Babita Saket
+Madhya Pradesh,73,Mangawan,2013,Sheela Tyagi,Bahujan Samaj Party,40349,275,Pannabai Prajapati
+Madhya Pradesh,73,Mangawan,2008,Panna Bai Prajapati,Bharatiya Janata Party,24579,3199,Vindra Prasad
+Madhya Pradesh,74,Rewa,2023,Rajendra Shukla,Bharatiya Janata Party,77680,21339,Er. Rajendra Sharma
+Madhya Pradesh,74,Rewa,2018,Rajendra Shukla,Bharatiya Janata Party,69806,18089,Abhay Mishra
+Madhya Pradesh,74,Rewa,2013,Rajendra Shukla,Bharatiya Janata Party,61502,37546,Krishna Kumar Gupta (K.K)
+Madhya Pradesh,74,Rewa,2008,Rajendra Shukla,Bharatiya Janata Party,43140,26110,Dr. Abdul Mujib Khan Advocate
+Madhya Pradesh,75,Gurh,2023,Nagendra Singh,Bharatiya Janata Party,68715,2493,"Kapidhwaj Singh ""bhaiya Saheb"""
+Madhya Pradesh,75,Gurh,2018,Nagendra Singh,Bharatiya Janata Party,42569,7828,"Kapidhwaj Singh ""Bhaiya"""
+Madhya Pradesh,75,Gurh,2013,Sundar Lal Tiwari,Indian National Congress,33741,1382,Nagendra Singh
+Madhya Pradesh,75,Gurh,2008,Nagendra Singh,Bharatiya Janata Party,31689,11378,Rajendra Mishra
+Madhya Pradesh,76,Churhat,2023,Ajay Arjun Singh,Indian National Congress,97517,27777,Sharadendu Tiwari
+Madhya Pradesh,76,Churhat,2018,Sharadendu Tiwari,Bharatiya Janata Party,71909,6402,Ajay Arjun Singh
+Madhya Pradesh,76,Churhat,2013,Ajay Arjun Singh,Indian National Congress,71796,19356,Sharadendu Tiwari
+Madhya Pradesh,76,Churhat,2008,Ajay Arjun Singh,Indian National Congress,45237,10835,Ajay Pratap Singh
+Madhya Pradesh,77,Sidhi,2023,Riti Pathak,Bharatiya Janata Party,88664,35418,Gyan Singh
+Madhya Pradesh,77,Sidhi,2018,Kedar Nath Shukl,Bharatiya Janata Party,69297,19986,Kamleshwar Prasad Dwivedi
+Madhya Pradesh,77,Sidhi,2013,Kedar Nath Shukla,Bharatiya Janata Party,53115,2360,Kamaleshwar Prasad Dwivedi
+Madhya Pradesh,77,Sidhi,2008,Kedar Nath Shukla,Bharatiya Janata Party,44197,26822,Krishna Kumar Singh (Bhanwar Sahab)
+Madhya Pradesh,78,Sihawal,2023,Vishwamitra Pathak,Bharatiya Janata Party,87085,16478,Kamleshwar Indrajeet Kumar
+Madhya Pradesh,78,Sihawal,2018,Kamleshwar Indrajeet Kumare,Indian National Congress,63918,31506,Shiva Bahadur Singh Chandel
+Madhya Pradesh,78,Sihawal,2013,Kamleshwar Indrajeetkumar,Indian National Congress,72928,32556,Vishwamitra Pathak
+Madhya Pradesh,78,Sihawal,2008,Viswamitra Pathak,Bharatiya Janata Party,37083,2468,Indrajeet Kumar
+Madhya Pradesh,79,Chitrangi,2023,Radha Ravindra Singh,Bharatiya Janata Party,105410,59879,Manik Singh
+Madhya Pradesh,79,Chitrangi,2018,Amar Singh,Bharatiya Janata Party,86585,59248,Saraswati Singh
+Madhya Pradesh,79,Chitrangi,2013,Saraswati Singh,Indian National Congress,57466,9845,Jagannath Singh
+Madhya Pradesh,79,Chitrangi,2008,Jagannath Singh,Bharatiya Janata Party,48635,25609,Basanti
+Madhya Pradesh,80,Singrauli,2023,Ram Niwas Shah,Bharatiya Janata Party,74669,37977,Renu Shah
+Madhya Pradesh,80,Singrauli,2018,Ramlallu Vaishya,Bharatiya Janata Party,36706,3726,Renu Shah
+Madhya Pradesh,80,Singrauli,2013,Ram Lallu Vaishya,Bharatiya Janata Party,48293,10560,Bhuvneshwar Prasad Singh Raja Baba
+Madhya Pradesh,80,Singrauli,2008,Ram Lallu Bais,Bharatiya Janata Party,37552,23090,Ram Ashok Sharma
+Madhya Pradesh,81,Devsar,2023,Rajendra Meshram,Bharatiya Janata Party,88660,22454,Banshmani Prasad Verma
+Madhya Pradesh,81,Devsar,2018,Subhash Ram Charitra,Bharatiya Janata Party,63295,10678,Banshmani Prasad Verma
+Madhya Pradesh,81,Devsar,2013,Rajendra Meshram,Bharatiya Janata Party,64217,33214,Banshmani Prasad Verma
+Madhya Pradesh,81,Devsar,2008,Ramcharitra,Bharatiya Janata Party,54404,34523,Banshmani Prasad Verma
+Madhya Pradesh,82,Dhauhani,2023,Kunwar Singh Tekam,Bharatiya Janata Party,82063,3321,Kamlesh Singh
+Madhya Pradesh,82,Dhauhani,2018,Kunwar Singh Tekam,Bharatiya Janata Party,57995,3793,Kamlesh Singh
+Madhya Pradesh,82,Dhauhani,2013,Kunwar Singh Tekam,Bharatiya Janata Party,60130,19001,Tilakraj Singh Uike
+Madhya Pradesh,82,Dhauhani,2008,Kunwar Singh Tekam,Bharatiya Janata Party,60704,38120,Tilak Raj Singh
+Madhya Pradesh,83,Beohari,2023,Sharad Juglal Kol,Bharatiya Janata Party,102816,26482,Ramlakhan Singh
+Madhya Pradesh,83,Beohari,2018,Kol Sarad Juglal E,Bharatiya Janata Party,78007,32450,Tej Pratap Singh Uikey
+Madhya Pradesh,83,Beohari,2013,Ram Pal Singh,Indian National Congress,74710,17342,Ram Prasad Singh
+Madhya Pradesh,83,Beohari,2008,Bali Singh Maravi,Bharatiya Janata Party,44617,24323,Ramhitt Kol
+Madhya Pradesh,84,Jaisinghnagar,2023,Manisha Singh,Bharatiya Janata Party,114967,37951,Narendra Singh Maravi
+Madhya Pradesh,84,Jaisinghnagar,2018,Jaisingh Maravi,Bharatiya Janata Party,84669,17267,Dhayan Singh Marco
+Madhya Pradesh,84,Jaisinghnagar,2013,Pramila Singh,Bharatiya Janata Party,74156,13963,Dhyan Singh
+Madhya Pradesh,84,Jaisinghnagar,2008,Sundar Singh,Bharatiya Janata Party,48456,12284,Kamla Prasad Singh
+Madhya Pradesh,85,Jaitpur,2023,Jaisingh Maravi,Bharatiya Janata Party,107698,31705,Uma Dhurvey
+Madhya Pradesh,85,Jaitpur,2018,Manisha Singh,Bharatiya Janata Party,74279,4216,Uma Dhurwey
+Madhya Pradesh,85,Jaitpur,2013,Jai Singh Maravi,Bharatiya Janata Party,65856,11206,Lalan Singh
+Madhya Pradesh,85,Jaitpur,2008,Jai Singh Maravi,Bharatiya Janata Party,44736,14346,Yashoda Singh
+Madhya Pradesh,86,Kotma,2023,Dilip Jaiswal,Bharatiya Janata Party,65818,22788,Suneel Saraf
+Madhya Pradesh,86,Kotma,2018,Suneel Saraf,Indian National Congress,48249,11429,Dilip Kumar Jaiswal
+Madhya Pradesh,86,Kotma,2013,Manoj Kumar Agrawal,Indian National Congress,38319,1546,Rajesh Soni
+Madhya Pradesh,86,Kotma,2008,Dilip Jaisawal,Bharatiya Janata Party,22462,1849,Manoj Kumar Agrawal
+Madhya Pradesh,87,Anuppur,2023,Bisahu Lal Singh,Bharatiya Janata Party,77110,20419,Ramesh Kumar Singh
+Madhya Pradesh,87,Anuppur,2018,"Bisahulal Singh ""E""",Indian National Congress,62770,11561,Ramlal Rautel
+Madhya Pradesh,87,Anuppur,2013,Ramlal Rautel,Bharatiya Janata Party,57438,11745,Bisahulal Singh
+Madhya Pradesh,87,Anuppur,2008,Bisahulal Singh,Indian National Congress,39814,1149,Ramlal Routel
+Madhya Pradesh,88,Pushprajgarh,2023,Phundelal Singh Marko,Indian National Congress,68020,4486,Heera Singh Shyam
+Madhya Pradesh,88,Pushprajgarh,2018,Phundelal Singh Marko,Indian National Congress,62352,21401,Narendra Singh Maravi
+Madhya Pradesh,88,Pushprajgarh,2013,Phundelal Singh Marko,Indian National Congress,69192,35647,Sudama Singh Singram
+Madhya Pradesh,88,Pushprajgarh,2008,Sudama Singh,Bharatiya Janata Party,30356,1440,Phundelal Singh Marko
+Madhya Pradesh,89,Bandhavgarh,2023,Shivnarayan Gyan Singh (Lallu Bhaiya),Bharatiya Janata Party,89954,23711,Savitri Singh Dhurve
+Madhya Pradesh,89,Bandhavgarh,2018,Shivnarayan Singh (Lallu Bhaiya),Bharatiya Janata Party,59158,3903,Dhyan Singh
+Madhya Pradesh,89,Bandhavgarh,2013,Gyan Singh,Bharatiya Janata Party,66881,18645,Pyrelal Baiga
+Madhya Pradesh,89,Bandhavgarh,2008,Gyan Singh,Bharatiya Janata Party,43743,15303,Savitri Singh Dhurve
+Madhya Pradesh,90,Manpur,2023,Meena Singh,Bharatiya Janata Party,86089,25265,Tilak Raj Singh
+Madhya Pradesh,90,Manpur,2018,Meena Singh,Bharatiya Janata Party,82287,18655,Gyanvati Singh
+Madhya Pradesh,90,Manpur,2013,Meena Singh,Bharatiya Janata Party,70024,43628,Gyanwati Singh
+Madhya Pradesh,90,Manpur,2008,Sushri Meena Singh,Bharatiya Janata Party,46694,17704,Jamwanti alias Gyanwanti Singh
+Madhya Pradesh,91,Barwara,2023,Dhirendra Bahadur Singh Dhiru,Bharatiya Janata Party,112916,50993,Vijay Raghvendra Singh (Basant Singh)
+Madhya Pradesh,91,Barwara,2018,Vijayraghvendra Singh (Basant Singh),Indian National Congress,84236,21360,Moti Kashyap
+Madhya Pradesh,91,Barwara,2013,Moti Kashyap,Bharatiya Janata Party,62292,3287,Vijay Raghvendra Singh (Basant Singh)
+Madhya Pradesh,91,Barwara,2008,Moti Kashyap,Bharatiya Janata Party,44440,24964,Geeta Bhagat Kol
+Madhya Pradesh,92,Vijayraghavgarh,2023,Sanjay Satyendra Pathak,Bharatiya Janata Party,98010,24346,Neeraj Dada
+Madhya Pradesh,92,Vijayraghavgarh,2018,Sanjay Satyendra Pathak,Bharatiya Janata Party,79939,13738,Padma Shukla
+Madhya Pradesh,92,Vijayraghavgarh,2013,Sanjay Pathak,Indian National Congress,60719,929,Padma Shukla
+Madhya Pradesh,92,Vijayraghavgarh,2008,Sanjay Pathak,Indian National Congress,53124,22801,Dhruv Pratap Singh ( Deepak Bhaiya )
+Madhya Pradesh,93,Murwara,2023,Sandeep Shriprasad Jaiswal,Bharatiya Janata Party,89652,24903,Advocate Mithlesh Jain
+Madhya Pradesh,93,Murwara,2018,Sandip Shree Prasad Jaiswal,Bharatiya Janata Party,79553,16080,Advocate Mithlesh Jain
+Madhya Pradesh,93,Murwara,2013,Sandip Shriprasad Jaiswal,Bharatiya Janata Party,87396,47138,Feroz Ahmad
+Madhya Pradesh,93,Murwara,2008,Giriraj Kishor (Raju ) Poddar,Bharatiya Janata Party,51604,30066,Priyadarshan Gour
+Madhya Pradesh,94,Bahoriband,2023,Pranay Prabhat Pandey (Guddu Bhaiya),Bharatiya Janata Party,94817,23622,Kunwar Saurabh Singh
+Madhya Pradesh,94,Bahoriband,2018,Pranay Prabhat Pandey (Guddu Bhaiya),Bharatiya Janata Party,89041,16435,Kunwar Saurabh Singh
+Madhya Pradesh,94,Bahoriband,2013,Prabhat Pandey (Bade Babbu),Bharatiya Janata Party,54504,20918,Ku Dr. Nishith Patel
+Madhya Pradesh,94,Bahoriband,2008,Dr. Nishith Patel,Indian National Congress,25822,1674,"Shankar Lal ""Shankar Mahto"""
+Madhya Pradesh,95,Patan,2023,Ajay Vishnoi,Bharatiya Janata Party,113223,30255,Neelesh Awasthi
+Madhya Pradesh,95,Patan,2018,Ajay Vishnoi,Bharatiya Janata Party,100443,26712,Neelesh Awasthi
+Madhya Pradesh,95,Patan,2013,Neelesh Awasthi,Indian National Congress,85538,12736,Ajay Vishnoi
+Madhya Pradesh,95,Patan,2008,Ajay Vishnoi,Bharatiya Janata Party,59931,12404,Vikram Singh
+Madhya Pradesh,96,Bargi,2023,Neeraj Singh Lodhi,Bharatiya Janata Party,109506,39957,"Sanjay Yadav ""seoni Tola"""
+Madhya Pradesh,96,Bargi,2018,"Sanjay Yadav ""Seoni Tola""",Indian National Congress,86901,17563,Pratibha Singh
+Madhya Pradesh,96,Bargi,2013,Pratibha Singh,Bharatiya Janata Party,69076,7399,Thakur Sobran Singh (Babuji)
+Madhya Pradesh,96,Bargi,2008,Pratibha Singh,Bharatiya Janata Party,44136,17602,Mangi Lal Maravi
+Madhya Pradesh,97,Jabalpur Purba,2023,Lakhan Ghanghoria,Indian National Congress,95673,27741,Anchal Sonkar
+Madhya Pradesh,97,Jabalpur Purba,2018,Lakhan Ghanghoriya,Indian National Congress,90206,35136,Anchal Sonker
+Madhya Pradesh,97,Jabalpur Purba,2013,Anchal Sonkar,Bharatiya Janata Party,67167,1155,Advocate Lakhan Ghanghoria
+Madhya Pradesh,97,Jabalpur Purba,2008,Lakhan Ghanghoria,Indian National Congress,51934,6702,Anchal Sonkar
+Madhya Pradesh,98,Jabalpur Uttar,2023,Abhilash Pandey,Bharatiya Janata Party,88419,22655,Vinay Saxena
+Madhya Pradesh,98,Jabalpur Uttar,2018,Vinay Saxena,Indian National Congress,50045,578,Sharad Jain
+Madhya Pradesh,98,Jabalpur Uttar,2013,Sharad Jain Advocate,Bharatiya Janata Party,74656,33563,Naresh Saraf
+Madhya Pradesh,98,Jabalpur Uttar,2008,Sharad Jain Advocate,Bharatiya Janata Party,55449,20026,Kadir Soni
+Madhya Pradesh,99,Jabalpur Cantt,2023,Ashok Ishwardas Rohani,Bharatiya Janata Party,76966,30045,Abhishek Chintu Chouksey
+Madhya Pradesh,99,Jabalpur Cantt,2018,Ashok Ishwardas Rohani,Bharatiya Janata Party,71898,26585,Pt. Alok Mishra
+Madhya Pradesh,99,Jabalpur Cantt,2013,Ashok Ishwardas Rohani,Bharatiya Janata Party,83676,53741,Sarveshwar 'Chaman' Shrivastava
+Madhya Pradesh,99,Jabalpur Cantt,2008,Ishwardas Rohani,Bharatiya Janata Party,57200,24731,Alok Mishra
+Madhya Pradesh,100,Jabalpur Paschim,2023,Rakesh Singh,Bharatiya Janata Party,96268,30134,Tarun Bhanot
+Madhya Pradesh,100,Jabalpur Paschim,2018,Tarun Bhanot,Indian National Congress,82359,18683,"Harendrajeet Singh ""Babbu"""
+Madhya Pradesh,100,Jabalpur Paschim,2013,Tarun Bhanot,Indian National Congress,62668,923,"Harenderjeet Singh ""Babbu"""
+Madhya Pradesh,100,Jabalpur Paschim,2008,"Harendra Jeet Singh "" Babbu""",Bharatiya Janata Party,48888,8901,Tarun Bhanot
+Madhya Pradesh,101,Panagar,2023,Sushil Kumar Tiwari (Indu Bhaiya),Bharatiya Janata Party,119071,40541,Rajesh Patel
+Madhya Pradesh,101,Panagar,2018,Susheel Kumar Tiwari (Indu Bhaiya),Bharatiya Janata Party,84302,41733,Bharat Singh Yadav
+Madhya Pradesh,101,Panagar,2013,Susheel Kumar Tiwari (Indu Bhaiya),Bharatiya Janata Party,82358,27954,Rupendra Patel
+Madhya Pradesh,101,Panagar,2008,Narendra Tripathi,Bharatiya Janata Party,41452,15120,Vijay Kanti Patel
+Madhya Pradesh,102,Sihora,2023,Santosh Varkade,Bharatiya Janata Party,101777,42772,Ekta Thakur
+Madhya Pradesh,102,Sihora,2018,Smt. Nandni Maravi,Bharatiya Janata Party,73312,6823,Khiladi Singh Aarmo
+Madhya Pradesh,102,Sihora,2013,Nandhani Maravi,Bharatiya Janata Party,63931,15004,Jamuna Maravi
+Madhya Pradesh,102,Sihora,2008,Nandini Maravi,Bharatiya Janata Party,40780,16755,Munna Singh Maravi
+Madhya Pradesh,103,Shahpura,2023,Omprakash Dhurwey,Bharatiya Janata Party,84844,5617,Bhoopendra Maravi (Bablu)
+Madhya Pradesh,103,Shahpura,2018,Bhoopendra Maravi (Bablu),Indian National Congress,88687,33960,Omprakash Dhurwey
+Madhya Pradesh,103,Shahpura,2013,Omprakash Dhurwey,Bharatiya Janata Party,76796,32681,Ganga Bai
+Madhya Pradesh,103,Shahpura,2008,Ganga Bai Ureti,Indian National Congress,51435,19935,Chainsingh
+Madhya Pradesh,104,Dindori,2023,Omkar Singh Markam,Indian National Congress,93946,12265,Pankaj Singh Tekam
+Madhya Pradesh,104,Dindori,2018,Omkar Singh Markam,Indian National Congress,85039,32050,Jay Singh Maravi
+Madhya Pradesh,104,Dindori,2013,Omkar Singh Markam,Indian National Congress,76866,6388,Jay Singh Maravi
+Madhya Pradesh,104,Dindori,2008,Omkar Singh Markam,Indian National Congress,68885,32840,Omprakash Dhurve
+Madhya Pradesh,105,Bichhiya,2023,Narayan Singh Patta,Indian National Congress,89222,11065,Dr. Vijay Anand Maravi
+Madhya Pradesh,105,Bichhiya,2018,Narayan Singh Patta,Indian National Congress,76544,21388,"Dr. Shivraj Shah ""Shiva Bhaiya"""
+Madhya Pradesh,105,Bichhiya,2013,Pandit Singh Dhurwey,Bharatiya Janata Party,65836,18316,Narayan Singh Patta
+Madhya Pradesh,105,Bichhiya,2008,Narayan Singh Patta,Indian National Congress,47286,5170,Pandit Singh Dhurwey
+Madhya Pradesh,106,Niwas,2023,Chainsingh Warkade,Indian National Congress,99644,9723,Faggan Singh Kulaste
+Madhya Pradesh,106,Niwas,2018,Dr Ashok Marskole,Indian National Congress,91007,28315,Rampyare Kulaste
+Madhya Pradesh,106,Niwas,2013,Rampyare Kulaste,Bharatiya Janata Party,65916,10910,Patiram Pandro
+Madhya Pradesh,106,Niwas,2008,Rampyare Kulaste,Bharatiya Janata Party,45999,3649,Patiram Pandro
+Madhya Pradesh,107,Mandla,2023,Sampatiya Uikey,Bharatiya Janata Party,113135,15947,Dr. Ashok Marskole
+Madhya Pradesh,107,Mandla,2018,Deosingh Saiyam,Bharatiya Janata Party,88873,12205,Prof. Sanjeev Chhotelal Uikey
+Madhya Pradesh,107,Mandla,2013,Sanjeev Chhote Lal Uikey,Indian National Congress,80066,3827,Sampatiya Uikey
+Madhya Pradesh,107,Mandla,2008,Dev Singh Saiyam,Bharatiya Janata Party,59932,8943,Sanveev Chhotelal Uike
+Madhya Pradesh,108,Baihar,2023,Sanjay Uikey,Indian National Congress,90142,551,Bhagat Singh Netam
+Madhya Pradesh,108,Baihar,2018,Sanjay Uikey,Indian National Congress,79399,16480,Anupama Netam
+Madhya Pradesh,108,Baihar,2013,Sanjay Uieke,Indian National Congress,82419,32352,Bhagat Singh Netam
+Madhya Pradesh,108,Baihar,2008,Bhagat Singh Netam,Bharatiya Janata Party,37639,4717,Sanjay Uikey
+Madhya Pradesh,109,Lanji,2023,Rajkumar Karrahe,Bharatiya Janata Party,101005,2773,Hina Likhiram Kawre
+Madhya Pradesh,109,Lanji,2018,Hina Likhiram Kawre,Indian National Congress,90382,18696,Ramesh Deelip Bhatere
+Madhya Pradesh,109,Lanji,2013,Hina Likhiram Kaware,Indian National Congress,79068,31750,Ramesh Dileep Bhatere
+Madhya Pradesh,109,Lanji,2008,Ramesh Dileep Bhatere,Bharatiya Janata Party,42461,8224,Pushplata Likhiram Kavre
+Madhya Pradesh,110,Paraswada,2023,Madhu Bhau Bhagat,Indian National Congress,100992,25948,Kawre Ramkishor (Nano)
+Madhya Pradesh,110,Paraswada,2018,Ram Kishor (Nano) Kawre,Bharatiya Janata Party,57395,9608,Kankar Munjare
+Madhya Pradesh,110,Paraswada,2013,Madhu Bhagat,Indian National Congress,49216,2849,Ram Kishor (Nano) Kaware
+Madhya Pradesh,110,Paraswada,2008,Ramkishor (Nano) Kawre,Bharatiya Janata Party,36313,8066,Kankar Munjare
+Madhya Pradesh,111,Balaghat,2023,Anubha Munjare,Indian National Congress,108770,29195,Gaurishankar Bisen Chaturbhug Bisen
+Madhya Pradesh,111,Balaghat,2018,Gaurishanker Chaturbhuj Bisen,Bharatiya Janata Party,73476,27654,Anubha Munjare
+Madhya Pradesh,111,Balaghat,2013,Gourishankar Chaturbhuj Bisen,Bharatiya Janata Party,71993,2500,Anubha Munjare
+Madhya Pradesh,111,Balaghat,2008,Gourishankar Chaturbhuj Bisen,Bharatiya Janata Party,41344,11376,Ashok Singh Sarswar
+Madhya Pradesh,112,Waraseoni,2023,Vivek Vicky Patel,Indian National Congress,79597,1003,Pradeep Amratlal Jaiswal (Gudda)
+Madhya Pradesh,112,Waraseoni,2018,Pradeep Amratlal Jaiswal (Gudda),Independent,57783,3862,Dr Yogendra Nirmal
+Madhya Pradesh,112,Waraseoni,2013,Dr. Yogendra Nirmal,Bharatiya Janata Party,66806,17938,Pradeep Amritlal Jaiswal (Gudda)
+Madhya Pradesh,112,Waraseoni,2008,Pradeep Amritlal Jaiswal (Gudda),Indian National Congress,50984,14990,Bodh Singh Bhagat
+Madhya Pradesh,113,Katangi,2023,Gaurav Singh Pardhi,Bharatiya Janata Party,85950,21931,Bodhsingh Bhagat
+Madhya Pradesh,113,Katangi,2018,Tamlal Raghuji Sahare,Indian National Congress,69967,11750,K.D. Deshmukh
+Madhya Pradesh,113,Katangi,2013,K. D. Deshmukh,Bharatiya Janata Party,57230,19950,Udaysingh Pancheshwar Guruji
+Madhya Pradesh,113,Katangi,2008,Vishweshwar Bhagat,Indian National Congress,39583,2411,K D Deshmukh
+Madhya Pradesh,114,Barghat,2023,Kamal Marskole,Bharatiya Janata Party,112074,17081,Arjun Singh Kakodia
+Madhya Pradesh,114,Barghat,2018,"""Arjun Singh""",Indian National Congress,90053,7527,Naresh Warkade
+Madhya Pradesh,114,Barghat,2013,Kamal Marskole,Bharatiya Janata Party,77122,269,Arjun Singh (Arjun Bhaiyya)
+Madhya Pradesh,114,Barghat,2008,Kamal Marskole,Bharatiya Janata Party,61753,15810,Tirath Singh Batti
+Madhya Pradesh,115,Seoni,2023,Dinesh Rai Munmun,Bharatiya Janata Party,116795,18418,Anand Panjwani
+Madhya Pradesh,115,Seoni,2018,Dinesh Rai Munmun E,Bharatiya Janata Party,99576,22008,Mohan Singh Chandel
+Madhya Pradesh,115,Seoni,2013,Dinesh Rai ( Munmun),Independent,65402,20916,Naresh Diwakar (D.N.)
+Madhya Pradesh,115,Seoni,2008,Neeta Pateriya,Bharatiya Janata Party,41928,12484,Dinesh Rai Munmun
+Madhya Pradesh,116,Keolari,2023,Rajneesh Harvansh Singh,Indian National Congress,122814,33760,Rakesh Pal Singh
+Madhya Pradesh,116,Keolari,2018,Rakesh Pal Singh,Bharatiya Janata Party,85839,6679,Rajneesh Harvansh Singh
+Madhya Pradesh,116,Keolari,2013,Rajneesh Harbansh Singh,Indian National Congress,72669,4803,Dr. Dhal Singh Bisen
+Madhya Pradesh,116,Keolari,2008,Harvansh Singh,Indian National Congress,57180,5978,Dr. Dhal Singh Bisen
+Madhya Pradesh,117,Lakhnadon,2023,Yogendra Singh Baba,Indian National Congress,114519,18621,Vijay Uikey
+Madhya Pradesh,117,Lakhnadon,2018,"Yogendra Singh ""Baba""",Indian National Congress,82951,12276,Vijay Kumar Uikey
+Madhya Pradesh,117,Lakhnadon,2013,Yogendra Singh (Baba),Indian National Congress,77928,12781,Smt. Shashi Thakur (Maravi)
+Madhya Pradesh,117,Lakhnadon,2008,Smt. Shashi Thakur (Maravi),Bharatiya Janata Party,46209,4998,Beni Kundan Parte
+Madhya Pradesh,118,Gotegaon,2023,Mahendra Nagesh,Bharatiya Janata Party,91737,47788,Narmada Prasad Prajapati (N.P.)
+Madhya Pradesh,118,Gotegaon,2018,Narmada Prasad Prajapati (N.P.),Indian National Congress,79289,12583,Dr. Kailash Jatav
+Madhya Pradesh,118,Gotegaon,2013,Dr. Kailash Jatav,Bharatiya Janata Party,74759,20171,Narmada Prasad Prajapati (N.P.)
+Madhya Pradesh,118,Gotegaon,2008,Narmada Prasad Prajapati,Indian National Congress,53664,22320,Shekhar Choudary
+Madhya Pradesh,119,Narsingpur,2023,Prahlad Singh Patel,Bharatiya Janata Party,110226,31310,Lakhan Singh Patel
+Madhya Pradesh,119,Narsingpur,2018,"Jalam Singh Patel ""Munna Bhaiya""",Bharatiya Janata Party,87837,14903,Lakhan Singh Patel
+Madhya Pradesh,119,Narsingpur,2013,Jalam Singh Patel (Munna Bhaiya),Bharatiya Janata Party,89921,48481,Sunil Jaisawal
+Madhya Pradesh,119,Narsingpur,2008,Sunil Jaiswal,Indian National Congress,44097,8199,"Ashwani Dhoreliya ""Anna Bhaiya"""
+Madhya Pradesh,120,Tendukheda,2023,"Vishwanath Singh ""mulam Bhaiya""",Bharatiya Janata Party,83916,12347,"Sanjay Sharma ""sanju Bhaiya"
+Madhya Pradesh,120,Tendukheda,2018,"Sanjay Sharma ""Sanju Bhaiya""",Indian National Congress,70127,8643,"Vishwanath Singh ""Mulam Bhaiya"""
+Madhya Pradesh,120,Tendukheda,2013,Sanjay Sharma,Bharatiya Janata Party,81938,44602,Surendra Dhimole
+Madhya Pradesh,120,Tendukheda,2008,Rao-Uday. Pratap. Singh,Indian National Congress,44435,6625,Sanjay Sharma
+Madhya Pradesh,121,Gadarwara,2023,Uday Pratap Singh,Bharatiya Janata Party,111811,56529,Sunita Patel
+Madhya Pradesh,121,Gadarwara,2018,Suneeta Patel,Indian National Congress,79342,15363,Gautam Singh Patel
+Madhya Pradesh,121,Gadarwara,2013,Govind Singh Patel,Bharatiya Janata Party,61202,25313,Suneeta Patel
+Madhya Pradesh,121,Gadarwara,2008,Smt. Sadhana Sthapak,Indian National Congress,35895,6103,Govind Singh Patel
+Madhya Pradesh,122,Junnardeo,2023,Sunil Uikey,Indian National Congress,83377,3210,Nathanshah Kawreti
+Madhya Pradesh,122,Junnardeo,2018,Sunil Uikey,Indian National Congress,78573,22688,Ashish Jhanak Lal Thakur
+Madhya Pradesh,122,Junnardeo,2013,Nathan Shah Kevreti,Bharatiya Janata Party,74319,20121,Sunil Uikey
+Madhya Pradesh,122,Junnardeo,2008,Tejilal Saryam,Indian National Congress,44831,194,Nathan Shah Kavreti
+Madhya Pradesh,123,Amarwara,2024,Kamlesh Shah,Bharatiya Janata Party (by-election),,,
+Madhya Pradesh,123,Amarwara,2023,Kamlesh Pratap Shah,Indian National Congress,109765,25086,Monika Manmohan Shah Batti
+Madhya Pradesh,123,Amarwara,2018,Kamlesh Pratap Shah,Indian National Congress,71662,10393,Manmohan Shah Batti
+Madhya Pradesh,123,Amarwara,2013,Kamlesh Shah,Indian National Congress,55684,4063,Uttam Premnarayan Thakur
+Madhya Pradesh,123,Amarwara,2008,Premnarayan Thakur,Bharatiya Janata Party,36725,437,Manmohan Shah Bhatti
+Madhya Pradesh,124,Churai,2023,Choudhary Sujeet Mersingh,Indian National Congress,81613,8589,Lakhan Kumar Varma
+Madhya Pradesh,124,Churai,2018,Choudhary Sujeet Mer Singh,Indian National Congress,78415,13004,Pt. Ramesh Dubey
+Madhya Pradesh,124,Churai,2013,Pt. Ramesh Dudey,Bharatiya Janata Party,70810,13631,Choudhary Gambheer Singh
+Madhya Pradesh,124,Churai,2008,Choudhary Mersingh,Indian National Congress,42188,4373,Pan. Ramesh Dubey
+Madhya Pradesh,125,Saunsar,2023,Vijay Revnath Chore,Indian National Congress,92509,11542,Nanabhau Mohod
+Madhya Pradesh,125,Saunsar,2018,Vijay Revnath Chore,Indian National Congress,86700,20472,Nanabhau Mohod
+Madhya Pradesh,125,Saunsar,2013,Nanabhau Mohod,Bharatiya Janata Party,69257,8416,Bhagvat Mahajan
+Madhya Pradesh,125,Saunsar,2008,Nana Mohod,Bharatiya Janata Party,43082,2880,Yuvraj Jichakar
+Madhya Pradesh,126,Chhindwara,2023,Kamal Nath,Indian National Congress,132302,36594,Vivek Bunty Sahu
+Madhya Pradesh,126,Chhindwara,2018,Deepak Saxena,Indian National Congress,104034,14547,Choudhary Chandrabhan Singh Kuber Singh
+Madhya Pradesh,126,Chhindwara,2013,Choudhary Chandrabhansingh Kubersingh,Bharatiya Janata Party,97769,24778,Deepak Saxena
+Madhya Pradesh,126,Chhindwara,2008,Deepak Saxena,Indian National Congress,64740,3444,Choudhari Chandrabhan Singh
+Madhya Pradesh,127,Parasia,2023,Sohanlal Balmik,Indian National Congress,88227,2168,Jyoti Dehariya
+Madhya Pradesh,127,Parasia,2018,Sohanlal Balmik,Indian National Congress,79553,12734,Tarachand Bawaria
+Madhya Pradesh,127,Parasia,2013,Sohanlal Valmik,Indian National Congress,72235,6862,Tarachand Bavariya
+Madhya Pradesh,127,Parasia,2008,Tarachand Bawaria,Bharatiya Janata Party,50156,93,Sohanlal Valmik
+Madhya Pradesh,128,Pandhurna,2023,Neelesh Pusaram Uikey,Indian National Congress,90944,10457,Prakash Bhau Uiekey
+Madhya Pradesh,128,Pandhurna,2018,Nilesh Pusaram Uikey,Indian National Congress,80125,21349,Tikaram Korachi
+Madhya Pradesh,128,Pandhurna,2013,Jatan Uiky,Indian National Congress,61741,1478,Tikaram Korachi
+Madhya Pradesh,128,Pandhurna,2008,Ramrao Kavdeti,Bharatiya Janata Party,38572,7532,Dr. Babulal Khandate
+Madhya Pradesh,129,Multai,2023,Chandrashekhar Deshmukh,Bharatiya Janata Party,96066,14842,Sukhdeo Panse
+Madhya Pradesh,129,Multai,2018,Sukhdev Panse,Indian National Congress,88219,17250,Raja Pawar
+Madhya Pradesh,129,Multai,2013,Chandrashekhar Desmukh,Bharatiya Janata Party,84354,31869,Sukhdev Panse
+Madhya Pradesh,129,Multai,2008,Sukhdeo Panse,Indian National Congress,44289,2891,Chandrashekhar Deshmukh
+Madhya Pradesh,130,Amla,2023,Dr. Yogesh Pandagre,Bharatiya Janata Party,86726,12118,Manoj Malve
+Madhya Pradesh,130,Amla,2018,Dr. Yogesh Pandagre,Bharatiya Janata Party,73481,19197,Manoj Malve
+Madhya Pradesh,130,Amla,2013,Chaitram Manekar,Bharatiya Janata Party,77939,39602,Bele Sunita
+Madhya Pradesh,130,Amla,2008,Chaitram Manekar,Bharatiya Janata Party,51858,30546,Kishore Barde
+Madhya Pradesh,131,Betul,2023,Hemant Vijay Khandelwal,Bharatiya Janata Party,109183,15533,Nilay Vinod Daga
+Madhya Pradesh,131,Betul,2018,Nilay Vinod Daga,Indian National Congress,96717,21645,Hemant Vijay Khandelwal
+Madhya Pradesh,131,Betul,2013,Hemant Vijay Khandelwal,Bharatiya Janata Party,82949,24347,Hemant Wagadre
+Madhya Pradesh,131,Betul,2008,Alkesh Arya,Bharatiya Janata Party,57957,5391,Vinod Daga
+Madhya Pradesh,132,Ghoradongri,2023,Ganga Sajjan Singh Uikey,Bharatiya Janata Party,103710,4213,Rahul Uikey
+Madhya Pradesh,132,Ghoradongri,2018,Bramha Bhalavi,Indian National Congress,92106,17927,Geeta Ramjilal Uikey
+Madhya Pradesh,132,Ghoradongri,2013,Sajjan Singh Ueikey,Bharatiya Janata Party,77793,8084,Bramha
+Madhya Pradesh,132,Ghoradongri,2008,Gita Ramgilal Uikey,Bharatiya Janata Party,52063,4127,Pratap Singh
+Madhya Pradesh,133,Bhainsdehi,2023,Mahendra Singh Keshar Singh Chouhan,Bharatiya Janata Party,97938,8230,Dharmu Singh Sirsam
+Madhya Pradesh,133,Bhainsdehi,2018,Dharmu Singh Sirsam,Indian National Congress,104592,30880,Mahendra Singh Chouhan
+Madhya Pradesh,133,Bhainsdehi,2013,Mahendra Kesharsingh Chouhan,Bharatiya Janata Party,77918,13276,Dharmusingh Sirsam
+Madhya Pradesh,133,Bhainsdehi,2008,Dharmu Sing Sirsam,Indian National Congress,48155,6384,Chouhan Mahendra Sing
+Madhya Pradesh,134,Timarni,2023,Abhijeet Shah (Ankit Baba),Indian National Congress,76554,950,"Sanjay Shah ""makdai"""
+Madhya Pradesh,134,Timarni,2018,"Sanjay Shah ""Makrai""",Bharatiya Janata Party,64033,2213,Abhijeet Shah (Makdai)
+Madhya Pradesh,134,Timarni,2013,Sanjay Shah Makdai,Bharatiya Janata Party,62502,16507,Ramesh Radhelal Ivne
+Madhya Pradesh,134,Timarni,2008,Sanjay Shah Makdai,Independent,29868,3691,Mangilal Parte (Guruji)
+Madhya Pradesh,135,Harda,2023,Dr. Ramkishore Dogne,Indian National Congress,94553,870,Kamal Patel
+Madhya Pradesh,135,Harda,2018,Kamal Patel,Bharatiya Janata Party,85651,6667,Dr. Ramkishore Dogne
+Madhya Pradesh,135,Harda,2013,R K Dogne,Indian National Congress,74607,4651,Kamal Patel
+Madhya Pradesh,135,Harda,2008,Kamal Patel,Bharatiya Janata Party,45123,8863,Hemant Tale
+Madhya Pradesh,136,Seoni-Malwa,2023,Premshankar Kunjilal Verma,Bharatiya Janata Party,103882,36014,Ajay Balram Singh Patel
+Madhya Pradesh,136,Seoni-Malwa,2018,Premshanker Kunjilal Verma (Baghwada),Bharatiya Janata Party,88022,11604,Omprakash Hazarilal Raghuwanshi
+Madhya Pradesh,136,Seoni-Malwa,2013,Sartaj Singh,Bharatiya Janata Party,78374,12547,Dada Hajari Lal Raghuwanshi
+Madhya Pradesh,136,Seoni-Malwa,2008,Sartaj Singh,Bharatiya Janata Party,54132,7845,Dada Hajarilal Raghuwanshi
+Madhya Pradesh,137,Hoshangabad,2023,Dr. Sita Saran Sharma,Bharatiya Janata Party,73161,15506,Bhagvati Prasad Chourey
+Madhya Pradesh,137,Hoshangabad,2018,Dr. Sitasaran Sharma,Bharatiya Janata Party,82216,15217,Sartaj Singh
+Madhya Pradesh,137,Hoshangabad,2013,Dr Sita Sharan Sharma,Bharatiya Janata Party,91760,49296,Ravi Kishor Jaiswal
+Madhya Pradesh,137,Hoshangabad,2008,Girja Shanker Sharma,Bharatiya Janata Party,54523,25320,Vijay Dubey (Kaku Bhai)
+Madhya Pradesh,138,Sohagpur,2023,Vijaypal Singh,Bharatiya Janata Party,103379,1762,Pushpraj Singh
+Madhya Pradesh,138,Sohagpur,2018,Vijaypal Singh,Bharatiya Janata Party,87488,11417,Satpal Paliya
+Madhya Pradesh,138,Sohagpur,2013,Vijaypal Singh,Bharatiya Janata Party,92859,28891,Ranveer Singh Galcha
+Madhya Pradesh,138,Sohagpur,2008,Vijaypal Singh,Bharatiya Janata Party,56578,16541,Meharban Singh Patel
+Madhya Pradesh,139,Pipariya,2023,Thakurdas Nagwanshi,Bharatiya Janata Party,107372,30523,Veerendra Belwanshi
+Madhya Pradesh,139,Pipariya,2018,Thakurdas Nagwanshi,Bharatiya Janata Party,84521,18130,Harish Tularam Beman (Mehra)
+Madhya Pradesh,139,Pipariya,2013,Thakur Das Nagwanshi,Bharatiya Janata Party,91206,51157,Smt Mamta Manoj Nagotra
+Madhya Pradesh,139,Pipariya,2008,Thakur Das,Bharatiya Janata Party,51249,22765,Tularam Beman Tula Bhaiya
+Madhya Pradesh,140,Udaipura,2023,Narendra Shivaji Patel,Bharatiya Janata Party,124279,42823,Devendra Singh Patel
+Madhya Pradesh,140,Udaipura,2018,Devendra Singh Patel,Indian National Congress,86441,8001,Ramkishan Patel
+Madhya Pradesh,140,Udaipura,2013,Ramkishan Patel,Bharatiya Janata Party,90950,44053,Bhagwan Singh Rajput
+Madhya Pradesh,140,Udaipura,2008,Bhagwan Singh Rajpoot,Indian National Congress,45027,1434,Bhagvat Singh Patel
+Madhya Pradesh,141,Bhojpur,2023,Surendra Patwa,Bharatiya Janata Party,119289,40779,Rajkumar Patel
+Madhya Pradesh,141,Bhojpur,2018,Surendra Patwa,Bharatiya Janata Party,92458,29486,Suresh Pachouri
+Madhya Pradesh,141,Bhojpur,2013,Surendra Patwa,Bharatiya Janata Party,80491,20149,Suresh Pachouri
+Madhya Pradesh,141,Bhojpur,2008,Surendra Patwa,Bharatiya Janata Party,42960,13666,Rajesh Patel
+Madhya Pradesh,142,Sanchi,2023,Dr. Prabhuram Choudhary,Bharatiya Janata Party,122960,44273,Dr. G. C. Gautam
+Madhya Pradesh,142,Sanchi,2018,Dr. Prabhuram Choudhary,Indian National Congress,89567,10813,Mudit Shejwar
+Madhya Pradesh,142,Sanchi,2013,Dr. Gourishankar Shejwar,Bharatiya Janata Party,85599,20936,Dr. Prabhuram Choudhary
+Madhya Pradesh,142,Sanchi,2008,Dr. Prabhuram Choudhry,Indian National Congress,51887,9197,Dr. Gouri Sankar Shejwar
+Madhya Pradesh,143,Silwani,2023,Devendra Patel,Indian National Congress,95935,11454,Rampal Singh
+Madhya Pradesh,143,Silwani,2018,Rampal Singh,Bharatiya Janata Party,64222,7072,Devendra Patel
+Madhya Pradesh,143,Silwani,2013,Rampal Singh,Bharatiya Janata Party,68926,17078,Devendra Patel
+Madhya Pradesh,143,Silwani,2008,Devendra Patel,Bharatiya Jan Shakti,40115,247,Rampal Singh
+Madhya Pradesh,144,Vidisha,2023,Mukesh Tandan,Bharatiya Janata Party,99246,26810,Shashank Shri Krishan Bhargava
+Madhya Pradesh,144,Vidisha,2018,Shashank Shrikrishan Bhargava,Indian National Congress,80332,15454,Mukesh Tandon
+Madhya Pradesh,144,Vidisha,2013,Shivraj Singh Chauhan,Bharatiya Janata Party,73783,16966,Shashank Bhargava
+Madhya Pradesh,144,Vidisha,2008,Raghavji,Bharatiya Janata Party,43760,12336,Shashank Bhargav
+Madhya Pradesh,145,Basoda,2023,"Harisingh Raghuwanshi ""badda""",Bharatiya Janata Party,98722,27667,Nishank Jain
+Madhya Pradesh,145,Basoda,2018,"Leena Sanjay Jain ""Tappu""",Bharatiya Janata Party,73520,10226,Nishank Kumar Jain
+Madhya Pradesh,145,Basoda,2013,Nishank,Indian National Congress,68002,16159,Harisingh Raghuwanshi
+Madhya Pradesh,145,Basoda,2008,"Hari Singh Raghuvanshi ""Badda""",Bharatiya Janata Party,44970,17717,Kanchhedilal Jain
+Madhya Pradesh,146,Kurwai,2023,Hari Singh Sapre,Bharatiya Janata Party,102343,26069,Rani Ahirwar
+Madhya Pradesh,146,Kurwai,2018,Hari Singh Sapre,Bharatiya Janata Party,80264,16695,Subhash Bohat Advocate
+Madhya Pradesh,146,Kurwai,2013,Veersingh Panwar,Bharatiya Janata Party,65003,4081,Pan Bai Panthi
+Madhya Pradesh,146,Kurwai,2008,Hari Singh Sapre,Bharatiya Janata Party,42156,11189,Maya Devi Pancham Lal Sapre
+Madhya Pradesh,147,Sironj,2023,Umakant Sharma,Bharatiya Janata Party,97995,27682,Gagnendra Singh Raghuwanshi
+Madhya Pradesh,147,Sironj,2018,Umakant Sharma,Bharatiya Janata Party,83617,34734,Masarrat Shahid
+Madhya Pradesh,147,Sironj,2013,Govardhan Lal,Indian National Congress,65297,1584,Laxmikant
+Madhya Pradesh,147,Sironj,2008,Laxmi Kant Sharma,Bharatiya Janata Party,44384,9734,Bundel Singh Yadav
+Madhya Pradesh,148,Shamshabad,2023,Surya Prakash Meena,Bharatiya Janata Party,87234,19264,Sindhu Vikram Singh (Bhanwar Bana)
+Madhya Pradesh,148,Shamshabad,2018,Rajshri - Rudra Pratap Singh.,Bharatiya Janata Party,62607,7340,Jyotsna Yadav
+Madhya Pradesh,148,Shamshabad,2013,Surya Prakash Meena,Bharatiya Janata Party,54233,3158,Jyotsna Yadav
+Madhya Pradesh,148,Shamshabad,2008,Surya Prakash Meena,Bharatiya Janata Party,40068,20000,Kun. Sindhu Vikram Singh (Bhawar Bana)
+Madhya Pradesh,149,Berasia,2023,Vishnu Khatri,Bharatiya Janata Party,107844,25397,Jayshree Harikaran
+Madhya Pradesh,149,Berasia,2018,Vishnu Khatri,Bharatiya Janata Party,77814,13779,Jayshree Harikaran
+Madhya Pradesh,149,Berasia,2013,Vishnu Khatri,Bharatiya Janata Party,76657,29304,Mahesh Ratnakar
+Madhya Pradesh,149,Berasia,2008,Brahmanand Ratnakar,Bharatiya Janata Party,46852,23076,Heeralal urf Heera Bhaiya
+Madhya Pradesh,150,Bhopal Uttar,2023,Atif Arif Aqueel,Indian National Congress,96125,26987,Alok Sharma
+Madhya Pradesh,150,Bhopal Uttar,2018,Arif Aqueel,Indian National Congress,90403,34857,Fatima Rasool Siddiqui (Gudiya)
+Madhya Pradesh,150,Bhopal Uttar,2013,Arif Aqueel,Indian National Congress,73070,6664,Arif Baig
+Madhya Pradesh,150,Bhopal Uttar,2008,Arif Aqueel,Indian National Congress,58267,4026,Alok Sharma
+Madhya Pradesh,151,Narela,2023,Vishvas Sarang,Bharatiya Janata Party,124552,24569,Manoj Shukla
+Madhya Pradesh,151,Narela,2018,Vishvas Sarang,Bharatiya Janata Party,108654,23151,Dr. Mahendra Singh Chouhan
+Madhya Pradesh,151,Narela,2013,Vishwas Sarang,Bharatiya Janata Party,98472,26970,Sunil Sood
+Madhya Pradesh,151,Narela,2008,Vishwas Sarang,Bharatiya Janata Party,57075,3273,Sunil Sood
+Madhya Pradesh,152,Bhopal Dakshin-Paschim,2023,Bhagwandas Sabnani,Bharatiya Janata Party,76689,15833,P.C. Sharma (Prakash Mangeelal Sharma)
+Madhya Pradesh,152,Bhopal Dakshin-Paschim,2018,P.C. Sharma,Indian National Congress,67323,6587,Umashankar Gupta
+Madhya Pradesh,152,Bhopal Dakshin-Paschim,2013,Umashankar Gupta,Bharatiya Janata Party,71167,18198,Sanjeev Saxena
+Madhya Pradesh,152,Bhopal Dakshin-Paschim,2008,Umashanker Gupta,Bharatiya Janata Party,48707,26002,Sanjeev Saxena
+Madhya Pradesh,153,Bhopal Madhya,2023,Arif Masood,Indian National Congress,82371,15891,Dhruv Narayan Singh
+Madhya Pradesh,153,Bhopal Madhya,2018,Arif Masood,Indian National Congress,76647,14757,Surendra Nath Singh (Mamma)
+Madhya Pradesh,153,Bhopal Madhya,2013,Surendra Nath Singh,Bharatiya Janata Party,70696,6981,Arif Masood
+Madhya Pradesh,153,Bhopal Madhya,2008,Dhruv Narayan Singh,Bharatiya Janata Party,50061,2519,Nasir Islam
+Madhya Pradesh,154,Govindpura,2023,Krishna Gaur,Bharatiya Janata Party,173159,106668,"Ravindra Sahu ""jhoomarwala"""
+Madhya Pradesh,154,Govindpura,2018,Krishna Gaur,Bharatiya Janata Party,125487,46359,Girish Sharma
+Madhya Pradesh,154,Govindpura,2013,Baboolal Gour,Bharatiya Janata Party,116586,70644,Govind Goyal
+Madhya Pradesh,154,Govindpura,2008,Babulal Gaur,Bharatiya Janata Party,62766,33754,Vibha Patel
+Madhya Pradesh,155,Huzur,2023,Rameshwar Sharma,Bharatiya Janata Party,177755,97910,Naresh Gyanchandani
+Madhya Pradesh,155,Huzur,2018,Rameshwar Sharma,Bharatiya Janata Party,107288,15725,Naresh Gyanchandani
+Madhya Pradesh,155,Huzur,2013,Rameshwar Sharma,Bharatiya Janata Party,108994,59604,Rajendra Mandloi
+Madhya Pradesh,155,Huzur,2008,Jeetendra Daga (Mannu),Bharatiya Janata Party,40241,16980,Bhagwandas Sabnani
+Madhya Pradesh,156,Budhni,2024,Ramakant Bhargava,Bharatiya Janata Party (by-election),,,
+Madhya Pradesh,156,Budhni,2023,Shivraj Singh Chouhan,Bharatiya Janata Party,164951,104974,Vikram Mastal Sharma
+Madhya Pradesh,156,Budhni,2018,Shivraj Singh Chouhan,Bharatiya Janata Party,123492,58999,Arun Subhashchandra
+Madhya Pradesh,156,Budhni,2013,Shivraj Singh Chouhan,Bharatiya Janata Party,128730,84805,Dr. Mahendra Singh Chauhan
+Madhya Pradesh,156,Budhni,2008,Shiv Raj Shingh,Bharatiya Janata Party,75828,41525,Mahesh Singh Rajput
+Madhya Pradesh,157,Ashta,2023,Gopal Singh Engineer,Bharatiya Janata Party,118750,7903,Kamal Singh Chauhan
+Madhya Pradesh,157,Ashta,2018,Raghunath Singh Malviya,Bharatiya Janata Party,92292,6044,Gopal Singh Engineer
+Madhya Pradesh,157,Ashta,2013,Ranjeet Singh Gunwan,Bharatiya Janata Party,84252,5504,Gopal Singh Engineer
+Madhya Pradesh,157,Ashta,2008,Ranjeet-Singh Gunwan,Bharatiya Janata Party,60134,16906,Gopal Singh Engineer (Vill. Mullani)
+Madhya Pradesh,158,Ichhawar,2023,Karan Singh Verma,Bharatiya Janata Party,103205,16346,Shailendra Patel
+Madhya Pradesh,158,Ichhawar,2018,Karan Singh Verma,Bharatiya Janata Party,87134,15961,Shailendra Patel
+Madhya Pradesh,158,Ichhawar,2013,Shailendra Ramesh Chandra Patel,Indian National Congress,74704,744,Karan Singh Kanhaiyalal
+Madhya Pradesh,158,Ichhawar,2008,Karan Singh Verma,Bharatiya Janata Party,50129,18152,Dr. Balveer Tomar
+Madhya Pradesh,159,Sehore,2023,Sudesh Rai,Bharatiya Janata Party,105997,37851,Shashank Ramesh Saxena
+Madhya Pradesh,159,Sehore,2018,Sudesh Rai,Bharatiya Janata Party,60117,20644,Surendra Singh Thakur
+Madhya Pradesh,159,Sehore,2013,Sudesh Rai,Independent,63604,1626,Usha Ramesh Saxena
+Madhya Pradesh,159,Sehore,2008,Ramesh Saxena,Bharatiya Janata Party,43404,10036,Swadash Rai
+Madhya Pradesh,160,Narsinghgarh,2023,Mohan Sharma,Bharatiya Janata Party,113084,31915,Girish Bhandari
+Madhya Pradesh,160,Narsinghgarh,2018,Rajyavardhan Singh,Bharatiya Janata Party,85335,9534,Girish Bhandari
+Madhya Pradesh,160,Narsinghgarh,2013,Girish Bhandari,Indian National Congress,85847,23018,Mohan Sharma-Premnarayan
+Madhya Pradesh,160,Narsinghgarh,2008,Mohan Sharma,Bharatiya Janata Party,56147,3163,Girish Bhandari
+Madhya Pradesh,161,Biaora,2023,Narayan Singh Panwar,Bharatiya Janata Party,117846,36211,Purushottam Dangi
+Madhya Pradesh,161,Biaora,2018,Govardhan Dangi,Indian National Congress,75569,826,Narayan Singh Panwar
+Madhya Pradesh,161,Biaora,2013,Narayan Singh Panwar,Bharatiya Janata Party,75766,3088,Ram Chandra Dangi
+Madhya Pradesh,161,Biaora,2008,Purshotam Dangi,Indian National Congress,51950,13444,Badrilal Yadav
+Madhya Pradesh,162,Rajgarh,2023,Amar Singh Yadav,Bharatiya Janata Party,104032,22539,Bapu Singh Tanwar
+Madhya Pradesh,162,Rajgarh,2018,Bapusingh Tanwar,Indian National Congress,81921,31183,Amar Singh Yadav
+Madhya Pradesh,162,Rajgarh,2013,Amarsingh Yadav,Bharatiya Janata Party,97735,51211,Shivsingh Bamlabe
+Madhya Pradesh,162,Rajgarh,2008,Hemraj Kalponi,Indian National Congress,50255,16529,Pandit Haricharan Tiwari
+Madhya Pradesh,163,Khilchipur,2023,Hajarilal Dangi,Bharatiya Janata Party,105694,13678,Priyavrat Singh
+Madhya Pradesh,163,Khilchipur,2018,Priyavrat Singh,Indian National Congress,101854,29756,Hajarilal Dangi
+Madhya Pradesh,163,Khilchipur,2013,Kunwar Hajarilal Dangi,Bharatiya Janata Party,82712,11479,Priyavrat Singh
+Madhya Pradesh,163,Khilchipur,2008,Priyavrat Singh,Indian National Congress,54895,13627,Jagannath Singh
+Madhya Pradesh,164,Sarangpur,2023,Gotam Tetwal,Bharatiya Janata Party,97095,23054,Kala-Mahesh Malviya
+Madhya Pradesh,164,Sarangpur,2018,Kunwarji Kothar,Bharatiya Janata Party,75005,4381,Kala Mahesh Malviya
+Madhya Pradesh,164,Sarangpur,2013,Kunwarji Kothar,Bharatiya Janata Party,73108,18113,Krishan Mohan Malviya
+Madhya Pradesh,164,Sarangpur,2008,Gautam Tetwal,Bharatiya Janata Party,56198,16310,Heeralal Malviya
+Madhya Pradesh,165,Susner,2023,"Bhairon Singh "" Bapu """,Indian National Congress,97584,12645,"Vikram Singh Rana ""guddu Bhaiya"""
+Madhya Pradesh,165,Susner,2018,Vikaram Singh Rana Guddu Bhai,Independent,75804,27062,Mahendra Bhairu Singh Bapu
+Madhya Pradesh,165,Susner,2013,Murlidhar Patidar,Bharatiya Janata Party,79018,27676,Ambavtiya Vallabh Bhai
+Madhya Pradesh,165,Susner,2008,Santosh Joshi,Bharatiya Janata Party,66224,11935,Guddu Baiya Rana Vikramsingh
+Madhya Pradesh,166,Agar,2023,Madhav Singh (Madhu Gehlot),Bharatiya Janata Party,102176,13002,Vipin Wankhede
+Madhya Pradesh,166,Agar,2018,Manohar Untwal,Bharatiya Janata Party,82146,2490,Vipin Wankhede
+Madhya Pradesh,166,Agar,2013,Manohar Oontwal,Bharatiya Janata Party,83726,28859,Madhav Singh
+Madhya Pradesh,166,Agar,2008,Laljiram Malviya,Bharatiya Janata Party,60065,16734,Rameshchandra Suryavanshi
+Madhya Pradesh,167,Shajapur,2023,Arun Bhimawad,Bharatiya Janata Party,98960,28,Karada Hukumsingh
+Madhya Pradesh,167,Shajapur,2018,Karada Hukumsingh,Indian National Congress,89940,44979,Arun Bhimawad
+Madhya Pradesh,167,Shajapur,2013,Arun Bhimawad,Bharatiya Janata Party,76911,1938,Karada Hukum Singh
+Madhya Pradesh,167,Shajapur,2008,Karada Hukumsingh,Indian National Congress,68565,9662,J.P. Mandloi
+Madhya Pradesh,168,Shujalpur,2023,Inder Singh Parmar,Bharatiya Janata Party,96054,13660,Ramveer Singh Sikarwar
+Madhya Pradesh,168,Shujalpur,2018,Inder Singh Parmar,Bharatiya Janata Party,78952,5623,Ramveer Singh Sikarwar
+Madhya Pradesh,168,Shujalpur,2013,Jaswantsingh Hada,Bharatiya Janata Party,56637,8656,Mahendra Joshi
+Madhya Pradesh,168,Shujalpur,2008,Jaswant Singh Hada,Bharatiya Janata Party,59621,10414,Mahendra Joshi
+Madhya Pradesh,169,Kalapipal,2023,Ghanshyam Chandravanshi,Bharatiya Janata Party,98216,11765,Kunal Choudhary
+Madhya Pradesh,169,Kalapipal,2018,Kunal Choudhary,Indian National Congress,86249,13699,Babulal Verma
+Madhya Pradesh,169,Kalapipal,2013,Indersingh Parmar,Bharatiya Janata Party,75330,9573,Kedarsingh Mandloi
+Madhya Pradesh,169,Kalapipal,2008,Babulal Verma,Bharatiya Janata Party,59702,13232,Saroj Manoharsingh
+Madhya Pradesh,170,Sonkatch,2023,Dr. Rajesh Sonkar,Bharatiya Janata Party,108869,25437,Sajjan Singh Verma
+Madhya Pradesh,170,Sonkatch,2018,Sajjan Singh Verma,Indian National Congress,86396,9818,Rajendra Phulchand Verma
+Madhya Pradesh,170,Sonkatch,2013,Rajendra Phulchand Verma,Bharatiya Janata Party,72644,1880,Arjun Verma
+Madhya Pradesh,170,Sonkatch,2008,Sajjansingh Verma,Indian National Congress,54787,191,Phool Chand Verma
+Madhya Pradesh,171,Dewas,2023,Gayatri Raje Puar,Bharatiya Janata Party,117422,26956,Pradeep Choudhary
+Madhya Pradesh,171,Dewas,2018,Gayatri Raje Puar,Bharatiya Janata Party,103456,27987,Thakur Jaysingh
+Madhya Pradesh,171,Dewas,2013,Tukojirao Puar,Bharatiya Janata Party,100660,50119,Rekha Verma
+Madhya Pradesh,171,Dewas,2008,Tukoji Rao Puar,Bharatiya Janata Party,59474,25227,Haji Harun Bhai
+Madhya Pradesh,172,Hatpipliya,2023,Manoj Narayansingh Choudhari,Bharatiya Janata Party,89842,4142,Rajveer Singh Rajendra Singh Baghel
+Madhya Pradesh,172,Hatpipliya,2018,Manoj Narayan Singh Choudhary,Indian National Congress,83337,13519,Deepak Kailash Joshi
+Madhya Pradesh,172,Hatpipliya,2013,Deepak Kailash Joshi,Bharatiya Janata Party,68824,6175,Th. Rajendra Singh Baghel
+Madhya Pradesh,172,Hatpipliya,2008,Deepak Kailash Joshi,Bharatiya Janata Party,35405,220,Baghel Rajendra Singh
+Madhya Pradesh,173,Khategaon,2023,Aashish Govind Sharma,Bharatiya Janata Party,98629,12542,Deepak Kelash Joshi
+Madhya Pradesh,173,Khategaon,2018,Aashish Govind Sharma,Bharatiya Janata Party,71984,7772,Om Patel
+Madhya Pradesh,173,Khategaon,2013,Aashish Govind Sharma,Bharatiya Janata Party,79968,21717,Shyam Holani
+Madhya Pradesh,173,Khategaon,2008,Brijmohan Dhoot (Kakaji),Bharatiya Janata Party,48460,3657,Agnihotree Rajkumari Kailash Kundal
+Madhya Pradesh,174,Bagali,2023,Murli Bhawara,Bharatiya Janata Party,105320,7779,Gopal Bhosle
+Madhya Pradesh,174,Bagali,2018,Kannoje Pahadsingh,Bharatiya Janata Party,89417,11843,Kamal Waskale
+Madhya Pradesh,174,Bagali,2013,Champalal Devda,Bharatiya Janata Party,87580,25332,Tersingh Devda
+Madhya Pradesh,174,Bagali,2008,Champalal Dewda,Bharatiya Janata Party,47323,10981,Kamal Vaskle
+Madhya Pradesh,175,Mandhata,2023,Narayan Patel,Bharatiya Janata Party,80880,589,Uttam Rajnarayan Singh Purni
+Madhya Pradesh,175,Mandhata,2018,Narayan Patel,Indian National Congress,71228,1236,Ku. Narendra Singh Tomar
+Madhya Pradesh,175,Mandhata,2013,Lokendra Singh Tomar,Bharatiya Janata Party,65327,4337,Narayan Patel
+Madhya Pradesh,175,Mandhata,2008,Lokendra Singh Tomar,Bharatiya Janata Party,51386,20656,Rajnarayansingh Purni
+Madhya Pradesh,176,Harsud,2023,Kunwar Vijay Shah,Bharatiya Janata Party,116580,59996,Sukhram Salve
+Madhya Pradesh,176,Harsud,2018,Kunwar Vijay Shah,Bharatiya Janata Party,80556,18949,Sukhram Salve
+Madhya Pradesh,176,Harsud,2013,Kuvar Vijay Shah,Bharatiya Janata Party,73880,43571,Surajbhanu Solanki
+Madhya Pradesh,176,Harsud,2008,Kunwar Vijay Shah,Bharatiya Janata Party,56401,21041,Premlata Kasde
+Madhya Pradesh,177,Khandwa,2023,Kanchan Mukesh Tanve,Bharatiya Janata Party,109067,38049,Kundan Malviya
+Madhya Pradesh,177,Khandwa,2018,Devendra Verma,Bharatiya Janata Party,77123,19137,Kundan Malviya
+Madhya Pradesh,177,Khandwa,2013,Devendra Verma,Bharatiya Janata Party,89074,34071,Mohan Dhakase
+Madhya Pradesh,177,Khandwa,2008,Devendra Verma,Bharatiya Janata Party,56479,25868,Dinesh Sonker
+Madhya Pradesh,178,Pandhana,2023,Chaya More,Bharatiya Janata Party,123332,28816,Rupali Nandu Bare
+Madhya Pradesh,178,Pandhana,2018,Ram Dangore,Bharatiya Janata Party,91844,23750,Chhaya More
+Madhya Pradesh,178,Pandhana,2013,Yogita Navalsing Borker (Bhabhi),Bharatiya Janata Party,89732,17261,Nandu Bare
+Madhya Pradesh,178,Pandhana,2008,Anar Bhai Waskle,Bharatiya Janata Party,53064,3393,Nandu Bare
+Madhya Pradesh,179,Nepanagar,2023,Manju Rajendra Dadu,Bharatiya Janata Party,113400,44805,Gendu Bai
+Madhya Pradesh,179,Nepanagar,2018,Sumitra Devi Kasdekar,Indian National Congress,85320,1264,Manju Rajendra Dadu
+Madhya Pradesh,179,Nepanagar,2013,Rajendra Shyamlal Dadu(Raju Bhaiyya),Bharatiya Janata Party,87224,22178,Ramkishan Patel
+Madhya Pradesh,179,Nepanagar,2008,Rajendra Shyamlal Dadu (Raju Bhaiya),Bharatiya Janata Party,46534,1586,Ramkisan Patel
+Madhya Pradesh,180,Burhanpur,2023,Archana Didi,Bharatiya Janata Party,100397,31171,"Thakur Surendra Singh ""shera Bhaiya"""
+Madhya Pradesh,180,Burhanpur,2018,"Thakur Surendra Singh Naval Singh ""Shera Bhaiya""",Independent,98561,5120,Archana Didi
+Madhya Pradesh,180,Burhanpur,2013,Archna Chitnis Didi,Bharatiya Janata Party,104426,22827,Ajaysingh Raghuvanshi
+Madhya Pradesh,180,Burhanpur,2008,Archana Didi,Bharatiya Janata Party,85362,32854,Hamid Kazi
+Madhya Pradesh,181,Bhikangaon,2023,Smt Jhuma Dr Dhyansingh Solanki,Indian National Congress,92135,603,Nanda Brahmne
+Madhya Pradesh,181,Bhikangaon,2018,Jhuma Dr. Dhyansingh Solanki,Indian National Congress,91635,27257,Dhool Singh Dawar
+Madhya Pradesh,181,Bhikangaon,2013,Jhuma Solanki,Indian National Congress,72060,2399,Nanda Brahamne
+Madhya Pradesh,181,Bhikangaon,2008,Dhool Singh Dawar,Bharatiya Janata Party,47216,14151,Sangeeta Sildar Patel
+Madhya Pradesh,182,Badwah,2023,Sachin Birla,Bharatiya Janata Party,90467,5499,Narendra Patel
+Madhya Pradesh,182,Badwah,2018,Sachin Birla,Indian National Congress,96230,30508,Hitendrasingh Solanki
+Madhya Pradesh,182,Badwah,2013,Hitendra Sinh Dhyan Sinh Solanki,Bharatiya Janata Party,67600,5630,Sachin Birla
+Madhya Pradesh,182,Badwah,2008,Hitendra Singh Dhyan Singh Solanki,Bharatiya Janata Party,55448,16474,Tarachand Shivaji Patel
+Madhya Pradesh,183,Maheshwar,2023,Rajkumar Mev,Bharatiya Janata Party,94383,5919,Dr. Vijaylaxmi Sadho
+Madhya Pradesh,183,Maheshwar,2018,Dr. Vijaylaxmi Sadho,Indian National Congress,83087,35836,Mev Rajkumar
+Madhya Pradesh,183,Maheshwar,2013,Mev Rajkumar,Bharatiya Janata Party,74320,4727,Sunil Khande
+Madhya Pradesh,183,Maheshwar,2008,Dr. Vijaylaxmi Sadho,Indian National Congress,58061,673,Rajkumar Mev
+Madhya Pradesh,184,Kasrawad,2023,Sachin Subhashchandra Yadav,Indian National Congress,102761,5672,Atmaram Patel
+Madhya Pradesh,184,Kasrawad,2018,Sachin Subhashchandra Yadav,Indian National Congress,86070,5539,Atmaram - Patel
+Madhya Pradesh,184,Kasrawad,2013,Sachin Subhashchandra Yadav,Indian National Congress,79685,11805,Atmaram - Patel
+Madhya Pradesh,184,Kasrawad,2008,Atma Ram Patel,Bharatiya Janata Party,65041,21789,Subhash Yadav
+Madhya Pradesh,185,Khargone,2023,Balkrishn Patidar,Bharatiya Janata Party,101683,13765,Ravi Joshi
+Madhya Pradesh,185,Khargone,2018,Ravi Rameshchandra Joshi,Indian National Congress,88208,9512,Balkrishan Patidar
+Madhya Pradesh,185,Khargone,2013,Balkrishan Patidar,Bharatiya Janata Party,74519,6825,Ravi Ramesh Chandra Joshi
+Madhya Pradesh,185,Khargone,2008,Balkrishna Patidar,Bharatiya Janata Party,59693,24750,Ramlal Sitaram Patidar
+Madhya Pradesh,186,Bhagwanpura,2023,Kedar Chidabhai Dawar,Indian National Congress,99043,12167,Chandar Singh Waskle
+Madhya Pradesh,186,Bhagwanpura,2018,Kedar Chidabhai Dawar,Independent,73758,9716,Jamnasingh Solanki
+Madhya Pradesh,186,Bhagwanpura,2013,Vijay Singh,Indian National Congress,67251,1820,Gajengra Singh
+Madhya Pradesh,186,Bhagwanpura,2008,Jamna Singh Solanki,Bharatiya Janata Party,52309,15392,Kedar Chida Bhai Dawar
+Madhya Pradesh,187,Sendhawa,2023,Montu Solanki,Indian National Congress,106136,1677,Antar Singh Arya
+Madhya Pradesh,187,Sendhawa,2018,Gyarsilal Rawat,Indian National Congress,94722,15878,Antarsingh Arya
+Madhya Pradesh,187,Sendhawa,2013,Antarsingh Raoji Arya,Bharatiya Janata Party,88821,25686,Dayaram Patel
+Madhya Pradesh,187,Sendhawa,2008,Antar Singh,Bharatiya Janata Party,54122,12934,Sukhlal
+Madhya Pradesh,188,Rajpur,2023,Bala Bachchan,Indian National Congress,100333,890,Antar Devisingh Patel
+Madhya Pradesh,188,Rajpur,2018,Bala Bachchan,Indian National Congress,85513,932,Antersingh Devisingh Patel
+Madhya Pradesh,188,Rajpur,2013,Bala Bachchan,Indian National Congress,82167,11196,Devisingh Patel
+Madhya Pradesh,188,Rajpur,2008,Devisingh Patel,Bharatiya Janata Party,58052,8767,Shakuntala Waskale
+Madhya Pradesh,189,Pansemal,2023,Shyam Barde,Bharatiya Janata Party,97181,13442,Chandrabhaga Kirade (Buaji )
+Madhya Pradesh,189,Pansemal,2018,Sushri Chandrabhaga Kirade,Indian National Congress,94634,25222,Diwansingh
+Madhya Pradesh,189,Pansemal,2013,Diwansingh Vithal Patel,Bharatiya Janata Party,77919,7382,Miss Chandrabhaga Kirade
+Madhya Pradesh,189,Pansemal,2008,Balaram Bachchan,Indian National Congress,53742,3564,Kanhaiya Versingh Sisodiya
+Madhya Pradesh,190,Badwani,2023,Rajan Mandloi,Indian National Congress,101197,11172,Premsingh Patel
+Madhya Pradesh,190,Badwani,2018,Premsingh Patel,Bharatiya Janata Party,88151,38787,Rajan Mandloi
+Madhya Pradesh,190,Badwani,2013,Ramesh Patel,Indian National Congress,77761,10527,Premsingh Patel
+Madhya Pradesh,190,Badwani,2008,Premsingh Patel,Bharatiya Janata Party,50759,14327,Engr. Rajan Haresingh Mandloi
+Madhya Pradesh,191,Alirajpur,2023,Chouhan Nagar Singh,Bharatiya Janata Party,83764,3723,Mukesh Patel
+Madhya Pradesh,191,Alirajpur,2018,Mukesh Rawat (Patel),Indian National Congress,82017,21962,Chouhan Nagar Singh
+Madhya Pradesh,191,Alirajpur,2013,Chouhan Nagarsingh,Bharatiya Janata Party,68501,17369,Sena Mahesh Patel
+Madhya Pradesh,191,Alirajpur,2008,Nagarsingh Chouhan,Bharatiya Janata Party,36925,3242,Mahesh Kumar Rawat (Patel)
+Madhya Pradesh,192,Jobat,2023,Sena - Mahesh Patel,Indian National Congress,80784,38757,Vishal Rawat
+Madhya Pradesh,192,Jobat,2018,Kalawati Bhuriya,Indian National Congress,46067,2056,Madhosingh Dawar
+Madhya Pradesh,192,Jobat,2013,Madhosingh Dawar,Bharatiya Janata Party,45793,11051,Vishal Rawat
+Madhya Pradesh,192,Jobat,2008,Suluchana Rawat,Indian National Congress,35453,4560,Dawar Madho Singh
+Madhya Pradesh,193,Jhabua,2023,Dr. Vikrant Bhuria,Indian National Congress,103151,15693,Bhanu Bhuriya
+Madhya Pradesh,193,Jhabua,2018,Gumansingh Damor,Bharatiya Janata Party,66598,10437,Dr. Vikrant Bhuriya
+Madhya Pradesh,193,Jhabua,2013,Shantilal Bilwal,Bharatiya Janata Party,56587,15858,Jeviyar Meda
+Madhya Pradesh,193,Jhabua,2008,Jewier Meda,Indian National Congress,48418,18751,Pavesingh Kalsingh Pargi
+Madhya Pradesh,194,Thandla,2023,Veersingh Bhuriya,Indian National Congress,105197,1340,Kalsingh Bhabar
+Madhya Pradesh,194,Thandla,2018,Bhuriya Veersingh,Indian National Congress,95720,31151,Kalsingh Bhabar
+Madhya Pradesh,194,Thandla,2013,Kalsingh Bhabar,Independent,63665,5116,Gendal Damor
+Madhya Pradesh,194,Thandla,2008,Bhuriya Veersingh,Indian National Congress,45734,8102,Kalsingh Fulji Bhabhar
+Madhya Pradesh,195,Petlawad,2023,Nirmala Dileepsingh Bhuria,Bharatiya Janata Party,101512,5647,Valsingh Maida
+Madhya Pradesh,195,Petlawad,2018,Maida Valsingh,Indian National Congress,93425,5000,Nirmala Dilipsingh Bhuriya
+Madhya Pradesh,195,Petlawad,2013,Nirmala Dilipsingh Bhuriya,Bharatiya Janata Party,80384,17016,Valsingh Maida
+Madhya Pradesh,195,Petlawad,2008,Walsingh Meda,Indian National Congress,44878,8584,Nirmala Bhuriya
+Madhya Pradesh,196,Sardarpur,2023,Pratap Grewal,Indian National Congress,86114,4128,"Welsingh Bhuriya """
+Madhya Pradesh,196,Sardarpur,2018,Pratap Grewal,Indian National Congress,96419,36205,Sanjay Singh Baghel
+Madhya Pradesh,196,Sardarpur,2013,Welsingh Bhuriya,Bharatiya Janata Party,60192,529,Pratap Grewal
+Madhya Pradesh,196,Sardarpur,2008,Pratap Grewal,Indian National Congress,56178,23221,Mukam Singh Nigwal
+Madhya Pradesh,197,Gandhwani,2023,Umang Singhar,Indian National Congress,98982,22119,Sardar Singh Meda
+Madhya Pradesh,197,Gandhwani,2018,Umang Singhar,Indian National Congress,96899,38831,Sardarsingh Mehda
+Madhya Pradesh,197,Gandhwani,2013,Umang Singhar,Indian National Congress,66760,12326,Sardarsingh Meda
+Madhya Pradesh,197,Gandhwani,2008,Umang Singhar,Indian National Congress,48183,21059,Chhatarsingh Darbar
+Madhya Pradesh,198,Kukshi,2023,Baghel Surendra Singh Honey,Indian National Congress,114464,49888,Bhinde Jaydeep Patel
+Madhya Pradesh,198,Kukshi,2018,Surendra Singh Honey Baghel,Indian National Congress,108391,62930,Virendra Singh Baghel
+Madhya Pradesh,198,Kukshi,2013,Surendrasingh Hani Baghel,Indian National Congress,89111,42768,Kirade Mukamsingh Kishansingh
+Madhya Pradesh,198,Kukshi,2008,Jamuna Devi,Indian National Congress,49911,10798,Relam Chouhan
+Madhya Pradesh,199,Manawar,2023,Dr. Hiralal Alawa,Indian National Congress,90229,708,Kannoj Parmeshwar (Shiwram Gopal)
+Madhya Pradesh,199,Manawar,2018,Dr. Hiralal Alawa,Indian National Congress,101500,39501,Ranjna Baghel
+Madhya Pradesh,199,Manawar,2013,Ranjana Baghel,Bharatiya Janata Party,55293,1639,Niranjan Dawar Loni
+Madhya Pradesh,199,Manawar,2008,Ranjana Baghel,Bharatiya Janata Party,53137,2034,Gajendrasingh Rajukhedi
+Madhya Pradesh,200,Dharampuri,2023,Kalusingh Thakur,Bharatiya Janata Party,84207,356,Panchilal Meda
+Madhya Pradesh,200,Dharampuri,2018,Panchilal Meda,Indian National Congress,78504,13972,Gopal Kannoj
+Madhya Pradesh,200,Dharampuri,2013,Kalusingh Thakur,Bharatiya Janata Party,65069,7573,Pachilal Meda
+Madhya Pradesh,200,Dharampuri,2008,Panchilal Meda,Indian National Congress,43688,6654,Jagdish Muvel
+Madhya Pradesh,201,Dhar,2023,Neena Vikram Verma,Bharatiya Janata Party,90371,9694,Prabha Balmukund Gautam
+Madhya Pradesh,201,Dhar,2018,Neena Vikram Verma,Bharatiya Janata Party,93180,5718,Prabha Balmukundsingh Goutam
+Madhya Pradesh,201,Dhar,2013,Neena Vikram Verma,Bharatiya Janata Party,85624,11482,Kunw. Balmukund Singh Gautam
+Madhya Pradesh,201,Dhar,2008,Neena Vikram Verma,Bharatiya Janata Party,50510,1,Balmukund Singh Goutam
+Madhya Pradesh,202,Badnawar,2023,"Bhanwarsingh Shekhawat ""babu Ji""",Indian National Congress,93733,2976,Rajvardhansingh Prem Singh Dattigaon
+Madhya Pradesh,202,Badnawar,2018,Rajvardhan Singh - Premsingh Dattigaw,Indian National Congress,84499,41506,Bhanwarsingh Shekhawat
+Madhya Pradesh,202,Badnawar,2013,Bhanvarsingh Shekhawat,Bharatiya Janata Party,73738,9812,Rajvardhansingh Premsingh Dattigaon
+Madhya Pradesh,202,Badnawar,2008,Rajvardhansingh Premsingh Dattigaon,Indian National Congress,55373,15142,Khemraj Patidar
+Madhya Pradesh,203,Depalpur,2023,Manoj Nirbhay Singh Patel,Bharatiya Janata Party,95577,13698,Vishal Jagdish Patel
+Madhya Pradesh,203,Depalpur,2018,Vishal Jagdish Patel,Indian National Congress,94981,9044,Manoj Nirbhaysingh Patel
+Madhya Pradesh,203,Depalpur,2013,Manoj Nirbhaysingh Patel,Bharatiya Janata Party,93264,30197,Satyanarayan Patel
+Madhya Pradesh,203,Depalpur,2008,Satyanarayan Patel,Indian National Congress,62890,9491,Manoj Nirbhay Singh Patel
+Madhya Pradesh,204,Indore-1,2023,Kailash Vijayvargiya,Bharatiya Janata Party,158123,57939,Sanjay Shukla
+Madhya Pradesh,204,Indore-1,2018,Sanjay Shukla,Indian National Congress,114555,8163,Sudarshan Gupta
+Madhya Pradesh,204,Indore-1,2013,Arya Sudarshan Gupta,Bharatiya Janata Party,99558,54176,Kamlesh Khandelwal
+Madhya Pradesh,204,Indore-1,2008,Sudarshan Gupta,Bharatiya Janata Party,61047,8183,Sanjay Shukla
+Madhya Pradesh,205,Indore-2,2023,Ramesh Mendola,Bharatiya Janata Party,169071,107047,Chintu Choukse
+Madhya Pradesh,205,Indore-2,2018,Ramesh Mendola,Bharatiya Janata Party,138794,71011,Advocate Mohan Singh Sengar
+Madhya Pradesh,205,Indore-2,2013,Ramesh Mendola,Bharatiya Janata Party,133669,91017,Chhotu Shukla
+Madhya Pradesh,205,Indore-2,2008,Ramesh Mendola,Bharatiya Janata Party,75333,39937,Suresh -Seth
+Madhya Pradesh,206,Indore-3,2023,Golu Shukla Rakesh,Bharatiya Janata Party,73541,14757,"Deepak Mahesh Joshi "" Pintu """
+Madhya Pradesh,206,Indore-3,2018,Akash Kailash Vijayvargiya,Bharatiya Janata Party,67075,5751,Ashwin Joshi
+Madhya Pradesh,206,Indore-3,2013,Miss Usha Thakur (Didi),Bharatiya Janata Party,68334,13318,Ashwin Joshi
+Madhya Pradesh,206,Indore-3,2008,Ashwin Joshi,Indian National Congress,45000,402,Gopikrishna Nema
+Madhya Pradesh,207,Indore-4,2023,Malini Laxmansingh Gaur,Bharatiya Janata Party,118870,69837,P L Raja Mandhwani
+Madhya Pradesh,207,Indore-4,2018,Malini Lakshman Singh Gaur,Bharatiya Janata Party,102673,43090,Surjeet Singh Ujagar Singh Chadda
+Madhya Pradesh,207,Indore-4,2013,Malini Laxman Singh Gaur,Bharatiya Janata Party,91998,33823,Suresh Minda
+Madhya Pradesh,207,Indore-4,2008,Malini Laxman Singh Gaur,Bharatiya Janata Party,63920,28043,Govind Manghani(Gop)
+Madhya Pradesh,208,Indore-5,2023,Mahendra Hardia,Bharatiya Janata Party,144733,15671,Satyanarayan Rameshwar Patel
+Madhya Pradesh,208,Indore-5,2018,Mahendra Hardia,Bharatiya Janata Party,117836,1132,Satyanarayan Patel
+Madhya Pradesh,208,Indore-5,2013,Mahendra Hardia,Bharatiya Janata Party,106111,14418,Pankaj Sanghvi
+Madhya Pradesh,208,Indore-5,2008,Mahendra Hardiya,Bharatiya Janata Party,62376,5264,Shobha Oza
+Madhya Pradesh,209,Dr. Ambedkar Nagar-Mhow,2023,Usha Babu Singh Thakur,Bharatiya Janata Party,102989,34392,Antar Singh Darbar
+Madhya Pradesh,209,Dr. Ambedkar Nagar-Mhow,2018,Usha Thakur,Bharatiya Janata Party,97009,7157,Antar Singh Darbar
+Madhya Pradesh,209,Dr. Ambedkar Nagar-Mhow,2013,Kailash Vijayvargiya,Bharatiya Janata Party,89848,12216,Antersingh Darbar
+Madhya Pradesh,209,Dr. Ambedkar Nagar-Mhow,2008,Kailash Vijayvargiya,Bharatiya Janata Party,67192,9791,Antar Singh Darbar
+Madhya Pradesh,210,Rau,2023,Madhu Verma,Bharatiya Janata Party,151672,35522,Jitu Patwari
+Madhya Pradesh,210,Rau,2018,Jitu Patwari,Indian National Congress,107740,5703,Madhu Verma
+Madhya Pradesh,210,Rau,2013,Jitu Patwari,Indian National Congress,91885,18559,Jeetu Jirati
+Madhya Pradesh,210,Rau,2008,Jeetu Jeerati,Bharatiya Janata Party,49621,3821,Jeetu Patwari
+Madhya Pradesh,211,Sanwer,2023,Tulsiram Silawat,Bharatiya Janata Party,151048,68854,Reena Bourasi Didi
+Madhya Pradesh,211,Sanwer,2018,Tulsiram Silawat,Indian National Congress,96535,2945,Dr. Rajesh Sonkar
+Madhya Pradesh,211,Sanwer,2013,Rajesh Sonkar,Bharatiya Janata Party,87292,17583,Tulsiram Silawat
+Madhya Pradesh,211,Sanwer,2008,Tulisiram Silawat,Indian National Congress,58812,3417,Smt Nisha Praksh Sonkar
+Madhya Pradesh,212,Nagada-Khachrod,2023,Dr. Tejbahadur Singh Chauhan,Bharatiya Janata Party,93552,15927,Dilip Singh Gurjar
+Madhya Pradesh,212,Nagada-Khachrod,2018,Dilip Gurjar,Indian National Congress,83823,5117,Dilipsingh Shekhawat
+Madhya Pradesh,212,Nagada-Khachrod,2013,Dilip Singh Shekhawat,Bharatiya Janata Party,78036,16115,Dilip Gurjar
+Madhya Pradesh,212,Nagada-Khachrod,2008,Dilip Singh Gurjar,Indian National Congress,57229,9892,Dilip Singh Shekhawat
+Madhya Pradesh,213,Mahidpur,2023,Dinesh Jain Boss,Indian National Congress,75454,290,Bahadur Singh Chouhan
+Madhya Pradesh,213,Mahidpur,2018,Bahadursingh Chouhan,Bharatiya Janata Party,70241,15189,Dinesh Jain Boss
+Madhya Pradesh,213,Mahidpur,2013,Bhadursingh Chouhan,Bharatiya Janata Party,71096,20634,Dinesh Jain Boss
+Madhya Pradesh,213,Mahidpur,2008,Dr. Kalpana Parulekar,Indian National Congress,48406,1849,Bahadursingh Chouhan
+Madhya Pradesh,214,Tarana,2023,Mahesh Parmar,Indian National Congress,75819,2183,Tarachand Goyal
+Madhya Pradesh,214,Tarana,2018,Mahesh Parmar,Indian National Congress,67778,2209,Anil Firojiya
+Madhya Pradesh,214,Tarana,2013,Anil Firojiya,Bharatiya Janata Party,64792,16135,Rajendra Radhakishan Malviya
+Madhya Pradesh,214,Tarana,2008,Rodmal Rathore,Bharatiya Janata Party,49220,12061,Babulal Malviya
+Madhya Pradesh,215,Ghatiya,2023,Satish Malviya,Bharatiya Janata Party,96236,17666,Ramlal Malviya
+Madhya Pradesh,215,Ghatiya,2018,Ramlal Malviya,Indian National Congress,79639,4628,Ajit Premchand Guddu
+Madhya Pradesh,215,Ghatiya,2013,Satish Malviya,Bharatiya Janata Party,74092,17369,Ramlal Malviya
+Madhya Pradesh,215,Ghatiya,2008,Ramlal Malviya,Indian National Congress,45349,2111,Dr. Prabhulal Jatwa
+Madhya Pradesh,216,Ujjain Uttar,2023,Anil Jain Kaluheda,Bharatiya Janata Party,93535,27513,Smt. Maya Rajesh Trivedi
+Madhya Pradesh,216,Ujjain Uttar,2018,Paras Jain,Bharatiya Janata Party,77271,25724,Mhanat Rajendra Bharti
+Madhya Pradesh,216,Ujjain Uttar,2013,Paraschandra Jain,Bharatiya Janata Party,72815,24849,Vivek Jagdish Yadav
+Madhya Pradesh,216,Ujjain Uttar,2008,Paras Jain,Bharatiya Janata Party,49573,21912,Dr. Batukshankar Joshi
+Madhya Pradesh,217,Ujjain Dakshin,2023,Dr. Mohan Yadav,Bharatiya Janata Party,95699,12941,Chetan Premnarayan Yadav
+Madhya Pradesh,217,Ujjain Dakshin,2018,Dr. Mohan Yadav,Bharatiya Janata Party,78178,18960,Rajendra Vashishtha (Raju Bhaiya)
+Madhya Pradesh,217,Ujjain Dakshin,2013,Dr Mohan Yadav,Bharatiya Janata Party,73108,9652,Jaysingh Darbar
+Madhya Pradesh,217,Ujjain Dakshin,2008,Shiv Narayan Jagirdar,Bharatiya Janata Party,38351,12729,Jaisingh Darbar
+Madhya Pradesh,218,Badnagar,2023,Jitendra Uday Singh Pandya,Bharatiya Janata Party,80728,36693,Murli Morwal
+Madhya Pradesh,218,Badnagar,2018,Murli Morwal,Indian National Congress,76802,5381,Sanjay Sharma
+Madhya Pradesh,218,Badnagar,2013,Mukesh Pandya,Bharatiya Janata Party,58679,13135,Mahesh Patel
+Madhya Pradesh,218,Badnagar,2008,Shantilal Dhabai,Bharatiya Janata Party,38600,6070,Murli Morwal
+Madhya Pradesh,219,Ratlam Rural,2023,Mathura Lal Damar,Bharatiya Janata Party,102968,34324,Laxman Singh Dindor
+Madhya Pradesh,219,Ratlam Rural,2018,Dilip Kumar Makwana,Bharatiya Janata Party,79806,5605,Thawarlal Bhuriya
+Madhya Pradesh,219,Ratlam Rural,2013,Mathuralal,Bharatiya Janata Party,77367,26969,Smt. Laxmi Devi Kharadi
+Madhya Pradesh,219,Ratlam Rural,2008,Laxmi Devi Kharadi,Indian National Congress,46619,2551,Mathura Lal Damar
+Madhya Pradesh,220,Ratlam City,2023,"Chetanya Kasyap ""bhaiyyaji""",Bharatiya Janata Party,109656,60708,Paras Dada
+Madhya Pradesh,220,Ratlam City,2018,Chetanya Kasyap,Bharatiya Janata Party,91986,43435,Premlata Dave
+Madhya Pradesh,220,Ratlam City,2013,Chetanya Kumar Kashyap,Bharatiya Janata Party,76184,40305,Smt Adity Dawesar
+Madhya Pradesh,220,Ratlam City,2008,"""Paras Dada""",Independent,62364,31074,Himmat Kothari
+Madhya Pradesh,221,Sailana,2023,Kamleshwar Dodiyar,Bharat Adivasi Party,71219,4618,"Harsh Vijay Gehlot ""guddu"""
+Madhya Pradesh,221,Sailana,2018,"Harsh Vijay Gehlot ""Guddu""",Indian National Congress,73597,28498,Narayan Maida
+Madhya Pradesh,221,Sailana,2013,Sangeeta Vijay Charel,Bharatiya Janata Party,47662,2079,Guddu Harshvijay Gehlot
+Madhya Pradesh,221,Sailana,2008,Prabhudayal Gehlot,Indian National Congress,29516,6285,Sangeeta Charel
+Madhya Pradesh,222,Jaora,2023,"Rajendra Pandey ""raju Bhaiya""",Bharatiya Janata Party,92019,26021,Virendra Singh Solanki
+Madhya Pradesh,222,Jaora,2018,"Rajendra Pandey ""Raju Bhaiya""",Bharatiya Janata Party,64503,511,Kalukheda K.K. Sing
+Madhya Pradesh,222,Jaora,2013,Rajendra Pandey,Bharatiya Janata Party,89656,29851,Kadpa Mo. Yusuf
+Madhya Pradesh,222,Jaora,2008,Mahendrasingh Kalukheda,Indian National Congress,61309,2459,Dr. Rajendra Pandey
+Madhya Pradesh,223,Alot,2023,Dr. Chintamani Malviya,Bharatiya Janata Party,106762,68884,Premchandra Guddu
+Madhya Pradesh,223,Alot,2018,Manoj Chawla,Indian National Congress,80821,5448,Jitendra Thawarchand Gehlot
+Madhya Pradesh,223,Alot,2013,Jitendra Thavarchand Gehlot,Bharatiya Janata Party,73449,7973,Ajit Premchand Guddu
+Madhya Pradesh,223,Alot,2008,Manohar Untwal,Bharatiya Janata Party,58830,8567,Premchand Guddu
+Madhya Pradesh,224,Mandsour,2023,Vipin Jain,Indian National Congress,105316,2049,Yashpalsingh Sisodiya
+Madhya Pradesh,224,Mandsour,2018,Yashpal Singh Sisodiya,Bharatiya Janata Party,102626,18370,Narendra Nahata
+Madhya Pradesh,224,Mandsour,2013,Yashpal Singh Sisodiya,Bharatiya Janata Party,84975,24295,Mahendra Singh Gurjar
+Madhya Pradesh,224,Mandsour,2008,Yashpal Singh Sisodiya,Bharatiya Janata Party,60013,1685,Mahendra Singh Gurjar
+Madhya Pradesh,225,Malhargarh,2023,Jagdish Devda,Bharatiya Janata Party,115498,59024,Shyamlal Jokchand
+Madhya Pradesh,225,Malhargarh,2018,Jagdish Dewda,Bharatiya Janata Party,99839,11872,Parshuram Sisodiya
+Madhya Pradesh,225,Malhargarh,2013,Jagdish Dewra,Bharatiya Janata Party,86857,6571,Shyamlal Jokchand
+Madhya Pradesh,225,Malhargarh,2008,Jagdish Devda,Bharatiya Janata Party,66138,3688,Shyam Lal Jok Chandra
+Madhya Pradesh,226,Suwasra,2023,Dung Hardeepsingh,Bharatiya Janata Party,124295,22669,Rakesh Patidar
+Madhya Pradesh,226,Suwasra,2018,Dang Hardeepsingh,Indian National Congress,93169,350,Radheshyam Nanalal Patidar
+Madhya Pradesh,226,Suwasra,2013,Hardeep Singh Dung,Indian National Congress,87517,7125,Radheshyam Nanalal Patidar
+Madhya Pradesh,226,Suwasra,2008,Radhe Shyam-Nanalal Patidar,Bharatiya Janata Party,66753,6849,Hardeep Singh Dang
+Madhya Pradesh,227,Garoth,2023,Chandar Singh Sisodiya,Bharatiya Janata Party,108602,18107,Subhash Kumar Sojatia
+Madhya Pradesh,227,Garoth,2018,Devilal Dhakad (Advocate),Bharatiya Janata Party,75946,2108,Subhash Kumar Sojatia
+Madhya Pradesh,227,Garoth,2013,Rajesh Yadav Dharmveer Singh,Bharatiya Janata Party,88525,25755,Subhash Kumar Sojatia
+Madhya Pradesh,227,Garoth,2008,Subhash Kumar Sojatia,Indian National Congress,68396,17772,Rajesh Yadav Dharm Veer Singh
+Madhya Pradesh,228,Manasa,2023,Aniruddha (Madhav) Maroo,Bharatiya Janata Party,90980,18987,Narendra Nahata
+Madhya Pradesh,228,Manasa,2018,Anirudha (Madhav) Maroo,Bharatiya Janata Party,87004,25954,Umrao Singh Shivlal
+Madhya Pradesh,228,Manasa,2013,Kailash Chawla,Bharatiya Janata Party,55852,14028,Vijendrasingh
+Madhya Pradesh,228,Manasa,2008,Vijendrasingh Malaheda (Vijju Banna),Indian National Congress,38632,5435,Aniruddha Rameshawar (Madhav Maru)
+Madhya Pradesh,229,Neemuch,2023,Dilip Singh Parihar,Bharatiya Janata Party,105290,26283,Umrao Singh Gurjar
+Madhya Pradesh,229,Neemuch,2018,Dilip Singh Parihar,Bharatiya Janata Party,87197,14857,Satya Narayan
+Madhya Pradesh,229,Neemuch,2013,Dilip Singh Parihar,Bharatiya Janata Party,73320,21667,Nandkishor Patel
+Madhya Pradesh,229,Neemuch,2008,Khuman Singh Shivaji,Bharatiya Janata Party,43580,13843,Raghuraj Singh Chaurdiya
+Madhya Pradesh,230,Jawad,2023,Omprakash Sakhlecha,Bharatiya Janata Party,60458,2364,Samandar Patel
+Madhya Pradesh,230,Jawad,2018,Om Prakash Sakhlecha,Bharatiya Janata Party,52316,4271,Rajkumar Rameshchandra Ahir
+Madhya Pradesh,230,Jawad,2013,Om Prakash Sakhlecha,Bharatiya Janata Party,56154,13651,Rajkumar Rameshchand Aheer
+Madhya Pradesh,230,Jawad,2008,Omprakash Virendra Kumar Saklecha,Bharatiya Janata Party,42373,4765,Rajkumar Rameshchandra Ahir (Raju)

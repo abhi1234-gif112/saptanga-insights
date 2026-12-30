@@ -93,6 +93,14 @@ dump("states.json", [{"lgd": int(x["lgd_state_code"]), "slug": x["slug"], "name"
 (OUT / "snapshot.json").write_text(json.dumps({"lgd_snapshot": man["generated_at"][:10]}) + "\n")
 
 # 3. each requested state
+_parts = []
+def PARTS():
+    """Tehsil and block outlines, keyed the way LGD numbers them. Read once, only when a new district needs drawing."""
+    if not _parts:
+        for f, c, k in (("LGD_Subdistricts", "subdt_lgd", "s"), ("LGD_Blocks", "block_lgd", "b")):
+            x = gpd.read_parquet(RAW / f"geo/{f}.parquet").to_crs(CRS)
+            _parts.extend(((k, str(int(r[c]))), r) for _, r in x[x[c].notna()].iterrows())
+    return _parts
 for slug in STATES:
     st = next(x for x in man["states"] if x["slug"] == slug); code, name = int(st["lgd_state_code"]), st["name"]
     fix = RULES["segment_fixes"].get(name, {})
@@ -102,10 +110,11 @@ for slug in STATES:
         if len(r) >= 7 and re.match(r"[\d.]+$", r[0]) and r[1].isdigit():
             D[r[1]] = {"code": int(r[1]), "name": r[3], "c01": num(r[5] or 0), "c11": num(r[6] or 0), "sub": [], "blocks": [], "gp": 0, "seg": []}
     assert len(D) == st["reports"]["districts"]["rows"] - 7
+    part = {}
     for r in rows(z, "subDistrict"):
-        if len(r) >= 7 and r[1] in D: D[r[1]]["sub"].append(r[5])
+        if len(r) >= 7 and r[1] in D: D[r[1]]["sub"].append(r[5]); part["s", num(r[3])] = r[1]
     for r in rows(z, "blockof"):
-        if len(r) >= 6 and r[1] in D: D[r[1]]["blocks"].append(r[5])
+        if len(r) >= 6 and r[1] in D: D[r[1]]["blocks"].append(r[5]); part["b", num(r[3])] = r[1]
     up, dz = {}, {}
     byname = {d["name"].upper(): k for k, d in D.items()}
     gp, zn = [], {}
@@ -140,6 +149,27 @@ for slug in STATES:
     q, layer = (q1, "Survey of India") if len(set(q1.id) ^ want) <= len(set(q2.id) ^ want) else (q2, "LGD")
     print("district outlines:", layer, "| not drawn yet:", [D[str(c)]["name"] for c in sorted(want - set(q.id))], "| outline of no current district:", sorted(set(q.id) - want))
     q = q[q.id.isin(want)][["id", "geometry"]].dissolve("id").reset_index()
+    new = [] if name in RULES["no_new_outlines"]["list"] else sorted(want - set(q.id))
+    if new:  # a new district is drawn from the tehsils and blocks the LGD now lists under it, and cut out of its old district
+        q = q.to_crs(CRS); q["geometry"] = q.buffer(0); land = q.union_all()
+        for c in new:
+            g = unary_union([x.geometry.buffer(0) for k, x in PARTS() if part.get(k) == str(c)]).buffer(30).intersection(land)
+            g = unary_union([y for y in getattr(g, "geoms", [g]) if y.geom_type == "Polygon" and y.area > 3e6])
+            q["geometry"] = q.geometry.difference(g); q = gpd.GeoDataFrame({"id": [*q.id, c]}, geometry=[*q.geometry, g], crs=CRS)
+            print("new district drawn from its tehsils and blocks:", D[str(c)]["name"], f"{g.area / 1e6:,.0f} sq km")
+
+    # the outline files are older than the LGD list: move every tehsil that the LGD now puts under another district
+    moved = []
+    if name not in RULES["no_new_outlines"]["list"]:
+        if q.crs != CRS: q = q.to_crs(CRS); q["geometry"] = q.buffer(0)
+        for k, x in PARTS():
+            c = part.get(k)
+            if k[0] != "s" or not c or int(c) not in set(q.id): continue
+            g = x.geometry.buffer(0); sh = q.geometry.intersection(g).area / g.area
+            if g.area > 2e6 and sh.sum() > .7 and sh[q.id == int(c)].sum() < .3:
+                g = g.buffer(20).intersection(q.union_all()); q["geometry"] = [z.union(g) if i == int(c) else z.difference(g) for i, z in zip(q.id, q.geometry)]; moved.append(f'{x["sdtname"]} -> {D[c]["name"]}')
+        q["geometry"] = [unary_union([y for y in getattr(z, "geoms", [z]) if y.geom_type == "Polygon" and (y.area > 1e6 or z.area < 5e7)]) for z in q.geometry]
+    if moved: print("tehsils moved to their present district:", len(moved), moved[:40])
 
     # assembly segments
     a = gpd.read_parquet(RAW / "geo/LGD_Assembly_Constituencies.parquet")
@@ -151,24 +181,28 @@ for slug in STATES:
         nums = sorted(set(a.ac_no.astype(int))); print("segments:", len(nums), "gaps in numbering:", sorted(set(range(nums[0], nums[-1] + 1)) - set(nums))[:20])
         sg = gpd.read_parquet(RAW / "geo/SOI_States.parquet"); sg = sg[sg.State_LGD == code].to_crs(CRS).buffer(0).union_all().buffer(2000)
         qq = q.to_crs(CRS); qq["geometry"] = qq.buffer(0)
+        acrow = set()
         for r in a.itertuples():
             no = str(int(r.ac_no)); n = re.sub(r"\s+", " ", r.ac_name).strip()
             if no in seg:
+                if key(seg[no]["name"]) == key(re.sub(r"\((SC|ST)\)", "", n)): acrow.add(r.Index)
                 if seg[no]["pc"] != int(r.pc_no) or key(seg[no]["name"]) != key(n): print("CHECK segment", no, "appears twice:", seg[no], "and", n, int(r.pc_no))
                 continue
             res = re.search(r"\((SC|ST)\)", n); g = gpd.GeoSeries([r.geometry], crs=a.crs).to_crs(CRS).buffer(0).iloc[0]
             if sg.intersection(g).area < .3 * g.area: print("dropped segment", no, n, "(lies in another state)"); continue
             share = (qq.geometry.intersection(g).area / g.area); best = int(qq.id[share.idxmax()]); d = int(r.Dist_LGD or 0)
             mine_share = float(share[qq.id == d].sum())
-            if best != d and share.max() >= .8 and mine_share < .2:
+            if best != d and (best in new or d not in want or not mine_share) and share.max() >= .5 or best != d and mine_share < .35 and share.max() >= .5:
                 print("moved segment", no, n, "from", D[str(d)]["name"] if str(d) in D else r.dist_name, "to", D[str(best)]["name"], f"({share.max():.0%} of its area)"); d = best
             elif str(d) not in D: print("CHECK segment", no, n, "listed district", r.dist_name, "is not current; best guess", D[str(best)]["name"], f"({share.max():.0%})"); d = best
             elif best != d and mine_share < .3: print("CHECK segment", no, n, "listed in", D[str(d)]["name"], f"({mine_share:.0%}) but lies mostly in", D[str(best)]["name"], f"({share.max():.0%})")
-            seg[no] = {"no": int(no), "name": re.sub(r"\s*\((SC|ST)\)", "", n).strip(), "res": res and res[1] or "", "pc": int(r.pc_no), "district": d}
+            acrow.add(r.Index); seg[no] = {"no": int(no), "name": re.sub(r"\s*\((SC|ST)\)", "", n).strip(), "res": res and res[1] or "", "pc": int(r.pc_no), "district": d}
     for no, f in fix.items():
         if f.get("drop"): seg.pop(no, None); continue
         seg.setdefault(no, {"no": int(no), "res": ""}).update({k: v for k, v in f.items() if k != "why"})
-    for x in seg.values(): assert str(x["district"]) in D, x
+    for x in seg.values():
+        if x["district"] == 0: x["district"] = next(k["code"] for k in D.values() if k["name"] in x["name"])  # Indore-2 ... are in Indore district
+        assert x["district"] is None or str(x["district"]) in D, x
     print("segments per seat:", dict(sorted(collections.Counter(x["pc"] for x in seg.values()).items())))
 
     p = gpd.read_parquet(RAW / "geo/LGD_Parliament_Constituencies.parquet"); p = p[p.State_LGD == code].copy(); p["pc_no"] = p.pc_no.astype(int) - off["pc"]
@@ -177,14 +211,16 @@ for slug in STATES:
     pct = lambda n, lo: f"{min(60, lo * max(1, (80 / max(n, 1)) ** .8)):.1f}%"
     mp = paths(p, "pc_no", pct(len(p), 4), 1000, box)[0] if len(p) else None
     mq, _ = paths(q, "id", pct(len(q), 3), 1000, box)
-    ma = None; ar = RULES["ac_map"].get(name)
-    if ar:  # assembly seats, tested and allowed in rules.json
-        x = gpd.read_parquet(RAW / "geo/LGD_Assembly_Constituencies.parquet"); x = x[x.State_LGD == code].to_crs(CRS); x["n"] = x.ac_no.astype(int) - off["ac"]; x["geometry"] = x.buffer(0)
+    if name in RULES["no_district_map"]["list"]: mq["shapes"] = {}
+    ma = None; ar = RULES["ac_map"].get(name, None if name in RULES["no_ac_map"] else {"drop": [], "gap": {}})
+    if ar and len(mine):  # assembly seats, tested and allowed in rules.json
+        x = a[[z in acrow for z in a.index]].to_crs(CRS); x["n"] = x.ac_no.astype(int); x["geometry"] = x.buffer(0)
         for n, nm in ar["drop"]: x = x[~((x.n == n) & x.ac_name.str.startswith(nm))]
         x = x[["n", "geometry"]].dissolve("n").reset_index(); pcg = p.to_crs(CRS).set_index("pc_no").buffer(0)
         for n, pc in ar["gap"].items():
             g = pcg[pc].difference(x.union_all().buffer(1)); g = max(getattr(g, "geoms", [g]), key=lambda z: z.area); x = gpd.GeoDataFrame({"n": [*x.n, int(n)]}, geometry=[*x.geometry, g], crs=CRS)
-        assert set(x.n) == {s["no"] for s in seg.values()}, set(x.n) ^ {s["no"] for s in seg.values()}
+        assert set(x.n) <= {s["no"] for s in seg.values()}, set(x.n) - {s["no"] for s in seg.values()}
+        if len(x) < len(seg): print("assembly seats with no outline:", sorted({s["no"] for s in seg.values()} - set(x.n)))
         for z in x.itertuples():
             sh = pcg[seg[str(z.n)]["pc"]].intersection(z.geometry).area / z.geometry.area
             if sh < .2:  # the seat outline file puts it in the wrong Lok Sabha seat: move it

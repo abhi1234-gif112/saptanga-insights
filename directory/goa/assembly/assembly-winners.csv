@@ -1,0 +1,121 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Goa,1,Mandrem,2022,Jit Vinayak Arolkar,Maharashtrawadi Gomantak Party,10387,715,Dayanand Raghunath Sopte
+Goa,1,Mandrem,2017,Dayanand Raghunath Sopte,Indian National Congress,16490,7119,Laxmikant Parsekar
+Goa,1,Mandrem,2012,Laxmikant Parsekar,Bharatiya Janata Party,11955,3435,Dayanand Raghunath Sopte
+Goa,2,Pernem,2022,Pravin Prabhakar Arlekar,Bharatiya Janata Party,13063,3418,Rajan Babuso Korgaonkar
+Goa,2,Pernem,2017,Ajgaonkar Manohar Trimbak,Maharashtrawadi Gomantak Party,15745,6030,Rajendra Arlekar
+Goa,2,Pernem,2012,Rajendra Arlekar,Bharatiya Janata Party,16406,8353,Manohar Trimbak Ajgaoankar
+Goa,3,Bicholim,2022,Dr. Chandrakant Shetye,Independent,9608,318,Naresh Rajaram Sawal
+Goa,3,Bicholim,2017,Rajesh Patnekar,Bharatiya Janata Party,10654,666,Naresh Sawal
+Goa,3,Bicholim,2012,Naresh Rajaram Sawal,Independent,8331,1799,Rajesh T. Patnekar
+Goa,4,Tivim,2022,Nilkanth Ramnath Halarnkar,Bharatiya Janata Party,9414,2051,Kavita Kandolkar
+Goa,4,Tivim,2017,Nilkanth Ramnath Halarnkar,Indian National Congress,11099,795,Kiran Mohan Kandolkar
+Goa,4,Tivim,2012,Kiran Mohan Kandolkar,Bharatiya Janata Party,10473,1112,Nilkanth Ramnath Halarnkar
+Goa,5,Mapusa,2022,Joshua Peter De Souza,Bharatiya Janata Party,10195,1647,Sudhir Rama Kandolkar
+Goa,5,Mapusa,2017,Francisco C. J. A. De Pinto E Souza,Bharatiya Janata Party,10957,6828,Vinod Fadke
+Goa,5,Mapusa,2012,Francis D'Souza,Bharatiya Janata Party,14955,10169,Ashish Tulshidas Shirodkar
+Goa,6,Siolim,2022,Delilah Michael Lobo,Indian National Congress,9699,1727,Dayanand Rayu Mandrekar
+Goa,6,Siolim,2017,Vinoda Datarama Paliencar,Goa Forward Party,10189,1441,Dayanand Rayu Mandrekar
+Goa,6,Siolim,2012,Dayanand Mandrekar,Bharatiya Janata Party,11430,2171,Uday Dattaram Paliemkar
+Goa,7,Saligao,2022,Kedar Jayprakash Naik,Indian National Congress,10045,1899,Jayesh Salgaonkar
+Goa,7,Saligao,2017,Jayesh Vidyadhar Salgaonkar,Goa Forward Party,9735,2137,Dilip Parulekar
+Goa,7,Saligao,2012,Dilip Parulekar,Bharatiya Janata Party,10084,5808,D'Souza Tulio
+Goa,8,Calangute,2022,Michael Vincent Lobo,Indian National Congress,9285,4979,Joseph Robert Sequeira
+Goa,8,Calangute,2017,Michael Vincent Lobo,Bharatiya Janata Party,11136,3825,Joseph Robert Sequeira
+Goa,8,Calangute,2012,Michael Vincent Lobo,Bharatiya Janata Party,9891,1869,Agnelo Nicholas Fernandes
+Goa,9,Porvorim,2022,Rohan Khaunte,Bharatiya Janata Party,11714,7950,Sandeep Vazarkar
+Goa,9,Porvorim,2017,Rohan Khaunte,Independent,11174,4213,Guruprasad R. Pawaskar
+Goa,9,Porvorim,2012,Rohan Khaunte,Independent,7972,901,Govind Parvatkar
+Goa,10,Aldona,2022,Carlos Alvares Ferreira,Indian National Congress,9320,1823,Glenn John Vijay Ambrose E Souza Ticlo
+Goa,10,Aldona,2017,Glenn Souza Ticlo,Bharatiya Janata Party,9405,4456,Amarnath Panjikar
+Goa,10,Aldona,2012,Ticlo Glenn J V A E Souza,Bharatiya Janata Party,11315,3476,Dayanand G. Narvekar
+Goa,11,Panaji,2022,Atanasio Monserrate,Bharatiya Janata Party,6787,716,Utpal Manohar Parrikar
+Goa,11,Panaji,2017,Sidharth Sripad Kuncalienker,Bharatiya Janata Party,7924,1069,Atanasio J. Monserrate
+Goa,11,Panaji,2012,Manohar Parrikar,Bharatiya Janata Party,11086,6068,Yatin Parekh
+Goa,12,Taleigao,2022,Jennifer Monserrate,Bharatiya Janata Party,10167,2041,Tony Alfredo Rodrigues
+Goa,12,Taleigao,2017,Jennifer Monserrate,Indian National Congress,11534,2855,Dattaprasad Naik
+Goa,12,Taleigao,2012,Jennifer A. Monserrate,Indian National Congress,10682,1151,Dattaprasad Madhukar Naik
+Goa,13,St. Cruz,2022,Rodolfo Louis Fernandes,Indian National Congress,8841,2464,Antonio Caetano Fernandes
+Goa,13,St. Cruz,2017,Antonio Caetano Fernandes,Indian National Congress,6202,642,Hemant Dinanath Golatkar
+Goa,13,St. Cruz,2012,Atanasio J. Monserrate,Indian National Congress,8644,2336,Rodolfo Louis Fernandes
+Goa,14,St. Andre,2022,Viresh Mukesh Borkar,Revolutionary Goans Party,5395,76,Francisco Silveira
+Goa,14,St. Andre,2017,Francisco Silveira,Indian National Congress,8087,5070,Ramrao Surya Naik Wagh
+Goa,14,St. Andre,2012,Vishnu Surya Naik Wagh,Bharatiya Janata Party,8818,1219,Francisco Silveira
+Goa,15,Cumbarjua,2022,Rajesh Faldessai,Indian National Congress,6776,2827,Janita Pandurang Madkaikar
+Goa,15,Cumbarjua,2017,Pandurang Madkaikar,Bharatiya Janata Party,12395,8434,Xavier Fialho
+Goa,15,Cumbarjua,2012,Pandurang A. Madkaikar,Indian National Congress,9556,1575,Nirmala P. Sawant
+Goa,16,Maem,2022,Premendra Vishnu Shet,Bharatiya Janata Party,7874,3136,Santosh Kumar Sawant
+Goa,16,Maem,2017,Pravin Zantye,Bharatiya Janata Party,12430,4974,Santosh Kumar Sawant
+Goa,16,Maem,2012,Anant Shet,Bharatiya Janata Party,12054,5719,Pravin Zantye
+Goa,17,Sanquelim,2022,Dr. Pramod Sawant,Bharatiya Janata Party,12250,666,Dharmesh Saglani
+Goa,17,Sanquelim,2017,Dr. Pramod Pandurang Sawant,Bharatiya Janata Party,10058,2131,Dharmesh Saglani
+Goa,17,Sanquelim,2012,Pramod Sawant,Bharatiya Janata Party,14255,6918,Pratap Gauns
+Goa,18,Poriem,2022,Deviya Vishwajit Rane,Bharatiya Janata Party,17816,13943,Vishwajit Rane
+Goa,18,Poriem,2017,Pratapsingh R Rane,Indian National Congress,14977,4066,Vishwajit Krishnarao Rane
+Goa,18,Poriem,2012,Pratapsingh Raoji Rane,Indian National Congress,13772,2547,Vishwajit Krishnarao Rane
+Goa,19,Valpoi,2022,Vishwajit Pratapsingh Rane,Bharatiya Janata Party,14462,8085,Tukaram Bharat Parab
+Goa,19,Valpoi,2017,Vishwajit Pratapsingh Rane,Indian National Congress,13493,5678,Satyavijay Subrai Naik
+Goa,19,Valpoi,2012,Vishwajit Pratapsingh Rane,Indian National Congress,12412,2939,Satyavijay Subrai Naik
+Goa,20,Priol,2022,Govind Shepu Gaude,Bharatiya Janata Party,11019,213,Pandurang Alias Deepak Dhavalikar
+Goa,20,Priol,2017,Govind Gaude,Independent,15149,4686,Pandurang alias Deepak Madhav Dhavalikar
+Goa,20,Priol,2012,Pandurang alias Deepak Dhavalikar,Maharashtrawadi Gomantak Party,12264,2100,Govind Gaude
+Goa,21,Ponda,2022,Ravi Naik,Bharatiya Janata Party,7514,77,Ketan Prabhu Bhatikar
+Goa,21,Ponda,2017,Ravi Sitaram Naik,Indian National Congress,9502,3010,Sunil Desai
+Goa,21,Ponda,2012,Lavoo Mamledar,Maharashtrawadi Gomantak Party,12662,3190,Ravi Naik
+Goa,22,Siroda,2022,Subhash Shirodkar,Bharatiya Janata Party,8307,2174,Mahadev Naik
+Goa,22,Siroda,2017,Subhash Ankush Shirodkar,Indian National Congress,11156,4870,Mahadev Narayan Naik
+Goa,22,Siroda,2012,Mahadev Narayan Naik,Bharatiya Janata Party,12216,2262,Subhash Ankush Shirodkar
+Goa,23,Marcaim,2022,Ramkrishna Alias Sudin Dhavalikar,Maharashtrawadi Gomantak Party,13963,9963,Sudesh Bhingi
+Goa,23,Marcaim,2017,Ramkrishna alias Sudin Dhavalikar,Maharashtrawadi Gomantak Party,17093,13680,Pradeep Pundalik Shet
+Goa,23,Marcaim,2012,Ramkrishna alias Sudin Dhavalikar,Maharashtrawadi Gomantak Party,14952,7230,Ritesh Naik
+Goa,24,Mormugao,2022,Sankalp Amonkar,Indian National Congress,9067,1941,Milind Sagun Naik
+Goa,24,Mormugao,2017,Milind Sagun Naik,Bharatiya Janata Party,8466,140,Sankalp Amonkar
+Goa,24,Mormugao,2012,Milind Sagun Naik,Bharatiya Janata Party,7419,913,Sankalp Padmanabh Amonkar
+Goa,25,Vasco-Da-Gama,2022,Krishna V. Salkar,Bharatiya Janata Party,13118,3657,Jose Luis Carlos Almeida
+Goa,25,Vasco-Da-Gama,2017,Jose Luis Carlos Almeida,Bharatiya Janata Party,8765,1351,Krishna (Daji) V Salkar
+Goa,25,Vasco-Da-Gama,2012,Jose Luis Carlos Almeida,Bharatiya Janata Party,11468,4490,Jose Filepe D'Souza
+Goa,26,Dabolim,2022,Mauvin Heliodoro Godinho,Bharatiya Janata Party,7594,1570,Captain Viriato Hipolito Mendonca Fernandes
+Goa,26,Dabolim,2017,Mauvin Heliodoro Godinho,Bharatiya Janata Party,7234,2494,Premanand Nanoskar
+Goa,26,Dabolim,2012,Mauvin Heliodoro Godinho,Indian National Congress,7468,944,Premanand Nanoskar
+Goa,27,Cortalim,2022,Antonio Vas,Independent,5522,1178,Olencio Simoes
+Goa,27,Cortalim,2017,Alina Saldanha,Bharatiya Janata Party,5666,518,Antonio Vas
+Goa,27,Cortalim,2012,Matanhy Saldanha,Bharatiya Janata Party,7427,2269,Nelly Rodrigues
+Goa,28,Nuvem,2022,Aleixo Sequeira,Indian National Congress,8745,4397,Arvind D'Costa
+Goa,28,Nuvem,2017,Wilfred D Sa,Indian National Congress,9967,5660,Francisco Xavier Pacheco
+Goa,28,Nuvem,2012,Francisco Xavier Pacheco (Mickky),Goa Vikas Party,12288,4196,Aleixo Sequeira
+Goa,29,Curtorim,2022,Aleixo Reginaldo Lourenco,Independent,8960,5055,Moreno Rebelo
+Goa,29,Curtorim,2017,Aleixo Reginaldo Lourenco,Indian National Congress,12841,7697,Arthur D’Silva
+Goa,29,Curtorim,2012,Aleixo Reginaldo Lourenco,Indian National Congress,11221,4069,Domnic Gaonkar
+Goa,30,Fatorda,2022,Vijai Sardesai,Goa Forward Party,11063,1527,Damu G. Naik
+Goa,30,Fatorda,2017,Vijai Sardesai,Goa Forward Party,10516,1334,Damu G. Naik
+Goa,30,Fatorda,2012,Vijai Sardesai,Independent,10375,1939,Damodar (Damu) G. Naik
+Goa,31,Margao,2022,Digambar Kamat,Indian National Congress,13674,7794,Ajgaonkar Manohar (Babu)
+Goa,31,Margao,2017,Digambar Vasant Kamat,Indian National Congress,12105,4176,Sharmad Raiturkar
+Goa,31,Margao,2012,Digambar Kamat,Indian National Congress,12041,4452,Mahatme Rupesh
+Goa,32,Benaulim,2022,Venzy Viegas,Aam Aadmi Party,6411,1271,Churchill Alemao
+Goa,32,Benaulim,2017,Churchill Alemao,Nationalist Congress Party,9373,5191,Royla Clarina Fernandes
+Goa,32,Benaulim,2012,Caetano R. Silva,Goa Vikas Party,9695,2001,Valanka Alemao
+Goa,33,Navelim,2022,Ulhas Tuenkar,Bharatiya Janata Party,5168,430,Valanka Natasha Alemao
+Goa,33,Navelim,2017,Luizinho Faleiro,Indian National Congress,8183,2478,Avertano Furtado
+Goa,33,Navelim,2012,Avertano Furtado,Independent,10231,2145,Churchill Alemao
+Goa,34,Cuncolim,2022,Alemao Yuri,Indian National Congress,9866,3234,Clafasio Dias
+Goa,34,Cuncolim,2017,Clafasio Dias,Indian National Congress,6415,33,Joaquim Alemao
+Goa,34,Cuncolim,2012,Subhash alias Rajan Kashinath Naik,Bharatiya Janata Party,7738,1313,Alemao Joaquim
+Goa,35,Velim,2022,Cruz Silva,Aam Aadmi Party,5390,169,D'Silva Savio
+Goa,35,Velim,2017,Filipe Nery Rodrigues,Indian National Congress,10417,5253,Benjamin Silva
+Goa,35,Velim,2012,Benjamin Silva,Independent,13164,4926,Filipe Nery Rodrigues
+Goa,36,Quepem,2022,Altone D'Costa,Indian National Congress,14994,3601,Chandrakant Kavlekar
+Goa,36,Quepem,2017,Chandrakant (Babu) Kavlekar,Indian National Congress,13525,2592,Prakash Shankar Velip
+Goa,36,Quepem,2012,Chandrakant Kavalekar,Indian National Congress,10994,6373,Prakash Shankar Velip
+Goa,37,Curchorem,2022,Nilesh Cabral,Bharatiya Janata Party,9973,672,Amit Patkar
+Goa,37,Curchorem,2017,Nilesh Cabral,Bharatiya Janata Party,12830,9088,Shyam Gopinath Satardekar
+Goa,37,Curchorem,2012,Nilesh Cabral,Bharatiya Janata Party,14299,8792,Shyam Gopinath Satardekar
+Goa,38,Sanvordem,2022,Ganesh Gaonkar,Bharatiya Janata Party,11877,5190,Deepak Prabhu Pauskar
+Goa,38,Sanvordem,2017,Deepak Prabhu Pauskar,Maharashtrawadi Gomantak Party,14575,5221,Ganesh Chandru Gaonkar
+Goa,38,Sanvordem,2012,Ganesh Chandru Gaonkar,Bharatiya Janata Party,10585,2291,Arjun Anil Salgaocar
+Goa,39,Sanguem,2022,Subhash Uttam Phal Dessai,Bharatiya Janata Party,8724,1429,Savitri Chandrakant Kavlekar
+Goa,39,Sanguem,2017,Prasad S. Gaonkar,Independent,7636,937,Subhash Phal Dessai
+Goa,39,Sanguem,2012,Subhash U. Phal Dessai,Bharatiya Janata Party,7454,483,Alemao Yuri
+Goa,40,Canacona,2022,Ramesh Tawadkar,Bharatiya Janata Party,9063,3051,Isidore Aleixinho Fernandes
+Goa,40,Canacona,2017,Isidore Aleixinho Fernandes,Indian National Congress,10853,2108,Vijay Pai Khot
+Goa,40,Canacona,2012,Ramesh Bombo Tawadkar,Bharatiya Janata Party,14328,2704,Isidore Aleixinho Fernandes

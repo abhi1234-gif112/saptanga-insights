@@ -1,0 +1,216 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Uttarakhand,1,Purola,2022,Durgeshwar Lal,Bharatiya Janata Party,27856,6296,Malchand
+Uttarakhand,1,Purola,2017,Rajkumar,Indian National Congress,17798,1013,Malchand
+Uttarakhand,1,Purola,2012,Malchand,Bharatiya Janata Party,18098,3832,Rajkumar
+Uttarakhand,2,Yamunotri,2022,Sanjay Dobhal,Independent,22952,6639,Deepak Bijalwan
+Uttarakhand,2,Yamunotri,2017,Kedar Singh,Bharatiya Janata Party,19800,5960,Sanjay Dobhal
+Uttarakhand,2,Yamunotri,2012,Pritam Singh Panwar,Uttarakhand Kranti Dal(P),15909,2596,Kedar Singh Rawat
+Uttarakhand,3,Gangotri,2022,Suresh Singh Chauhan,Bharatiya Janata Party,29619,8029,Vijaypal Singh Sajwan
+Uttarakhand,3,Gangotri,2017,Gopal Singh Rawat,Bharatiya Janata Party,25683,9610,Vijaypal Singh Sajwan
+Uttarakhand,3,Gangotri,2012,Vijaipal Singh Sajwan,Indian National Congress,20246,7023,Gopal Singh Rawat
+Uttarakhand,4,Badrinath,2024,Lakhpat Singh Butola,Indian National Congress (by-election),,,
+Uttarakhand,4,Badrinath,2022,Rajendra Singh Bhandari,Indian National Congress,32661,2066,Mahendra Bhatt
+Uttarakhand,4,Badrinath,2017,Mahendra Bhatt,Bharatiya Janata Party,29676,5634,Rajendra Singh Bhandari
+Uttarakhand,4,Badrinath,2012,Rajendra Singh Bhandri,Indian National Congress,21492,10201,Prem Ballabh Bhatt
+Uttarakhand,5,Tharali,2022,Bhupal Ram Tamta,Bharatiya Janata Party,32852,8302,Dr. Jeet Ram
+Uttarakhand,5,Tharali,2017,Magan Lal Shah,Bharatiya Janata Party,25931,4858,Dr. Jeet Ram
+Uttarakhand,5,Tharali,2012,Dr Jeet Ram,Indian National Congress,17404,673,Magan Lal
+Uttarakhand,6,Karnprayag,2022,Anil Nautiyal,Bharatiya Janata Party,28911,6715,Mukesh Negi
+Uttarakhand,6,Karnprayag,2017,Surendra Singh Negi,Bharatiya Janata Party,28159,7549,Dr. Ansuya Parsad Maikhuri
+Uttarakhand,6,Karnprayag,2012,Ansuya Prasad Maikhuri,Indian National Congress,11147,227,Surendra Singh Negi
+Uttarakhand,7,Kedarnath,2024,Asha Nautiyal,Bharatiya Janata Party (by-election),,,
+Uttarakhand,7,Kedarnath,2022,Shaila Rani Rawat,Bharatiya Janata Party,21886,8463,Kuldeep Singh Rawat
+Uttarakhand,7,Kedarnath,2017,Manoj Rawat,Indian National Congress,13906,869,Kuldeep Singh Rawat
+Uttarakhand,7,Kedarnath,2012,Shaila Rani Rawat,Indian National Congress,19960,2328,Asha
+Uttarakhand,8,Rudraprayag,2022,Bharat Singh Chaudhary,Bharatiya Janata Party,29660,9802,Pradeep Prasad Thapliyal
+Uttarakhand,8,Rudraprayag,2017,Bharat Singh,Bharatiya Janata Party,29333,14632,Laxmi Singh Rana
+Uttarakhand,8,Rudraprayag,2012,Harak Singh Rawat,Indian National Congress,15469,1326,Matbar Singh Kandari
+Uttarakhand,9,Ghanshali,2022,Shakti Lal Shah,Bharatiya Janata Party,20949,10285,Dhani Lal Shah
+Uttarakhand,9,Ghanshali,2017,Shakti Lal Shah,Bharatiya Janata Party,22103,11653,Dhanilal Shah
+Uttarakhand,9,Ghanshali,2012,Bheem Lal Arya,Bharatiya Janata Party,24254,13694,Dhani Lal Shah
+Uttarakhand,10,Deoprayag,2022,Vinod Kandari,Bharatiya Janata Party,17330,2588,Diwakar Bhatt
+Uttarakhand,10,Deoprayag,2017,Vinod Kandari,Bharatiya Janata Party,13824,3499,Diwakar Bhatt
+Uttarakhand,10,Deoprayag,2012,Mantri Prasad Naithani,Independent,12294,1541,Diwakar Bhatt
+Uttarakhand,11,Narendranagar,2022,Subodh Uniyal,Bharatiya Janata Party,27430,1798,Om Gopal
+Uttarakhand,11,Narendranagar,2017,Subodh Uniyal,Bharatiya Janata Party,24104,4972,Om Gopal Rawat
+Uttarakhand,11,Narendranagar,2012,Subodh Uniyal,Indian National Congress,21220,401,Om Gopal Rawat
+Uttarakhand,12,Pratapnagar,2022,Vikram Singh Negi,Indian National Congress,19131,2341,Vijay Singh Panwar
+Uttarakhand,12,Pratapnagar,2017,Vijay Singh Panwar(Guddu Bhai),Bharatiya Janata Party,15058,1939,Vikram Singh Negi
+Uttarakhand,12,Pratapnagar,2012,Vikram Singh Negi,Indian National Congress,12135,542,Vijay Singh
+Uttarakhand,13,Tehri,2022,Kishore Upadhyay,Bharatiya Janata Party,19802,951,Dinesh Dhanai
+Uttarakhand,13,Tehri,2017,Dhan Singh Negi,Bharatiya Janata Party,20896,6840,Dinesh Dhanai
+Uttarakhand,13,Tehri,2012,Dinesh Dhanai,Independent,12026,377,Kishore Upadhyaya
+Uttarakhand,14,Dhanolti,2022,Pritam Singh Panwar,Bharatiya Janata Party,22827,4684,Jot Singh Bisht
+Uttarakhand,14,Dhanolti,2017,Pritam Singh Panwar,Independent,17811,1615,Narayan Singh Rana
+Uttarakhand,14,Dhanolti,2012,Mahaveer Singh,Bharatiya Janata Party,12081,1148,Manmohan Singh
+Uttarakhand,15,Chakrata,2022,Pritam Singh,Indian National Congress,36853,9436,Ram Sharan Nautiyal
+Uttarakhand,15,Chakrata,2017,Pritam Singh,Indian National Congress,34968,1543,Madhu Chauhan
+Uttarakhand,15,Chakrata,2012,Pritam Singh,Indian National Congress,33187,6654,Munna Singh Chauhan
+Uttarakhand,16,Vikasnagar,2022,Munna Singh Chauhan,Bharatiya Janata Party,40819,5193,Nav Prabhat
+Uttarakhand,16,Vikasnagar,2017,Munna Singh Chauhan,Bharatiya Janata Party,38895,6418,Navprabhat
+Uttarakhand,16,Vikasnagar,2012,Nav Prabhat,Indian National Congress,32742,9857,Kuldeep Kumar
+Uttarakhand,17,Sahaspur,2022,Sahdev Singh Pundir,Bharatiya Janata Party,64008,8355,Aryendra Sharma
+Uttarakhand,17,Sahaspur,2017,Sahdev Singh Pundir,Bharatiya Janata Party,44055,18863,Kishore Upadhaya
+Uttarakhand,17,Sahaspur,2012,Sahdev Singh Pundir,Bharatiya Janata Party,26064,5490,Aryendra Sharma
+Uttarakhand,18,Dharampur,2022,Vinod Chamoli,Bharatiya Janata Party,58538,10090,Dinesh Agarwal
+Uttarakhand,18,Dharampur,2017,Vinod Chamoli,Bharatiya Janata Party,53828,10953,Dinesh Agarwal
+Uttarakhand,18,Dharampur,2012,Dinesh Agarwal,Indian National Congress,37884,9420,Prakash Suman Dhyani
+Uttarakhand,19,Raipur,2022,Umesh Sharma Kau,Bharatiya Janata Party,65756,30052,Hira Singh Bisht
+Uttarakhand,19,Raipur,2017,Umesh Sharma Kau,Bharatiya Janata Party,59764,36771,Prabhu Lal
+Uttarakhand,19,Raipur,2012,Umesh Sharma (Kau),Indian National Congress,29900,474,Trivendra Singh Rawat
+Uttarakhand,20,Rajpur Road,2022,Khajan Dass,Bharatiya Janata Party,37027,11163,Rajkumar
+Uttarakhand,20,Rajpur Road,2017,Khajan Dass,Bharatiya Janata Party,36601,8632,Raj Kumar
+Uttarakhand,20,Rajpur Road,2012,Rajkumar,Indian National Congress,28291,3070,Ravinder Singh Kataria
+Uttarakhand,21,Dehradun Cantt,2022,Savita Kapoor,Bharatiya Janata Party,45492,20938,Suryakant Dhasmana
+Uttarakhand,21,Dehradun Cantt,2017,Shri Harbans Kapoor,Bharatiya Janata Party,41142,16670,Shri Suryakant Dhasmana
+Uttarakhand,21,Dehradun Cantt,2012,Harbans Kapoor,Bharatiya Janata Party,29719,5095,Devendra Singh Sethi
+Uttarakhand,22,Mussoorie,2022,Ganesh Joshi,Bharatiya Janata Party,44847,15325,Godavari Thapli
+Uttarakhand,22,Mussoorie,2017,Ganesh Joshi,Bharatiya Janata Party,41322,12077,Godawari Thapli
+Uttarakhand,22,Mussoorie,2012,Ganesh Joshi,Bharatiya Janata Party,28097,9776,Jot Singh Gunsola
+Uttarakhand,23,Doiwala,2022,Brij Bhushan Gairola,Bharatiya Janata Party,64946,29021,Gaurav (Ginni)
+Uttarakhand,23,Doiwala,2017,Trivendra Singh Rawat,Bharatiya Janata Party,58502,24869,Hira Singh Bisht
+Uttarakhand,23,Doiwala,2012,Ramesh Pokhriyal Nishank,Bharatiya Janata Party,23448,1272,Heera Singh Bisht
+Uttarakhand,24,Rishikesh,2022,Prem Chand Aggarwal,Bharatiya Janata Party,52460,19057,Jayendra Chand Ramola
+Uttarakhand,24,Rishikesh,2017,Premchand Aggarwal,Bharatiya Janata Party,45082,14801,Rajpal Singh Kharola
+Uttarakhand,24,Rishikesh,2012,Premchand Aggarwal,Bharatiya Janata Party,29090,7271,Rajpal Kharola
+Uttarakhand,25,Hardwar,2022,Madan Kaushik,Bharatiya Janata Party,53147,15237,Satpal Brahamchari
+Uttarakhand,25,Hardwar,2017,Madan Kaushik,Bharatiya Janata Party,61742,35927,Brahmswroop Brahmchari
+Uttarakhand,25,Hardwar,2012,Madan Kaushik,Bharatiya Janata Party,42297,8620,Satpal Brahamchari
+Uttarakhand,26,BHEL Ranipur,2022,Adesh Chauhan,Bharatiya Janata Party,57544,13862,Rajbir Singh Chauhan
+Uttarakhand,26,BHEL Ranipur,2017,Adesh Chauhan,Bharatiya Janata Party,56644,22240,Ambrish Kumar
+Uttarakhand,26,BHEL Ranipur,2012,Adesh Chauhan,Bharatiya Janata Party,26402,6611,Ambris Kumar
+Uttarakhand,27,Jwalapur,2022,Er. Ravi Bahadur,Indian National Congress,42372,13343,Suresh Rathore
+Uttarakhand,27,Jwalapur,2017,Suresh Rathor,Bharatiya Janata Party,29513,4788,S.P. Singh Engineer
+Uttarakhand,27,Jwalapur,2012,Chander Shakhar,Bharatiya Janata Party,21303,558,Madan Lal
+Uttarakhand,28,Bhagwanpur,2022,Mamta Rakesh,Indian National Congress,44808,4811,Subodh Rakesh
+Uttarakhand,28,Bhagwanpur,2017,Mamta Rakesh,Indian National Congress,44882,2513,Subodh Rakesh
+Uttarakhand,28,Bhagwanpur,2012,Surendra Rakesh,Bahujan Samaj Party,36828,6781,Satyapal Singh
+Uttarakhand,29,Jhabrera,2022,Virendra Kumar,Indian National Congress,39652,8216,Rajpal Singh
+Uttarakhand,29,Jhabrera,2017,Desraj Karanwal,Bharatiya Janata Party,32146,2253,Rajpal Singh
+Uttarakhand,29,Jhabrera,2012,Hari Dass,Bahujan Samaj Party,22781,3809,Rajpal
+Uttarakhand,30,Pirankaliyar,2022,Furkan Ahmad,Indian National Congress,43539,15743,Munish Kumar Saini
+Uttarakhand,30,Pirankaliyar,2017,Furkan Ahmad,Indian National Congress,29243,1349,Jaibhagwan
+Uttarakhand,30,Pirankaliyar,2012,Furkan Ahmad,Indian National Congress,25870,1944,Shahzad
+Uttarakhand,31,Roorkee,2022,Pradeep Batra,Bharatiya Janata Party,36986,2277,Yashpal Rana
+Uttarakhand,31,Roorkee,2017,Pradeep Batra,Bharatiya Janata Party,40000,12542,Suresh Chand Jain
+Uttarakhand,31,Roorkee,2012,Pardeep Batra,Indian National Congress,23164,801,Suresh Chand Jain
+Uttarakhand,32,Khanpur,2022,Umesh Kumar Patrkar,Independent,38767,6852,Ravindra Singh Paniyala
+Uttarakhand,32,Khanpur,2017,Kunwar Parnav Singh Champion,Bharatiya Janata Party,53192,13735,Mufti Riyasat Ali
+Uttarakhand,32,Khanpur,2012,Kunwar Pranav Singh Champion,Indian National Congress,23072,2831,Ch. Kulveer Singh
+Uttarakhand,33,Manglaur,2024,Muhammad Nizamuddin,Indian National Congress (by-election),,,
+Uttarakhand,33,Manglaur,2022,Sarwat Kareem Ansari,Bahujan Samaj Party,32660,598,Qazi Mohammad Nizamuddin
+Uttarakhand,33,Manglaur,2017,Qazi Mohd Nizamuddin,Indian National Congress,31352,2668,Sarwat Kareem Ansari
+Uttarakhand,33,Manglaur,2012,Sarwat Kareem Ansari,Bahujan Samaj Party,24706,698,Qazi Md. Nizamuddin
+Uttarakhand,34,Laksar,2022,Shahzad,Bahujan Samaj Party,34899,10440,Sanjay Gupta
+Uttarakhand,34,Laksar,2017,Sanjay Gupta,Bharatiya Janata Party,25248,1604,Haji Tasleem Ahmad
+Uttarakhand,34,Laksar,2012,Sanjay Gupta,Bharatiya Janata Party,25945,10394,Haji Taslim Ahmed
+Uttarakhand,35,Hardwar Rural,2022,Anupama Rawat,Indian National Congress,50028,4472,Yatishwaranand
+Uttarakhand,35,Hardwar Rural,2017,Yatishwaranand,Bharatiya Janata Party,44964,12278,Harish Chandra Singh Rawat
+Uttarakhand,35,Hardwar Rural,2012,Yatishvaranand,Bharatiya Janata Party,25159,3875,Irshad Ali
+Uttarakhand,36,Yamkeshwar,2022,Renu Bisht,Bharatiya Janata Party,28390,10410,Shailendra Singh Rawat
+Uttarakhand,36,Yamkeshwar,2017,Ritu Khanduri Bhushan,Bharatiya Janata Party,19671,8982,Renu Bisht
+Uttarakhand,36,Yamkeshwar,2012,Vijay Brathwal,Bharatiya Janata Party,13842,3541,Sarojani Devi
+Uttarakhand,37,Pauri,2022,Rajkumar Pori,Bharatiya Janata Party,25865,5738,Naval Kishor
+Uttarakhand,37,Pauri,2017,Mukesh Singh Koli,Bharatiya Janata Party,26469,7030,Naval Kishor
+Uttarakhand,37,Pauri,2012,Sunder Lal Mandrawal,Indian National Congress,19389,2906,Ghananand
+Uttarakhand,38,Srinagar,2022,(Dr) Dhan Singh Rawat,Bharatiya Janata Party,29618,587,Ganesh Godiyal
+Uttarakhand,38,Srinagar,2017,Dr. Dhan Singh Rawat,Bharatiya Janata Party,30816,8698,Ganesh Godiyal
+Uttarakhand,38,Srinagar,2012,Ganesh Godiyal,Indian National Congress,27993,5063,Dr Dhan Singh Rawat
+Uttarakhand,39,Chaubattakhal,2022,Satpal Maharaj,Bharatiya Janata Party,24927,11430,Keshar Singh
+Uttarakhand,39,Chaubattakhal,2017,Satpal Maharaj,Bharatiya Janata Party,20921,7354,Rajpal Singh Bisht
+Uttarakhand,39,Chaubattakhal,2012,Teerath Singh,Bharatiya Janata Party,14741,1964,Rajpal Singh Bisht
+Uttarakhand,40,Lansdowne,2022,Daleep Singh Rawat,Bharatiya Janata Party,24504,9868,Anukriti Gusain Rawat
+Uttarakhand,40,Lansdowne,2017,Daleep Singh Rawat,Bharatiya Janata Party,22246,6475,"Lt. Gen(Retd) Tejpal Singh Rawat, P.V.S.M, V.S.M"
+Uttarakhand,40,Lansdowne,2012,Daleep Singh Rawat,Bharatiya Janata Party,15324,5438,Lt Gen (Retd) Tejpal Singh Rawat Pvsm Vsm
+Uttarakhand,41,Kotdwar,2022,Ritu Khanduri Bhushan,Bharatiya Janata Party,32103,3687,Surendra Singh Negi
+Uttarakhand,41,Kotdwar,2017,(Dr) Harak Singh Rawat,Bharatiya Janata Party,39859,11318,Surendra Singh Negi
+Uttarakhand,41,Kotdwar,2012,Surendra Singh Negi,Indian National Congress,31797,4623,Maj Gen (Retd) Bhuwan Chandra Khanduri Avsm
+Uttarakhand,42,Dharchula,2022,Harish Singh Dhami,Indian National Congress,27007,1118,Dhan Singh Dhami (Dhan Da)
+Uttarakhand,42,Dharchula,2017,Harish Singh,Indian National Congress,25597,3085,Virendra Singh Pal
+Uttarakhand,42,Dharchula,2012,Harish Dhami,Indian National Congress,15739,5306,Khushal Singh
+Uttarakhand,43,Didihat,2022,Vishan Singh,Bharatiya Janata Party,20594,3226,Kishan Bhandari
+Uttarakhand,43,Didihat,2017,Vishan Singh,Bharatiya Janata Party,17392,2368,Kishan Bhandari
+Uttarakhand,43,Didihat,2012,Bishan Singh Chuphal,Bharatiya Janata Party,21089,10617,Rewati Joshi
+Uttarakhand,44,Pithoragarh,2022,Mayukh Mahar,Indian National Congress,33269,6054,Chandra Pant
+Uttarakhand,44,Pithoragarh,2017,Prakash Pant,Bharatiya Janata Party,32941,2684,Mayukh Mahar
+Uttarakhand,44,Pithoragarh,2012,Mayukh Singh,Indian National Congress,33976,13197,Prakash Pant
+Uttarakhand,45,Gangolihat,2022,Fakeer Ram,Bharatiya Janata Party,32296,10053,Khajan Chandra Guddu
+Uttarakhand,45,Gangolihat,2017,Meena Gangola,Bharatiya Janata Party,20418,805,Narayan Ram Arya
+Uttarakhand,45,Gangolihat,2012,Narayanram Arya,Indian National Congress,24648,7880,Geeta Thakur Gowal
+Uttarakhand,46,Kapkot,2022,Suresh Gariya,Bharatiya Janata Party,31275,4046,Lalit Farswan
+Uttarakhand,46,Kapkot,2017,Balwant Singh Bhouriyal,Bharatiya Janata Party,27213,5982,Lalit Farswan
+Uttarakhand,46,Kapkot,2012,Lalit Farswan,Indian National Congress,22335,1369,Balwant Singh
+Uttarakhand,47,Bageshwar,2023,Parwati Das,Bharatiya Janata Party (by-election),,,
+Uttarakhand,47,Bageshwar,2022,Chandan Ram Dass,Bharatiya Janata Party,32211,12141,Ranjeet Das
+Uttarakhand,47,Bageshwar,2017,Chandan Ram Dass,Bharatiya Janata Party,33792,14567,Balkrishan
+Uttarakhand,47,Bageshwar,2012,Chandan Ram Dass,Bharatiya Janata Party,23396,1911,Ram Prasad Tamta
+Uttarakhand,48,Dwarahat,2022,Madan Singh Bisht,Indian National Congress,17766,182,Anil Singh Shahi
+Uttarakhand,48,Dwarahat,2017,Mahesh Singh Negi,Bharatiya Janata Party,20221,6593,Madan Singh Bisht
+Uttarakhand,48,Dwarahat,2012,Madan Singh Bisht,Indian National Congress,14798,3326,Pushpesh Tripathi
+Uttarakhand,49,Salt,2022,Mahesh Jeena,Bharatiya Janata Party,22393,3688,Ranjeet Singh Rawat
+Uttarakhand,49,Salt,2017,Surender Singh Jeena,Bharatiya Janata Party,21581,2904,Ganga Pancholi
+Uttarakhand,49,Salt,2012,Surendra Singh Jeena,Bharatiya Janata Party,23956,5444,Ranjeet Rawat
+Uttarakhand,50,Ranikhet,2022,Pramod Nainwal,Bharatiya Janata Party,21047,2584,Karan Mahara
+Uttarakhand,50,Ranikhet,2017,Karan Mahara,Indian National Congress,19035,4981,Ajay Bhatt
+Uttarakhand,50,Ranikhet,2012,Ajay Bhatt,Bharatiya Janata Party,14089,78,Karan Mahara
+Uttarakhand,51,Someshwar,2022,Rekha Arya,Bharatiya Janata Party,26161,5293,Rajendra Barakoti
+Uttarakhand,51,Someshwar,2017,Rekha Arya,Bharatiya Janata Party,21780,710,Rajendra Barakoti
+Uttarakhand,51,Someshwar,2012,Ajay Tamta,Bharatiya Janata Party,17288,2691,Rekha Arya
+Uttarakhand,52,Almora,2022,Manoj Tewari,Indian National Congress,24439,127,Kailash Sharma
+Uttarakhand,52,Almora,2017,Raghunath Singh Chauhan,Bharatiya Janata Party,26464,5379,Manoj Tewari
+Uttarakhand,52,Almora,2012,Manoj Tiwari,Indian National Congress,16211,1181,Raghunath Singh Chauhan
+Uttarakhand,53,Jageshwar,2022,Mohan Singh,Bharatiya Janata Party,27530,5883,Govind Singh Kunjwal
+Uttarakhand,53,Jageshwar,2017,Govind Singh Kunjwal,Indian National Congress,24132,399,Subhash Pandey
+Uttarakhand,53,Jageshwar,2012,Govind Singh Kunjwal,Indian National Congress,18175,3865,Bachi Singh
+Uttarakhand,54,Lohaghat,2022,Khushal Singh Adhikari,Indian National Congress,32950,6038,Puran Singh Fartyal
+Uttarakhand,54,Lohaghat,2017,Puran Singh Fartyal,Bharatiya Janata Party,27685,834,Khushal Singh
+Uttarakhand,54,Lohaghat,2012,Sri Puran Singh,Bharatiya Janata Party,30429,11535,Sri Mahendra Singh Mahra
+Uttarakhand,55,Champawat,2022,Pushkar Singh Dhami,Bharatiya Janata Party (by-election),,,
+Uttarakhand,55,Champawat,2022,Kailash Chandra Gahtori,Bharatiya Janata Party,32547,5304,Hemesh Kharkwal
+Uttarakhand,55,Champawat,2017,Kailash Chandra Gahtori,Bharatiya Janata Party,36601,17360,Hemesh Kharkwal
+Uttarakhand,55,Champawat,2012,Sri Hemesh Kharkwal,Indian National Congress,20330,6953,Sri Madan Singh
+Uttarakhand,56,Lalkuwa,2022,Dr. Mohan Singh Bisht,Bharatiya Janata Party,46307,17527,Harish Rawat
+Uttarakhand,56,Lalkuwa,2017,Naveen Chandra Dumka,Bharatiya Janata Party,44293,27108,Harish Chandra Durgapal
+Uttarakhand,56,Lalkuwa,2012,Harish Chandra Durgapal,Independent,25189,8848,Nawin Chandra Dumka
+Uttarakhand,57,Bhimtal,2022,Ram Singh Kaira,Bharatiya Janata Party,25632,9844,Dan Singh Bhandari
+Uttarakhand,57,Bhimtal,2017,Ram Singh Kaira,Independent,18878,3446,Govind Singh Bisht
+Uttarakhand,57,Bhimtal,2012,Dan Singh Bhandari,Bharatiya Janata Party,21494,6443,Mohan Pal
+Uttarakhand,58,Nainital,2022,Sarita Arya,Bharatiya Janata Party,31770,7881,Sanjeev Arya
+Uttarakhand,58,Nainital,2017,Sanjeev Arya,Bharatiya Janata Party,30036,7247,Sarita Arya
+Uttarakhand,58,Nainital,2012,Sarita Arya,Indian National Congress,25563,6308,Hem Chandra Arya
+Uttarakhand,59,Haldwani,2022,Sumit Hridayesh,Indian National Congress,50116,7814,Dr. Jogender Pal Singh Rautela
+Uttarakhand,59,Haldwani,2017,Indira Hridayesh,Indian National Congress,43786,6557,Jogendra Pal Singh Rautela
+Uttarakhand,59,Haldwani,2012,Indira Hridyesh,Indian National Congress,42627,23583,Renu Adhikari
+Uttarakhand,60,Kaladhungi,2022,Banshidhar Bhagat,Bharatiya Janata Party,67847,23931,Mahesh Chandra
+Uttarakhand,60,Kaladhungi,2017,Bansidhar Bhagat,Bharatiya Janata Party,45704,20597,Prakash Joshi
+Uttarakhand,60,Kaladhungi,2012,Banshidhar Bhagat,Bharatiya Janata Party,22744,2370,Prakash Joshi
+Uttarakhand,61,Ramnagar,2022,Diwan Singh Bisht,Bharatiya Janata Party,31094,4745,Mahendra Singh Pal
+Uttarakhand,61,Ramnagar,2017,Diwan Singh Bisht,Bharatiya Janata Party,35839,8611,Ranjeet Rawat
+Uttarakhand,61,Ramnagar,2012,Amrita Rawat,Indian National Congress,23851,3729,Diwan Singh
+Uttarakhand,62,Jaspur,2022,Adesh Singh Chauhan,Indian National Congress,42886,4172,Dr. SHAILENDRA MOHAN SINGHAL
+Uttarakhand,62,Jaspur,2017,Adesh Singh Chauhan,Indian National Congress,42551,4204,Dr. Shailendra Mohan Singhal
+Uttarakhand,62,Jaspur,2012,Dr. Shailendra Mohan Singhal,Indian National Congress,25533,2780,Mohammad Umar
+Uttarakhand,63,Kashipur,2022,Trilok Singh Cheema,Bharatiya Janata Party,48508,16335,Narendra Chand Singh
+Uttarakhand,63,Kashipur,2017,Harbhajan Singh Cheema,Bharatiya Janata Party,50156,20114,Manoj Joshi
+Uttarakhand,63,Kashipur,2012,Harbhajan Singh Cheema,Bharatiya Janata Party,31734,2382,Manoj Joshi
+Uttarakhand,64,Bajpur,2022,Yashpal Arya,Indian National Congress,40252,1611,Rajesh Kumar
+Uttarakhand,64,Bajpur,2017,Yashpal Arya,Bharatiya Janata Party,54965,12636,Suneeta Tamta
+Uttarakhand,64,Bajpur,2012,Yashpal Arya,Indian National Congress,38524,15131,Rajesh Kumar
+Uttarakhand,65,Gadarpur,2022,Arvind Pandey,Bharatiya Janata Party,52841,1120,Premanand Mahajan
+Uttarakhand,65,Gadarpur,2017,Arvind Pandey,Bharatiya Janata Party,41530,14106,Rajendra Pal Singh
+Uttarakhand,65,Gadarpur,2012,Arvind Pande,Bharatiya Janata Party,27976,5133,Jarnail Singh
+Uttarakhand,66,Rudrapur,2022,Shiv Arora,Bharatiya Janata Party,60602,19750,Meena Sharma
+Uttarakhand,66,Rudrapur,2017,Rajkumar Thukral,Bharatiya Janata Party,68754,24771,Tilak Raj Behar
+Uttarakhand,66,Rudrapur,2012,Raj Kumar Thukral,Bharatiya Janata Party,37291,3954,Tilak Raj Behar
+Uttarakhand,67,Kichha,2022,Tilak Raj Behar,Indian National Congress,49552,10077,Rajesh Shukla
+Uttarakhand,67,Kichha,2017,Rajesh Shukla,Bharatiya Janata Party,40363,2127,Harish Rawat
+Uttarakhand,67,Kichha,2012,Rajesh Shukla,Bharatiya Janata Party,33388,8226,Sarwar Yar Khan
+Uttarakhand,68,Sitarganj,2022,Saurabh Bahuguna,Bharatiya Janata Party,43354,10938,Navtej Pal Singh
+Uttarakhand,68,Sitarganj,2017,Saurabh Bahuguna,Bharatiya Janata Party,50597,28450,Malti Biswas
+Uttarakhand,68,Sitarganj,2012,Kiran Chand Mandal,Bharatiya Janata Party,29280,12612,Narayan Pal
+Uttarakhand,69,Nanak Matta,2022,Gopal Singh Rana,Indian National Congress,48746,13020,Prem Singh Rana
+Uttarakhand,69,Nanak Matta,2017,Dr. Prem Singh,Bharatiya Janata Party,42785,9531,Gopal Singh Rana
+Uttarakhand,69,Nanak Matta,2012,Prem Singh,Bharatiya Janata Party,26652,5631,Gopal Singh Rana
+Uttarakhand,70,Khatima,2022,Bhuwan Chandra Kapri,Indian National Congress,48177,6579,Pushkar Singh Dhami
+Uttarakhand,70,Khatima,2017,Pushkar Singh Dhami,Bharatiya Janata Party,29539,2709,Bhuwan Chandra Kapri
+Uttarakhand,70,Khatima,2012,Pushkar Singh Dhami,Bharatiya Janata Party,20586,5394,Davendra Chand

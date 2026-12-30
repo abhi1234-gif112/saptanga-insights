@@ -17,7 +17,183 @@
   },
   "The Dadra and Nagar Haveli and Daman and Diu": {
    "DADARNAGARHAVELI": "DADRANAGARHAVELI",
-   "DADRAANDNAGARHAVELI": "DADRANAGARHAVELI"
+   "DADRAANDNAGARHAVELI": "DADRANAGARHAVELI",
+   "DANDNHAVELI": "DADRANAGARHAVELI",
+   "DAMANDIU": "DAMANANDDIU"
+  },
+  "Andaman and Nicobar Islands": {
+   "AANDNISLANDS": "ANDAMANANDNICOBARISLANDS",
+   "ANDAMANNICOBAR": "ANDAMANANDNICOBARISLANDS",
+   "ANDAMANNICOBARISLANDS": "ANDAMANANDNICOBARISLANDS"
+  },
+  "Andhra Pradesh": {
+   "ANAKAPALLE": "ANAKAPALLI",
+   "ANANTHAPUR": "ANANTAPUR",
+   "ANANTPUR": "ANANTAPUR",
+   "ARUKU": "ARAKU",
+   "CHITTOR": "CHITTOOR",
+   "CUDDAPAH": "KADAPA",
+   "KURNOOLU": "KURNOOL",
+   "MASULIPATNAM": "MACHILIPATNAM",
+   "NARASAPUR": "NARSAPURAM",
+   "NARSAPUR": "NARSAPURAM",
+   "NARSARAOPET": "NARASARAOPET",
+   "RAJAMUNDRY": "RAJAHMUNDRY",
+   "TIRUPATHI": "TIRUPATI",
+   "THIRUPATHI": "TIRUPATI",
+   "AMALAPRUAM": "AMALAPURAM",
+   "VIJAYWADA": "VIJAYAWADA"
+  },
+  "Assam": {
+   "GAUHATI": "GUWAHATI",
+   "NOWGONG": "NAGAON"
+  },
+  "Bihar": {
+   "MADHIPURA": "MADHEPURA",
+   "MONGER": "MUNGER",
+   "MONGHYR": "MUNGER",
+   "PURNEA": "PURNIA",
+   "JEHANABAD": "JAHANABAD",
+   "PATLIPUTRA": "PATALIPUTRA"
+  },
+  "Chhattisgarh": {
+   "SARGUJA": "SURGUJA"
+  },
+  "Gujarat": {
+   "BARODA": "VADODARA",
+   "BROACH": "BHARUCH",
+   "BULSAR": "VALSAD",
+   "DOHAD": "DAHOD",
+   "KAIRA": "KHEDA",
+   "KUTCH": "KACHCHH",
+   "MEHSANA": "MAHESANA",
+   "PANCHMAHALS": "PANCHMAHAL"
+  },
+  "Haryana": {
+   "HISSAR": "HISAR",
+   "SONEPAT": "SONIPAT"
+  },
+  "Himachal Pradesh": {
+   "SIMLA": "SHIMLA"
+  },
+  "Jharkhand": {
+   "PALAMAU": "PALAMU"
+  },
+  "Karnataka": {
+   "CHIKBALLAPUR": "CHIKKBALLAPUR",
+   "CHIKODI": "CHIKKODI",
+   "CHITALDRUG": "CHITRADURGA",
+   "DAVANGERE": "DAVANAGERE",
+   "KANARA": "UTTARAKANNADA"
+  },
+  "Kerala": {
+   "ALLEPPEY": "ALAPPUZHA",
+   "BADAGARA": "VADAKARA",
+   "CALICUT": "KOZHIKODE",
+   "CANNANORE": "KANNUR",
+   "KASARGOD": "KASARAGOD",
+   "KASERGOD": "KASARAGOD",
+   "MAVELIKARA": "MAVELIKKARA",
+   "MAVILEKARA": "MAVELIKKARA",
+   "PALGHAT": "PALAKKAD",
+   "POONANI": "PONNANI",
+   "QUILON": "KOLLAM",
+   "QULLON": "KOLLAM",
+   "TRICHUR": "THRISSUR",
+   "TRIVANDRUM": "THIRUVANANTHAPURAM",
+   "TRIVANDURAM": "THIRUVANANTHAPURAM"
+  },
+  "Lakshadweep": {
+   "LACCADIVEMINICOYANDAMINDIVI": "LAKSHADWEEP",
+   "LMANDAISLANDS": "LAKSHADWEEP"
+  },
+  "Madhya Pradesh": {
+   "MANDASUR": "MANDSAUR",
+   "MANDSOUR": "MANDSAUR"
+  },
+  "Maharashtra": {
+   "AHMADNAGAR": "AHMEDNAGAR",
+   "BHIR": "BEED",
+   "BOMBAYNORTH": "MUMBAINORTH",
+   "BOMBAYNORTHCENTRAL": "MUMBAINORTHCENTRAL",
+   "BOMBAYNORTHEAST": "MUMBAINORTHEAST",
+   "BOMBAYNORTHWEST": "MUMBAINORTHWEST",
+   "BOMBAYSOUTH": "MUMBAISOUTH",
+   "BOMBAYSOUTHCENTRAL": "MUMBAISOUTHCENTRAL",
+   "BULDANA": "BULDHANA",
+   "CHANDA": "CHANDRAPUR",
+   "DHULIA": "DHULE",
+   "HATKANANGLE": "HATKANANGALE",
+   "NANDEO": "NANDED",
+   "NASIK": "NASHIK",
+   "POONA": "PUNE",
+   "SHOLAPUR": "SOLAPUR",
+   "THANA": "THANE"
+  },
+  "Odisha": {
+   "DHENKANAI": "DHENKANAL",
+   "NOWRANGPUR": "NABARANGPUR",
+   "SUNDERGARH": "SUNDARGARH"
+  },
+  "Puducherry": {
+   "PONDICHERRY": "PUDUCHERRY"
+  },
+  "Punjab": {
+   "BHATINDA": "BATHINDA",
+   "FEROZEPUR": "FIROZPUR",
+   "FEROZPUR": "FIROZPUR",
+   "JULLUNDUR": "JALANDHAR"
+  },
+  "Rajasthan": {
+   "CHITORGARH": "CHITTORGARH",
+   "KOTAH": "KOTA"
+  },
+  "Tamil Nadu": {
+   "MADRASCENTRAL": "CHENNAICENTRAL",
+   "MADRASNORTH": "CHENNAINORTH",
+   "MADRASSOUTH": "CHENNAISOUTH",
+   "MAYILADUTURAI": "MAYILADUTHURAI",
+   "MAYURAM": "MAYILADUTHURAI",
+   "TANJORE": "THANJAVUR",
+   "TENKASAI": "TENKASI",
+   "THIRUVALLUR": "TIRUVALLUR",
+   "THIRUVANNAMALAI": "TIRUVANNAMALAI",
+   "TIRUCHIRAPALI": "TIRUCHIRAPPALLI",
+   "TIRUCHIRAPALLI": "TIRUCHIRAPPALLI"
+  },
+  "Telangana": {
+   "PEDDAPALLI": "PEDDAPALLE",
+   "PADAPALLI": "PEDDAPALLE",
+   "SECUNDRABAD": "SECUNDERABAD",
+   "MAHABUBNAGAR": "MAHBUBNAGAR",
+   "MAHBUBABAD": "MAHABUBABAD",
+   "CHELVELLA": "CHEVELLA",
+   "HYDRABAD": "HYDERABAD",
+   "WARRANGAL": "WARANGAL"
+  },
+  "Uttarakhand": {
+   "HARDWAR": "HARIDWAR",
+   "TEHRIGARHAWAL": "TEHRIGARHWAL",
+   "TEHRIGARWAL": "TEHRIGARHWAL"
+  },
+  "West Bengal": {
+   "ARAMBAGH": "ARAMBAG",
+   "BARRACKPORE": "BARRACKPUR",
+   "BERHAMPORE": "BAHARAMPUR",
+   "BERHAMPUR": "BAHARAMPUR",
+   "BHOLPUR": "BOLPUR",
+   "CALCUTTASOUTH": "KOLKATADAKSHIN",
+   "CONTAI": "KANTHI",
+   "DAIMONDHARBOUR": "DIAMONDHARBOUR",
+   "JOYNAGAR": "JAYNAGAR",
+   "KRISHNAGAR": "KRISHNANAGAR",
+   "MIDNAPORE": "MEDINIPUR",
+   "MIDNAPUR": "MEDINIPUR",
+   "SERAMPORE": "SREERAMPUR",
+   "SRERAMPUR": "SREERAMPUR",
+   "TAMULK": "TAMLUK",
+   "VISHNUPUR": "BISHNUPUR",
+   "BURDWANDURGAPUR": "BARDHAMANDURGAPUR"
   }
  },
  "name_breaks": {
@@ -504,6 +680,2107 @@
     "res": "ST",
     "why": "CEO Manipur electoral map of Churachandpur district lists this seat. The open segment layer is misplaced in the Imphal valley, so its district links are not used."
    }
+  },
+  "Punjab": {
+   "107": {
+    "pc": 12,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Sangrur seat lists it here"
+   },
+   "108": {
+    "pc": 12,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Sangrur seat lists it here"
+   }
+  },
+  "Rajasthan": {
+   "65": {
+    "pc": 8,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Alwar seat lists it here"
+   },
+   "66": {
+    "pc": 8,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Alwar seat lists it here"
+   },
+   "67": {
+    "pc": 8,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Alwar seat lists it here"
+   },
+   "68": {
+    "pc": 8,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Alwar seat lists it here"
+   }
+  },
+  "Odisha": {
+   "111": {
+    "pc": 18,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Bhubaneswar seat lists it here"
+   }
+  },
+  "Tamil Nadu": {
+   "223": {
+    "pc": 38,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Tirunelveli seat lists it here"
+   }
+  },
+  "Tripura": {
+   "29": {
+    "pc": 2,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the Tripura East seat lists it here"
+   }
+  },
+  "Delhi": {
+   "36": {
+    "pc": 7,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the South Delhi seat lists it here The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)",
+    "district": 84
+   },
+   "37": {
+    "pc": 7,
+    "why": "The outline file lists it under another Lok Sabha seat, which leaves the seats uneven; Wikipedia's page of the South Delhi seat lists it here Which of the 13 districts of 1 January 2026 it falls in is not confirmed",
+    "district": null
+   },
+   "1": {
+    "name": "Narela",
+    "why": "Usual spelling The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)",
+    "district": 794
+   },
+   "2": {
+    "district": 80,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "3": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "4": {
+    "district": 80,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "5": {
+    "district": 80,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "6": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "7": {
+    "district": 794,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "8": {
+    "district": 794,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "9": {
+    "district": 82,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "10": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "11": {
+    "district": 82,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "12": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "13": {
+    "district": 82,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "14": {
+    "district": 796,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "15": {
+    "district": 796,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "16": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "17": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "18": {
+    "district": 796,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "19": {
+    "district": 795,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "20": {
+    "district": 795,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "21": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "22": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "23": {
+    "district": 77,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "24": {
+    "district": 77,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "25": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "26": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "27": {
+    "district": 85,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "28": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "29": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "30": {
+    "district": 85,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "31": {
+    "district": 85,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "32": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "33": {
+    "district": 84,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "34": {
+    "district": 84,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "35": {
+    "district": 84,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "38": {
+    "district": 79,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "39": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "40": {
+    "district": 79,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "41": {
+    "district": 670,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "42": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "43": {
+    "district": 83,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "44": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "45": {
+    "district": 83,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "46": {
+    "district": 83,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "47": {
+    "district": 83,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "48": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "49": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "50": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "51": {
+    "district": 670,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "52": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "53": {
+    "district": 670,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "54": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "55": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "56": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "57": {
+    "district": 78,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "58": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "59": {
+    "district": 78,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "60": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "61": {
+    "district": 78,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "62": {
+    "district": 81,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "63": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "64": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "65": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "66": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "67": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "68": {
+    "district": 81,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   },
+   "69": {
+    "district": null,
+    "why": "Which of the 13 districts of 1 January 2026 it falls in is not confirmed"
+   },
+   "70": {
+    "district": 81,
+    "why": "The Delhi government named a sub-division of this district after the seat (13 districts from 1 January 2026)"
+   }
+  },
+  "Gujarat": {
+   "45": {
+    "name": "Naranpura",
+    "res": "",
+    "pc": 6,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "46": {
+    "name": "Nikol",
+    "res": "",
+    "pc": 7,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "47": {
+    "name": "Naroda",
+    "res": "",
+    "pc": 7,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "48": {
+    "name": "Thakkarbapa Nagar",
+    "res": "",
+    "pc": 7,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "49": {
+    "name": "Bapunagar",
+    "res": "",
+    "pc": 7,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "50": {
+    "name": "Amraiwadi",
+    "res": "",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "51": {
+    "name": "Dariapur",
+    "res": "",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "52": {
+    "name": "Jamalpur-Khadiya",
+    "res": "",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "53": {
+    "name": "Maninagar",
+    "res": "",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "54": {
+    "name": "Danilimda",
+    "res": "SC",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "55": {
+    "name": "Sabarmati",
+    "res": "",
+    "pc": 6,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "56": {
+    "name": "Asarwa",
+    "res": "SC",
+    "pc": 8,
+    "district": 438,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Gandhinagar, Ahmedabad East and Ahmedabad West seats"
+   },
+   "160": {
+    "name": "Surat North",
+    "res": "",
+    "pc": 24,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "161": {
+    "name": "Varachha Road",
+    "res": "",
+    "pc": 24,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "162": {
+    "name": "Karanj",
+    "res": "",
+    "pc": 24,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "163": {
+    "name": "Limbayat",
+    "res": "",
+    "pc": 25,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "164": {
+    "name": "Udhna",
+    "res": "",
+    "pc": 25,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "165": {
+    "name": "Majura",
+    "res": "",
+    "pc": 25,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "166": {
+    "name": "Katargam",
+    "res": "",
+    "pc": 24,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "167": {
+    "name": "Surat West",
+    "res": "",
+    "pc": 24,
+    "district": 459,
+    "why": "Missing from the outline file; from the Wikipedia pages of the Surat and Navsari seats"
+   },
+   "170": {
+    "district": 459,
+    "why": "Most of its area, and Mahuva tehsil, lie in Surat district"
+   }
+  },
+  "Madhya Pradesh": {
+   "205": {
+    "name": "Indore-2",
+    "res": "",
+    "pc": 26,
+    "district": 410,
+    "why": "Missing from the outline file; from the Wikipedia page of the Indore seat"
+   },
+   "206": {
+    "name": "Indore-3",
+    "res": "",
+    "pc": 26,
+    "district": 410,
+    "why": "Missing from the outline file; from the Wikipedia page of the Indore seat"
+   },
+   "207": {
+    "name": "Indore-4",
+    "res": "",
+    "pc": 26,
+    "district": 410,
+    "why": "Missing from the outline file; from the Wikipedia page of the Indore seat"
+   },
+   "208": {
+    "name": "Indore-5",
+    "res": "",
+    "pc": 26,
+    "district": 410,
+    "why": "Missing from the outline file; from the Wikipedia page of the Indore seat"
+   }
+  },
+  "Assam": {
+   "1": {
+    "name": "Gossaigaon",
+    "res": "",
+    "pc": 1,
+    "district": 294,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "2": {
+    "name": "Dotma",
+    "res": "ST",
+    "pc": 1,
+    "district": 294,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "3": {
+    "name": "Kokrajhar",
+    "res": "ST",
+    "pc": 1,
+    "district": 294,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "4": {
+    "name": "Baokhungri",
+    "res": "",
+    "pc": 1,
+    "district": 294,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "5": {
+    "name": "Parbatjhora",
+    "res": "",
+    "pc": 1,
+    "district": 294,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "6": {
+    "name": "Golakganj",
+    "res": "",
+    "pc": 2,
+    "district": 285,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "7": {
+    "name": "Gauripur",
+    "res": "",
+    "pc": 2,
+    "district": 285,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "8": {
+    "name": "Dhubri",
+    "res": "",
+    "pc": 2,
+    "district": 285,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "9": {
+    "name": "Birsing Jarua",
+    "res": "",
+    "pc": 2,
+    "district": 285,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "10": {
+    "name": "Bilasipara",
+    "res": "",
+    "pc": 2,
+    "district": 285,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "11": {
+    "name": "Mankachar",
+    "res": "",
+    "pc": 2,
+    "district": 707,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "12": {
+    "name": "Jaleshwar",
+    "res": "",
+    "pc": 2,
+    "district": 287,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "13": {
+    "name": "Goalpara West",
+    "res": "ST",
+    "pc": 5,
+    "district": 287,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "14": {
+    "name": "Goalpara East",
+    "res": "",
+    "pc": 2,
+    "district": 287,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "15": {
+    "name": "Dudhnai",
+    "res": "ST",
+    "pc": 5,
+    "district": 287,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "16": {
+    "name": "Abhayapuri",
+    "res": "",
+    "pc": 3,
+    "district": 281,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "17": {
+    "name": "Srijangram",
+    "res": "",
+    "pc": 2,
+    "district": 281,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "18": {
+    "name": "Bongaigaon",
+    "res": "",
+    "pc": 3,
+    "district": 281,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "19": {
+    "name": "Sidli Chirang",
+    "res": "ST",
+    "pc": 1,
+    "district": 612,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "20": {
+    "name": "Bijni",
+    "res": "",
+    "pc": 1,
+    "district": 612,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "21": {
+    "name": "Bhowanipur-Sorbhog",
+    "res": "",
+    "pc": 3,
+    "district": 739,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "22": {
+    "name": "Mandia",
+    "res": "",
+    "pc": 2,
+    "district": 280,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "23": {
+    "name": "Chenga",
+    "res": "",
+    "pc": 2,
+    "district": 280,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "24": {
+    "name": "Barpeta",
+    "res": "SC",
+    "pc": 3,
+    "district": 280,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "25": {
+    "name": "Pakabetbari",
+    "res": "",
+    "pc": 3,
+    "district": 280,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "26": {
+    "name": "Bajali",
+    "res": "",
+    "pc": 3,
+    "district": 739,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "27": {
+    "name": "Chamaria",
+    "res": "",
+    "pc": 5,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "28": {
+    "name": "Boko-Chaygaon",
+    "res": "ST",
+    "pc": 5,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "29": {
+    "name": "Palasbari",
+    "res": "",
+    "pc": 5,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "30": {
+    "name": "Hajo-Sualkuchi",
+    "res": "SC",
+    "pc": 3,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "31": {
+    "name": "Rangia",
+    "res": "",
+    "pc": 4,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "32": {
+    "name": "Kamalpur",
+    "res": "",
+    "pc": 4,
+    "district": 291,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "33": {
+    "name": "Dispur",
+    "res": "",
+    "pc": 5,
+    "district": 618,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "34": {
+    "name": "Dimoria",
+    "res": "SC",
+    "pc": 5,
+    "district": 618,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "35": {
+    "name": "New Guwahati",
+    "res": "",
+    "pc": 5,
+    "district": 618,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "36": {
+    "name": "Guwahati Central",
+    "res": "",
+    "pc": 5,
+    "district": 618,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "37": {
+    "name": "Jalukbari",
+    "res": "",
+    "pc": 5,
+    "district": 618,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "38": {
+    "name": "Barkhetri",
+    "res": "",
+    "pc": 3,
+    "district": 298,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "39": {
+    "name": "Nalbari",
+    "res": "",
+    "pc": 3,
+    "district": 298,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "40": {
+    "name": "Tihu",
+    "res": "",
+    "pc": 3,
+    "district": 298,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "41": {
+    "name": "Manas",
+    "res": "",
+    "pc": 1,
+    "district": 616,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "42": {
+    "name": "Baksa",
+    "res": "ST",
+    "pc": 1,
+    "district": 616,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "43": {
+    "name": "Tamulpur",
+    "res": "ST",
+    "pc": 4,
+    "district": 756,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "44": {
+    "name": "Goreswar",
+    "res": "",
+    "pc": 4,
+    "district": 756,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "45": {
+    "name": "Bhergaon",
+    "res": "",
+    "pc": 4,
+    "district": 617,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "46": {
+    "name": "Udalguri",
+    "res": "ST",
+    "pc": 4,
+    "district": 617,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "47": {
+    "name": "Mazbat",
+    "res": "",
+    "pc": 4,
+    "district": 617,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "48": {
+    "name": "Tangla",
+    "res": "",
+    "pc": 4,
+    "district": 617,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "49": {
+    "name": "Sipajhar",
+    "res": "",
+    "pc": 4,
+    "district": 283,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "50": {
+    "name": "Mangaldai",
+    "res": "",
+    "pc": 4,
+    "district": 283,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "51": {
+    "name": "Dalgaon",
+    "res": "",
+    "pc": 4,
+    "district": 283,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "52": {
+    "name": "Jagiroad",
+    "res": "SC",
+    "pc": 9,
+    "district": 296,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "53": {
+    "name": "Laharighat",
+    "res": "",
+    "pc": 9,
+    "district": 296,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "54": {
+    "name": "Morigaon",
+    "res": "",
+    "pc": 9,
+    "district": 296,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "55": {
+    "name": "Dhing",
+    "res": "",
+    "pc": 9,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "56": {
+    "name": "Rupahihat",
+    "res": "",
+    "pc": 9,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "57": {
+    "name": "Kaliabor",
+    "res": "",
+    "pc": 10,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "58": {
+    "name": "Samaguri",
+    "res": "",
+    "pc": 9,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "59": {
+    "name": "Barhampur",
+    "res": "",
+    "pc": 10,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "60": {
+    "name": "Nagaon-Batadraba",
+    "res": "",
+    "pc": 9,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "61": {
+    "name": "Raha",
+    "res": "SC",
+    "pc": 9,
+    "district": 297,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "62": {
+    "name": "Binnakandi",
+    "res": "",
+    "pc": 10,
+    "district": 709,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "63": {
+    "name": "Hojai",
+    "res": "",
+    "pc": 10,
+    "district": 709,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "64": {
+    "name": "Lumding",
+    "res": "",
+    "pc": 10,
+    "district": 709,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "65": {
+    "name": "Dhekiajuli",
+    "res": "",
+    "pc": 11,
+    "district": 301,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "66": {
+    "name": "Barchalla",
+    "res": "",
+    "pc": 11,
+    "district": 301,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "67": {
+    "name": "Tezpur",
+    "res": "",
+    "pc": 11,
+    "district": 301,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "68": {
+    "name": "Rangapara",
+    "res": "",
+    "pc": 11,
+    "district": 301,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "69": {
+    "name": "Naduar",
+    "res": "",
+    "pc": 11,
+    "district": 301,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "70": {
+    "name": "Biswanath",
+    "res": "",
+    "pc": 11,
+    "district": 705,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "71": {
+    "name": "Behali",
+    "res": "SC",
+    "pc": 11,
+    "district": 705,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "72": {
+    "name": "Gohpur",
+    "res": "",
+    "pc": 11,
+    "district": 705,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "73": {
+    "name": "Bihpuria",
+    "res": "",
+    "pc": 11,
+    "district": 295,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "74": {
+    "name": "Rongonadi",
+    "res": "",
+    "pc": 12,
+    "district": 295,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "75": {
+    "name": "Nowboicha",
+    "res": "SC",
+    "pc": 12,
+    "district": 295,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "76": {
+    "name": "Lakhimpur",
+    "res": "",
+    "pc": 12,
+    "district": 295,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "77": {
+    "name": "Dhakuakhana",
+    "res": "ST",
+    "pc": 12,
+    "district": 295,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "78": {
+    "name": "Dhemaji",
+    "res": "ST",
+    "pc": 12,
+    "district": 284,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "79": {
+    "name": "Sissibargaon",
+    "res": "",
+    "pc": 12,
+    "district": 284,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "80": {
+    "name": "Jonai",
+    "res": "ST",
+    "pc": 12,
+    "district": 284,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "81": {
+    "name": "Sadiya",
+    "res": "",
+    "pc": 12,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "82": {
+    "name": "Doomdooma",
+    "res": "",
+    "pc": 12,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "83": {
+    "name": "Margherita",
+    "res": "",
+    "pc": 13,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "84": {
+    "name": "Digboi",
+    "res": "",
+    "pc": 13,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "85": {
+    "name": "Makum",
+    "res": "",
+    "pc": 13,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "86": {
+    "name": "Tinsukia",
+    "res": "",
+    "pc": 13,
+    "district": 302,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "87": {
+    "name": "Chabua-Lahowal",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "88": {
+    "name": "Dibrugarh",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "89": {
+    "name": "Khowang",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "90": {
+    "name": "Duliajan",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "91": {
+    "name": "Tingkhong",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "92": {
+    "name": "Naharkatia",
+    "res": "",
+    "pc": 13,
+    "district": 286,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "93": {
+    "name": "Sonari",
+    "res": "",
+    "pc": 14,
+    "district": 708,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "94": {
+    "name": "Mahmora",
+    "res": "",
+    "pc": 14,
+    "district": 708,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "95": {
+    "name": "Demow",
+    "res": "",
+    "pc": 14,
+    "district": 300,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "96": {
+    "name": "Sibsagar",
+    "res": "",
+    "pc": 14,
+    "district": 300,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "97": {
+    "name": "Nazira",
+    "res": "",
+    "pc": 14,
+    "district": 300,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "98": {
+    "name": "Majuli",
+    "res": "ST",
+    "pc": 14,
+    "district": 706,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "99": {
+    "name": "Teok",
+    "res": "",
+    "pc": 14,
+    "district": 290,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "100": {
+    "name": "Jorhat",
+    "res": "",
+    "pc": 14,
+    "district": 290,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "101": {
+    "name": "Mariani",
+    "res": "",
+    "pc": 14,
+    "district": 290,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "102": {
+    "name": "Titabor",
+    "res": "",
+    "pc": 14,
+    "district": 290,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "103": {
+    "name": "Golaghat",
+    "res": "",
+    "pc": 10,
+    "district": 288,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "104": {
+    "name": "Dergaon",
+    "res": "",
+    "pc": 10,
+    "district": 288,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "105": {
+    "name": "Bokakhat",
+    "res": "",
+    "pc": 10,
+    "district": 288,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "106": {
+    "name": "Khumtai",
+    "res": "",
+    "pc": 10,
+    "district": 288,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "107": {
+    "name": "Sarupathar",
+    "res": "",
+    "pc": 10,
+    "district": 288,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "108": {
+    "name": "Bokajan",
+    "res": "ST",
+    "pc": 6,
+    "district": 292,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "109": {
+    "name": "Howraghat",
+    "res": "ST",
+    "pc": 6,
+    "district": 292,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "110": {
+    "name": "Diphu",
+    "res": "ST",
+    "pc": 6,
+    "district": 292,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "111": {
+    "name": "Rongkhang",
+    "res": "ST",
+    "pc": 6,
+    "district": 710,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "112": {
+    "name": "Amri",
+    "res": "ST",
+    "pc": 6,
+    "district": 710,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "113": {
+    "name": "Haflong",
+    "res": "ST",
+    "pc": 6,
+    "district": 299,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "114": {
+    "name": "Lakhipur",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "115": {
+    "name": "Udharbond",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "116": {
+    "name": "Katigorah",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "117": {
+    "name": "Borkhola",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "118": {
+    "name": "Silchar",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "119": {
+    "name": "Sonai",
+    "res": "",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "120": {
+    "name": "Dholai",
+    "res": "SC",
+    "pc": 8,
+    "district": 282,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "121": {
+    "name": "Hailakandi",
+    "res": "",
+    "pc": 7,
+    "district": 289,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "122": {
+    "name": "Algapur-Katlicherra",
+    "res": "",
+    "pc": 7,
+    "district": 289,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "123": {
+    "name": "Karimganj North",
+    "res": "",
+    "pc": 7,
+    "district": 293,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "124": {
+    "name": "Karimganj South",
+    "res": "",
+    "pc": 7,
+    "district": 293,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "125": {
+    "name": "Patharkandi",
+    "res": "",
+    "pc": 7,
+    "district": 293,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "126": {
+    "name": "Ram Krishna Nagar",
+    "res": "SC",
+    "pc": 7,
+    "district": 293,
+    "why": "2023 delimitation. Name and reservation: ECI 2026 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   }
+  },
+  "Jammu and Kashmir": {
+   "1": {
+    "name": "Karnah",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "2": {
+    "name": "Trehgam",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "3": {
+    "name": "Kupwara",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "4": {
+    "name": "Lolab",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "5": {
+    "name": "Handwara",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "6": {
+    "name": "Langate",
+    "res": "",
+    "pc": 1,
+    "district": 8,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "7": {
+    "name": "Sopore",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "8": {
+    "name": "Rafiabad",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "9": {
+    "name": "Uri",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "10": {
+    "name": "Baramulla",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "11": {
+    "name": "Gulmarg",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "12": {
+    "name": "Wagoora-Kreeri",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "13": {
+    "name": "Pattan",
+    "res": "",
+    "pc": 1,
+    "district": 3,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "14": {
+    "name": "Sonawari",
+    "res": "",
+    "pc": 1,
+    "district": 623,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "15": {
+    "name": "Bandipora",
+    "res": "",
+    "pc": 1,
+    "district": 623,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "16": {
+    "name": "Gurez",
+    "res": "ST",
+    "pc": 1,
+    "district": 623,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "17": {
+    "name": "Kangan",
+    "res": "ST",
+    "pc": 2,
+    "district": 626,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "18": {
+    "name": "Ganderbal",
+    "res": "",
+    "pc": 2,
+    "district": 626,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "19": {
+    "name": "Hazratbal",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "20": {
+    "name": "Khanyar",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "21": {
+    "name": "Habba Kadal",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "22": {
+    "name": "Lal Chowk",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "23": {
+    "name": "Channapora",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "24": {
+    "name": "Zadibal",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "25": {
+    "name": "Eidgah",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "26": {
+    "name": "Central Shalteng",
+    "res": "",
+    "pc": 2,
+    "district": 13,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "27": {
+    "name": "Budgam",
+    "res": "",
+    "pc": 1,
+    "district": 2,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "28": {
+    "name": "Beerwah",
+    "res": "",
+    "pc": 1,
+    "district": 2,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "29": {
+    "name": "Khan Sahib",
+    "res": "",
+    "pc": 2,
+    "district": 2,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "30": {
+    "name": "Chrar-i-Sharief",
+    "res": "",
+    "pc": 2,
+    "district": 2,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "31": {
+    "name": "Chadoora",
+    "res": "",
+    "pc": 2,
+    "district": 2,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "32": {
+    "name": "Pampore",
+    "res": "",
+    "pc": 2,
+    "district": 11,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "33": {
+    "name": "Tral",
+    "res": "",
+    "pc": 2,
+    "district": 11,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "34": {
+    "name": "Pulwama",
+    "res": "",
+    "pc": 2,
+    "district": 11,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "35": {
+    "name": "Rajpora",
+    "res": "",
+    "pc": 2,
+    "district": 11,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "36": {
+    "name": "Zainapora",
+    "res": "",
+    "pc": 3,
+    "district": 625,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "37": {
+    "name": "Shopian",
+    "res": "",
+    "pc": 2,
+    "district": 625,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "38": {
+    "name": "D. H. Pora",
+    "res": "",
+    "pc": 3,
+    "district": 622,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "39": {
+    "name": "Kulgam",
+    "res": "",
+    "pc": 3,
+    "district": 622,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "40": {
+    "name": "Devsar",
+    "res": "",
+    "pc": 3,
+    "district": 622,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "41": {
+    "name": "Dooru",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "42": {
+    "name": "Kokernag",
+    "res": "ST",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "43": {
+    "name": "Anantnag West",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "44": {
+    "name": "Anantnag",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "45": {
+    "name": "Srigufwara-Bijbehara",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "46": {
+    "name": "Shangus-Anantnag East",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "47": {
+    "name": "Pahalgam",
+    "res": "",
+    "pc": 3,
+    "district": 1,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "48": {
+    "name": "Inderwal",
+    "res": "",
+    "pc": 4,
+    "district": 620,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "49": {
+    "name": "Kishtwar",
+    "res": "",
+    "pc": 4,
+    "district": 620,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "50": {
+    "name": "Padder-Nagseni",
+    "res": "",
+    "pc": 4,
+    "district": 620,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "51": {
+    "name": "Bhadarwah",
+    "res": "",
+    "pc": 4,
+    "district": 4,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "52": {
+    "name": "Doda",
+    "res": "",
+    "pc": 4,
+    "district": 4,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "53": {
+    "name": "Doda West",
+    "res": "",
+    "pc": 4,
+    "district": 4,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "54": {
+    "name": "Ramban",
+    "res": "",
+    "pc": 4,
+    "district": 621,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "55": {
+    "name": "Banihal",
+    "res": "",
+    "pc": 4,
+    "district": 621,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "56": {
+    "name": "Gulabgarh",
+    "res": "ST",
+    "pc": 5,
+    "district": 627,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "57": {
+    "name": "Reasi",
+    "res": "",
+    "pc": 5,
+    "district": 627,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "58": {
+    "name": "Shri Mata Vaishno Devi",
+    "res": "",
+    "pc": 5,
+    "district": 627,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "59": {
+    "name": "Udhampur West",
+    "res": "",
+    "pc": 4,
+    "district": 14,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "60": {
+    "name": "Udhampur East",
+    "res": "",
+    "pc": 4,
+    "district": 14,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "61": {
+    "name": "Chenani",
+    "res": "",
+    "pc": 4,
+    "district": 14,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "62": {
+    "name": "Ramnagar",
+    "res": "SC",
+    "pc": 4,
+    "district": 14,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "63": {
+    "name": "Bani",
+    "res": "",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "64": {
+    "name": "Billawar",
+    "res": "",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "65": {
+    "name": "Basohli",
+    "res": "",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "66": {
+    "name": "Jasrota",
+    "res": "",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "67": {
+    "name": "Kathua",
+    "res": "SC",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "68": {
+    "name": "Hiranagar",
+    "res": "",
+    "pc": 4,
+    "district": 7,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "69": {
+    "name": "Ramgarh",
+    "res": "SC",
+    "pc": 5,
+    "district": 624,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "70": {
+    "name": "Samba",
+    "res": "",
+    "pc": 5,
+    "district": 624,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "71": {
+    "name": "Vijaypur",
+    "res": "",
+    "pc": 5,
+    "district": 624,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "72": {
+    "name": "Bishnah",
+    "res": "SC",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "73": {
+    "name": "Suchetgarh",
+    "res": "SC",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "74": {
+    "name": "R. S. Pura-Jammu South",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "75": {
+    "name": "Bahu",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "76": {
+    "name": "Jammu East",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "77": {
+    "name": "Nagrota",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "78": {
+    "name": "Jammu West",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "79": {
+    "name": "Jammu North",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "80": {
+    "name": "Marh",
+    "res": "SC",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "81": {
+    "name": "Akhnoor",
+    "res": "SC",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "82": {
+    "name": "Chhamb",
+    "res": "",
+    "pc": 5,
+    "district": 5,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "83": {
+    "name": "Kalakote-Sunderbani",
+    "res": "",
+    "pc": 5,
+    "district": 12,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "84": {
+    "name": "Nowshera",
+    "res": "",
+    "pc": 3,
+    "district": 12,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "85": {
+    "name": "Rajouri",
+    "res": "ST",
+    "pc": 3,
+    "district": 12,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "86": {
+    "name": "Budhal",
+    "res": "ST",
+    "pc": 3,
+    "district": 12,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "87": {
+    "name": "Thannamandi",
+    "res": "ST",
+    "pc": 3,
+    "district": 12,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "88": {
+    "name": "Surankote",
+    "res": "ST",
+    "pc": 3,
+    "district": 10,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "89": {
+    "name": "Poonch Haveli",
+    "res": "",
+    "pc": 3,
+    "district": 10,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   },
+   "90": {
+    "name": "Mendhar",
+    "res": "ST",
+    "pc": 3,
+    "district": 10,
+    "why": "2022 delimitation. Name and reservation: ECI 2024 result file. District and Lok Sabha seat: Wikipedia's assembly list and Lok Sabha seat pages, which agree"
+   }
+  },
+  "Sikkim": {
+   "32": {
+    "name": "Sangha",
+    "res": "",
+    "pc": 1,
+    "district": null,
+    "why": "Seat for the monasteries of the whole state, so it has no area and no district"
+   }
+  },
+  "Nagaland": {
+   "4": {
+    "district": 758,
+    "why": "Most of its area lies in this district"
+   },
+   "58": {
+    "district": 765,
+    "why": "The seat is named after Shamator and Chessore, both tehsils of Shamator district"
+   }
+  },
+  "Chhattisgarh": {
+   "1": {
+    "district": 760,
+    "why": "Most of its area lies in this district"
+   },
+   "37": {
+    "district": 762,
+    "why": "Most of its area lies in this district"
+   }
+  },
+  "Telangana": {
+   "119": {
+    "district": 690,
+    "why": "The town of Bhadrachalam is in this district"
+   },
+   "109": {
+    "district": 720,
+    "why": "Most of its area lies in this district"
+   },
+   "72": {
+    "district": 698,
+    "why": "Most of its area lies in this district"
+   },
+   "73": {
+    "district": 721,
+    "why": "Most of its area lies in this district"
+   }
+  },
+  "Arunachal Pradesh": {
+   "29": {
+    "district": 724,
+    "why": "Most of its area lies in this district"
+   },
+   "38": {
+    "district": 232,
+    "why": "Most of its area lies in tehsils the LGD lists under this district"
+   }
+  },
+  "Andhra Pradesh": {},
+  "West Bengal": {
+   "152": {
+    "district": 315,
+    "why": "Most of its area lies in this district"
+   },
+   "157": {
+    "district": 304,
+    "why": "Most of its area lies in tehsils the LGD lists under this district"
+   }
+  },
+  "Puducherry": {
+   "29": {
+    "district": 600,
+    "why": "LGD lists Mahe tehsil under Puducherry district"
+   },
+   "30": {
+    "district": 600,
+    "why": "LGD lists Yanam tehsil under Puducherry district"
+   }
   }
  },
  "district_former": {
@@ -545,7 +2822,18 @@
   "Nirbal Indian Shoshit Hamara Aam Dal": "NISHAD Party",
   "Suheldev Bhartiya Samaj Party": "Suheldev Bharatiya Samaj Party",
   "Jansatta Dal Loktantrik": "Jansatta Dal (Loktantrik)",
-  "Telugu Desam": "Telugu Desam Party"
+  "Telugu Desam": "Telugu Desam Party",
+  "Shiv Sena (Uddhav Balasaheb Thackrey)": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+  "Nationalist Congress Party – Sharadchandra Pawar": "Nationalist Congress Party (Sharadchandra Pawar)",
+  "Lok Janshakti Party(Ram Vilas)": "Lok Janshakti Party (Ram Vilas)",
+  "Yuvajana Sramika Rythu Congress Party": "Yuvajana Sramika Rythu Congress Party (YSRCP)",
+  "All India Majlis-E-Ittehadul Muslimeen": "All India Majlis-e-Ittehadul Muslimeen",
+  "Asom Gana Parisad": "Asom Gana Parishad",
+  "Communist Party of India (Marxist-Leninist) (Liberation)": "Communist Party of India (Marxist-Leninist) Liberation",
+  "Jammu & Kashmir National Conference": "Jammu and Kashmir National Conference",
+  "Jammu & Kashmit National Conference": "Jammu and Kashmir National Conference",
+  "United People’s Party, Liberal": "United People's Party Liberal",
+  "Zoram People’s Movement": "Zoram People's Movement"
  },
  "by_party": {
   "SP": "Samajwadi Party",
@@ -569,7 +2857,102 @@
   "JS": "Bharatiya Jana Sangh",
   "JDL": "Jansatta Dal (Loktantrik)",
   "SBSP": "Suheldev Bharatiya Samaj Party",
-  "KPA": "Kuki People's Alliance"
+  "KPA": "Kuki People's Alliance",
+  "TRS": "Telangana Rashtra Samithi",
+  "HJCBL": "Haryana Janhit Congress (BL)",
+  "JVM": "Jharkhand Vikas Morcha (Prajatantrik)",
+  "BAC": "Bangla Congress",
+  "SADM": "Shiromani Akali Dal (Amritsar)",
+  "FBL": "All India Forward Bloc",
+  "SKSP": "Sikkim Sangram Parishad",
+  "AISF": "All India Secular Front",
+  "AJUP": "Aam Janata Unnayan Party",
+  "BTP": "Bharatiya Tribal Party",
+  "C(S)": "Congress (Secular)",
+  "CMPKSC": "Communist Marxist Party (Kerala State Committee)",
+  "GFP": "Goa Forward Party",
+  "GOJAM": "Gorkha Janmukti Morcha",
+  "HSPDP": "Hill State People's Democratic Party",
+  "IIP": "Indian Inclusive Party",
+  "IPFT": "Indigenous People's Front of Tripura",
+  "JCCJ": "Janta Congress Chhattisgarh (J)",
+  "JLKM": "Jharkhand Loktantrik Krantikari Morcha",
+  "JSS": "Jan Surajya Shakti",
+  "KEC(B)": "Kerala Congress (B)",
+  "KEC(J)": "Kerala Congress (Jacob)",
+  "KHNAM": "Khun Hynniewtrep National Awakening Movement",
+  "KPJP": "Karnataka Pragnyavantha Janatha Party",
+  "LJK": "Latchiya Jananayaka Katchi",
+  "NSC": "National Secular Conference",
+  "NUZP": "National Unionist Zamindara Party",
+  "NYMK": "Neyam Makkal Kazhagam",
+  "RJRD": "Raijor Dal",
+  "RMPOI": "Revolutionary Marxist Party of India",
+  "RSHTLKM": "Rashtriya Lok Morcha",
+  "RSHYVSWBHM": "Rashtriya Yuva Swabhiman Party",
+  "RSVA": "Rajarshi Shahu Vikas Aghadi",
+  "SKD": "Samata Kranti Dal",
+  "JSUP": "Jan Suraaj Party",
+  "AGP": "Asom Gana Parishad",
+  "CPM": "Communist Party of India (Marxist)",
+  "CPI(ML)(L)": "Communist Party of India (Marxist-Leninist) Liberation",
+  "HAMS": "Hindustani Awam Morcha (Secular)",
+  "JD(S)": "Janata Dal (Secular)",
+  "JD(U)": "Janata Dal (United)",
+  "LJPRV": "Lok Janshakti Party (Ram Vilas)",
+  "RPPRINAT": "Republican Party of India (Athawale)",
+  "NPF": "Naga People's Front",
+  "NPEP": "National People's Party",
+  "NCP": "Nationalist Congress Party",
+  "NCPSP": "Nationalist Congress Party (Sharadchandra Pawar)",
+  "SHSUBT": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+  "SHS": "Shiv Sena",
+  "AIMIM": "All India Majlis-e-Ittehadul Muslimeen",
+  "IUML": "Indian Union Muslim League",
+  "VOTPP": "Voice of the People Party",
+  "BOPF": "Bodoland People's Front",
+  "PPA": "People's Party of Arunachal",
+  "GGP": "Gondwana Gantantra Party",
+  "JPC": "Jammu and Kashmir People's Conference",
+  "JKPDP": "Jammu and Kashmir People's Democratic Party",
+  "JKN": "Jammu and Kashmir National Conference",
+  "MAG": "Maharashtrawadi Gomantak Party",
+  "RVLTGONP": "Revolutionary Goans Party",
+  "TDP": "Telugu Desam Party",
+  "PDF": "People's Democratic Front",
+  "UPPL": "United People's Party Liberal",
+  "YSRCP": "Yuvajana Sramika Rythu Congress Party (YSRCP)",
+  "ADAL": "Apna Dal (Soneylal)",
+  "AITC": "All India Trinamool Congress",
+  "DMK": "Dravida Munnetra Kazhagam",
+  "ADMK": "All India Anna Dravida Munnetra Kazhagam",
+  "VCK": "Viduthalai Chiruthaigal Katchi",
+  "AAP": "Aam Aadmi Party",
+  "RJD": "Rashtriya Janata Dal",
+  "ASPKR": "Aazad Samaj Party (Kanshi Ram)",
+  "AMMKMNKZ": "Amma Makkal Munnettra Kazhagam",
+  "RSP": "Revolutionary Socialist Party",
+  "KRPP": "Kalyana Rajya Pragathi Paksha",
+  "JSP": "Janasena Party",
+  "AKDWPD": "Akali Dal (Waris Punjab De)",
+  "MBT": "Majlis Bachao Tehreek",
+  "INL": "Indian National League",
+  "PHJSP": "Prahar Janshakti Party",
+  "JNSKJNDL": "Janshakti Janata Dal",
+  "JNSRJP": "Jan Suraaj Party",
+  "JAKAP": "Jammu and Kashmir Apni Party",
+  "JKPDFS": "Jammu and Kashmir People's Democratic Front (Secular)",
+  "JKNPPI": "Jammu and Kashmir National Panthers Party (India)",
+  "HaLP": "Haryana Lokhit Party",
+  "HRJNSVKP": "Haryana Jan Sevak Party",
+  "BGPM": "Bharatiya Gorkha Prajatantrik Morcha",
+  "ANCHDMCP": "party code ANCHDMCP in the ECI file",
+  "ISJD": "party code ISJD in the ECI file",
+  "KRSPLM": "party code KRSPLM in the ECI file",
+  "DISECL": "party code DISECL in the ECI file",
+  "RSHTRJNTS": "party code RSHTRJNTS in the ECI file",
+  "SKP": "Sarvodaya Karnataka Paksha",
+  "TMP": "Tipra Motha Party"
  },
  "eci_seats": {
   "Andaman and Nicobar Islands": [
@@ -760,7 +3143,8 @@
   "350": "Cuttack",
   "373": "Sundargarh",
   "749": "NTR",
-  "760": "Manendragarh-Chirmiri-Bharatpur"
+  "760": "Manendragarh-Chirmiri-Bharatpur",
+  "766": "Mauganj"
  },
  "result_names": {
   "Andaman and Nicobar Islands": [
@@ -941,6 +3325,44 @@
   "Manipur": {
    "1": "Inner Manipur",
    "2": "Outer Manipur"
+  },
+  "Andhra Pradesh": {
+   "5": "Anakapalli",
+   "18": "Kurnool",
+   "19": "Anantapur",
+   "23": "Tirupati",
+   "14": "Narasaraopet",
+   "1": "Araku"
+  },
+  "Bihar": {
+   "31": "Pataliputra"
+  },
+  "Madhya Pradesh": {
+   "23": "Mandsaur"
+  },
+  "Maharashtra": {
+   "11": "Bhandara-Gondiya",
+   "12": "Gadchiroli-Chimur",
+   "14": "Yavatmal-Washim",
+   "46": "Ratnagiri-Sindhudurg",
+   "48": "Hatkanangale"
+  },
+  "West Bengal": {
+   "1": "Cooch Behar",
+   "39": "Bardhaman-Durgapur"
+  },
+  "Uttarakhand": {
+   "4": "Nainital-Udham Singh Nagar"
+  },
+  "Karnataka": {
+   "15": "Udupi-Chikmagalur",
+   "25": "Bangalore Central"
+  },
+  "Gujarat": {
+   "21": "Chhota Udaipur"
+  },
+  "Andaman and Nicobar Islands": {
+   "1": "Andaman and Nicobar Islands"
   }
  },
  "seat_districts": {
@@ -1007,9 +3429,18 @@
   ]
  },
  "district_seats": {
-  "_note": "For a district that is not the main district of any assembly segment (usually a new one): LGD district code -> Lok Sabha seat numbers it lies in. Say in why_district_seats where this was read."
+  "_note": "For a district that is not the main district of any assembly segment (usually a new one): LGD district code -> Lok Sabha seat numbers it lies in. Say in why_district_seats where this was read.",
+  "Nagaland": {
+   "764": [
+    1
+   ]
+  }
  },
- "why_district_seats": {},
+ "why_district_seats": {
+  "Nagaland": {
+   "764": "Nagaland has a single Lok Sabha seat"
+  }
+ },
  "district_note": {
   "_note": "One extra neutral sentence on a district page: state -> LGD district code -> text.",
   "Manipur": {
@@ -1045,5 +3476,155 @@
  },
  "no_ac_map": {
   "Manipur": "There is no assembly seat layer here yet, because the open outline file for Manipur's assembly seats is misplaced around Imphal."
+ },
+ "no_new_outlines": {
+  "_note": "New districts here cannot be drawn from today's open tehsil outlines.",
+  "list": [
+   "Delhi",
+   "Ladakh"
+  ]
+ },
+ "district_map_note": {
+  "_note": "Said under the state map when today's districts cannot be drawn.",
+  "Delhi": "Delhi's districts were redrawn into 13 on 1 January 2026, and no open map file shows the new lines yet, so there is no district map here.",
+  "Ladakh": "This map shows Leh and Kargil as they were before 2026, when six new districts were made out of them. No open map file shows the new lines yet."
+ },
+ "no_district_map": {
+  "_note": "The open district outlines are out of date here and are not drawn at all.",
+  "list": [
+   "Delhi"
+  ]
+ },
+ "assembly_unopposed": {
+  "_note": "Seats won without a contest that ECI's detailed result file leaves out: seat number -> [year, winner, party]. Source: Wikipedia, 2024 Arunachal Pradesh election.",
+  "Arunachal Pradesh": {
+   "3": [
+    2024,
+    "Pema Khandu",
+    "BJP"
+   ],
+   "7": [
+    2024,
+    "Dongru Siongju",
+    "BJP"
+   ],
+   "13": [
+    2024,
+    "Techi Kaso",
+    "BJP"
+   ],
+   "15": [
+    2024,
+    "Ratu Techi",
+    "BJP"
+   ],
+   "17": [
+    2024,
+    "Hage Appa",
+    "BJP"
+   ],
+   "20": [
+    2024,
+    "Jikke Tako",
+    "BJP"
+   ],
+   "23": [
+    2024,
+    "Nyato Rigia",
+    "BJP"
+   ],
+   "43": [
+    2024,
+    "Mutchu Mithi",
+    "BJP"
+   ],
+   "45": [
+    2024,
+    "Dasanglu Pul",
+    "BJP"
+   ],
+   "46": [
+    2024,
+    "Chowna Mein",
+    "BJP"
+   ]
+  }
+ },
+ "segment_names": {
+  "_note": "Assembly seat names and reservations follow ECI's latest result file; these few are kept in their usual spelling, or with the reservation of the 2008 order, because ECI's file has a slip.",
+  "Delhi": {
+   "1": "Narela"
+  },
+  "Madhya Pradesh": {
+   "3": "Sabalgarh",
+   "4": "Joura"
+  },
+  "Kerala": {
+   "82": "Ernakulam",
+   "79": "Vypeen"
+  },
+  "Uttarakhand": {
+   "26": "BHEL Ranipur"
+  },
+  "Telangana": {
+   "71": "Secunderabad Cantonment"
+  },
+  "Tamil Nadu": {
+   "140": "Tiruchirappalli West",
+   "141": "Tiruchirappalli East"
+  },
+  "Nagaland": {
+   "58": "Shamator-Chessore",
+   "59": "Seyochung-Sitimi",
+   "60": "Pungro-Kiphire"
+  },
+  "Arunachal Pradesh": {
+   "17": "Ziro-Hapoli"
+  }
+ },
+ "segment_general": {
+  "_note": "Seats that ECI's 2023 file marks ST but the delimitation order and ECI's 2013 file leave general.",
+  "Meghalaya": [
+   14,
+   18,
+   19
+  ],
+  "Mizoram": [
+   13
+  ],
+  "Nagaland": [
+   1
+  ]
+ },
+ "went_to_new_state": {
+  "_note": "Old seats that lie in another state today, so they are not 'dropped' names of this one.",
+  "Andhra Pradesh": [
+   "ADILABAD",
+   "BHADRACHALAM",
+   "HANAMKONDA",
+   "HYDERABAD",
+   "KARIMNAGAR",
+   "KHAMMAM",
+   "MAHABUBNAGAR",
+   "MEDAK",
+   "MIRYALGUDA",
+   "NAGARKURNOOL",
+   "NALGONDA",
+   "NIZAMABAD",
+   "PEDDAPALLI",
+   "SECUNDERABAD",
+   "SIDDIPET",
+   "WARANGAL"
+  ]
+ },
+ "eci_code_only": {
+  "_note": "Small parties for which ECI's file gives only a short code. Shown as the code until the full name is confirmed.",
+  "list": [
+   "ANCHDMCP",
+   "ISJD",
+   "KRSPLM",
+   "DISECL",
+   "RSHTRJNTS"
+  ]
  }
 }

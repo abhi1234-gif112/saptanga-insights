@@ -1,0 +1,248 @@
+state,seat,year,election,winner,party,votes,margin,runner_up
+Telangana,Adilabad,2024,general election,Godam Nagesh,Bharatiya Janata Party,568168,90652,Athram Suguna
+Telangana,Adilabad,2019,general election,Soyam Bapu Rao,Bharatiya Janata Party,377374,58560,Godam Nagesh
+Telangana,Adilabad,2014,general election,Godam Nagesh,Telangana Rashtra Samithi,430847,171290,Naresh
+Telangana,Adilabad,2009,general election,Rathod Ramesh,Telugu Desam Party,372268,115087,Kotnak Ramesh
+Telangana,Adilabad,2008,by-election,Allola Indrakaran Reddy,Indian National Congress,,,
+Telangana,Adilabad,2004,general election,Madhusudhan Reddy Takkala,Telangana Rashtra Samithi,415429,40974,Dr S Venugopala Chary
+Telangana,Adilabad,1999,general election,Dr. S. Venugopal Chary,Telugu Desam Party,390308,109723,Mohd. Sultan Ahmad
+Telangana,Adilabad,1998,general election,Dr.S. Venugopala Chary,Telugu Desam Party,291168,33534,Allola Indrakaran Reddy
+Telangana,Adilabad,1996,general election,S. Venugopala Chary,Telugu Desam Party,286477,37360,Allola Indrakaran Reddy
+Telangana,Adilabad,1991,general election,Allola Indrakaran Reddy,Telugu Desam Party,208792,39976,P. Narasa Reddy
+Telangana,Adilabad,1989,general election,P. Narasa Reddy,Indian National Congress,290072,44365,C. Madhava Reddy
+Telangana,Adilabad,1984,general election,C. Madhav Reddy,Telugu Desam Party,238440,54558,C. Narisimha Reddy
+Telangana,Adilabad,1980,general election,G. Narasimha Reddy,Indian National Congress (I),234300,181955,P. Rajeshwar Rao
+Telangana,Adilabad,1977,general election,G. Narsimha Reddy,Indian National Congress,167410,71166,Gopidi Ganga Reddy
+Telangana,Adilabad,1971,general election,P. Ganga Reddy,Indian National Congress,151482,14950,K. V. Kishan Rao
+Telangana,Adilabad,1967,general election,P.G. Reddy,Indian National Congress,160494,74250,D.S. Rao
+Telangana,Adilabad,1962,general election,G. Narayan Reddy,Indian National Congress,129068,89085,V.G. Dora Sami
+Telangana,Adilabad,1957,general election,K. Ashanna,Indian National Congress,91287,5912,C. Madhav Reddy
+Telangana,Adilabad (1951-52 seat),1951,general election,C. Madhav Reddy,Socialist Party,90995,25083,
+Telangana,Bhongir,2024,general election,Chamala Kiran Kumar Reddy,Indian National Congress,629143,222170,Dr. Boora Narsaiah Goud
+Telangana,Bhongir,2019,general election,Komati Reddy Venkat Reddy,Indian National Congress,532795,5219,Dr. Boora Narsaiah Goud
+Telangana,Bhongir,2014,general election,Dr. Boora Narsaiah Goud,Telangana Rashtra Samithi,448164,30544,Komatireddy Rajgopal Reddy
+Telangana,Bhongir,2009,general election,Komatireddy Raj Gopal Reddy,Indian National Congress,504103,139888,Nomula Narsimhaiah
+Telangana,Chevella,2024,general election,Konda Vishweshwar Reddy,Bharatiya Janata Party,809882,172897,Dr Gaddam Ranjith Reddy
+Telangana,Chevella,2019,general election,Dr. G. Ranjith Reddy,Telangana Rashtra Samithi,528148,14317,Konda Vishweshwar Reddy
+Telangana,Chevella,2014,general election,Konda Vishweshwar Reddy,Telangana Rashtra Samithi,435077,73023,Patlolla Kartik Reddy
+Telangana,Chevella,2009,general election,Jaipal Reddy Sudini,Indian National Congress,420807,18532,A.P. Jithender Reddy
+Telangana,Hyderabad,2024,general election,Asaduddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,661981,338087,Madhavi Latha Kompella
+Telangana,Hyderabad,2019,general election,Asaduddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,517471,282186,Dr. BHAGAVANTH RAO
+Telangana,Hyderabad,2014,general election,Asaduddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,513868,202454,Dr. Bhagavanth Rao
+Telangana,Hyderabad,2009,general election,Asaduddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,308061,113865,Zahid Ali Khan
+Telangana,Hyderabad,2004,general election,Asaduddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,378854,100145,G. Subash Chanderji
+Telangana,Hyderabad,1999,general election,Sultan Salahuddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,448165,60821,Baddam Bal Reddy
+Telangana,Hyderabad,1998,general election,Sultan Salahuddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,485785,71612,Baddam Bal Reddy
+Telangana,Hyderabad,1996,general election,Sultan Salahuddin Owaisi,All India Majlis-E-Ittehadul Muslimoon,321045,73273,M. Venkaiah Naidu
+Telangana,Hyderabad,1991,general election,Sultan Salahuddin Owaisi,All India Majlist-E-Ittehadul Muslimeen,454823,39524,Baddam Bal Reddy
+Telangana,Hyderabad,1989,general election,Sultan Salahuddin Owaisi,Allindia Majlis-E Ithehad-Ul-Mulimeen,403625,133078,Teegala Krishana Reddy
+Telangana,Hyderabad,1984,general election,Sultan Salahuddin Owaise,Independent,222187,3481,K. Prahbakara Reddy
+Telangana,Hyderabad,1980,general election,K.S. Narayana,Indian National Congress (I),166868,31564,Ale Narendra
+Telangana,Hyderabad,1977,general election,K. S. Narayana,Indian National Congress,156295,65068,Sultan Salahuddin Owaisi
+Telangana,Hyderabad,1971,general election,G. S. Melkote,Telangana Praja Samithi,134941,49412,Badr-Ud-Dintyabji
+Telangana,Hyderabad,1967,general election,G. S. Melkote,Indian National Congress,115709,45585,V. R. Rao
+Telangana,Hyderabad,1962,general election,Gopal S. Melkote,Indian National Congress,96447,43069,Abdul Wahed Owasi
+Telangana,Hyderabad,1957,general election,Vinayak Rao,Indian National Congress,77153,57358,C. Srikishan
+Telangana,Hyderabad City (1951-52 seat),1951,general election,Ahmed Mohiuddin,Indian National Congress,70004,15660,
+Telangana,Karimnagar,2024,general election,Bandi Sanjay Kumar,Bharatiya Janata Party,585116,225209,Velchala Rajender Rao
+Telangana,Karimnagar,2019,general election,Bandi Sanjay Kumar,Bharatiya Janata Party,498276,89508,Boianapalli Vinod Kumar
+Telangana,Karimnagar,2014,general election,Vinod Kumar Boinapally,Telangana Rashtra Samithi,505358,204652,Ponnam Prabhakar
+Telangana,Karimnagar,2009,general election,Ponnam Prabhakar,Indian National Congress,317927,50243,Vinod Kumar Boinapally
+Telangana,Karimnagar,2008,by-election,K. Chandra Shekhar Rao,Telangana Rashtra Samithi,,,
+Telangana,Karimnagar,2006,by-election,K. Chandra Shakher Rao,Telangana Rashtra Samithi,,,
+Telangana,Karimnagar,2004,general election,K. Chandra Shakher Rao,Telangana Rashtra Samithi,451199,131168,Chennamaneni Vidyasagar Rao
+Telangana,Karimnagar,1999,general election,Chennamaneni Vidyasagar Rao,Bharatiya Janata Party,398437,19370,Anand Rao Chelimeda
+Telangana,Karimnagar,1998,general election,Chennamaneni Vidyasagar Rao,Bharatiya Janata Party,329030,95997,Lgandula Ramana
+Telangana,Karimnagar,1996,general election,Lgandula Ramana,Telugu Desam Party,235343,51761,Chokka Rao J
+Telangana,Karimnagar,1991,general election,Chokka Rao Juvvadi,Indian National Congress,223914,117536,Krishnaiah N.V.
+Telangana,Karimnagar,1989,general election,Chokka Rao Juvvadi,Indian National Congress,284200,35192,Anand Rao Chalimeda
+Telangana,Karimnagar,1984,general election,Juvvadi Chokkarao,Indian National Congress,243357,78607,Chenna Reddy M.
+Telangana,Karimnagar,1980,general election,M. Satyanarayana Rao,Indian National Congress (I),201777,156328,Chennamaneni Vidya Sagar Rao
+Telangana,Karimnagar,1977,general election,M. Satyanarayan Rao,Indian National Congress,210349,114048,Juvvadi Gautma Rao
+Telangana,Karimnagar,1971,general election,M. Satyanarayan Rao,Telangana Praja Samithi,119869,10021,V. Jalapathi Rao
+Telangana,Karimnagar,1967,general election,J. R. Rao,Indian National Congress,87933,2176,V. Iswaraiah
+Telangana,Karimnagar,1962,general election,Juvvadi Ramapathi Rao,Indian National Congress,120472,67403,Gurram Madhava Reddy
+Telangana,Karimnagar,1957,general election,M.R. Krishna,Indian National Congress,158820,,Baddam Yella Reddy
+Telangana,Karimnagar,1957,general election,M. Sri Ranga Rao,Indian National Congress,141680,,Baddam Yella Reddy
+Telangana,Karimnagar (1951-52 seat),1951,general election,Badan Yella Reddy,Peoples Democratic Front,197234,,
+Telangana,Karimnagar (1951-52 seat),1951,general election,M. R. Krishnan,All India Scheduled Caste Federation,175527,,
+Telangana,Khammam,2024,general election,Ramasahayam Raghuram Reddy,Indian National Congress,766929,467847,Nama Nageswara Rao
+Telangana,Khammam,2019,general election,Nama Nageswr Rao,Telangana Rashtra Samithi,567459,168062,Renuka Chowdhury
+Telangana,Khammam,2014,general election,Ponguleti Srinivasa Reddy,Yuvajana Sramika Rythu Congress Party (YSRCP),422434,12204,Nama Nageswara Rao
+Telangana,Khammam,2009,general election,Nama Nageswara Rao,Telugu Desam Party,469368,124448,Renuka Chowdhury
+Telangana,Khammam,2004,general election,Renuka Chowdhury,Indian National Congress,518047,108888,Nama Nageswara Rao
+Telangana,Khammam,1999,general election,Renuka Chowdhury,Indian National Congress,328596,8398,Baby Swarna Kumari Maddineni
+Telangana,Khammam,1998,general election,Nadendla Bhaskar Rao,Indian National Congress,363747,11664,Thammineni Veerabhadram
+Telangana,Khammam,1996,general election,Veerabhadram Tammineni,Communist Party of India (Marxist),374675,63291,P.V. Rangaiah Naidu
+Telangana,Khammam,1991,general election,Rangayya Nayudu P.V.,Indian National Congress,316186,5918,Tammineni Veerabhadram
+Telangana,Khammam,1989,general election,Jalagam Vengal Rao,Indian National Congress,388461,59252,Radhakrishna Murthy Yelamanchili
+Telangana,Khammam,1984,general election,Jalagam Vengala Rao,Indian National Congress,261056,91499,Nallamala Prasad Rao
+Telangana,Khammam,1980,general election,Kondala Rao Jalagam,Indian National Congress (I),201559,95483,Upendraiah Samineni
+Telangana,Khammam,1977,general election,Jalagam Kondala Rao,Indian National Congress,208617,85989,Yalamanchili Radha Krushna Murthy
+Telangana,Khammam,1971,general election,T. Lakshmi Kantamma,Indian National Congress,137830,16461,Chekuri Kasaiah
+Telangana,Khammam,1967,general election,T. Lakshmikantamma,Indian National Congress,200534,111328,M. K. Rao
+Telangana,Khammam,1962,general election,T. Lakshikantamma,Indian National Congress,163806,12060,T.B. Vittal Rao
+Telangana,Khammam,1957,general election,Vittal Rao,Peoples Democratic Front,106627,5537,Kolipak Kishan Rao
+Telangana,Khammam (1951-52 seat),1951,general election,T. B. Vittala Rao,Peoples Democratic Front,101223,72632,
+Telangana,Mahabubabad,2024,general election,Balram Naik Porika,Indian National Congress,612774,349165,Kavitha Maloth
+Telangana,Mahabubabad,2019,general election,Kavitha Malothu,Telangana Rashtra Samithi,462109,146663,Balaram Naik Porika
+Telangana,Mahabubabad,2014,general election,Prof. Azmeera Seetaram Naik,Telangana Rashtra Samithi,320569,34992,P. Balram
+Telangana,Mahabubabad,2009,general election,P. Balram,Indian National Congress,394447,68957,Kunja Srinivasa Rao
+Telangana,Mahabubabad,1965,by-election,R. S. Reddy,Indian National Congress,,,
+Telangana,Mahabubabad,1962,general election,Etikala Madhusudhan Rao,Indian National Congress,126100,13576,Teegala Satyanarayana Rao
+Telangana,Mahabubabad,1957,general election,E. Madhusudhan Rao,Indian National Congress,103964,7256,Sarvadevabhatla Ramanadham
+Telangana,Mahbubnagar,2024,general election,Aruna. D. K,Bharatiya Janata Party,510747,4500,Challa Vamshi Chand Reddy
+Telangana,Mahbubnagar,2019,general election,Manne Srinivas Reddy,Telangana Rashtra Samithi,411402,77829,Aruna D.K
+Telangana,Mahbubnagar,2014,general election,Ap Jithender Reddy,Telangana Rashtra Samithi,334228,2590,Jaipal Reddy Sudini
+Telangana,Mahbubnagar,2009,general election,K. Chandrasekhar Rao,Telangana Rashtra Samithi,366569,20184,Devarakonda Vittal Rao
+Telangana,Mahbubnagar,2004,general election,D. Vittal Rao,Indian National Congress,428764,47907,Yelkoti Yella Reddy
+Telangana,Mahbubnagar,1999,general election,A.P. Jitender Reddy,Bharatiya Janata Party,391588,50895,Dr. Mallikarjun
+Telangana,Mahbubnagar,1998,general election,S. Jaipal Reddy,Janata Dal,278302,22641,Dr. Mallikarjun
+Telangana,Mahbubnagar,1996,general election,Mallikarjun,Indian National Congress,259875,5498,D.K. Aruna
+Telangana,Mahbubnagar,1991,general election,Mallikarjun,Indian National Congress,217072,32162,Dyapa Gopal Reddy
+Telangana,Mahbubnagar,1989,general election,Mallikarjun,Indian National Congress,335762,69778,Jayapal Reddy
+Telangana,Mahbubnagar,1984,general election,Sudini Jaipal Reddy,Janata Party,274064,80103,Mallikarjun
+Telangana,Mahbubnagar,1980,general election,Mallikarjun,Indian National Congress (I),241665,152661,J. Rameshwar Rao
+Telangana,Mahbubnagar,1977,general election,J. Rameshwara Rao,Indian National Congress,216455,94489,D. K. Satya Reddy
+Telangana,Mahbubnagar,1971,general election,J. Rameshwar Rao,Telangana Praja Samithi,127949,17490,D. K. Satya Reddy
+Telangana,Mahbubnagar,1967,general election,J. R. Rao,Indian National Congress,177320,89817,M. Kistayya
+Telangana,Mahbubnagar,1962,general election,J.B. Mutyal Rao,Indian National Congress,117573,66320,K.R. Veeraswamy
+Telangana,Mahbubnagar,1957,general election,J. Rameshwar Rao,Indian National Congress,189093,,J. Venkatesham
+Telangana,Mahbubnagar,1957,general election,Puli Rama Swamy,Indian National Congress,146601,,J. Venkatesham
+Telangana,Malkajgiri,2024,general election,Eatala Rajender,Bharatiya Janata Party,991042,391475,Patnam Suneetha Mahender Reddy
+Telangana,Malkajgiri,2019,general election,Anumula Revanth Reddy,Indian National Congress,603748,10919,Rajashekar Reddy Marri
+Telangana,Malkajgiri,2014,general election,Ch. Malla Reddy,Telugu Desam Party,523356,28166,Hanumanth Rao Mynampally
+Telangana,Malkajgiri,2009,general election,Sarvey Sathyanarayana,Indian National Congress,388368,93326,Bheemsen.T
+Telangana,Medak,2024,general election,Madhavaneni Raghunandan Rao,Bharatiya Janata Party,471217,39139,Neelam Madhu
+Telangana,Medak,2019,general election,Kotha Prabhakar Reddy,Telangana Rashtra Samithi,596048,316427,Anil Kumar Gali
+Telangana,Medak,2014,by-election,Kotha Prabhakar Reddy,Telangana Rashtra Samithi,,,
+Telangana,Medak,2014,general election,Kalvakuntla Chandrasekhar Rao,Telangana Rashtra Samithi,657492,397029,Dr.P. Shravan Kumar Reddy
+Telangana,Medak,2009,general election,Vijaya Shanthi .M,Telangana Rashtra Samithi,388839,6077,Narendranath .C
+Telangana,Medak,2004,general election,A. Narendra,Telangana Rashtra Samithi,453738,123766,P Ramachandra Reddy
+Telangana,Medak,1999,general election,A. Narendra,Bharatiya Janata Party,400244,22083,M. Baga Reddy
+Telangana,Medak,1998,general election,M. Baga Reddy,Indian National Congress,269122,16480,Ale Narendra
+Telangana,Medak,1996,general election,M. Baaga Reddy,Indian National Congress,286278,27489,Patlolla Manik Reddy
+Telangana,Medak,1991,general election,N. Baga Reddy,Indian National Congress,313740,140150,D. Rama Krishna
+Telangana,Medak,1989,general election,Bagareddy M.,Indian National Congress,383586,96096,P. Manik Reddy
+Telangana,Medak,1984,general election,P. Manik Reddy,Telugu Desam Party,263524,1816,P. Shiv Shanker
+Telangana,Medak,1980,general election,Indira Gandhi,Indian National Congress (I),301577,219124,S. Jaipal Reddy
+Telangana,Medak,1977,general election,Mallikarjun,Indian National Congress,239813,143510,Narasimba Reddy
+Telangana,Medak,1971,general election,Mallikarjun,Telangana Praja Samithi,152975,53431,Narsimha Reddy
+Telangana,Medak,1967,general election,S. L. Bai .,Indian National Congress,127917,84665,K. Ramiah
+Telangana,Medak,1962,general election,P. Hanumantha Rao,Indian National Congress,88098,19132,Molgu Jagannathreddy
+Telangana,Medak,1957,general election,P. Hanmanth Rao,Indian National Congress,106511,23901,Maqdum Mohiuddin
+Telangana,Medak (1951-52 seat),1951,general election,Jaisoorya,Peoples Democratic Front,90366,19680,
+Telangana,Nagarkurnool,2024,general election,Dr. Mallu Ravi,Indian National Congress,465072,94414,Bharath Prasad Pothuganti
+Telangana,Nagarkurnool,2019,general election,Pothuganti Ramulu,Telangana Rashtra Samithi,499672,189748,Dr Mallu Ravi
+Telangana,Nagarkurnool,2014,general election,Yellaiah Nandi,Indian National Congress,420075,16676,Dr. Manda Jagannath
+Telangana,Nagarkurnool,2009,general election,Dr. Manda Jagannath,Indian National Congress,422745,47767,Guvvala Balaraju
+Telangana,Nagarkurnool,2004,general election,Dr. Manda Jagannath,Telugu Desam Party,405046,99650,K.S. Ratnam
+Telangana,Nagarkurnool,1999,general election,Dr. Manda Jagannath,Telugu Desam Party,431095,66900,Dr. Mallu Ravi
+Telangana,Nagarkurnool,1998,general election,Dr. Mallu Ravi,Indian National Congress,329127,19675,Dr. Manda Jagannath
+Telangana,Nagarkurnool,1996,general election,M. Jagannath,Telugu Desam Party,368134,76375,Mallu Ravi
+Telangana,Nagarkurnool,1991,general election,Mallu Ravi,Indian National Congress,259128,50240,Mahendranath P.
+Telangana,Nagarkurnool,1989,general election,Anatha Ramulu Mullu,Indian National Congress,363026,71174,V. Tulassi Ram
+Telangana,Nagarkurnool,1984,general election,V. Tulsiram,Telugu Desam Party,301089,89137,Anantharamulu Mallu
+Telangana,Nagarkurnool,1980,general election,Anantharamulu Mallu,Indian National Congress (I),230364,149959,M. Bheeshamdev
+Telangana,Nagarkurnool,1977,general election,Mailala Bheeshma Dev,Indian National Congress,238388,122763,Puttapaga Padhakrishna
+Telangana,Nagarkurnool,1971,general election,M. Bheeshmadev,Telangana Praja Samithi,149781,45400,P. Mahendranath
+Telangana,Nagarkurnool,1967,general election,J. B. M. Rao,Indian National Congress,129636,39659,Y. Danayya
+Telangana,Nalgonda,2024,general election,Kunduru Raghuveer,Indian National Congress,784337,559905,Saidi Reddy Shanampudi
+Telangana,Nalgonda,2019,general election,Uttam Kumar Reddy Nalamada,Indian National Congress,526028,25682,Vemireddy Narasimha Reddy
+Telangana,Nalgonda,2014,general election,Gutha Sukhender Reddy,Indian National Congress,472093,193156,Tera Chinnapa Reddy
+Telangana,Nalgonda,2009,general election,Gutha Sukender Reddy,Indian National Congress,493849,152982,Suravaram Sudhakar Reddy
+Telangana,Nalgonda,2004,general election,Suravaram Sudhakar Reddy,Communist Party of India,479511,56151,Nallu Indrasena Reddy
+Telangana,Nalgonda,1999,general election,Gutha Sukender Reddy,Telugu Desam Party,427505,79735,Kanukula Janardhan Reddy
+Telangana,Nalgonda,1998,general election,Suravaram Sudhakar Reddy,Communist Party of India,314983,24455,Hanumanthrao.V
+Telangana,Nalgonda,1996,general election,Bommagani Dharma Bixam,Communist Party of India,277336,71757,Indrasena Reddy Nallu
+Telangana,Nalgonda,1991,general election,Bommagani Dharma Biksham,Communist Party of India,282904,68577,Chakilam Srinivasa Rao
+Telangana,Nalgonda,1989,general election,Chalilam Srinivasa Rao,Indian National Congress,357733,41850,Rama Sharma Boddupally
+Telangana,Nalgonda,1984,general election,Mallareddy Raguma Reddy,Telugu Desam Party,324973,114410,Damodar Reddy Tummalpally
+Telangana,Nalgonda,1980,general election,T. Damodar Reddy,Indian National Congress (I),220952,53669,B. Dharma Bhiksham
+Telangana,Nalgonda,1977,general election,Mohd. Abdul Lateef,Indian National Congress,208892,107034,Marepalli Jagan Mohan Reddy
+Telangana,Nalgonda,1971,general election,Kancherla Ram Krishna Reddy,Telangana Praja Samithi,111704,5398,Vedire Narsimha Reddy
+Telangana,Nalgonda,1967,general election,M. Y. Salim,Indian National Congress,169953,92278,B. D. Hiksham
+Telangana,Nalgonda,1962,general election,Ravi Narayana Reddy,Communist Party of India,159145,33396,Kanchinepalli Pedda Venkatarama Rao
+Telangana,Nalgonda,1960,by-election,V. Kasiram,Indian National Congress,,,
+Telangana,Nalgonda,1957,general election,D. Venkateswar Rao,Peoples Democratic Front,241512,,Gopu Shouri Reddy
+Telangana,Nalgonda,1957,general election,D. Rajiah,Indian National Congress,212035,,Gopu Shouri Reddy
+Telangana,Nalgonda (1951-52 seat),1951,general election,Ravi Narayan Reddy,Peoples Democratic Front,309162,,
+Telangana,Nalgonda (1951-52 seat),1951,general election,Sukam Atchalu,Peoples Democratic Front,282117,,
+Telangana,Nizamabad,2024,general election,Arvind Dharmapuri,Bharatiya Janata Party,592318,109241,Jeevanreddy Thatiparthi
+Telangana,Nizamabad,2019,general election,Arvind Dharmapuri,Bharatiya Janata Party,480584,70875,Kalvakuntla Kavitha
+Telangana,Nizamabad,2014,general election,Kalvakuntla Kavitha,Telangana Rashtra Samithi,439307,167184,Madhu Yaskhi Goud
+Telangana,Nizamabad,2009,general election,Madhu Yaskhi Goud,Indian National Congress,296504,60390,Bigala Ganesh Gupta
+Telangana,Nizamabad,2004,general election,Madhu Goud Yaskhi,Indian National Congress,442142,137871,Syed Yousuf Ali
+Telangana,Nizamabad,1999,general election,Ganga Reddy Gaddam,Telugu Desam Party,373260,3436,S. Santosh Reddy
+Telangana,Nizamabad,1998,general election,Gangareddy Gaddam,Telugu Desam Party,281851,32756,Atmacharan Reddy Gaddam
+Telangana,Nizamabad,1996,general election,Atmacharan Reddy,Indian National Congress,293244,43599,Mandawa Venkateshwara Rao
+Telangana,Nizamabad,1991,general election,Gaddam Ganga Reddy,Telugu Desam Party,257297,68348,T. Aduri Bala Goud
+Telangana,Nizamabad,1989,general election,Taduri Bala Goud,Indian National Congress,294340,24099,P. Srinivas Reddy
+Telangana,Nizamabad,1984,general election,Tadur Bala Goud,Indian National Congress,251172,2447,M. Narayan Reddy
+Telangana,Nizamabad,1980,general election,M. Ramgopal Reddy,Indian National Congress (I),248283,200315,K. M. Khan
+Telangana,Nizamabad,1977,general election,Mudaganti Ram Gopal Reddy,Indian National Congress,252291,159393,Gangareddy
+Telangana,Nizamabad,1971,general election,Ram Gopal Reddy M.,Indian National Congress,155323,59737,Ananth Reddy K.
+Telangana,Nizamabad,1967,general election,M.N. Reddy,Independent,149632,70245,H.C. Heda
+Telangana,Nizamabad,1962,general election,H.C. Heda,Indian National Congress,106570,27020,M. Narayana Reddy
+Telangana,Nizamabad,1957,general election,Harish Chandra Heda,Indian National Congress,110646,37529,G. Raja Ram
+Telangana,Nizamabad (1951-52 seat),1951,general election,Harish Chandra Heda,Indian National Congress,86619,12243,
+Telangana,Peddapalle,2024,general election,Vamsi Krishna Gaddam,Indian National Congress,475587,131364,Srinivas Gomase
+Telangana,Peddapalle,2019,general election,Venkatesh Netha Borlakunta,Telangana Rashtra Samithi,441321,95180,Agam Chandrasekhar
+Telangana,Peddapalle,2014,general election,Balka Suman,Telangana Rashtra Samithi,565496,291158,G. Vivekanand
+Telangana,Peddapalle,2009,general election,Dr.G. Vivekanand,Indian National Congress,313748,49017,Gomasa Srinivas
+Telangana,Peddapalle,2004,general election,G. Venkat Swamy,Indian National Congress,572207,263135,Dr. Mt. C. Suguna
+Telangana,Peddapalle,1999,general election,Dr. Smt.C. Suguna Kumari,Telugu Desam Party,406529,15889,G. Venkat Swamy
+Telangana,Peddapalle,1998,general election,C. Suguna Kumari,Telugu Desam Party,322801,6174,G. Venkata Swamy
+Telangana,Peddapalle,1996,general election,G. Venkat Swamy,Indian National Congress,313498,65465,Suddala Devaiah
+Telangana,Peddapalle,1991,general election,G. Venkat Swamy,Indian National Congress,251019,109965,Suddala Devaiah
+Telangana,Peddapalle,1989,general election,G. Venkat Swamy,Indian National Congress,320628,30635,Gotte Bhoopathy
+Telangana,Peddapalle,1984,general election,Gotte Bhoopathy,Telugu Desam Party,246334,46958,Ganta Srihari
+Telangana,Peddapalle,1980,general election,K. Rajamallu,Indian National Congress (I),198106,109840,P. Rajalingaiah
+Telangana,Peddapalle,1977,general election,V. Tulsiram,Indian National Congress,209187,105077,Bangaru Lakshman
+Telangana,Peddapalle,1971,general election,V. Tulasiram,Telangana Praja Samithi,165054,108731,M. R. Krishna
+Telangana,Peddapalle,1967,general election,M.R. Krishna,Indian National Congress,155550,72195,Palanivelu
+Telangana,Peddapalle,1962,general election,M.R. Krishna,Indian National Congress,149561,84021,Palanivelu
+Telangana,Secundrabad,2024,general election,G. Kishan Reddy,Bharatiya Janata Party,473012,49944,Danam Nagender
+Telangana,Secundrabad,2019,general election,G . Kishan Reddy,Bharatiya Janata Party,384780,62114,Talasani Sai Kiran Yadav
+Telangana,Secundrabad,2014,general election,Bandaru Dattatreya,Bharatiya Janata Party,438271,254735,M. Anjan Kumar Yadav
+Telangana,Secundrabad,2009,general election,Anjan Kumar Yadav M,Indian National Congress,340549,170167,Bandaru Dattatreya
+Telangana,Secundrabad,2004,general election,M. Anjan Kumar Yadav,Indian National Congress,485710,68758,Bandaru Dattatraya
+Telangana,Secundrabad,1999,general election,Bandaru Dattatraya,Bharatiya Janata Party,506626,97626,Nadendla Bhaskara Rao
+Telangana,Secundrabad,1998,general election,Bandaru Dattatreya,Bharatiya Janata Party,438586,185910,P.V. Rajeswar Rao
+Telangana,Secundrabad,1996,general election,Rajeshwar Rao P.V.,Indian National Congress,420660,214358,Bandaru Dattatreya
+Telangana,Secundrabad,1991,general election,Bandaru Dattatraya,Bharatiya Janata Party,253924,85063,T. Manemma Anjaiah
+Telangana,Secundrabad,1989,general election,T. Manemma,Indian National Congress,348491,147601,P. Babul Reddy
+Telangana,Secundrabad,1987,by-election,T. Manemmhja,Indian National Congress,,,
+Telangana,Secundrabad,1984,general election,T. Anjaiah,Indian National Congress,246309,8474,Bandaru Dattareya
+Telangana,Secundrabad,1980,general election,P. Shiv Shanker,Indian National Congress (I),186238,28523,M. Sreedhar Reddy
+Telangana,Secundrabad,1979,by-election,P. S. Shanker,Indian National Congress (I),,,
+Telangana,Secundrabad,1977,general election,M. M. Hashim,Indian National Congress,160230,3847,T. Laxmi Kantamma
+Telangana,Secundrabad,1971,general election,M. M. Hashim,Telangana Praja Samithi,98620,23643,K. L. Narayan
+Telangana,Secundrabad,1967,general election,B. A. Mirza,Indian National Congress,119346,82532,A. Lakshminarayana
+Telangana,Secundrabad,1962,general election,Ahmed Mohiuddin,Indian National Congress,92459,24570,V. Ramachandra Rao
+Telangana,Secundrabad,1957,general election,Ahmed Mohiuddin,Indian National Congress,98203,49148,S.B. Giri
+Telangana,Warangal,2024,general election,Kadiyam Kavya,Indian National Congress,581294,220339,Aroori Ramesh
+Telangana,Warangal,2019,general election,Dayakar Pasunoori,Telangana Rashtra Samithi,612498,350298,Dommati Sambaiah
+Telangana,Warangal,2015,by-election,Pasunuri Dayakar,Telangana Rashtra Samithi,,,
+Telangana,Warangal,2014,general election,Kadiyam Srihari,Telangana Rashtra Samithi,661639,392574,Rajaiah Siricilla
+Telangana,Warangal,2009,general election,Rajaiah Siricilla,Indian National Congress,396568,124661,Ramagalla Parameshwar
+Telangana,Warangal,2008,by-election,Errabelli Dayakar Rao,Telugu Desam Party,,,
+Telangana,Warangal,2004,general election,Dharavath Ravinder Naik,Telangana Rashtra Samithi,427601,19262,Bodakunti Venkateshwarlu
+Telangana,Warangal,1999,general election,Bodakunti Venkateshwarlu,Telugu Desam Party,385593,13366,Dr. T. Kalpanadevi
+Telangana,Warangal,1998,general election,Azmeera Chandulal,Telugu Desam Party,323093,24801,Dr. T. Kalpana Devi
+Telangana,Warangal,1996,general election,Ajmeera Chandulal,Telugu Desam Party,292887,17440,Surander Reddy Rama
+Telangana,Warangal,1991,general election,Surendra Reddy Rama Sahayam,Indian National Congress,258733,51873,Nemarugommula Yethiraja Rao
+Telangana,Warangal,1989,general election,Surender Reddy Ramasahayam,Indian National Congress,311810,54121,Kalpana Devi Tourtreddy
+Telangana,Warangal,1984,general election,T. Kalpana Devi,Telugu Desam Party,232088,8456,Kamaluddin Ahmed
+Telangana,Warangal,1980,general election,Md. Kamaloddin Ahmed,Indian National Congress (I),265042,122042,T. Purshotham Rao
+Telangana,Warangal,1978,by-election,G. M. Rao,Indian National Congress,,,
+Telangana,Warangal,1977,general election,S. B. Giri,Indian National Congress,251211,122622,Jangareddy Chandabatla
+Telangana,Warangal,1971,general election,S. B. Giri,Telangana Praja Samithi,182258,93640,K. Sudarsana Reddy
+Telangana,Warangal,1967,general election,R. S. Reddy.,Indian National Congress,146715,69945,L. S. Raju
+Telangana,Warangal,1962,general election,Bakar Ali Mirza,Indian National Congress,113308,736,S. Ramanatham
+Telangana,Warangal,1957,general election,Sadat Ali Khan,Indian National Congress,107249,14955,Prendyala Raghava Rao
+Telangana,Warangal (1951-52 seat),1951,general election,Pendyal Raghava Rao,Peoples Democratic Front,77264,3613,
+Telangana,Zahirabad,2024,general election,Suresh Kumar Shetkar,Indian National Congress,528418,46188,B. B. Patil
+Telangana,Zahirabad,2019,general election,B.B. Patil,Telangana Rashtra Samithi,434244,6229,Madan Mohan Rao
+Telangana,Zahirabad,2014,general election,B.B. Patil,Telangana Rashtra Samithi,508661,144631,Suresh Kumar Shetkar
+Telangana,Zahirabad,2009,general election,Suresh Kumar Shetkar,Indian National Congress,395767,17407,Syed Yousuf Ali

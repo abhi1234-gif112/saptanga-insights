@@ -1,0 +1,902 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Karnataka,1,Nippani,2023,Jolle Shashikala Annasaheb,Bharatiya Janata Party,73348,7292,Uttam Raosaheb Patil
+Karnataka,1,Nippani,2018,Jolle Shashikala Annasaheb,Bharatiya Janata Party,87006,8506,Kakaso Pandurang Patil
+Karnataka,1,Nippani,2013,Jolle Shashikala Annasaheb,Bharatiya Janata Party,81860,18662,Kakaso Pandurang Patil
+Karnataka,1,Nippani,2008,Kakaso Pandurang Patil,Indian National Congress,46070,7487,Jolle Shashikala Annasaheb
+Karnataka,2,Chikkodi-Sadalga,2023,Ganesh Prakash Hukkeri,Indian National Congress,128349,78509,Katti Ramesh Vishwanath
+Karnataka,2,Chikkodi-Sadalga,2018,Ganesh Prakash Hukkeri,Indian National Congress,91467,10569,Annasaheb Shankar Jolle
+Karnataka,2,Chikkodi-Sadalga,2013,Prakash Babanna Hukkeri,Indian National Congress,102237,76588,Basavanni Rudrappa Sangappagol
+Karnataka,2,Chikkodi-Sadalga,2008,Hukkeri Prakash Babanna,Indian National Congress,68575,24070,Jigajinagi Ramesh Chandappa
+Karnataka,3,Athani,2023,Laxman. Sangappa. Savadi,Indian National Congress,131404,76122,Mahesh. Irangouda. Kumathalli.
+Karnataka,3,Athani,2018,Mahesh Iranagouda Kumathalli,Indian National Congress,82094,2331,Laxman Sangappa Savadi
+Karnataka,3,Athani,2013,Laxman Sangappa Savadi,Bharatiya Janata Party,74299,23771,Mahesh Iranagouda Kumathalli
+Karnataka,3,Athani,2008,Laxman Sangappa Savadi,Bharatiya Janata Party,56847,21668,Kirana Kumar Tatyagouda Patil
+Karnataka,4,Kagwad,2023,Bharamgouda Alagouda Kage,Indian National Congress,83387,8827,Shrimant Balasaheb Patil
+Karnataka,4,Kagwad,2018,Shrimant Balasaheb Patil,Indian National Congress,83060,32942,Bharamagouda Alagouda Kage
+Karnataka,4,Kagwad,2013,Bharamgoud Alagoud Kage,Bharatiya Janata Party,41784,2887,Shrimant Balasaheb Patil
+Karnataka,4,Kagwad,2008,Bharamagouda Alagouda Kage,Bharatiya Janata Party,45286,8982,Digvijaya Yashawantrao Pawar Desai
+Karnataka,5,Kudachi,2023,Mahendra. Kallappa. Tammannavar,Indian National Congress,85321,25243,P. Rajeev
+Karnataka,5,Kudachi,2018,P. Rajeev,Bharatiya Janata Party,67781,15008,Amit Shama Ghatage
+Karnataka,5,Kudachi,2013,P. Rajeev,Badavara Shramikara Raitara Congress Party,71057,46234,Ghatage Shama Bhima
+Karnataka,5,Kudachi,2008,Ghatage Shama Bhima,Indian National Congress,29481,766,Mahendra K Tammannavar
+Karnataka,6,Raybag,2023,Aihole Duryodhan Mahalingappa,Bharatiya Janata Party,57500,2570,Shambhu Kallolikar
+Karnataka,6,Raybag,2018,Aihole Duryodhan Mahalingappa,Bharatiya Janata Party,67502,16548,Pradeepkumar Ramu Malage
+Karnataka,6,Raybag,2013,Aihole Duryodhan Mahalingappa,Bharatiya Janata Party,37535,829,Pradeep Ramu Malagi
+Karnataka,6,Raybag,2008,Aihole Dhuryodhan Mahalingappa,Bharatiya Janata Party,39378,14560,Omprakash S Kanagali
+Karnataka,7,Hukkeri,2023,Katti Nikhil Umesh,Bharatiya Janata Party,103574,42551,A.B. Patil
+Karnataka,7,Hukkeri,2018,Umesh Vishwanath Katti,Bharatiya Janata Party,83588,15385,Appayyagouda Basagouda Patil
+Karnataka,7,Hukkeri,2013,Umesh Vishwanath Katti,Bharatiya Janata Party,81810,57326,Ravi Basavaraj Karale
+Karnataka,7,Hukkeri,2008,Umesh Vishwanath Katti,Janata Dal (Secular),63328,17636,Appayyagouda Basagouda Patil
+Karnataka,8,Arabhavi,2023,Balachandra Laxmanrao Jarkiholi,Bharatiya Janata Party,115402,71540,Bhimappa Gundappa Gadad
+Karnataka,8,Arabhavi,2018,Balachandra Lakshmanarao Jarakiholi,Bharatiya Janata Party,96144,47328,Bhimappa Gundappa Gadad
+Karnataka,8,Arabhavi,2013,Balachandra Laxmanrao Jarkiholi,Bharatiya Janata Party,99283,75221,Utagi Ramappa Kareppa
+Karnataka,8,Arabhavi,2008,Balachandra Laxmanrao Jarakiholi,Janata Dal (Secular),53206,5368,Vivekrao Vasantrao Patil
+Karnataka,9,Gokak,2023,Jarkiholi Ramesh Laxmanrao,Bharatiya Janata Party,105313,25412,Kadadi Mahantesh Kallappa
+Karnataka,9,Gokak,2018,Jarkiholi Ramesh Laxmanrao,Indian National Congress,90249,14280,Ashok Ningayyaswami Pujari
+Karnataka,9,Gokak,2013,Jarkiholi Ramesh Laxmanrao,Indian National Congress,79175,28005,Ashok Ningayyaswami Pujari
+Karnataka,9,Gokak,2008,Jarkiholi Ramesh Laxmanrao,Indian National Congress,44989,7760,Ashok Ningayya Pujari
+Karnataka,10,Yemkanmardi,2023,Satish Laxmanarao Jarkiholi,Indian National Congress,100290,57211,Basavaraj Hundri
+Karnataka,10,Yemkanmardi,2018,Satish. L. Jarkiholi,Indian National Congress,73512,2850,Astagi Maruti Mallappa
+Karnataka,10,Yemkanmardi,2013,Satish Laxmanarao Jarakiholi,Indian National Congress,70726,24350,Astagi Maruti Mallappa
+Karnataka,10,Yemkanmardi,2008,Jarakiholi Satish Laxmanarao,Indian National Congress,46132,16781,Balagouda Malagouda Patil
+Karnataka,11,Belgaum Uttar,2023,Asif (Raju) Sait,Indian National Congress,69184,4231,Dr. Ravi B. Patil
+Karnataka,11,Belgaum Uttar,2018,Anil S Benake,Bharatiya Janata Party,79060,17267,Fairoz Nuruddin Saith
+Karnataka,11,Belgaum Uttar,2013,Fairoz Nuruddin Saith,Indian National Congress,45125,18210,Renu Suhas Killekar
+Karnataka,11,Belgaum Uttar,2008,Feroz Nuruddin Sait,Indian National Congress,37527,3373,Shankargouda I Patil
+Karnataka,12,Belgaum Dakshin,2023,Abhay Patil,Bharatiya Janata Party,77094,12308,Ramakant Konduskar
+Karnataka,12,Belgaum Dakshin,2018,Abhay Patil,Bharatiya Janata Party,84498,58692,M D Lakshminarayan (Annayya)
+Karnataka,12,Belgaum Dakshin,2013,Sambhaji Lakshman Patil,Independent,54426,6310,Abhay Patil
+Karnataka,12,Belgaum Dakshin,2008,Abhay Patil,Bharatiya Janata Party,45713,12990,Kiran Krishnarao Sayanak
+Karnataka,13,Belgaum Rural,2023,Laxmi R. Hebbalkar,Indian National Congress,107619,56016,Nagesh Annappa Manolkar
+Karnataka,13,Belgaum Rural,2018,Laxmi R Hebbalkar,Indian National Congress,102040,51724,Sanjay B Patil
+Karnataka,13,Belgaum Rural,2013,Sanjay B Patil,Bharatiya Janata Party,38322,1335,Kinekar Manohar Kallappa
+Karnataka,13,Belgaum Rural,2008,Sanjay B Patil,Bharatiya Janata Party,42208,8309,Malagi Shivaputrappa Chanabasappa
+Karnataka,14,Khanapur,2023,Vithal Somanna Halagekar,Bharatiya Janata Party,91834,54629,Dr. Anjali Hemant Nimbalkar
+Karnataka,14,Khanapur,2018,Dr. Anjali Hemant Nimbalkar,Indian National Congress,36649,5133,Vithal Halagekar
+Karnataka,14,Khanapur,2013,Arvind Chandrakant Patil,Independent,37055,16152,Rafique Khatalsab Khanapuri
+Karnataka,14,Khanapur,2008,Pralhad Remani,Bharatiya Janata Party,36288,11654,Rafique Khatalsab Khanapuri
+Karnataka,15,Kittur,2023,Babasaheb Patil,Indian National Congress,77536,2993,Doddagoudar Mahantesh Basavantaray
+Karnataka,15,Kittur,2018,Doddagoudar Mahantesh Basavantaray,Bharatiya Janata Party,73155,32862,Inamdar Danappagouda Basanagouda
+Karnataka,15,Kittur,2013,Inamadar Danappagouda Basanagouda,Indian National Congress,53924,18290,Suresh Shivarudrappa Marihal
+Karnataka,15,Kittur,2008,Marihal Suresh Shivarudrappa,Bharatiya Janata Party,48581,4365,Inamdar Danappagouda Basanagouda
+Karnataka,16,Bailhongal,2023,Koujalagi. Mahantesh. Shivanand.,Indian National Congress,58408,2778,Jagdish Channappa Metgud
+Karnataka,16,Bailhongal,2018,Koujalagi. Mahantesh. Shivanand.,Indian National Congress,47040,5122,Jagdish. Channappa Metgud
+Karnataka,16,Bailhongal,2013,Dr|| Vishwanath Iranagouda Patil,Karnataka Jantha Paksha,40709,3621,Jagadish C. Metgud
+Karnataka,16,Bailhongal,2008,Metgud Virupaxi (Jagadish) Channappa,Bharatiya Janata Party,48988,9240,Koujalagi Mahantesh Shivanand
+Karnataka,17,Saundatti Yellamma,2023,Vishwas Vasant Vaidya,Indian National Congress,71224,14695,Mamani Ratna Anand @ Vishwanath
+Karnataka,17,Saundatti Yellamma,2018,Anand @ Vishwanath Chandrashekhar Mamani,Bharatiya Janata Party,62480,6291,Anand Chopra
+Karnataka,17,Saundatti Yellamma,2013,Anand alias Vishwanath Chandrashekhar Mamani,Bharatiya Janata Party,46434,16042,Ravindra Bhupalappa Yaligar
+Karnataka,17,Saundatti Yellamma,2008,Mamani Vishwanath Chandrashekar,Bharatiya Janata Party,48255,4577,Koujalagi Subhash Shidramappa
+Karnataka,18,Ramdurg,2023,Ashok Mahadevappa Pattan,Indian National Congress,80294,11730,Chikkarevanna
+Karnataka,18,Ramdurg,2018,Mahadevappa Shivalingappa Yadawad,Bharatiya Janata Party,68349,2875,Ashok Mahadevappa Pattan
+Karnataka,18,Ramdurg,2013,Ashok Mahadevappa Pattan,Indian National Congress,42310,4984,Yadawad Shivalingappa Mahadevappa
+Karnataka,18,Ramdurg,2008,Ashok Mahadevappa Pattan,Indian National Congress,49246,384,Mahadevappa Shivalingappa Yadawad
+Karnataka,19,Mudhol,2023,Timmapur. Ramappa. Balappa.,Indian National Congress,77298,17335,Govind Makthappa Karjol
+Karnataka,19,Mudhol,2018,Govind Makthappa Karajol,Bharatiya Janata Party,76431,15482,Bandiwaddar Satish Chinnappa
+Karnataka,19,Mudhol,2013,Govind.M. Karjol,Bharatiya Janata Party,64727,5178,Timmapur. Ramappa. Balappa.
+Karnataka,19,Mudhol,2008,Govind.M. Karjol,Bharatiya Janata Party,51835,7378,Timmapur Ramappa Balappa
+Karnataka,20,Terdal,2023,Siddu Savadi,Bharatiya Janata Party,77265,10745,Siddu. Ramappa. Konnur.
+Karnataka,20,Terdal,2018,Siddu Savadi,Bharatiya Janata Party,87583,21113,Umashree
+Karnataka,20,Terdal,2013,Umashree,Indian National Congress,70189,2599,Siddu Savadi
+Karnataka,20,Terdal,2008,Siddu. Savadi,Bharatiya Janata Party,62595,12244,Umashree
+Karnataka,21,Jamkhandi,2023,Jagadeesh Shivayya Gudagunti,Bharatiya Janata Party,81937,4716,Anand Siddu Nyamagouda
+Karnataka,21,Jamkhandi,2018,Siddu Bhimappa Nyamgoud,Indian National Congress,49245,2795,Kulkarni Shrikant Subrao
+Karnataka,21,Jamkhandi,2013,Siddu B. Nyamagouda,Indian National Congress,49145,21152,Jagadish Gudagunti
+Karnataka,21,Jamkhandi,2008,Kulkarni Shrikanth Subbrao.,Bharatiya Janata Party,59930,19690,Siddu. B. Nyamagouda
+Karnataka,22,Bilgi,2023,J. T. Patil.,Indian National Congress,95652,11129,Nirani Muragesh Rudrappa
+Karnataka,22,Bilgi,2018,Murugesh Rudrappa Nirani,Bharatiya Janata Party,85135,4811,Jagadish Timmanagouda Patil
+Karnataka,22,Bilgi,2013,J . T. Patil,Indian National Congress,66655,11238,Muragesh. Rudrappa. Nirani
+Karnataka,22,Bilgi,2008,Murugesh Rudrappa Nirani,Bharatiya Janata Party,53474,3124,Ajaykumar Saranayak
+Karnataka,23,Badami,2023,B.B. Chimmanakatti,Indian National Congress,65845,9725,Shanthagouda Thirthgouda Patil.
+Karnataka,23,Badami,2018,Siddaramaiah,Indian National Congress,67599,1696,B Sreeramulu
+Karnataka,23,Badami,2013,Chimmanakatti Balappa Bhimappa,Indian National Congress,57446,15113,Mahantesh Gurupadappa Mamadapur
+Karnataka,23,Badami,2008,Mahagundappa Kallappa Pattanshetty,Bharatiya Janata Party,53409,5107,Balappa Bhimappa Chimmankatti
+Karnataka,24,Bagalkot,2026,Umesh Hullappa Meti,Indian National Congress (by-election),,,
+Karnataka,24,Bagalkot,2023,Meti. Hullappa. Yamanappa,Indian National Congress,79336,5878,Veerabhadrayya (Veeranna) Charantimath
+Karnataka,24,Bagalkot,2018,Veerabhadrayya (Veeranna) Charantimath,Bharatiya Janata Party,85653,15934,Meti Hullappa Yamanappa
+Karnataka,24,Bagalkot,2013,Meti Hullappa Yamanappa,Indian National Congress,68216,2900,Charantimath Veeranna Chandrashekharayya
+Karnataka,24,Bagalkot,2008,Charantimath Viranna Chandrashekharayya.,Bharatiya Janata Party,46452,9246,Meti Hullappa Yamanappa
+Karnataka,25,Hungund,2023,Kashappanavara Vijayanand Shivashankrappa,Indian National Congress,78434,30007,Doddanagouda G Patil
+Karnataka,25,Hungund,2018,Doddanagouda G Patil,Bharatiya Janata Party,65012,5227,Kashappanavar Vijayanand Shivashankrappa
+Karnataka,25,Hungund,2013,Kashappanavar Vijayanand Shivashankrappa,Indian National Congress,72720,15797,Doddanagouda G Patil
+Karnataka,25,Hungund,2008,Doddanagouda G Patil,Bharatiya Janata Party,53644,5069,Kashappanavar Vijayanand Shivashankarappa
+Karnataka,26,Muddebihal,2023,Appaji Nadagouda,Indian National Congress,79483,7637,A. S. Patil (Nadahalli)
+Karnataka,26,Muddebihal,2018,Ameenappa Gouda S Patil (Nadahalli),Bharatiya Janata Party,63512,8633,Appaji urf Channabasavaraj Shankararao Nadagouda
+Karnataka,26,Muddebihal,2013,Appaji urf Channabasavaraj Shankarao Nadagoud,Indian National Congress,34747,12202,Vimalabai Jagadevrao Deshmukh
+Karnataka,26,Muddebihal,2008,Appaji Channabasavaraj Shankararao Nadagouda,Indian National Congress,24065,2403,Biradar Mangala Shantagoudru
+Karnataka,27,Devar Hippargi,2023,Bhimanagouda (Rajugouda) Basanagouda Patil,Janata Dal (Secular),65952,20175,Somanagouda B. Patil (Sasanur)
+Karnataka,27,Devar Hippargi,2018,Somanagouda B Patil (Sasanur),Bharatiya Janata Party,48245,3353,Bhimanagouda (Rajugouda) B Patil
+Karnataka,27,Devar Hippargi,2013,Aminappagouda Sanganagouda Patil,Indian National Congress,36231,8096,Somanagouda. B. Patil (Sasanur)
+Karnataka,27,Devar Hippargi,2008,A.S. Patil (Nadahalli),Indian National Congress,54879,30893,Basanagouda.R. Patil (Yatnal)
+Karnataka,28,Basavana Bagevadi,2023,Shivanand Patil,Indian National Congress,68126,24863,Bellubbi Sangappa Kallappa
+Karnataka,28,Basavana Bagevadi,2018,Shivanand Patil,Indian National Congress,58647,3186,Somanagouda(Appugo Uda) B Patil(Managuli)
+Karnataka,28,Basavana Bagevadi,2013,Shivanand S Patil,Indian National Congress,56329,19676,Bellubbi Sangappa Kallappa
+Karnataka,28,Basavana Bagevadi,2008,Bellubbi Sangappa Kallappa,Bharatiya Janata Party,48481,13887,Shivanand Patil
+Karnataka,29,Babaleshwar,2023,M B Patil.,Indian National Congress,93923,15216,Vijayakumar (Vijayagouda) Patil
+Karnataka,29,Babaleshwar,2018,Mallanagoud Basanagoud Patil,Indian National Congress,98339,29715,Vijayakumar Sidramgouda Patil
+Karnataka,29,Babaleshwar,2013,M.B. Patil,Indian National Congress,62061,4355,Patil Vijugouda
+Karnataka,29,Babaleshwar,2008,M.B. Patil,Indian National Congress,55525,16639,Vijugouda Patil
+Karnataka,30,Bijapur City,2023,Basanagouda R Patil (Yatnal),Bharatiya Janata Party,94201,8223,Abdul Hameed Khajasab Musharif
+Karnataka,30,Bijapur City,2018,Basanagoud .R. Patil (Yatnal),Bharatiya Janata Party,76308,6413,Abdul Hameed Mushrif
+Karnataka,30,Bijapur City,2013,Makbul S Bagawan,Indian National Congress,48615,9380,Basanagouda R Patil (Yatnal)
+Karnataka,30,Bijapur City,2008,Appasaheb (Appu) Mallappa Pattanashetti,Bharatiya Janata Party,34217,17564,Horti Sahebmoddin Abdularahiman
+Karnataka,31,Nagthan,2023,Katakadhond Vitthal Dondiba,Indian National Congress,78990,30815,Sanjeev Malasiddappa Aihole
+Karnataka,31,Nagthan,2018,Devanand Fulasing Chavan,Janata Dal (Secular),59709,5601,Katakadond Vittal Dondiba
+Karnataka,31,Nagthan,2013,Raju Alagur,Indian National Congress,45570,667,Devanand Phulsing Chavan
+Karnataka,31,Nagthan,2008,Katakdhond Vitthal Dhondiba,Bharatiya Janata Party,40225,4207,H.R. Algur (Raju)
+Karnataka,32,Indi,2023,Yashavantaraygoud. Vittalagoud. Patil,Indian National Congress,71785,10329,B. D. Patil (Hanjagi)
+Karnataka,32,Indi,2018,Yashvantharaygouda Vittalagouda Patil,Indian National Congress,50401,9938,B D Patil (Hanjagi)
+Karnataka,32,Indi,2013,Yashavantarayagouda Vittalagouda Patil,Indian National Congress,58562,33302,Ravikant Shankreppa Patil
+Karnataka,32,Indi,2008,Dr Bagali Sarvabhoum Satagouda,Bharatiya Janata Party,29456,571,Yashvatraygouda Vithalgouda Patil
+Karnataka,33,Sindgi,2023,Ashok Mallappa Managuli,Indian National Congress,87621,7808,Bhusanur Ramesh Balappa
+Karnataka,33,Sindgi,2018,Managuli Mallappa Channaveerappa,Janata Dal (Secular),70865,9305,Bhusanur Ramesh Balappa
+Karnataka,33,Sindgi,2013,Bhusanur Ramesh Balappa,Bharatiya Janata Party,37834,752,Managuli Mallappa Channaveerappa
+Karnataka,33,Sindgi,2008,Bhusanur Ramesh Balappa,Bharatiya Janata Party,35227,14761,Managuli Mallappa Chanveerappa
+Karnataka,34,Afzalpur,2023,M.Y. Patil,Indian National Congress,56313,4594,Nitin Venkayya Guttedar
+Karnataka,34,Afzalpur,2018,M Y Patil,Indian National Congress,71735,10594,Malikayya Guttedar
+Karnataka,34,Afzalpur,2013,Malikayya Venkayya Guttedar,Indian National Congress,38093,5238,M.Y. Patil
+Karnataka,34,Afzalpur,2008,Malikayya Venkaiah Guttedar,Indian National Congress,50082,7866,M.Y. Patil
+Karnataka,35,Jewargi,2023,Ajay Singh,Indian National Congress,70810,10278,Doddappagouda
+Karnataka,35,Jewargi,2018,Ajay Dharam Singh,Indian National Congress,68508,16056,Doddappagowda S. Patil Naribol
+Karnataka,35,Jewargi,2013,Ajay Dharam Singh,Indian National Congress,67038,36700,Doddappa Gouda S. Patil Naribola
+Karnataka,35,Jewargi,2008,Doddappagouda Shivalingappagoud Patil Naribol,Bharatiya Janata Party,46531,70,Dharam Singh
+Karnataka,36,Shorapur,2024,Raja Venugopal Naik,Indian National Congress (by-election),,,
+Karnataka,36,Shorapur,2023,Raja Venkatappa Naik,Indian National Congress,113559,25223,Narasimhanayak (Rajugouda)
+Karnataka,36,Shorapur,2018,Narasimhanayak (Rajugouda),Bharatiya Janata Party,104426,22568,Raja Venkatappa Naik
+Karnataka,36,Shorapur,2013,Raja Venkatappa Nayak,Indian National Congress,65033,4075,Narasimhanayak (Rajugouda)
+Karnataka,36,Shorapur,2008,Narasimha Nayak(Raju Gouda),Bharatiya Janata Party,60542,4581,Raja Venkatappa Naik
+Karnataka,37,Shahapur,2023,Sharanabasappa Darshanapur,Indian National Congress,78353,26027,Ameenraddi Yalagi
+Karnataka,37,Shahapur,2018,Sharanabasappa Gouda Darshanapur,Indian National Congress,78642,30974,Guru Patil Sirwal
+Karnataka,37,Shahapur,2013,Guru Patil Shiraval,Karnataka Jantha Paksha,54924,5796,Sharanabasappagouda Darshanpur
+Karnataka,37,Shahapur,2008,Sharanabasappa Darshnapur,Indian National Congress,47343,11136,Shivshekharappagouda Shirwal
+Karnataka,38,Yadgir,2023,Channareddy Patil Tunnur,Indian National Congress,53802,3673,Venkatreddy Mudnal
+Karnataka,38,Yadgir,2018,Venkatreddy Mudnal,Bharatiya Janata Party,62227,12881,Dr.A B Maalakaraddy
+Karnataka,38,Yadgir,2013,Dr. Maalakareddy,Indian National Congress,40434,9104,Veer Baswant Reddy
+Karnataka,38,Yadgir,2008,Dr. A.B. Maalakaraddy,Indian National Congress,36348,4536,Dr. Veerabaswanthreddy Mudnal
+Karnataka,39,Gurmitkal,2023,Sharana Gowda Kandakur,Janata Dal (Secular),72297,2579,Baburao Chinchansoor
+Karnataka,39,Gurmitkal,2018,Nagangouda Kandkur,Janata Dal (Secular),79627,24480,Baburao Chinchansur
+Karnataka,39,Gurmitkal,2013,Baburao Chinchanasoor,Indian National Congress,36051,1650,Nagana Gouda Kandakura
+Karnataka,39,Gurmitkal,2008,Baburao Chinchansur,Indian National Congress,35721,9208,Nagan Gouda Kandakur
+Karnataka,40,Chittapur,2023,Priyank Kharge,Indian National Congress,81323,13640,Manikanta Rathod
+Karnataka,40,Chittapur,2018,Priyank Kharge,Indian National Congress,69700,4393,Valmik Naik
+Karnataka,40,Chittapur,2013,Priyank M. Kharge,Indian National Congress,69379,31191,Valmiki Naik
+Karnataka,40,Chittapur,2008,Mallikarjun Kharge,Indian National Congress,49837,17442,Valmiki Kamalu Nayak
+Karnataka,41,Sedam,2023,Dr. Sharanprakash Rudrappa Patil,Indian National Congress,93377,43561,Rajkumar Patil Telkur
+Karnataka,41,Sedam,2018,Rajkumar Patil,Bharatiya Janata Party,80668,7200,Dr. Sharan Prakash Rudrappa Patil
+Karnataka,41,Sedam,2013,Dr Sharanprakash Patil,Indian National Congress,53546,11895,Rajkumar Patil
+Karnataka,41,Sedam,2008,Dr. Sharan Prakash Rudrappa Patil,Indian National Congress,41686,5924,Rajkumar Patil Telkur
+Karnataka,42,Chincholi,2023,Avinash Umesh Jadhav,Bharatiya Janata Party,69963,858,Subhash V Rathod
+Karnataka,42,Chincholi,2018,Dr. Umesh G Jadhav,Indian National Congress,73905,19212,Sunil Y Vallyapure
+Karnataka,42,Chincholi,2013,Dr Umesh G Jadav,Indian National Congress,58599,26060,Sunil Vallyapur
+Karnataka,42,Chincholi,2008,Sunil Vallyapur,Bharatiya Janata Party,35491,6911,Baburao Chauhan
+Karnataka,43,Gulbarga Rural,2023,Basawaraj Mattimudu,Bharatiya Janata Party,84466,12627,Revu Naik Belamagi
+Karnataka,43,Gulbarga Rural,2018,Basawaraj Mattimud,Bharatiya Janata Party,61750,12386,Vijaykumar G Ramakrishna
+Karnataka,43,Gulbarga Rural,2013,G. Ramkrishna,Indian National Congress,40075,7209,Revunayak Belamgi
+Karnataka,43,Gulbarga Rural,2008,Revu Naik Belamgi,Bharatiya Janata Party,41239,17123,Smt. Chandrika Parameshwar
+Karnataka,44,Gulbarga Dakshin,2023,Allamprabhu Patil,Indian National Congress,87345,21048,Dattatreya.C. Patil Revoor Appugouda
+Karnataka,44,Gulbarga Dakshin,2018,Dattatraya C Patil Revoor Appu Gouda,Bharatiya Janata Party,64788,5431,Allamprabhu Patil
+Karnataka,44,Gulbarga Dakshin,2013,Dattatraya C. Patil Revoor (Appu Gouda),Bharatiya Janata Party,36850,9970,Shashil.G. Namoshi
+Karnataka,44,Gulbarga Dakshin,2008,Chandrashekhar Patil Revoor,Bharatiya Janata Party,45380,14290,Basawaraj Bhimalli
+Karnataka,45,Gulbarga Uttar,2023,Kaneez Fatima,Indian National Congress,80973,2712,Chandrakant B. Patil (Chandu Patil)
+Karnataka,45,Gulbarga Uttar,2018,Kaneez Fatima,Indian National Congress,64311,5940,Chandrakant B Patil (Chandu Patil)
+Karnataka,45,Gulbarga Uttar,2013,Qamar Ul Islam,Indian National Congress,50498,20121,Nasir Hussain Ustad
+Karnataka,45,Gulbarga Uttar,2008,Qamarul Islam,Indian National Congress,54123,14955,B.G. Patil
+Karnataka,46,Aland,2023,Bhojaraj,Indian National Congress,89508,10348,Subhash Guttedar
+Karnataka,46,Aland,2018,Guttedar Subhash Rukmayya,Bharatiya Janata Party,76815,697,B R Patil
+Karnataka,46,Aland,2013,B.R. Patil,Karnataka Jantha Paksha,67085,17114,Guttedar Subhash Rukmayya
+Karnataka,46,Aland,2008,Guttedar Subash Rukmayya,Janata Dal (Secular),42425,5831,B.R. Patil
+Karnataka,47,Basavakalyan,2023,Sharanu Salagar,Bharatiya Janata Party,92920,14415,Vijay Singh
+Karnataka,47,Basavakalyan,2018,B. Narayanrao,Indian National Congress,61425,17272,Mallikarjun Son Of Sidramappa Khuba
+Karnataka,47,Basavakalyan,2013,Mallikarjun Sidramappa Khuba,Janata Dal (Secular),37494,15893,B. Narayanrao
+Karnataka,47,Basavakalyan,2008,Basavaraj Patil Attur,Bharatiya Janata Party,39015,7938,M G Muley
+Karnataka,48,Homnabad,2023,Siddu Patil,Bharatiya Janata Party,75515,1594,Rajashekhar Basavaraj Patil
+Karnataka,48,Homnabad,2018,Rajshekhar,Indian National Congress,74945,31814,Subhash
+Karnataka,48,Homnabad,2013,Rajashekhar Basavaraj Patil,Indian National Congress,64694,24500,M. Naseenoddin Patel
+Karnataka,48,Homnabad,2008,Rajashekar Baswaraj Patil,Indian National Congress,49603,21736,Subhash Kallur
+Karnataka,49,Bidar South,2023,Dr. Shailendra Beldale,Bharatiya Janata Party,49872,1263,Ashok Kheny
+Karnataka,49,Bidar South,2018,Bandeppa,Janata Dal (Secular),55107,12742,Dr Shailendra Beldale
+Karnataka,49,Bidar South,2013,Ashok Kheny,Karnataka Makkala Paksha,47763,15788,Bandeppa Khashempur
+Karnataka,49,Bidar South,2008,Bandeppa Khashempur,Janata Dal (Secular),32054,1271,Sanjay Kheny
+Karnataka,50,Bidar,2023,Rahim Khan,Indian National Congress,69165,10780,Suryakanth Nagamarpalli
+Karnataka,50,Bidar,2018,Rahim Khan,Indian National Congress,73270,10245,Surayakanth Nagmarpalli
+Karnataka,50,Bidar,2013,Gurupadappa Nagamarpalli,Karnataka Jantha Paksha,50718,2571,Raheem Khan
+Karnataka,50,Bidar,2008,Gurupadappa Nagmarpally,Indian National Congress,33557,2930,Raheem Khan
+Karnataka,51,Bhalki,2023,Eshwar Khandre,Indian National Congress,99451,27706,Prakash Khandre
+Karnataka,51,Bhalki,2018,Eshwar Khandre,Indian National Congress,84673,21438,D K Sidram
+Karnataka,51,Bhalki,2013,Eshwara Khandre,Indian National Congress,58012,9669,Sidram D.K.
+Karnataka,51,Bhalki,2008,Eshwara Bhimanna Khandre,Indian National Congress,64492,20971,Prakash Khandre
+Karnataka,52,Aurad,2023,Prabhu B Chavan,Bharatiya Janata Party,81382,9569,Bhimsain Rao Shinde
+Karnataka,52,Aurad,2018,Prabhu Chauhan,Bharatiya Janata Party,75061,10592,Vijaykumar
+Karnataka,52,Aurad,2013,Prabhu B. Chavan,Bharatiya Janata Party,61826,23191,Dhanaji Bheema Jadhav
+Karnataka,52,Aurad,2008,Prabhu Chavhan,Bharatiya Janata Party,56964,27778,Narsingrao Suryawanshi
+Karnataka,53,Raichur Rural,2023,Basanagouda Daddal,Indian National Congress,89140,13857,Tipparaju Hawaldar
+Karnataka,53,Raichur Rural,2018,Basanagouda Daddal,Indian National Congress,66656,9964,Tipparaju Hawaldar
+Karnataka,53,Raichur Rural,2013,Thipparaju,Bharatiya Janata Party,50497,3270,Raja Rayappa Naik
+Karnataka,53,Raichur Rural,2008,Raja Rayappa Naik,Indian National Congress,34432,1877,Raja Rangappa Naik
+Karnataka,54,Raichur,2023,Dr. Shivaraj Patil,Bharatiya Janata Party,69755,3832,Mohammed Shalam
+Karnataka,54,Raichur,2018,Dr. Shivaraj Patil,Bharatiya Janata Party,56511,10991,Syed Yaseen
+Karnataka,54,Raichur,2013,Dr. Shivaraj Patil S.,Janata Dal (Secular),45263,7871,Syed Yasin
+Karnataka,54,Raichur,2008,Syed Yasin,Indian National Congress,28801,8361,M. Earanna
+Karnataka,55,Manvi,2023,G Hampayya Nayak,Indian National Congress,66922,7719,A Bhagavantaray
+Karnataka,55,Manvi,2018,Raja Venkatappa Nayak,Janata Dal (Secular),53548,15815,Dr Tanusree @ Preeti
+Karnataka,55,Manvi,2013,G. Hampayya Sahukar Ballatagi,Indian National Congress,50619,6987,Raja Venkatappa Nayak Raja Ambanna Nayak
+Karnataka,55,Manvi,2008,G. Hampayya Nayak Ballatagi,Indian National Congress,38290,2519,Gangadhar Nayak
+Karnataka,56,Devadurga,2023,Karemma,Janata Dal (Secular),99544,34256,Shivanagouda
+Karnataka,56,Devadurga,2018,Shivana Gouda Nayak,Bharatiya Janata Party,67003,21045,A Rajashekar Nayak
+Karnataka,56,Devadurga,2013,A. Venkatesh Naik,Indian National Congress,62070,3700,Arakera K Shivanagouda Nayak
+Karnataka,56,Devadurga,2008,K. Shivana Gouda Naik,Janata Dal (Secular),37226,4587,A. Venkatesh Naik
+Karnataka,57,Lingsugur,2023,Manappa D Vajjal,Bharatiya Janata Party,58769,2809,D.S. Hulageri
+Karnataka,57,Lingsugur,2018,D. S. Hoolageri,Indian National Congress,54230,4946,Bandi. Siddu
+Karnataka,57,Lingsugur,2013,Manappa D. Vajjal,Janata Dal (Secular),31737,1286,D.S. Hoolageri
+Karnataka,57,Lingsugur,2008,Manappa Vajjal,Bharatiya Janata Party,51017,19180,A. Vasanthkumar
+Karnataka,58,Sindhanur,2023,Hampanagouda Badarli,Indian National Congress,73645,21942,K. Kariyappa
+Karnataka,58,Sindhanur,2018,Venkatrao Nadagouda,Janata Dal (Secular),71514,1597,Badarli Hampangouda
+Karnataka,58,Sindhanur,2013,Badarli Hampanagouda,Indian National Congress,49213,13016,K. Kariyappa
+Karnataka,58,Sindhanur,2008,Nadagouda Venkatarao,Janata Dal (Secular),53621,14874,Badarli Hampanagouda
+Karnataka,59,Maski,2023,Basan Gouda Turvihal,Indian National Congress,79566,13053,Pratapgouda Patil
+Karnataka,59,Maski,2018,Pratapgouda Patil,Indian National Congress,60387,213,Basanagowda-Turviha L
+Karnataka,59,Maski,2013,Pratapgowda Patil,Indian National Congress,45552,19147,Mahadevappa Gowda
+Karnataka,59,Maski,2008,Pratap Gouda Patil,Bharatiya Janata Party,35711,7643,Timmappa
+Karnataka,60,Kushtagi,2023,Doddanagouda Hanamagouda Patil,Bharatiya Janata Party,92915,9646,Amaregouda Linganagouda Patil Bayyapur
+Karnataka,60,Kushtagi,2018,Amaregouda Linganagouda Patil Bayyapur,Indian National Congress,87566,18031,Doddanagouda Hanamagouda Patil
+Karnataka,60,Kushtagi,2013,Doddanagouda Hanamagouda Patil,Bharatiya Janata Party,44007,3037,Amaregouda Linganagouda Patil Bayyapur
+Karnataka,60,Kushtagi,2008,Amaregouda Linganagouda Bayyapur,Indian National Congress,33699,1770,K Sharanappa Vakeelaru Kushtagi
+Karnataka,61,Kanakagiri,2023,Tangadagi Shivaraj Sangappa,Indian National Congress,106164,42632,Basavaraj Dadesugur
+Karnataka,61,Kanakagiri,2018,Basavaraj Dadesugur,Bharatiya Janata Party,87735,14225,Shivaraj Sangappa Tangadagi
+Karnataka,61,Kanakagiri,2013,Shivaraj Sangappa Tangadagi,Indian National Congress,49451,5052,Basavaraj Dadhesuguru
+Karnataka,61,Kanakagiri,2008,Shivaraj,Independent,32743,2183,Bhavanimath Mukundarao
+Karnataka,62,Gangawati,2023,G Janardhan Reddy,Kalyana Rajya Pragathi Paksha,66213,8266,Iqbal Ansari
+Karnataka,62,Gangawati,2018,Paranna Eshwarappa Munavalli,Bharatiya Janata Party,67617,7973,Iqbal Ansari
+Karnataka,62,Gangawati,2013,Iqbal Ansari,Janata Dal (Secular),60303,29789,Paranna Eshwarappa Munavalli
+Karnataka,62,Gangawati,2008,Paranna Ishwarappa Munavalli,Bharatiya Janata Party,37121,2885,Iqbal Ansari
+Karnataka,63,Yelburga,2023,Basavaraj Rayareddi,Indian National Congress,94330,17181,Achar Halappa Basappa
+Karnataka,63,Yelburga,2018,Achar Halappa Basappa,Bharatiya Janata Party,79072,13318,Basavaraj Rayareddi
+Karnataka,63,Yelburga,2013,Basavaraj Rayaraddy,Indian National Congress,52388,16900,Achar Halappa Basappa
+Karnataka,63,Yelburga,2008,Eshanna Gulagannavar,Bharatiya Janata Party,59562,29781,Basavaraj Rayaraddi
+Karnataka,64,Koppal,2023,K. Raghavendra Basavaraj Hitnal,Indian National Congress,90430,36260,Karadi Manjula
+Karnataka,64,Koppal,2018,K. Raghavendra Basavaraj Hitnal,Indian National Congress,98783,26351,Amaresh Sanganna Karadi
+Karnataka,64,Koppal,2013,K. Raghavendra Basavaraj Hitnal,Indian National Congress,81062,26788,Karadi Sanganna Amarappa
+Karnataka,64,Koppal,2008,Karadi Sanganna Amarappa,Janata Dal (Secular),48372,10345,K. Basavaraj Bheemappa Hitnal
+Karnataka,65,Shirahatti,2023,Dr. Chandru Lamani,Bharatiya Janata Party,74489,28520,Ramakrishna. Shidlingappa. Doddamani
+Karnataka,65,Shirahatti,2018,Ramappa Sobeppa Lamani,Bharatiya Janata Party,91967,29993,Doddamani Ramakrishna Shidlingappa
+Karnataka,65,Shirahatti,2013,Doddamani Ramakrishna Shiddlingappa,Indian National Congress,44738,315,Ramappa Sobeppa Lamani
+Karnataka,65,Shirahatti,2008,Ramanna S Lamani,Bharatiya Janata Party,39859,10501,H R Nayak
+Karnataka,66,Gadag,2023,H. K. Patil,Indian National Congress,89958,15130,Anil. P. Menasinakai
+Karnataka,66,Gadag,2018,Hanamantagouda Krishnagouda Patil,Indian National Congress,77699,1868,Anil Mensinakai
+Karnataka,66,Gadag,2013,H K Patil,Indian National Congress,70475,33727,Anil Prakashbabu Mensinkai
+Karnataka,66,Gadag,2008,Bidarur Srishilappa Veerupakshappa,Bharatiya Janata Party,54414,8616,H K Patil
+Karnataka,67,Ron,2023,Gurupadagouda Sanganagouda Patil,Indian National Congress,94865,24688,Kalakappa Gurushantappa Bandi
+Karnataka,67,Ron,2018,Kalakappa Bandi,Bharatiya Janata Party,83735,7334,Gurupadagouda Patil
+Karnataka,67,Ron,2013,Gurupadagouda Sanganagouda Patil,Indian National Congress,74593,18227,Kalakappa Gurushanthappa Bandi
+Karnataka,67,Ron,2008,Kalakappa Gurushantappa Bandi,Bharatiya Janata Party,50145,1830,Gurupadagouda Sanganagouda Patil
+Karnataka,68,Nargund,2023,C. C. Patil,Bharatiya Janata Party,72835,1791,B. R. Yavagal
+Karnataka,68,Nargund,2018,Chandrakantagouda Channappagouda Patil,Bharatiya Janata Party,73045,7979,Basavaraddi Rangaraddi Yavagal
+Karnataka,68,Nargund,2013,B R Yavagal,Indian National Congress,59620,8585,C C Patil
+Karnataka,68,Nargund,2008,C C Patil,Bharatiya Janata Party,46824,17614,B R Yavagal
+Karnataka,69,Navalgund,2023,Ningaraddi Hanamaraddi Konaraddi,Indian National Congress,86081,22199,Shankar Basanagouda Patil Munenakoppa
+Karnataka,69,Navalgund,2018,Shankar B. Patil Munenakoppa,Bharatiya Janata Party,65718,20521,N. H. Konaraddi
+Karnataka,69,Navalgund,2013,N.H. Konaraddi,Janata Dal (Secular),44448,2669,Patil Munenakoppa Shankar
+Karnataka,69,Navalgund,2008,Shankar Patil Munenakoppa,Bharatiya Janata Party,49436,16895,Gaddi Kallappa Nagappa
+Karnataka,70,Kundgol,2023,M R Patil,Bharatiya Janata Party,76105,35341,Kusumavathi Channabasappa Shivalli
+Karnataka,70,Kundgol,2018,Channabasappa Sathyappa Shivalli,Indian National Congress,64871,634,Chikkanagoudra Siddanagoud Ishwaragod
+Karnataka,70,Kundgol,2013,Channabasappa Satyappa Shivalli,Indian National Congress,52690,21072,Chikkangoudra Siddangouda Ishwargoud
+Karnataka,70,Kundgol,2008,Chikkangoudra Siddangouda Ishwaragouda,Bharatiya Janata Party,43307,6376,Channabasappa Sathyappa Shivalli
+Karnataka,71,Dharwad,2023,Vinay Kulkarni,Indian National Congress,89333,18037,Amrut Ayyappa Desai
+Karnataka,71,Dharwad,2018,Amrut Ayyappa Desai,Bharatiya Janata Party,85123,20340,Vinay Kulkarni
+Karnataka,71,Dharwad,2013,Vinay Kulkarni,Indian National Congress,53453,18320,Amrut Ayyappa Desai
+Karnataka,71,Dharwad,2008,Seema Ashok Masuti,Bharatiya Janata Party,35417,723,Vinay Kulkarni
+Karnataka,72,Hubli-Dharwad-East,2023,Abbayya Prasad,Indian National Congress,85426,32370,Dr. Kranthi Kiran
+Karnataka,72,Hubli-Dharwad-East,2018,Abbayya Prasad,Indian National Congress,77080,21467,Chandrashekar Gokak
+Karnataka,72,Hubli-Dharwad-East,2013,Abbayya Prasad,Indian National Congress,42353,13522,Veerabhadrappa Halaharavi
+Karnataka,72,Hubli-Dharwad-East,2008,Veerabhadrappa Halaharavi,Bharatiya Janata Party,41029,12168,F.H. Jakkappanavar
+Karnataka,73,Hubli-Dharwad-Central,2023,Mahesh Tenginakai,Bharatiya Janata Party,95064,34289,Jagadish Shettar
+Karnataka,73,Hubli-Dharwad-Central,2018,Jagadish Shettar,Bharatiya Janata Party,75794,21306,Dr. Mahesh Nalwad
+Karnataka,73,Hubli-Dharwad-Central,2013,Jagadish Shettar,Bharatiya Janata Party,58201,17754,Dr. Mahesh Nalwad
+Karnataka,73,Hubli-Dharwad-Central,2008,Jagadish Shettar,Bharatiya Janata Party,58747,26009,Munavalli Shankranna Ishwarappa
+Karnataka,74,Hubli-Dharwad-West,2023,Arvind Bellad,Bharatiya Janata Party,101410,38693,Deepak Chinchore
+Karnataka,74,Hubli-Dharwad-West,2018,Arvind Bellad,Bharatiya Janata Party,96462,40487,Mohammad Ismail Tamatgar
+Karnataka,74,Hubli-Dharwad-West,2013,Aravind Chandrakant Bellad,Bharatiya Janata Party,42003,11182,S. R. Morey
+Karnataka,74,Hubli-Dharwad-West,2008,Bellad Chandrakant Gurappa,Bharatiya Janata Party,60800,33347,Honnalli Jabbarkhan Hayatakhan
+Karnataka,75,Kalghatgi,2023,Santosh.S. Lad,Indian National Congress,85761,14357,Chabbi Nagaraj
+Karnataka,75,Kalghatgi,2018,C M Nimbannavar,Bharatiya Janata Party,83267,25997,Santosh S Lad
+Karnataka,75,Kalghatgi,2013,Santhosh S Lad,Indian National Congress,76802,45661,Nimbannavar Channappa Mallappa
+Karnataka,75,Kalghatgi,2008,Santosh.S. Lad,Indian National Congress,49733,11642,Channappa Mallappa Nimbannavar
+Karnataka,76,Haliyal,2023,Deshpande Raghunath,Indian National Congress,57240,3623,Sunil Hegade
+Karnataka,76,Haliyal,2018,Deshpande R.V,Indian National Congress,61577,5140,Sunil Hegade
+Karnataka,76,Haliyal,2013,Deshpande. R. V.,Indian National Congress,55005,5939,Sunil Hegade
+Karnataka,76,Haliyal,2008,Sunil V. Hegde,Janata Dal (Secular),46031,5425,Deshpande Raghunath V.
+Karnataka,77,Karwar,2023,Satish Krishna Sail,Indian National Congress,77445,2138,Roopali Santosh Naik
+Karnataka,77,Karwar,2018,Roopali Santosh Naik,Bharatiya Janata Party,60339,14064,Anand Vasant Asnotikar
+Karnataka,77,Karwar,2013,Santeesh Sail Krishna,Independent,80727,35880,Asnotikar Anand Vasant
+Karnataka,77,Karwar,2008,Asnotikar Anand Vasant,Indian National Congress,47477,19709,Ganapati Dumma Ulvekar
+Karnataka,78,Kumta,2023,Dinakar Keshav Shetty,Bharatiya Janata Party,59965,676,Suraj Naik Soni
+Karnataka,78,Kumta,2018,Dinakar Keshav Shetty,Bharatiya Janata Party,59392,32750,Sharada Mohan Shetty
+Karnataka,78,Kumta,2013,Sharda Mohan Shetty,Indian National Congress,36756,420,Dinakar Keshav Shetty
+Karnataka,78,Kumta,2008,Dinakar Keshav Shetty,Janata Dal (Secular),30792,20,Mohan Krishna Shetty
+Karnataka,79,Bhatkal,2023,Mankal Vaidya,Indian National Congress,100442,32671,Sunil B. Naik
+Karnataka,79,Bhatkal,2018,Sunil Biliya Naik,Bharatiya Janata Party,83172,5930,Mankal Vaidya
+Karnataka,79,Bhatkal,2013,Mankala Subba Vaidya,Independent,37319,9884,Enayathullah Shabandri
+Karnataka,79,Bhatkal,2008,J D Naik,Indian National Congress,49079,12166,Naik Shivananda Narayana
+Karnataka,80,Sirsi,2023,Bhimanna T. Naik,Indian National Congress,76887,8712,Kageri Vishweshwar Hegde
+Karnataka,80,Sirsi,2018,Kageri Vishweshwar Hegde,Bharatiya Janata Party,70595,17461,Bhimanna Naik
+Karnataka,80,Sirsi,2013,Anant Kageri Vishweshwar Hegde,Bharatiya Janata Party,42854,3059,Ayyappanagar Deepak Honnavar
+Karnataka,80,Sirsi,2008,Kageri Vishweshwar Hegde,Bharatiya Janata Party,53438,30733,Naik Raveendranath Narayan
+Karnataka,81,Yellapur,2023,Arabail Hebbar Shivaram,Bharatiya Janata Party,74699,4004,Andalagi Veerabhadragouda Shivanagoud Patil
+Karnataka,81,Yellapur,2018,Arabail Hebbar Shivaram,Indian National Congress,66290,1483,Andalagi Veerabhadragouda Shivanagouda Patil
+Karnataka,81,Yellapur,2013,Arbail Shivaram Hebbar,Indian National Congress,58025,24492,Patil Veerabhadragouda Shivanagouda
+Karnataka,81,Yellapur,2008,V S Patil,Bharatiya Janata Party,39109,2485,Arbail Hebbar Shivram
+Karnataka,82,Hangal,2023,Mane Srinivas,Indian National Congress,94590,21945,Shivaraj Sajjanar
+Karnataka,82,Hangal,2018,C M Udasi,Bharatiya Janata Party,80529,6514,Mane Srinivas
+Karnataka,82,Hangal,2013,Manohar H. Tahashildar,Indian National Congress,66324,5686,Udasi C.M
+Karnataka,82,Hangal,2008,Udasi Chanabasappa Mahalingappa,Bharatiya Janata Party,60025,5922,Manohar Tasildar
+Karnataka,83,Shiggaon,2024,Yasir Ahmed Khan Pathan,Indian National Congress (by-election),,,
+Karnataka,83,Shiggaon,2023,Basavaraj Bommai,Bharatiya Janata Party,100016,35978,Pathan Yasirahmedkhan
+Karnataka,83,Shiggaon,2018,Basavaraj Bommai,Bharatiya Janata Party,83868,9265,Sayed Azeempeer Khadri
+Karnataka,83,Shiggaon,2013,Basavaraj Bommai,Bharatiya Janata Party,73007,9503,Khadri Sayed Azimpeer Sayed Kaderbasha
+Karnataka,83,Shiggaon,2008,Basavaraj Bommai,Bharatiya Janata Party,63780,12862,Khadri Sayyad Azeemper Khadar Basha
+Karnataka,84,Haveri,2023,Rudrappa Manappa Lamani,Indian National Congress,93827,11915,Gavisiddappa Dyamannavar
+Karnataka,84,Haveri,2018,Neharu Olekar,Bharatiya Janata Party,86565,11304,Rudrappa Lamani
+Karnataka,84,Haveri,2013,Rudrappa Manappa Lamani,Indian National Congress,83119,30208,Neharu Olekara
+Karnataka,84,Haveri,2008,Neharu Olekar,Bharatiya Janata Party,41068,18066,Lamani Rudrappa Manappa
+Karnataka,85,Byadgi,2023,Basavaraj Neelappa Shivannanavar,Indian National Congress,97740,23841,Ballari Virupakshappa Rudrappa
+Karnataka,85,Byadgi,2018,Ballary Virupakshappa Rudrappa,Bharatiya Janata Party,91721,21271,S.R. Patil
+Karnataka,85,Byadgi,2013,Basavaraj Neelappa Shivannanavar,Indian National Congress,57707,13359,Shivaraj Sajjanar
+Karnataka,85,Byadgi,2008,Patil Sureshagoudra Basalingagoudra,Bharatiya Janata Party,59642,11404,Shivannanavar Basavaraj Neelappa
+Karnataka,86,Hirekerur,2023,Ujaneshwar Basavannappa Banakar,Indian National Congress,85378,15020,Basavanagouda Patil
+Karnataka,86,Hirekerur,2018,Basavanagouda Patil,Indian National Congress,72461,555,Ujaneshwara Banakar
+Karnataka,86,Hirekerur,2013,U. B. Banakar,Karnataka Jantha Paksha,52623,2606,B.C. Patil
+Karnataka,86,Hirekerur,2008,B.C. Patil,Indian National Congress,35322,4190,U.B. Banakar
+Karnataka,87,Ranibennur,2023,Prakash Koliwad,Indian National Congress,71830,9800,Arunkumar Guttur
+Karnataka,87,Ranibennur,2018,R Shankar,Karnataka Pragnyavantha Janatha Party,63910,4338,Krishnappa Koliwad
+Karnataka,87,Ranibennur,2013,Koliwad K.B,Indian National Congress,53780,6788,R. Shankar
+Karnataka,87,Ranibennur,2008,G. Shivanna,Bharatiya Janata Party,59399,2732,K.B. Koliwad
+Karnataka,88,Hadagalli,2023,Krishna Nayaka.,Bharatiya Janata Party,73200,1444,P.T. Parameshwara Naik
+Karnataka,88,Hadagalli,2018,P. T. Parameshwara Naik,Indian National Congress,54097,9178,Odo Gangappa
+Karnataka,88,Hadagalli,2013,P.T. Parameshwaranaik,Indian National Congress,59336,40810,B. Chandranaik
+Karnataka,88,Hadagalli,2008,B. Chandra Naik,Bharatiya Janata Party,43992,6518,P.T. Parameswara Naik
+Karnataka,89,Hagaribommanahalli,2023,Nemarajanaik.K,Janata Dal (Secular),84023,11344,L B P Bheema Naik
+Karnataka,89,Hagaribommanahalli,2018,Bheema Naik L.B.P.,Indian National Congress,78337,7232,K. Nemiraja Naik
+Karnataka,89,Hagaribommanahalli,2013,Bheemanaik Lbp,Janata Dal (Secular),51972,125,K Nemaraja Naik
+Karnataka,89,Hagaribommanahalli,2008,K. Nemaraj Naik,Bharatiya Janata Party,51156,27291,L.B. P. Bheema Naik
+Karnataka,90,Vijayanagara,2023,H.R. Gaviyappa,Indian National Congress,104863,33723,Siddharth Singh A Thakur
+Karnataka,90,Vijayanagara,2018,Anand Singh,Indian National Congress,83214,8228,H.R. Gaviyappa
+Karnataka,90,Vijayanagara,2013,Anand Singh,Bharatiya Janata Party,69995,30637,H. Abdul Wahab
+Karnataka,90,Vijayanagara,2008,Anand Singh,Bharatiya Janata Party,52418,26497,H.R. Gaviappa
+Karnataka,91,Kampli,2023,J N Ganesh,Indian National Congress,100424,24091,T H Suresh Babu
+Karnataka,91,Kampli,2018,J N Ganesh,Indian National Congress,80592,5555,T H Suresh Babu
+Karnataka,91,Kampli,2013,T.H. Suresh Babu,Badavara Shramikara Raitara Congress Party,70858,34396,J.N. Ganesh
+Karnataka,91,Kampli,2008,T.H. Suresh Babu,Bharatiya Janata Party,61388,22336,Sanna Hanumakka
+Karnataka,92,Siruguppa,2023,B. M. Nagaraja,Indian National Congress,90862,37032,M. S. Somalingappa
+Karnataka,92,Siruguppa,2018,M.S. Somalingappa,Bharatiya Janata Party,82546,21271,B. Murali Krishna
+Karnataka,92,Siruguppa,2013,B.M. Nagaraja,Indian National Congress,65490,21814,M.S. Somalingappa
+Karnataka,92,Siruguppa,2008,Somalingappa M.S,Bharatiya Janata Party,43359,4824,Nagaraj B.M.
+Karnataka,93,Bellary,2023,B Nagendra,Indian National Congress,103836,29300,B Sreeramulu
+Karnataka,93,Bellary,2018,B Nagendra,Indian National Congress,79186,2679,Sanna Pakkirappa
+Karnataka,93,Bellary,2013,B. Sreeramulu,Badavara Shramikara Raitara Congress Party,74854,33294,Asundi Vannurappa
+Karnataka,93,Bellary,2008,B. Sreeramulu,Bharatiya Janata Party,61991,25716,B. Ramprasad
+Karnataka,94,Bellary City,2023,Nara Bharath Reddy,Indian National Congress,86440,37863,Gali Lakshmi Aruna
+Karnataka,94,Bellary City,2018,G. Somasekhara Reddy,Bharatiya Janata Party,76589,16155,Anil.H. Lad
+Karnataka,94,Bellary City,2013,Anil Lad,Indian National Congress,52098,18200,S. Murali Krishna
+Karnataka,94,Bellary City,2008,Gali Somashekar Reddy,Bharatiya Janata Party,54831,1022,Anil H. Lad
+Karnataka,95,Sandur,2024,E. Annapoorna Tukaram,Indian National Congress (by-election),,,
+Karnataka,95,Sandur,2023,E. Tukaram,Indian National Congress,85223,35522,Shilpa Raghavendra
+Karnataka,95,Sandur,2018,E Tukaram,Indian National Congress,78106,14010,D Raghavendra (Manju)
+Karnataka,95,Sandur,2013,E. Tukaram,Indian National Congress,62246,34631,Dhananjaya.R
+Karnataka,95,Sandur,2008,E. Tukaram,Indian National Congress,49535,20719,T. Nagaraj
+Karnataka,96,Kudligi,2023,Srinivas N T,Indian National Congress,104753,54350,Lokesh. V. Nayaka
+Karnataka,96,Kudligi,2018,N.Y. Gopalakrishna,Bharatiya Janata Party,50085,10813,N.T. Bommanna
+Karnataka,96,Kudligi,2013,B. Nagendra,Independent,71477,24803,S. Venkatesha
+Karnataka,96,Kudligi,2008,B. Nagendra,Bharatiya Janata Party,54443,8757,S. Venkatesh
+Karnataka,97,Molakalmuru,2023,N.Y. Gopalakrishna,Indian National Congress,109459,22149,S. Thippeswamy
+Karnataka,97,Molakalmuru,2018,B. Sreeramulu,Bharatiya Janata Party,84018,42045,Dr|| B. Yogesh Babu
+Karnataka,97,Molakalmuru,2013,S. Thippeswamy,Badavara Shramikara Raitara Congress Party,76827,7169,N. Y. Gopalakrishna
+Karnataka,97,Molakalmuru,2008,N.Y. Gopala Krishna,Indian National Congress,51402,5076,S Thippeswamy
+Karnataka,98,Challakere,2023,T. Raghumurthy,Indian National Congress,67952,16450,Ravish Kumar.M
+Karnataka,98,Challakere,2018,T Raghumurthy,Indian National Congress,72874,13539,Raveesh Kumar
+Karnataka,98,Challakere,2013,T Raghumurthy,Indian National Congress,60197,23123,K T Kumaraswamy
+Karnataka,98,Challakere,2008,Thippeswamy,Bharatiya Janata Party,42591,289,Shashi Kumar
+Karnataka,99,Chitradurga,2023,K.C. Veerendra Puppy,Indian National Congress,122021,53300,G.H. Thippa Reddy
+Karnataka,99,Chitradurga,2018,G H Thippareddy,Bharatiya Janata Party,82896,32985,K.C. Veerendra (Pappy)
+Karnataka,99,Chitradurga,2013,G.H. Thippareddy,Bharatiya Janata Party,62228,26718,Basavarajan (Basanna)
+Karnataka,99,Chitradurga,2008,Basavarajann (Basanna),Janata Dal (Secular),55906,16322,G.H. Thippareddy
+Karnataka,100,Hiriyur,2023,D. Sudhakar,Indian National Congress,92050,30322,K. Poornima
+Karnataka,100,Hiriyur,2018,K Poornima,Bharatiya Janata Party,77733,12875,D Sudhakar
+Karnataka,100,Hiriyur,2013,D. Sudhakar,Indian National Congress,71661,1205,A. Krishnappa
+Karnataka,100,Hiriyur,2008,Sudhakar D.,Independent,43299,16378,Lakshmikantha N.R
+Karnataka,101,Hosadurga,2023,B. G. Govindappa,Indian National Congress,81050,32816,S. Lingamurthy
+Karnataka,101,Hosadurga,2018,Gulihatti D Shekar,Bharatiya Janata Party,90562,25992,B G Govindappa
+Karnataka,101,Hosadurga,2013,B.G. Govindappa,Indian National Congress,58010,20017,Gulihatti D. Shekar
+Karnataka,101,Hosadurga,2008,Goolihatti. D. Shekar,Independent,41798,1168,B.G. Govindappa
+Karnataka,102,Holalkere,2023,M. Chandrappa,Bharatiya Janata Party,88732,5682,H. Anjaneya
+Karnataka,102,Holalkere,2018,M. Chandrappa,Bharatiya Janata Party,107976,38940,H. Anjaneya
+Karnataka,102,Holalkere,2013,H. Anjaneya,Indian National Congress,76856,12864,M. Chandrappa
+Karnataka,102,Holalkere,2008,M Chandrappa,Bharatiya Janata Party,54322,15312,H Anjaneya
+Karnataka,103,Jagalur,2023,B. Devendrappa,Indian National Congress,50765,874,S.V. Ramachandra
+Karnataka,103,Jagalur,2018,S.V. Ramachandra,Bharatiya Janata Party,78948,29221,H.P. Rajesh
+Karnataka,103,Jagalur,2013,H.P. Rajesh,Indian National Congress,77805,36890,S.V. Ramachandra
+Karnataka,103,Jagalur,2008,S.V. Ramachandra,Indian National Congress,38574,2811,H.P. Rajesh
+Karnataka,104,Harapanahalli,2023,Latha Mallikarjun,Independent,70194,13845,G Karunakara Reddy
+Karnataka,104,Harapanahalli,2018,G Karunakara Reddy,Bharatiya Janata Party,67603,9647,M P Ravindra
+Karnataka,104,Harapanahalli,2013,M P Ravindra,Indian National Congress,56954,8406,G Karunakarareddy
+Karnataka,104,Harapanahalli,2008,G Karunakara Reddy,Bharatiya Janata Party,69235,25218,M P Prakash
+Karnataka,105,Harihar,2023,B P Harish,Bharatiya Janata Party,63924,4304,Srinivasa N H (Nandigavi)
+Karnataka,105,Harihar,2018,S Ramappa,Indian National Congress,64801,7260,Harish B.P.
+Karnataka,105,Harihar,2013,H.S. Shivashankar,Janata Dal (Secular),59666,19053,S. Ramappa
+Karnataka,105,Harihar,2008,B.P. Harish,Bharatiya Janata Party,47238,11018,H. Shivappa
+Karnataka,106,Davanagere North,2023,S.S. Mallikarjun.,Indian National Congress,94019,24472,Lokikere Nagaraj
+Karnataka,106,Davanagere North,2018,S.A. Ravindranath,Bharatiya Janata Party,76540,4071,S.S. Mallikarjun
+Karnataka,106,Davanagere North,2013,S S Mallikarjuna,Indian National Congress,88101,57280,S A Ravindranath
+Karnataka,106,Davanagere North,2008,S.A Ravindranath,Bharatiya Janata Party,75798,53910,B M Satish
+Karnataka,107,Davanagere South,2026,Samarth Shamanur Mallikarjun,Indian National Congress (by-election),,,
+Karnataka,107,Davanagere South,2023,Shamanur Shivashankarappa,Indian National Congress,84298,27888,Ajay Kumar. B.G
+Karnataka,107,Davanagere South,2018,Shamanur Shivashankarappa,Indian National Congress,71369,15884,Yashavantha Rao Jadhav
+Karnataka,107,Davanagere South,2013,Shamanur Shivashankarappa,Indian National Congress,66320,40158,Karekatte Syed Saifulla
+Karnataka,107,Davanagere South,2008,Shamanuru Shivashankarappa,Indian National Congress,41675,6358,Yashwanth Rao Jadav
+Karnataka,108,Mayakonda,2023,K. S. Basavanthappa,Indian National Congress,70916,33302,B.M. Pushpa Vageeshaswamy
+Karnataka,108,Mayakonda,2018,N. Linganna.,Bharatiya Janata Party,50556,6458,K.S. Basavaraj [Basavanthappa]
+Karnataka,108,Mayakonda,2013,K. Shivamurthy,Indian National Congress,32435,694,N. Linganna
+Karnataka,108,Mayakonda,2008,M Basavaraja Naika,Bharatiya Janata Party,52128,16657,Dr Y Ramappa
+Karnataka,109,Channagiri,2023,Basavaraju V Shivaganga,Indian National Congress,78263,16435,Madal Mallikarjuna
+Karnataka,109,Channagiri,2018,K Madalu Virupakshappa,Bharatiya Janata Party,73794,25780,Vadnal Rajanna
+Karnataka,109,Channagiri,2013,Vadnal Rajanna,Indian National Congress,53355,1773,K. Madal Virupakshappa
+Karnataka,109,Channagiri,2008,K. Madal Virupakshappa,Bharatiya Janata Party,39526,993,Vadnal Rajanna
+Karnataka,110,Honnali,2023,Shanthana Gowda.D.G.,Indian National Congress,92392,17560,M.P. Renukacharya
+Karnataka,110,Honnali,2018,M P Renukacharya,Bharatiya Janata Party,80624,4233,Shanthanagowda D G
+Karnataka,110,Honnali,2013,D. G Shantana Gowda,Indian National Congress,78789,18738,M. P. Renukacharya
+Karnataka,110,Honnali,2008,M P Renukacharya,Bharatiya Janata Party,62283,6386,D G Shanthanagowda
+Karnataka,111,Shimoga Rural,2023,Sharada Puryanaik,Janata Dal (Secular),86340,15142,K.B. Ashok Naik
+Karnataka,111,Shimoga Rural,2018,K.B. Ashok Naik,Bharatiya Janata Party,69326,3777,Sharada Puryanaik
+Karnataka,111,Shimoga Rural,2013,Sharada Pooryanaik,Janata Dal (Secular),48639,10109,G. Basavannappa
+Karnataka,111,Shimoga Rural,2008,K.G. Kumaraswamy,Bharatiya Janata Party,56979,24265,Kariyanna
+Karnataka,112,Bhadravati,2023,B. K. Sangameshwara,Indian National Congress,66208,2705,Sharada Appaji
+Karnataka,112,Bhadravati,2018,B.K. Sangameshwara.,Indian National Congress,75722,11567,Appaji.M.J.
+Karnataka,112,Bhadravati,2013,Appaji. M.J,Janata Dal (Secular),78370,44099,B.K. Sangameshwara
+Karnataka,112,Bhadravati,2008,B.K. Sangameshwara,Indian National Congress,53257,487,Appaji.M.J
+Karnataka,113,Shimoga,2023,Channabasappa (Chenni),Bharatiya Janata Party,96490,27674,H C Yogesh
+Karnataka,113,Shimoga,2018,K.S. Eshwarappa,Bharatiya Janata Party,104027,46107,K.B. Prasanna Kumar
+Karnataka,113,Shimoga,2013,K.B. Prasannakumar,Indian National Congress,39355,278,S. Rudregowda
+Karnataka,113,Shimoga,2008,K.S. Eshwarappa,Bharatiya Janata Party,58982,32419,Ismail Khan
+Karnataka,114,Tirthahalli,2023,Araga Jnanendra,Bharatiya Janata Party,84563,12241,Kimmane Ratnakar
+Karnataka,114,Tirthahalli,2018,Araga Jnanendra,Bharatiya Janata Party,67527,21955,Kimmane Rathnakara
+Karnataka,114,Tirthahalli,2013,Kimmane Ratnakar,Indian National Congress,37160,1343,R. M. Manjunatha Gowda
+Karnataka,114,Tirthahalli,2008,Kimmane Rathnakar,Indian National Congress,57932,3826,Araga Jnanendra
+Karnataka,115,Shikaripura,2023,Vijayendra Yediyurappa,Bharatiya Janata Party,81810,11008,S. P. Nagarajagowda
+Karnataka,115,Shikaripura,2018,B S Yadiyurappa,Bharatiya Janata Party,86983,35397,Goni Malatesha
+Karnataka,115,Shikaripura,2013,B.S. Yadiyurappa,Karnataka Jantha Paksha,69126,24425,H.S. Shanthaveerappagow Da(Shantanna)
+Karnataka,115,Shikaripura,2008,B.S. Yeddyurappa,Bharatiya Janata Party,83491,45927,S. Bangarappa
+Karnataka,116,Sorab,2023,Madhu Bangarappa,Indian National Congress,98912,44262,S. Kumara Bangarappa
+Karnataka,116,Sorab,2018,S. Kumara Bangarappa,Bharatiya Janata Party,72091,13286,S. Madhu Bangarappa
+Karnataka,116,Sorab,2013,S. Madhu Bangarappa,Janata Dal (Secular),58541,21225,H. Halappa
+Karnataka,116,Sorab,2008,H. Halappa,Bharatiya Janata Party,53552,21053,S. Kumara Bangarappa
+Karnataka,117,Sagar,2023,Gopala Krishna Beluru,Indian National Congress,88988,16022,H. Halappa Harathalu
+Karnataka,117,Sagar,2018,H Halappa Harathalu,Bharatiya Janata Party,78475,8039,Kagodu Thimmappa
+Karnataka,117,Sagar,2013,Kagodu Thimmappa,Indian National Congress,71960,41248,B.R. Jayanth
+Karnataka,117,Sagar,2008,Gopalkrishna Beluru,Bharatiya Janata Party,57706,2845,Kagodu Thimmappa
+Karnataka,118,Byndoor,2023,Gururaj Shetty Gantihole,Bharatiya Janata Party,98628,16153,K. Gopal Poojary
+Karnataka,118,Byndoor,2018,B. M. Sukumar Shetty,Bharatiya Janata Party,96029,24393,K. Gopala Poojary
+Karnataka,118,Byndoor,2013,K. Gopala Poojary,Indian National Congress,82277,31149,B.M. Sukumar Shetty
+Karnataka,118,Byndoor,2008,K. Laxminarayana,Bharatiya Janata Party,62196,7970,K. Gopala Poojary
+Karnataka,119,Kundapura,2023,A Kiran Kumar Kodgi,Bharatiya Janata Party,102424,41556,Dinesh Hegde Molahalli
+Karnataka,119,Kundapura,2018,Halady Srinivas Shetty,Bharatiya Janata Party,103434,56405,Rakesh Malli
+Karnataka,119,Kundapura,2013,Halady Srinivasa Shetty,Independent,80563,40611,Mallyadi Shivarama Shetty
+Karnataka,119,Kundapura,2008,Haladi Srinivas Shetty,Bharatiya Janata Party,71695,25083,K. Jayaprakash Hegde
+Karnataka,120,Udupi,2023,Yashpal A Suvarna,Bharatiya Janata Party,97079,32776,Prasadraj Kanchan
+Karnataka,120,Udupi,2018,K Raghupathi Bhat,Bharatiya Janata Party,84946,12044,Pramod Madhwaraj
+Karnataka,120,Udupi,2013,Pramod Madhwaraj,Indian National Congress,86868,39524,B. Sudhakar Shetty
+Karnataka,120,Udupi,2008,K. Raghupathy Bhat,Bharatiya Janata Party,58920,2479,Pramod Madhwaraj
+Karnataka,121,Kapu,2023,Gurme Suresh Shetty,Bharatiya Janata Party,80559,13004,Vinay Kumar Sorake
+Karnataka,121,Kapu,2018,Lalaji .R. Mendon,Bharatiya Janata Party,75893,11917,Vinay Kumar Sorake
+Karnataka,121,Kapu,2013,Vinay Kumar Sorake,Indian National Congress,52782,1855,Lalaji R. Mendon
+Karnataka,121,Kapu,2008,Lalaji R. Mendon,Bharatiya Janata Party,45961,967,Vasantha V. Salian
+Karnataka,122,Karkal,2023,V Sunill Kumar,Bharatiya Janata Party,77028,4602,Udaya Shetty Muniyal
+Karnataka,122,Karkal,2018,V. Sunil Kumar,Bharatiya Janata Party,91245,42566,Gopala Bhandary
+Karnataka,122,Karkal,2013,V. Sunill Kumar,Bharatiya Janata Party,65039,4254,H. Gopal Bhandary
+Karnataka,122,Karkal,2008,H. Gopal Bhandary,Indian National Congress,56529,1537,V. Sunil Kumar
+Karnataka,123,Sringeri,2023,T.D. Rajegowda,Indian National Congress,59171,201,D.N. Jeevaraja.
+Karnataka,123,Sringeri,2018,T D Rajegowda,Indian National Congress,62780,1989,D N Jeevaraj
+Karnataka,123,Sringeri,2013,D.N. Jeevaraj,Bharatiya Janata Party,58402,3452,T.D. Raje Gowda
+Karnataka,123,Sringeri,2008,D.N . Jeevaraja,Bharatiya Janata Party,43646,2250,D.B. Chandre Gowda
+Karnataka,124,Mudigere,2023,Nayana Motamma,Indian National Congress,50843,722,Deepak Doddaiah
+Karnataka,124,Mudigere,2018,M.P. Kumaraswamy,Bharatiya Janata Party,58783,12512,Motamma
+Karnataka,124,Mudigere,2013,B.B. Ningaiah,Janata Dal (Secular),32417,635,B.N. Chandrappa
+Karnataka,124,Mudigere,2008,M.P. Kumara Swamy,Bharatiya Janata Party,34579,8495,B.N Chandrappa
+Karnataka,125,Chikmagalur,2023,H. D. Thammaiah,Indian National Congress,85054,5926,C. T. Ravi
+Karnataka,125,Chikmagalur,2018,C T Ravi,Bharatiya Janata Party,70863,26314,Shankar B L
+Karnataka,125,Chikmagalur,2013,C T Ravi,Bharatiya Janata Party,58683,10988,K S Shanthe Gowda
+Karnataka,125,Chikmagalur,2008,C.T Ravi,Bharatiya Janata Party,48915,15084,S.L. Bhojegowda
+Karnataka,126,Tarikere,2023,G.H. Srinivasa,Indian National Congress,63086,12131,D.S. Suresh
+Karnataka,126,Tarikere,2018,D S Suresh,Bharatiya Janata Party,44940,11687,G H Srinivasa
+Karnataka,126,Tarikere,2013,G.H Srinivasa,Indian National Congress,35817,899,D.S Suresh
+Karnataka,126,Tarikere,2008,Suresh .D.S,Bharatiya Janata Party,52167,18419,T.V. Shivashankarappa
+Karnataka,127,Kadur,2023,Anand. K.S,Indian National Congress,75482,12002,Belli Prakash
+Karnataka,127,Kadur,2018,K S Prakash,Bharatiya Janata Party,62232,15372,Y S V Datta
+Karnataka,127,Kadur,2013,Y.S.V. Datta,Janata Dal (Secular),68733,42433,Belli Prakash
+Karnataka,127,Kadur,2008,K.M. Krishnamurthy,Indian National Congress,39411,3411,Y.S.V Datta
+Karnataka,128,Chikkanayakanahalli,2023,C B Suresh Baabu,Janata Dal (Secular),71036,10042,J C Madhu Swamy
+Karnataka,128,Chikkanayakanahalli,2018,J.C. Madhu Swamy,Bharatiya Janata Party,69612,10277,C.B Sureshbabu
+Karnataka,128,Chikkanayakanahalli,2013,C.B. Sureshbabu,Janata Dal (Secular),60759,11139,J.C. Madhuswamy
+Karnataka,128,Chikkanayakanahalli,2008,C B Suresh Babu,Janata Dal (Secular),67046,29044,K S Kiran Kumar
+Karnataka,129,Tiptur,2023,K Shadakshari,Indian National Congress,71999,17652,B.C. Nagesh
+Karnataka,129,Tiptur,2018,B.C. Nagesh,Bharatiya Janata Party,61383,25563,K. Shadakshari
+Karnataka,129,Tiptur,2013,K. Shadakshari,Indian National Congress,56817,11602,B.C. Nagesh
+Karnataka,129,Tiptur,2008,B.C. Nagesh,Bharatiya Janata Party,46034,6866,K. Shadakshari
+Karnataka,130,Turuvekere,2023,M.T. Krishnappa,Janata Dal (Secular),68163,9923,Masala Jayaram
+Karnataka,130,Turuvekere,2018,Jayaram A S,Bharatiya Janata Party,60710,2049,M T Krishnappa
+Karnataka,130,Turuvekere,2013,M.T. Krishnappa,Janata Dal (Secular),66089,8925,Masala Jayaram
+Karnataka,130,Turuvekere,2008,Jaggesh,Indian National Congress,47849,9526,M.D. Lakshminarayana [ Annaiah ]
+Karnataka,131,Kunigal,2023,Dr|| H D Ranganath,Indian National Congress,74724,26573,D Krishnakumar
+Karnataka,131,Kunigal,2018,Dr|| H.D. Ranganath,Indian National Congress,58697,5600,D Krishna Kumar
+Karnataka,131,Kunigal,2013,D. Nagarajaiah,Janata Dal (Secular),44575,9632,D. Krishnakumar
+Karnataka,131,Kunigal,2008,B.B. Ramaswamy Gowda,Indian National Congress,48160,13794,D. Krishna Kumar
+Karnataka,132,Tumkur City,2023,G B Jyothi Ganesh,Bharatiya Janata Party,59165,3198,N Govindaraju
+Karnataka,132,Tumkur City,2018,G.B. Jyothi Ganesh,Bharatiya Janata Party,60421,5293,N. Govindaraju
+Karnataka,132,Tumkur City,2013,Dr. Rafeeq Ahmed S.,Indian National Congress,43681,3608,G.B. Jyothi Ganesh
+Karnataka,132,Tumkur City,2008,S. Shivanna Sogadu,Bharatiya Janata Party,39435,1949,Rafiq Ahmed
+Karnataka,133,Tumkur Rural,2023,B. Suresh Gowda,Bharatiya Janata Party,89191,4594,D.C. Gowrishankar Swamy
+Karnataka,133,Tumkur Rural,2018,D C Gowrishankar,Janata Dal (Secular),82740,5640,B Suresh Gowda
+Karnataka,133,Tumkur Rural,2013,B. Suresh Gowda,Bharatiya Janata Party,55029,1572,Gowrishankar.D.C.
+Karnataka,133,Tumkur Rural,2008,B. Suresh Gowda,Bharatiya Janata Party,60904,28392,H. Ningappa
+Karnataka,134,Koratagere,2023,Dr. G. Parameshwara,Indian National Congress,79099,14347,P. R. Sudhakar Lal
+Karnataka,134,Koratagere,2018,Dr. G. Parameshwara,Indian National Congress,81598,7619,P.R. Sudhakar Lal
+Karnataka,134,Koratagere,2013,Sudhakara Lal .P.R,Janata Dal (Secular),72229,18155,Dr. G. Parameshwara
+Karnataka,134,Koratagere,2008,Dr. G. Parameswara,Indian National Congress,49276,11557,Chandraiah
+Karnataka,135,Gubbi,2023,S R Srinivas (Vasu),Indian National Congress,60520,8541,S D Dilipkumar
+Karnataka,135,Gubbi,2018,S R Srinivas (Vasu),Janata Dal (Secular),55572,9081,G N Bettaswamy
+Karnataka,135,Gubbi,2013,S R Shrinivas (Vasu),Janata Dal (Secular),58783,7244,G.N. Bettaswamy
+Karnataka,135,Gubbi,2008,S.R. Srinivas [ Vasu ],Janata Dal (Secular),52302,14672,C.V. Mahadevaiah
+Karnataka,136,Sira,2023,T B Jayachandra,Indian National Congress,86084,29250,R Ugresh
+Karnataka,136,Sira,2018,B Sathyanarayana,Janata Dal (Secular),74338,10365,T B Jayachandra
+Karnataka,136,Sira,2013,T B Jayachandra,Indian National Congress,74089,14681,B. Sathyanarayana
+Karnataka,136,Sira,2008,T.B. Jayachandra,Indian National Congress,60793,26496,B. Sathyanarayana
+Karnataka,137,Pavagada,2023,H.V. Venkatesh,Indian National Congress,83062,10881,K.M. Thimmarayappa
+Karnataka,137,Pavagada,2018,Venkataramanappa,Indian National Congress,72974,409,K M Thimmarayappa
+Karnataka,137,Pavagada,2013,K.M. Thimmarayappa,Janata Dal (Secular),68686,4863,H.V. Venkatesh
+Karnataka,137,Pavagada,2008,Venkataramanappa,Independent,43562,13047,K.M. Thimmarayappa
+Karnataka,138,Madhugiri,2023,Kyathasandra N. Rajanna,Indian National Congress,91166,35523,M.V. Veerabhadraiah
+Karnataka,138,Madhugiri,2018,M.V. Veerabhadraiah,Janata Dal (Secular),88521,18574,Kyathasandra N. Rajanna
+Karnataka,138,Madhugiri,2013,Kyatasandra N. Rajanna,Indian National Congress,75086,14427,M.V. Veerabhadraiah
+Karnataka,138,Madhugiri,2008,Gowri Shankar D.C,Janata Dal (Secular),51971,563,Kyatasandra N. Rajanna
+Karnataka,139,Gauribidanur,2023,K.H. Puttaswamy Gowda (Khp),Independent,83837,37286,N.H. Shivashankara Reddy
+Karnataka,139,Gauribidanur,2018,N.H. Shivashankara Reddy,Indian National Congress,69000,9168,C.R. Narasimhamurthy
+Karnataka,139,Gauribidanur,2013,N H Shivashankara Reddy,Indian National Congress,50131,6075,K Jaipala Reddy
+Karnataka,139,Gauribidanur,2008,N.H. Shivashankar Reddy,Indian National Congress,39127,11168,Ravinarayana Reddy N. M.
+Karnataka,140,Bagepalli,2023,S.N. Subbareddy (Chinnakayalapalli),Indian National Congress,82128,19179,C. Muniraju
+Karnataka,140,Bagepalli,2018,S.N. Subbareddy(Chinnakay Alapalli),Indian National Congress,65710,14013,G.V. Sreeramareddy
+Karnataka,140,Bagepalli,2013,S.N Subbareddy(Chinnakayal Apalli),Independent,66227,30755,Sriramareddy G.V
+Karnataka,140,Bagepalli,2008,Sampangi N,Indian National Congress,32244,938,G.V. Srirama Reddy
+Karnataka,141,Chikkaballapur,2023,Pradeep Eshwar,Indian National Congress,86224,10642,Dr. K. Sudhakar
+Karnataka,141,Chikkaballapur,2018,Dr. K. Sudhakar,Indian National Congress,82006,30431,K.P. Bachegowda
+Karnataka,141,Chikkaballapur,2013,Dr. K Sudhakar,Indian National Congress,74914,15048,K P Bachegowda
+Karnataka,141,Chikkaballapur,2008,K P Bachche Gowda,Janata Dal (Secular),49774,23301,S.V. Ashwathanarayana Reddy
+Karnataka,142,Sidlaghatta,2023,B.N. Ravi Kumar,Janata Dal (Secular),68932,16772,Puttu Anjinappa
+Karnataka,142,Sidlaghatta,2018,V. Muniyappa,Indian National Congress,76240,9709,B.N. Ravikumar
+Karnataka,142,Sidlaghatta,2013,M. Rajanna,Janata Dal (Secular),77931,15479,V. Muniyappa
+Karnataka,142,Sidlaghatta,2008,V Muniyappa,Indian National Congress,65939,6502,M Rajanna
+Karnataka,143,Chintamani,2023,Dr. M.C. Sudhakar,Indian National Congress,97324,29052,J.K. Krishna Reddy
+Karnataka,143,Chintamani,2018,J K Krishna Reddy,Janata Dal (Secular),87753,5240,Dr.M.C Sudhakar T Farm
+Karnataka,143,Chintamani,2013,J.K. Krishnareddy,Janata Dal (Secular),68950,1696,Dr. M.C. Sudhakar
+Karnataka,143,Chintamani,2008,M C Sudhakar,Indian National Congress,58103,1246,K M Krishna Reddy
+Karnataka,144,Srinivaspur,2023,G.K. Venkatashivareddy,Janata Dal (Secular),95463,10443,K.R. Ramesh Kumar
+Karnataka,144,Srinivaspur,2018,K R Ramesh Kumar,Indian National Congress,93571,10552,G K Venkatashivareddy
+Karnataka,144,Srinivaspur,2013,K.R. Rameshkumar,Indian National Congress,83426,3893,G.K. Venkatashivareddy
+Karnataka,144,Srinivaspur,2008,G.K. Venkata Shiva Reddy,Janata Dal (Secular),70282,3669,K.R. Ramesh Kumar
+Karnataka,145,Mulbagal,2023,Samruddhi V. Manjunath,Janata Dal (Secular),94254,26268,V. Adinarayana
+Karnataka,145,Mulbagal,2018,H. Nagesh,Independent,74213,6715,Samruddhi Manjunath
+Karnataka,145,Mulbagal,2013,G. Manjunatha,Independent,73146,33734,N. Munianjappa
+Karnataka,145,Mulbagal,2008,Amaresh,Indian National Congress,31280,1828,N. Munianjappa
+Karnataka,146,Kolar Gold Field,2023,Roopa Kala. M,Indian National Congress,81569,50467,Ashwini Sampangi
+Karnataka,146,Kolar Gold Field,2018,Roopakala.M,Indian National Congress,71151,40827,Ashwini Sampangi
+Karnataka,146,Kolar Gold Field,2013,Ramakka .Y,Bharatiya Janata Party,55014,26022,M. Backthavachalam
+Karnataka,146,Kolar Gold Field,2008,Y. Sampangi,Bharatiya Janata Party,29643,3320,S. Rajendiran
+Karnataka,147,Bangarapet,2023,S.N. Narayanaswamy. K.M,Indian National Congress,77292,4711,M. Mallesh Babu
+Karnataka,147,Bangarapet,2018,S.N. Narayanaswamy K.M,Indian National Congress,71171,21871,M. Mallesh Babu
+Karnataka,147,Bangarapet,2013,S.N. Narayanaswamy.K.M,Indian National Congress,71570,28377,Em Narayanaswamy
+Karnataka,147,Bangarapet,2008,Narayanaswamy M.,Indian National Congress,49556,7505,Venkatamuniyappa B.P.
+Karnataka,148,Kolar,2023,Kothur.G. Manjunatha,Indian National Congress,83990,30761,C.M.R. Srinath
+Karnataka,148,Kolar,2018,K. Srinivasa Gowda,Janata Dal (Secular),82788,44251,Syed Zameer Pasha
+Karnataka,148,Kolar,2013,R. Vathur Prakash,Independent,62957,12591,K. Srinivasa Gowda
+Karnataka,148,Kolar,2008,R. Varthur Prakash,Independent,66446,21029,K. Srinivasagowda
+Karnataka,149,Malur,2023,K.Y. Nanjegowda,Indian National Congress,50955,248,K.S. Manjunathagowda
+Karnataka,149,Malur,2018,K.Y. Nanjegowda,Indian National Congress,75677,17915,K.S. Manjunath Gowda
+Karnataka,149,Malur,2013,K.S. Manjunathgowda,Janata Dal (Secular),57645,18769,Krisshnaiah Setty Es. En. Maluru
+Karnataka,149,Malur,2008,Es. En. Krishnaiah Shetty,Bharatiya Janata Party,78280,52401,R. Prabhakar
+Karnataka,150,Yelahanka,2023,S R Vishwanath,Bharatiya Janata Party,141538,64110,Keshava Rajanna B
+Karnataka,150,Yelahanka,2018,S.R. Vishwanath,Bharatiya Janata Party,120110,42503,A M Hanumanthegowda
+Karnataka,150,Yelahanka,2013,S.R. Vishwanath,Bharatiya Janata Party,75507,18397,B. Chandrappa
+Karnataka,150,Yelahanka,2008,S.R. Vishwanath,Bharatiya Janata Party,60975,16022,B. Chandrappa
+Karnataka,151,K. R. Pura,2023,B. A. Basavaraja,Bharatiya Janata Party,139925,24301,D K Mohan
+Karnataka,151,K. R. Pura,2018,B.A. Basavaraja,Indian National Congress,135404,32729,N.S. Nandiesha Reddy
+Karnataka,151,K. R. Pura,2013,B.A. Basavaraja,Indian National Congress,106299,24001,N.S. Nandiesha Reddy
+Karnataka,151,K. R. Pura,2008,N.S. Nandiesha Reddy,Bharatiya Janata Party,66741,9770,A. Krishnappa
+Karnataka,152,Byatarayanapura,2023,Krishna Byregowda,Indian National Congress,160182,38204,Thammesh Gowda H C
+Karnataka,152,Byatarayanapura,2018,Krishna Byregowda,Indian National Congress,114964,5671,A Ravi
+Karnataka,152,Byatarayanapura,2013,Krishna Byre Gowda,Indian National Congress,96125,32400,A. Ravi
+Karnataka,152,Byatarayanapura,2008,Krishna Byregowda,Indian National Congress,60979,9352,A Ravi
+Karnataka,153,Yeshvanthapura,2023,S.T. Somashekar,Bharatiya Janata Party,169149,15118,T.N. Javarayi Gowda
+Karnataka,153,Yeshvanthapura,2018,S.T Somashekhar,Indian National Congress,115273,10711,T N Javarayi Gowda
+Karnataka,153,Yeshvanthapura,2013,S.T. Somashekar,Indian National Congress,120380,29100,T.N. Javarayi Gowda
+Karnataka,153,Yeshvanthapura,2008,Shobha Karandlaje,Bharatiya Janata Party,57643,1082,S.T. Somashekar
+Karnataka,154,Rajarajeshwarinagar,2023,Munirathna,Bharatiya Janata Party,127980,11842,Kusuma .H
+Karnataka,154,Rajarajeshwarinagar,2018,Munirathna,Indian National Congress,108065,25492,Muniraju Gowda P M
+Karnataka,154,Rajarajeshwarinagar,2013,Munirathna,Indian National Congress,71064,18813,K.L.R. Thimmananjaiah
+Karnataka,154,Rajarajeshwarinagar,2008,M. Srinivas,Bharatiya Janata Party,60187,19592,P.N. Krishnamurthy
+Karnataka,155,Dasarahalli,2023,S. Muniraju,Bharatiya Janata Party,91289,9194,R. Manjunatha
+Karnataka,155,Dasarahalli,2018,R. Manjunatha,Janata Dal (Secular),94044,10675,S Muniraju
+Karnataka,155,Dasarahalli,2013,S Muniraju,Bharatiya Janata Party,57562,10828,B L Shankar
+Karnataka,155,Dasarahalli,2008,S. Muniraju,Bharatiya Janata Party,59004,22155,K.C. Ashoka
+Karnataka,156,Mahalakshmi Layout,2023,K. Gopalaiah,Bharatiya Janata Party,96424,51165,Keshavamurthy S
+Karnataka,156,Mahalakshmi Layout,2018,K. Gopalaiah,Janata Dal (Secular),88218,41100,N.L. Narendra Babu
+Karnataka,156,Mahalakshmi Layout,2013,Gopalaiah .K.,Janata Dal (Secular),66127,15370,N.L. Narendrababu
+Karnataka,156,Mahalakshmi Layout,2008,N.L. Narendra Babu,Indian National Congress,42652,3225,R.V. Hareesh
+Karnataka,157,Malleshwaram,2023,Dr Ashwath Narayan C N,Bharatiya Janata Party,80606,41302,Anoop Iyengar
+Karnataka,157,Malleshwaram,2018,Dr. Ashwath Narayan.C.N.,Bharatiya Janata Party,83130,54000,Kengal Shreepadharenu
+Karnataka,157,Malleshwaram,2013,Dr. Ashwath Narayan C. N.,Bharatiya Janata Party,57609,21066,B. K. Shivaram.
+Karnataka,157,Malleshwaram,2008,Dr. Aswath Narayan C.N.,Bharatiya Janata Party,53794,8183,M.R. Seetharam
+Karnataka,158,Hebbal,2023,Suresha B S,Indian National Congress,91838,30754,Jagdeesha Katta K S
+Karnataka,158,Hebbal,2018,Suresh B S,Indian National Congress,74453,21140,Y A Narayanaswamy
+Karnataka,158,Hebbal,2013,R. Jagadeesh Kumar,Bharatiya Janata Party,38162,5136,C.K. Abdul Rahman Sharief
+Karnataka,158,Hebbal,2008,Katta Subramanya Naidu,Bharatiya Janata Party,46715,4952,H.M. Revanna
+Karnataka,159,Pulakeshinagar,2023,A C Srinivasa,Indian National Congress,87316,62210,Akanda Srinivasa Murthy R
+Karnataka,159,Pulakeshinagar,2018,R. Akhanda Srinivasamurthy,Indian National Congress,97574,81626,B. Prasannakumar
+Karnataka,159,Pulakeshinagar,2013,Akhanda Srinivas Murthy.R,Janata Dal (Secular),48995,10199,B. Prasanna Kumar
+Karnataka,159,Pulakeshinagar,2008,B. Prasanna Kumar,Indian National Congress,39577,17669,R. Srinivasa Murthy
+Karnataka,160,Sarvagnanagar,2023,Kelachandra Joseph George,Indian National Congress,118783,55768,Padmanabha Reddy
+Karnataka,160,Sarvagnanagar,2018,K.J George,Indian National Congress,109955,53304,M.N. Reddy
+Karnataka,160,Sarvagnanagar,2013,K.J. George,Indian National Congress,69673,22853,Padmanabha Reddy
+Karnataka,160,Sarvagnanagar,2008,K.J. George,Indian National Congress,45488,22608,R. Shankar
+Karnataka,161,C. V. Raman Nagar,2023,S. Raghu,Bharatiya Janata Party,69228,16395,Anand Kumar. S
+Karnataka,161,C. V. Raman Nagar,2018,S. Raghu,Bharatiya Janata Party,58887,12227,R. Sampath Raj
+Karnataka,161,C. V. Raman Nagar,2013,S. Raghu,Bharatiya Janata Party,53364,8419,P. Ramesh
+Karnataka,161,C. V. Raman Nagar,2008,S. Raghu,Bharatiya Janata Party,47369,16655,K.C Vijayakumar
+Karnataka,162,Shivajinagar,2023,Rizwan Arshad,Indian National Congress,64913,23194,Chandra.N.
+Karnataka,162,Shivajinagar,2018,R Roshan Baig,Indian National Congress,59742,15040,Katta Subramanya Naidu
+Karnataka,162,Shivajinagar,2013,R. Roshan Baig,Indian National Congress,49649,20855,Nirmal Surana
+Karnataka,162,Shivajinagar,2008,R. Rhoshan Baig,Indian National Congress,43013,10396,Nirmal Surana
+Karnataka,163,Shanti Nagar,2023,N. A. Haris,Indian National Congress,61030,7125,K Shivakumar
+Karnataka,163,Shanti Nagar,2018,N A Haris,Indian National Congress,60009,18205,K Vasudevamurthy
+Karnataka,163,Shanti Nagar,2013,N.A. Haris,Indian National Congress,54342,20187,K. Vasudeva Murthy
+Karnataka,163,Shanti Nagar,2008,N.A Haris,Indian National Congress,42423,13797,D.U Mallikarjuna
+Karnataka,164,Gandhi Nagar,2023,Dinesh Gundu Rao,Indian National Congress,54118,105,Sapthagiri Gowda A R
+Karnataka,164,Gandhi Nagar,2018,Dinesh Gundu Rao,Indian National Congress,47354,10070,A.R. Sapthagiri Gowda
+Karnataka,164,Gandhi Nagar,2013,Dinesh Gundu Rao,Indian National Congress,54968,22607,P C Mohan
+Karnataka,164,Gandhi Nagar,2008,Dinesh Gundu Rao,Indian National Congress,41188,6946,P.C. Mohan
+Karnataka,165,Rajaji Nagar,2023,S. Suresh Kumar,Bharatiya Janata Party,58624,8060,Puttanna
+Karnataka,165,Rajaji Nagar,2018,S Suresh Kumar,Bharatiya Janata Party,56271,9453,G Padmavathi
+Karnataka,165,Rajaji Nagar,2013,S. Suresh Kumar,Bharatiya Janata Party,39291,14767,R. Manjula Naidu
+Karnataka,165,Rajaji Nagar,2008,Suresh Kumar S.,Bharatiya Janata Party,49655,14660,Padmavathi G.
+Karnataka,166,Govindraj Nagar,2023,Priyakrishna,Indian National Congress,82134,12516,K. Umesh Shetty
+Karnataka,166,Govindraj Nagar,2018,V Somanna,Bharatiya Janata Party,79135,11375,Priyakrishna
+Karnataka,166,Govindraj Nagar,2013,Priyakrishna,Indian National Congress,72654,42460,H. Ravindra
+Karnataka,166,Govindraj Nagar,2008,V. Somanna,Indian National Congress,53297,24362,R. Ravindra
+Karnataka,167,Vijay Nagar,2023,M. Krishnappa,Indian National Congress,80157,7324,H Ravindra
+Karnataka,167,Vijay Nagar,2018,M. Krishnappa,Indian National Congress,73353,2775,H. Ravindra
+Karnataka,167,Vijay Nagar,2013,M. Krishnappa,Indian National Congress,76891,32642,V. Somanna
+Karnataka,167,Vijay Nagar,2008,M. Krishnappa,Indian National Congress,70457,38625,Pramila Nesargi
+Karnataka,168,Chamrajpet,2023,B.Z. Zameer Ahmed Khan,Indian National Congress,77631,53953,Bhaskar Rao
+Karnataka,168,Chamrajpet,2018,B.Z. Zameer Ahmed Khan,Indian National Congress,65339,33137,M Lakshminarayana
+Karnataka,168,Chamrajpet,2013,B.Z. Zameer Ahmed Khan,Janata Dal (Secular),56339,30162,G.A. Bava
+Karnataka,168,Chamrajpet,2008,B.Z. Zameer Ahmed Khan,Janata Dal (Secular),43004,19590,V.S. Shama Sundar
+Karnataka,169,Chickpet,2023,Uday B. Garudachar,Bharatiya Janata Party,57299,12113,R. V. Devraj
+Karnataka,169,Chickpet,2018,Uday B. Garudachar,Bharatiya Janata Party,57312,7934,R.V. Devraj
+Karnataka,169,Chickpet,2013,R.V. Devraj,Indian National Congress,44714,13059,Uday.B. Garudachar
+Karnataka,169,Chickpet,2008,Dr. Hemachandra Sagar,Bharatiya Janata Party,40252,7281,R.V. Devaraj
+Karnataka,170,Basavanagudi,2023,Ravi Subramanya L.A.,Bharatiya Janata Party,78854,54978,U.B. Venkatesh
+Karnataka,170,Basavanagudi,2018,Ravisubramanya.L.A,Bharatiya Janata Party,76018,38009,K. Bagegowda
+Karnataka,170,Basavanagudi,2013,Ravi Subramanya.L.A.,Bharatiya Janata Party,43876,19713,K. Bagegowda
+Karnataka,170,Basavanagudi,2008,Ravisubramanya L.A,Bharatiya Janata Party,50294,13200,K. Chandrashekar
+Karnataka,171,Padmanaba Nagar,2023,R. Ashoka,Bharatiya Janata Party,98750,55175,V. Raghunatha Naidu
+Karnataka,171,Padmanaba Nagar,2018,R Ashoka,Bharatiya Janata Party,77868,32166,V K Gopal
+Karnataka,171,Padmanaba Nagar,2013,R Ashoka,Bharatiya Janata Party,53680,20123,L.S. Chethan Gowda
+Karnataka,171,Padmanaba Nagar,2008,R. Ashoka,Bharatiya Janata Party,61561,31276,M.V. Prasad Babu (Kabbadi Babu)
+Karnataka,172,B. T. M Layout,2023,Ramalinga Reddy,Indian National Congress,68557,9222,K.R. Sridhara
+Karnataka,172,B. T. M Layout,2018,Ramalinga Reddy,Indian National Congress,67085,20478,Lallesh Reddy
+Karnataka,172,B. T. M Layout,2013,Ramalingareddy,Indian National Congress,69712,49048,N. Sudhakar
+Karnataka,172,B. T. M Layout,2008,Ramalinga Reddy,Indian National Congress,46811,1857,G. Prasad Reddy
+Karnataka,173,Jayanagar,2023,C K Ramamurthy,Bharatiya Janata Party,57797,16,Sowmya Reddy
+Karnataka,173,Jayanagar,2013,B.N. Vijayakumar,Bharatiya Janata Party,43990,12312,M.C. Venugopal
+Karnataka,173,Jayanagar,2008,B.N. Vijaya Kumar,Bharatiya Janata Party,43164,22594,M. Suresh
+Karnataka,174,Mahadevapura,2023,Manjula S,Bharatiya Janata Party,181731,44501,H Nagesh
+Karnataka,174,Mahadevapura,2018,Aravind Limbavali,Bharatiya Janata Party,141682,17784,A C Srinivasa
+Karnataka,174,Mahadevapura,2013,Arvind Limbavali,Bharatiya Janata Party,110244,6149,A.C. Srinivas
+Karnataka,174,Mahadevapura,2008,Aravind Limbavali,Bharatiya Janata Party,76376,13358,B. Shivanna
+Karnataka,175,Bommanahalli,2023,Sathish Reddy .M,Bharatiya Janata Party,113574,24215,Umapathy Srinivasa Gowda
+Karnataka,175,Bommanahalli,2018,Sathish Reddy M,Bharatiya Janata Party,111863,47162,Sushma Rajagopala Reddy
+Karnataka,175,Bommanahalli,2013,Sathish Reddy.M,Bharatiya Janata Party,86552,25852,Nagabhushana.C
+Karnataka,175,Bommanahalli,2008,Satish Reddy.M,Bharatiya Janata Party,62993,13640,Kupendra Reddy.D
+Karnataka,176,Bangalore South,2023,M Krishnappa,Bharatiya Janata Party,196220,49699,R K Ramesh
+Karnataka,176,Bangalore South,2018,M Krishnappa,Bharatiya Janata Party,152427,30359,R K Ramesh
+Karnataka,176,Bangalore South,2013,M. Krishnappa,Bharatiya Janata Party,102207,30162,R. Prabhakara Reddy
+Karnataka,176,Bangalore South,2008,M Krishnappa,Bharatiya Janata Party,71114,34135,Sadananda M
+Karnataka,177,Anekal,2023,B. Shivanna,Indian National Congress,134797,31325,Srinivas. C. Hullahalli
+Karnataka,177,Anekal,2018,B. Shivanna,Indian National Congress,113894,8627,A. Narayanaswamy
+Karnataka,177,Anekal,2013,Shivanna B.,Indian National Congress,105464,40182,A. Narayanaswamy
+Karnataka,177,Anekal,2008,A Narayanaswamy,Bharatiya Janata Party,62455,9862,B Gopal
+Karnataka,178,Hosakote,2023,Sharath Kumar Bachegowda,Indian National Congress,107220,5075,N Nagaraju
+Karnataka,178,Hosakote,2018,N Nagaraju (M.T.B),Indian National Congress,98824,7597,Sharath Kumar Bachegowda
+Karnataka,178,Hosakote,2013,M.T.B. Nagaraj,Indian National Congress,85238,7139,B N Bachegowda
+Karnataka,178,Hosakote,2008,B.N. Bachhe Gowda,Bharatiya Janata Party,71069,3878,M.T.B. Nagaraju
+Karnataka,179,Devanahalli,2023,K.H. Muniyappa,Indian National Congress,73058,4631,Nisarga Narayanaswamy L.N
+Karnataka,179,Devanahalli,2018,Narayanaswamy L N,Janata Dal (Secular),86966,17010,Venkataswamy
+Karnataka,179,Devanahalli,2013,Pilla Munishamappa,Janata Dal (Secular),70323,1942,Venkataswamy
+Karnataka,179,Devanahalli,2008,Venkataswamy,Indian National Congress,57181,6622,G. Chandranna
+Karnataka,180,Doddaballapur,2023,Dheeraj Muniraj,Bharatiya Janata Party,85144,31753,T. Venkataramanaiah (Appakaranahalli T. Venkatesh)
+Karnataka,180,Doddaballapur,2018,T Venkataramanaiah,Indian National Congress,73225,9945,B Munegowda
+Karnataka,180,Doddaballapur,2013,T. Venkataramanaiah (Appakaranahalli T. Venkatesh),Indian National Congress,38877,1447,B Munegowda
+Karnataka,180,Doddaballapur,2008,J. Narasimhaswamy,Indian National Congress,51724,3754,C. Channigappa
+Karnataka,181,Nelamangala,2023,N. Srinivas,Indian National Congress,84229,31978,Dr. K. Srinivasamurthy
+Karnataka,181,Nelamangala,2018,Dr. K . Sreenivasamurthy,Janata Dal (Secular),69277,24321,R Narayanaswamy
+Karnataka,181,Nelamangala,2013,Dr K Srinivasamurthy,Janata Dal (Secular),60492,15103,Anjanamurthy
+Karnataka,181,Nelamangala,2008,M.V. Nagaraju,Bharatiya Janata Party,37892,2151,Anjanamurthy
+Karnataka,182,Magadi,2023,H. C. Balakrishna,Indian National Congress,94650,11839,A. Manjunath.
+Karnataka,182,Magadi,2018,A. Manjunath,Janata Dal (Secular),119492,51425,H.C. Balakrishna
+Karnataka,182,Magadi,2013,H.C. Balakrishna,Janata Dal (Secular),74821,14359,A. Manjunath
+Karnataka,182,Magadi,2008,H C Balakrishna,Janata Dal (Secular),75991,24919,P. Nagaraju
+Karnataka,183,Ramanagaram,2023,H. A. Iqbal Hussain,Indian National Congress,87690,10715,Nikhil Kumaraswamy
+Karnataka,183,Ramanagaram,2018,H.D. Kumaraswamy,Janata Dal (Secular),92626,22636,Iqbal Hussain.H.A
+Karnataka,183,Ramanagaram,2013,H D Kumara Swamy,Janata Dal (Secular),83447,25398,Maridevaru
+Karnataka,183,Ramanagaram,2008,H D Kumara Swamy,Janata Dal (Secular),71700,47260,M Rudresha
+Karnataka,184,Kanakapura,2023,D K Shivakumar,Indian National Congress,143023,122392,B Nagaraju
+Karnataka,184,Kanakapura,2018,D K Shivakumar,Indian National Congress,127552,79909,Narayana Gowda
+Karnataka,184,Kanakapura,2013,D.K. Shivakumar,Indian National Congress,100007,31424,P.G.R Sindhia
+Karnataka,184,Kanakapura,2008,D.K. Shivakumar,Indian National Congress,68096,7179,D.M. Vishwanath
+Karnataka,185,Channapatna,2024,C. P. Yogeshwar,Indian National Congress (by-election),,,
+Karnataka,185,Channapatna,2023,H.D. Kumaraswamy,Janata Dal (Secular),96592,15915,C.P. Yogeshwara
+Karnataka,185,Channapatna,2018,H D Kumara Swamy,Janata Dal (Secular),87995,21530,C P Yogeeshwara
+Karnataka,185,Channapatna,2013,C P Yogeshwara,Samajwadi Party,80099,6464,Anitha Kumaraswamy
+Karnataka,185,Channapatna,2008,C.P. Yogeshwara,Indian National Congress,69356,4930,M C Ashwath
+Karnataka,186,Malavalli,2023,P.M. Narendraswamy,Indian National Congress,106498,46846,Dr|| K. Annadani
+Karnataka,186,Malavalli,2018,Dr.K. Annadani,Janata Dal (Secular),103038,26760,P.M. Narendraswamy
+Karnataka,186,Malavalli,2013,P.M. Narendra Swamy,Indian National Congress,61869,538,Dr||.K. Annadani
+Karnataka,186,Malavalli,2008,P M Narendraswamy,Independent,45288,11919,Dr. K Annadani
+Karnataka,187,Maddur,2023,Udaya.K.M,Indian National Congress,87019,24113,D.C. Thammanna
+Karnataka,187,Maddur,2018,D.C. Thammanna,Janata Dal (Secular),109239,54030,Madhu G Madegowda
+Karnataka,187,Maddur,2013,D.C. Thammanna,Janata Dal (Secular),80926,31958,Madhu G. Madegowda
+Karnataka,187,Maddur,2008,M.S. Siddaraju,Janata Dal (Secular),49954,7590,D.C. Thammanna
+Karnataka,188,Melukote,2023,Dharshan Puttannaiah,Sarvodaya Karnataka Paksha,91151,10862,C. S. Puttaraju
+Karnataka,188,Melukote,2018,C S Puttaraju,Janata Dal (Secular),96003,22224,Darshan Puttannaiah
+Karnataka,188,Melukote,2013,K.S. Puttannaiah,Sarvodaya Karnataka Paksha,80041,9848,C.S. Puttaraju
+Karnataka,188,Melukote,2008,C S Puttaraju,Janata Dal (Secular),66626,11945,K S Puttannaiah
+Karnataka,189,Mandya,2023,Ravikumar Gowda (Ganiga),Indian National Congress,61411,2019,B.R. Ramachandra
+Karnataka,189,Mandya,2018,M Srinivas,Janata Dal (Secular),69421,21608,P Ravikumar
+Karnataka,189,Mandya,2013,M.H. Ambareesh,Indian National Congress,90329,42937,M. Srinivas
+Karnataka,189,Mandya,2008,M. Srinivas,Janata Dal (Secular),47265,10529,Vidya Nagendra
+Karnataka,190,Srirangapatna,2023,A.B. Ramesha Bandisiddegowda,Indian National Congress,72817,11137,Ravindra Srikantaiah
+Karnataka,190,Srirangapatna,2018,Ravindra Srikantaiah,Janata Dal (Secular),101307,43688,A.B. Ramesha Bandisiddegowda
+Karnataka,190,Srirangapatna,2013,A.B. Ramesha Bandisiddegowda,Janata Dal (Secular),55204,13624,Ravindra Srikantaiah
+Karnataka,190,Srirangapatna,2008,A.B. Ramesha Bandisiddegowda,Janata Dal (Secular),52234,5160,Ambaresh @ Amarnath
+Karnataka,191,Nagamangala,2023,N. Chaluvarayaswamy,Indian National Congress,90634,4414,Sureshgowdaa
+Karnataka,191,Nagamangala,2018,Suresh Gowdaa,Janata Dal (Secular),112396,47667,N Chaluvarayaswamy
+Karnataka,191,Nagamangala,2013,N. Chaluvarayaswamy (Swamy Gowda),Janata Dal (Secular),89203,20363,Suresh Gowdaa
+Karnataka,191,Nagamangala,2008,Suresh Gowda,Indian National Congress,69259,5493,N. Chaluvarayaswamy (Swamy Gowda)
+Karnataka,192,Krishnarajpet,2023,H.T. Manju,Janata Dal (Secular),80646,22344,B.L. Devaraja
+Karnataka,192,Krishnarajpet,2018,Narayanagowda,Janata Dal (Secular),88016,17119,K B Chandrashekar
+Karnataka,192,Krishnarajpet,2013,Narayanagowda,Janata Dal (Secular),56784,9243,K B Chandrashekar
+Karnataka,192,Krishnarajpet,2008,K B Chandrashekar,Indian National Congress,48556,3056,Krishna
+Karnataka,193,Shravanabelagola,2023,C.N. Balakrishna,Janata Dal (Secular),85668,6645,M.A. Gopalaswamy
+Karnataka,193,Shravanabelagola,2018,C N Balakrishna,Janata Dal (Secular),105516,53012,C S Puttegowda
+Karnataka,193,Shravanabelagola,2013,C.N. Balakrishna,Janata Dal (Secular),87185,24142,C.S. Puttegowda
+Karnataka,193,Shravanabelagola,2008,C. S. Putte Gowda,Janata Dal (Secular),65726,9446,H. C. Shrikantaiah alias Annaiah
+Karnataka,194,Arsikere,2023,K.M. Shivalinge Gowda,Indian National Congress,98375,20177,N.R. Santhosh
+Karnataka,194,Arsikere,2018,K.M Shivalinge Gowda,Janata Dal (Secular),93986,43689,G.B. Shashidhara
+Karnataka,194,Arsikere,2013,K.M. Shivalinge Gowda,Janata Dal (Secular),76579,29631,B. Shivaramu
+Karnataka,194,Arsikere,2008,K. M. Shivalingegowda,Janata Dal (Secular),74025,34226,G. V. Siddappa
+Karnataka,195,Belur,2023,H.K. Suresh (Hullalli Suresh),Bharatiya Janata Party,63571,7736,B. Shivaramu
+Karnataka,195,Belur,2018,Lingesha. K.S.,Janata Dal (Secular),64268,19690,H.K. Suresh
+Karnataka,195,Belur,2013,Y.N Rudresha Gowda,Indian National Congress,48802,7529,K.S. Lingesha
+Karnataka,195,Belur,2008,Rudresh Gowda. Y. N,Indian National Congress,46451,17821,Shivarudrappa. B.
+Karnataka,196,Hassan,2023,Swaroop Prakash,Janata Dal (Secular),85176,7854,Preetham J. Gowda
+Karnataka,196,Hassan,2018,Preetham J Gowda,Bharatiya Janata Party,63348,13006,H S Prakash
+Karnataka,196,Hassan,2013,H.S. Prakash,Janata Dal (Secular),61306,4196,H.K. Mahesh
+Karnataka,196,Hassan,2008,H. S. Prakash,Janata Dal (Secular),52266,16804,B. Shivaramu
+Karnataka,197,Holenarasipur,2023,H.D. Revanna,Janata Dal (Secular),88103,3152,Shreyas M Patel
+Karnataka,197,Holenarasipur,2018,H D Revanna,Janata Dal (Secular),108541,43832,Manjegowda B P
+Karnataka,197,Holenarasipur,2013,H.D Revanna,Janata Dal (Secular),92713,30058,S.G. Anupama
+Karnataka,197,Holenarasipur,2008,H. D. Revanna,Janata Dal (Secular),77448,27606,Anupama. S. G
+Karnataka,198,Arkalgud,2023,A. Manju,Janata Dal (Secular),74844,19898,M.T. Krishnegowda
+Karnataka,198,Arkalgud,2018,A. T. Ramaswamy,Janata Dal (Secular),85064,10653,Manju .A
+Karnataka,198,Arkalgud,2013,Manju A,Indian National Congress,61369,8794,A.T Ramaswamy
+Karnataka,198,Arkalgud,2008,Manju. A,Indian National Congress,68257,9040,A. T. Ramaswamy
+Karnataka,199,Sakleshpur,2023,Cement Manju,Bharatiya Janata Party,58604,2056,Kumaraswamy H.K
+Karnataka,199,Sakleshpur,2018,H K Kumaraswamy,Janata Dal (Secular),62262,4942,Somashekar Jayaraj
+Karnataka,199,Sakleshpur,2013,Kumaraswamy H.K.,Janata Dal (Secular),63602,33069,D. Mallesh
+Karnataka,199,Sakleshpur,2008,H. K. Kumaraswamy,Janata Dal (Secular),49768,13295,Nirvanaiah
+Karnataka,200,Belthangady,2023,Harish Poonja,Bharatiya Janata Party,101004,18216,Rakshith Shivaram
+Karnataka,200,Belthangady,2018,Harish Poonja,Bharatiya Janata Party,98417,22974,K. Vasantha Bangera
+Karnataka,200,Belthangady,2013,K. Vasantha Bangera,Indian National Congress,74530,15741,Ranjan G. Gowda
+Karnataka,200,Belthangady,2008,K. Vasantha Bangera,Indian National Congress,59528,16103,K. Prabhakara Bangera
+Karnataka,201,Moodabidri,2023,Umanatha Kotian,Bharatiya Janata Party,86925,22468,Mithun M Rai
+Karnataka,201,Moodabidri,2018,Umanatha. A. Kotian,Bharatiya Janata Party,87444,29799,K. Abhayachandra
+Karnataka,201,Moodabidri,2013,K Abhayachandra,Indian National Congress,53180,4550,Umanatha Kotian
+Karnataka,201,Moodabidri,2008,K. Abhayachandra,Indian National Congress,44744,9903,K.P. Jagadish Adhikari
+Karnataka,202,Mangalore City North,2023,Bharath Shetty. Y.,Bharatiya Janata Party,103531,32922,Inayath Ali
+Karnataka,202,Mangalore City North,2018,Dr. Bharath Shetty. Y,Bharatiya Janata Party,98648,26648,B.A. Mohiuddin Bava
+Karnataka,202,Mangalore City North,2013,B.A. Mohiuddin Bava,Indian National Congress,69897,5373,Krishna.J. Palemar
+Karnataka,202,Mangalore City North,2008,J. Krishna Palemar,Bharatiya Janata Party,70057,14426,B.A. Mohiuddin Bava
+Karnataka,203,Mangalore City South,2023,D. Vedavyasa Kamath,Bharatiya Janata Party,91437,23962,J.R. Lobo
+Karnataka,203,Mangalore City South,2018,D. Vedavyasa Kamath,Bharatiya Janata Party,86545,16075,J. R. Lobo
+Karnataka,203,Mangalore City South,2013,J.R. Lobo,Indian National Congress,67829,12275,N. Yogish Bhat
+Karnataka,203,Mangalore City South,2008,N. Yogish Bhat,Bharatiya Janata Party,60133,8760,Ivan D'Souza
+Karnataka,204,Mangalore,2023,U.T. Khader Fareed,Indian National Congress,83219,22790,Sathish Kumpala
+Karnataka,204,Mangalore,2018,U.T. Abdul Khader,Indian National Congress,80813,19739,Santhosh Kumar Rai Boliyaru
+Karnataka,204,Mangalore,2013,U T Khader,Indian National Congress,69450,29111,Chandrahas Ullal
+Karnataka,204,Mangalore,2008,U.T. Khadar,Indian National Congress,50718,7049,K. Padmanabha Kottary
+Karnataka,205,Bantval,2023,Rajesh Naik U,Bharatiya Janata Party,93324,8282,B. Ramanath Rai
+Karnataka,205,Bantval,2018,Rajesh Naik U.,Bharatiya Janata Party,97802,15971,B Ramanatha Rai
+Karnataka,205,Bantval,2013,B. Ramanatha Rai,Indian National Congress,81665,17850,Rajesh Naik Ulipady
+Karnataka,205,Bantval,2008,B. Ramanatha Rai,Indian National Congress,61560,1251,Nagaraj Shetty B
+Karnataka,206,Puttur,2023,Ashok Kumar Rai,Indian National Congress,66607,4149,Arun Kumar Puthila
+Karnataka,206,Puttur,2018,Sanjeeva Matandoor,Bharatiya Janata Party,90073,19477,Shakunthala.T. Shetty
+Karnataka,206,Puttur,2013,Shakuntala T Shetty,Indian National Congress,66345,4289,Sanjeeva Matandoor
+Karnataka,206,Puttur,2008,Mallika Prasada,Bharatiya Janata Party,46605,1425,Bondala Jagannatha Shetty
+Karnataka,207,Sullia,2023,Bhagirathi Murulya,Bharatiya Janata Party,93911,30874,G. Krishnappa Ramakunja.
+Karnataka,207,Sullia,2018,Angara.S,Bharatiya Janata Party,95205,26068,Dr.B. Raghu
+Karnataka,207,Sullia,2013,Angara. S,Bharatiya Janata Party,65913,1373,Dr. B. Raghu
+Karnataka,207,Sullia,2008,Angara S,Bharatiya Janata Party,61144,4322,Dr. B. Raghu
+Karnataka,208,Madikeri,2023,Dr. Mantar Gowda,Indian National Congress,84879,4402,Appachu Ranjan M. P
+Karnataka,208,Madikeri,2018,Appachu Ranjan M P,Bharatiya Janata Party,70631,16015,B A Jivijaya
+Karnataka,208,Madikeri,2013,Appachu (Ranjan) M.P,Bharatiya Janata Party,56696,4629,B.A. Jivijaya
+Karnataka,208,Madikeri,2008,Appachu (Ranjan),Bharatiya Janata Party,60084,6585,B.A. Jeevijaya
+Karnataka,209,Virajpet,2023,A.S. Ponnanna,Indian National Congress,83791,4291,K.G. Bopaiah
+Karnataka,209,Virajpet,2018,K G Bopaiah,Bharatiya Janata Party,77944,13353,Arun Machaiah C S
+Karnataka,209,Virajpet,2013,K.G. Bopaiah,Bharatiya Janata Party,67250,3414,Biddatanda.T. Pradeep
+Karnataka,209,Virajpet,2008,Bopaiah. K.G.,Bharatiya Janata Party,48605,15073,Veena Achaiah
+Karnataka,210,Piriyapatna,2023,K. Venkatesh,Indian National Congress,85944,19675,K. Mahadeva
+Karnataka,210,Piriyapatna,2018,K. Mahadeva,Janata Dal (Secular),77770,7493,K. Venkatesh
+Karnataka,210,Piriyapatna,2013,K. Venkatesh,Indian National Congress,62045,2088,K. Mahadev
+Karnataka,210,Piriyapatna,2008,K. Venkatesh,Indian National Congress,38453,879,K. Mahadeva
+Karnataka,211,Krishnarajanagara,2023,Ravishankar.D.,Indian National Congress,104502,25639,Sa. Ra. Mahesh.
+Karnataka,211,Krishnarajanagara,2018,Sa. Ra. Mahesh,Janata Dal (Secular),85011,1779,D. Ravishankar
+Karnataka,211,Krishnarajanagara,2013,Sa. Ra. Mahesh,Janata Dal (Secular),81457,15052,Doddaswamegowda
+Karnataka,211,Krishnarajanagara,2008,S.R Mahesh,Janata Dal (Secular),77322,20548,Adaguru. H. Vishwanath
+Karnataka,212,Hunsur,2023,G.D. Harish Gowda,Janata Dal (Secular),94665,2411,H.P. Manjunath
+Karnataka,212,Hunsur,2018,Adaguru H Vishwanath,Janata Dal (Secular),91667,8575,H P Manjunath
+Karnataka,212,Hunsur,2013,H.P. Manjunath,Indian National Congress,83930,40207,Kumaraswamy
+Karnataka,212,Hunsur,2008,H.P Manjunatha,Indian National Congress,57497,15041,Chikkamadu.S
+Karnataka,213,Heggadadevankote,2023,Anil Chikkamadhu,Indian National Congress,84359,34939,K.M. Krishnanayaka
+Karnataka,213,Heggadadevankote,2018,Anil Kumar C,Indian National Congress,76652,22093,Chikkanna
+Karnataka,213,Heggadadevankote,2013,Chikkamadu S,Janata Dal (Secular),48606,12498,Chikkanna
+Karnataka,213,Heggadadevankote,2008,Chikkanna,Indian National Congress,43222,12542,K. Chikaveeranayaka
+Karnataka,214,Nanjangud,2023,Darshan Dhruvanarayana,Indian National Congress,109125,47607,B. Harshavardhan
+Karnataka,214,Nanjangud,2018,B. Harshavardhan,Bharatiya Janata Party,78030,12479,Kalale N. Keshavamurthy
+Karnataka,214,Nanjangud,2013,V. Srinivasa Prasad,Indian National Congress,50784,8941,Kalale N . Keshavamurthy
+Karnataka,214,Nanjangud,2008,V. Srinivasa Prasad,Indian National Congress,42867,708,S. Mahadevaiah
+Karnataka,215,Chamundeshwari,2023,G. T. Devegowda,Janata Dal (Secular),104873,25500,S. Siddegowda
+Karnataka,215,Chamundeshwari,2018,G.T. Devegowda,Janata Dal (Secular),121325,36042,Siddaramaiah
+Karnataka,215,Chamundeshwari,2013,G.T. Deve Gowda,Janata Dal (Secular),75864,7103,M. Sathyanarayana
+Karnataka,215,Chamundeshwari,2008,M. Satyanarayana,Indian National Congress,55828,14299,Manjegowda C.N.
+Karnataka,216,Krishnaraja,2023,T.S. Srivathsa,Bharatiya Janata Party,73670,7213,M.K. Somashekar
+Karnataka,216,Krishnaraja,2018,S A Ramadas,Bharatiya Janata Party,78573,26347,M K Somashekar
+Karnataka,216,Krishnaraja,2013,M.K. Somashekar,Indian National Congress,52611,6065,S.A. Ramadas
+Karnataka,216,Krishnaraja,2008,S.A. Ramadass,Bharatiya Janata Party,63314,19422,M.K. Somashekar
+Karnataka,217,Chamaraja,2023,K. Harish Gowda,Indian National Congress,72931,4094,L. Nagendra.
+Karnataka,217,Chamaraja,2018,L. Nagendra,Bharatiya Janata Party,51683,14936,Vasu
+Karnataka,217,Chamaraja,2013,Vasu,Indian National Congress,41930,12915,H.S. Shankaralinge Gowda
+Karnataka,217,Chamaraja,2008,H.S. Shankaralingegowda,Bharatiya Janata Party,44243,9399,Vasu
+Karnataka,218,Narasimharaja,2023,Tanveer Sait,Indian National Congress,83480,31120,S. Satheesh Sandesh Swamy
+Karnataka,218,Narasimharaja,2018,Tanveer Sait,Indian National Congress,62268,18127,S. Satheesh (Sandesh Swamy)
+Karnataka,218,Narasimharaja,2013,Tanveer Sait,Indian National Congress,38037,8370,Abdul Majid K H
+Karnataka,218,Narasimharaja,2008,Tanveer Sait,Indian National Congress,37789,6685,S. Nagaraju (Sandesh)
+Karnataka,219,Varuna,2023,Siddaramaiah,Indian National Congress,119816,46163,V. Somanna
+Karnataka,219,Varuna,2018,Yathindra S,Indian National Congress,96435,58616,T Basavaraju
+Karnataka,219,Varuna,2013,Siddaramaiah,Indian National Congress,84385,29641,Kapu Siddalingaswamy
+Karnataka,219,Varuna,2008,Siddaramaiah,Indian National Congress,71908,18837,L. Revannasiddaiah
+Karnataka,220,T. Narasipur,2023,Dr. H C Mahadevappa,Indian National Congress,77884,18619,Ashvin Kumar M
+Karnataka,220,T. Narasipur,2018,Ashvin Kumar.M,Janata Dal (Secular),83929,28478,Dr. H.C. Mahadevappa
+Karnataka,220,T. Narasipur,2013,Dr. H.C. Mahadevappa,Indian National Congress,53219,323,M.C. Sundareshan
+Karnataka,220,T. Narasipur,2008,Dr. H.C. Mahadevappa,Indian National Congress,42593,13724,M.C. Sundareshan
+Karnataka,221,Hanur,2023,M.R. Manjunath,Janata Dal (Secular),75632,17654,R. Narendra
+Karnataka,221,Hanur,2018,R Narendra,Indian National Congress,60444,3513,Dr. Preethan Nagappa
+Karnataka,221,Hanur,2013,R. Narendra,Indian National Congress,55684,11549,Parimala Nagappa
+Karnataka,221,Hanur,2008,R. Narendra,Indian National Congress,59523,23140,Parimala Nagappa
+Karnataka,222,Kollegal,2023,A.R. Krishnamurthy,Indian National Congress,108363,59519,N. Mahesh
+Karnataka,222,Kollegal,2018,N. Mahesh,Bahujan Samaj Party,71792,19454,A.R. Krishna Murthy
+Karnataka,222,Kollegal,2013,S. Jayanna,Indian National Congress,47402,10193,N. Mahesh
+Karnataka,222,Kollegal,2008,R. Dhruvanarayana,Indian National Congress,37384,11798,S. Mahendar
+Karnataka,223,Chamarajanagar,2023,C. Puttarangashetty,Indian National Congress,83858,7533,V. Somanna
+Karnataka,223,Chamarajanagar,2018,C Puttarangashetty,Indian National Congress,75963,4913,K R Mallikarjunappa
+Karnataka,223,Chamarajanagar,2013,C. Puttarangashetty,Indian National Congress,54440,11196,K.R. Mallikarjunappa
+Karnataka,223,Chamarajanagar,2008,C. Puttarangashetty,Indian National Congress,42017,2612,M. Mahadev
+Karnataka,224,Gundlupet,2023,H.M. Ganesh Prasad,Indian National Congress,107794,36675,C.S. Niranjan Kumar
+Karnataka,224,Gundlupet,2018,C S Niranjan Kumar,Bharatiya Janata Party,94151,16684,M C Mohan Kumari Uruf Geetha
+Karnataka,224,Gundlupet,2013,H.S. Mahadeva Prasad,Indian National Congress,73723,7675,C.S. Niranjanakumar
+Karnataka,224,Gundlupet,2008,H.S. Mahadeva Prasad,Indian National Congress,64824,2203,C.S. Niranjan Kumar

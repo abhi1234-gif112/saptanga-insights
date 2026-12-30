@@ -1,0 +1,589 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Odisha,1,Padampur,2024,Barsha Singh Bariha,Biju Janata Dal,91995,10993,Gobardhan Bhoy
+Odisha,1,Padampur,2019,Bijaya Ranjan Singh Bariha,Biju Janata Dal,83299,5734,Pradip Purohit
+Odisha,1,Padampur,2014,Pradip Purohit,Bharatiya Janata Party,68942,4513,Bijaya Ranjan Singha Bariha
+Odisha,1,Padampur,2009,Bijaya Ranjan Singh Bariha,Biju Janata Dal,67913,18066,Satya Bhusan Sahu
+Odisha,2,Bijepur,2024,Sanat Kumar Gartia,Bharatiya Janata Party,93161,10066,Rita Sahu
+Odisha,2,Bijepur,2019,Naveen Patnaik,Biju Janata Dal,110604,57122,Sanat Kumar Gartia
+Odisha,2,Bijepur,2014,Subal Sahu,Indian National Congress,53290,458,Prasanna Acharya
+Odisha,2,Bijepur,2009,Subal Sahu,Indian National Congress,56864,8971,Prabhat Aditya Mishra
+Odisha,3,Bargarh,2024,Ashwini Kumar Sarangi,Bharatiya Janata Party,77766,4772,Debesh Acharya
+Odisha,3,Bargarh,2019,Debesh Acharya,Biju Janata Dal,75133,8452,Ashwini Kumar Sarangi
+Odisha,3,Bargarh,2014,Debesh Acharya,Biju Janata Dal,59350,13204,Sadhu Nepak
+Odisha,3,Bargarh,2009,Sadhu Nepak,Indian National Congress,46762,1969,Ananda Acharya
+Odisha,4,Attabira,2024,Nihar Ranjan Mahanand,Bharatiya Janata Party,99487,28910,Snehangini Chhuria
+Odisha,4,Attabira,2019,Snehangini Chhuria,Biju Janata Dal,84010,22396,Milan Seth
+Odisha,4,Attabira,2014,Snehangini Chhuria,Biju Janata Dal,69602,25474,Nihar Ranjan Mahananda
+Odisha,4,Attabira,2009,Nihar Ranjan Mahananda,Indian National Congress,49396,13329,Snehangini Chhuria
+Odisha,5,Bhatli,2024,Irasis Acharya,Bharatiya Janata Party,107508,27892,Susanta Singh
+Odisha,5,Bhatli,2019,Susanta Singh,Biju Janata Dal,98666,23232,Irasis Acharya
+Odisha,5,Bhatli,2014,Susanta Singh,Biju Janata Dal,75077,37581,Sushant Mishra
+Odisha,5,Bhatli,2009,Susanta Singh,Biju Janata Dal,60502,4771,Prakash Chandra Debta
+Odisha,6,Brajarajnagar,2024,Suresh Pujari,Bharatiya Janata Party,82199,26789,Alaka Mohanty
+Odisha,6,Brajarajnagar,2019,Kishore Kumar Mohanty,Biju Janata Dal,80152,11634,Radharani Panda
+Odisha,6,Brajarajnagar,2014,Radharani Panda,Bharatiya Janata Party,50736,6790,Anup Kumar Sai
+Odisha,6,Brajarajnagar,2009,Anup Kumar Sai,Indian National Congress,50585,1742,Suresh Pujari
+Odisha,7,Jharsuguda,2024,Tankadhar Tripathy,Bharatiya Janata Party,91105,1333,Dipali Das
+Odisha,7,Jharsuguda,2019,Naba Kisore Das,Biju Janata Dal,98620,45699,Dinesh Kumar Jain
+Odisha,7,Jharsuguda,2014,Naba Kisore Das,Indian National Congress,74499,11563,Kishore Kumar Mohanty
+Odisha,7,Jharsuguda,2009,Naba Kishore Das,Indian National Congress,62663,22516,Kishore Kumar Mohanty
+Odisha,8,Talsara,2024,Bhabani Shankar Bhoi,Bharatiya Janata Party,68928,17189,Binaya Kumar Toppo
+Odisha,8,Talsara,2019,Bhabani Shankar Bhoi,Bharatiya Janata Party,60264,16188,Stephen Wilson Soreng
+Odisha,8,Talsara,2014,Prafulla Majhi,Indian National Congress,45689,1438,Binaya Kumar Toppo
+Odisha,8,Talsara,2009,Dr. Prafulla Majhi,Indian National Congress,44082,19741,Sahadev Xaxa
+Odisha,9,Sundargarh,2024,Jogesh Kumar Singh,Biju Janata Dal,86398,9122,Kusum Tete
+Odisha,9,Sundargarh,2019,Kusum Tete,Bharatiya Janata Party,83118,7364,Jogesh Kumar Singh
+Odisha,9,Sundargarh,2014,Jogesh Kumar Singh,Indian National Congress,66138,12584,Kusum Tete
+Odisha,9,Sundargarh,2009,Jogesh Kumar Singh,Indian National Congress,55183,20930,Sunil Kumar Singh Deo
+Odisha,10,Biramitrapur,2024,Rohit Joseph Tirkey,Biju Janata Dal,84116,6884,Shankar Oram
+Odisha,10,Biramitrapur,2019,Shankar Oram,Bharatiya Janata Party,60937,16351,Makhlu Ekka
+Odisha,10,Biramitrapur,2014,George Tirkey,Samata Kranti Dal,46114,11947,Shankar Oram
+Odisha,10,Biramitrapur,2009,George Tirkey,Independent,45132,20811,Nihar Surin
+Odisha,11,Raghunathpali,2024,Durga Charan Tanti,Bharatiya Janata Party,51189,5774,Archana Rekha Behera
+Odisha,11,Raghunathpali,2019,Subrat Tarai,Biju Janata Dal,44815,4684,Jagabandhu Behera
+Odisha,11,Raghunathpali,2014,Subrat Tarai,Biju Janata Dal,49074,16041,Jagabandhu Behera
+Odisha,11,Raghunathpali,2009,Subrat Tarai,Biju Janata Dal,35023,18171,Prafulla Kumar Sunyani
+Odisha,12,Rourkela,2024,Sarada Prasad Nayak,Biju Janata Dal,64660,3552,Dilip Kumar Ray
+Odisha,12,Rourkela,2019,Sarada Prasad Nayak,Biju Janata Dal,60705,10430,Nihar Ray
+Odisha,12,Rourkela,2014,Dilip Kumar Ray,Bharatiya Janata Party,59653,10929,Sarada Prasad Nayak
+Odisha,12,Rourkela,2009,Sarada Prasad Nayak,Biju Janata Dal,46020,25596,Ramesh Kumar Agrawal
+Odisha,13,Rajgangpur,2024,C.S. Raazen Ekka,Indian National Congress,66869,10184,Anil Barwa
+Odisha,13,Rajgangpur,2019,C S Raazen Ekka,Indian National Congress,53918,946,Mangala Kisan
+Odisha,13,Rajgangpur,2014,Mangala Kisan,Biju Janata Dal,54596,10036,Gregory Minz
+Odisha,13,Rajgangpur,2009,Gregory Minz,Indian National Congress,35592,4115,Benedict Tirkey
+Odisha,14,Bonai,2024,Laxman Munda,Communist Party of India (Marxist),81008,23439,Bhimsen Choudhury
+Odisha,14,Bonai,2019,Laxman Munda,Communist Party of India (Marxist),59939,12030,Ranjit Kishan
+Odisha,14,Bonai,2014,Laxman Munda,Communist Party of India (Marxist),39125,1818,Dayanidhi Kisan
+Odisha,14,Bonai,2009,Bhimsen Choudhury,Bharatiya Janata Party,30495,3356,Laxman Munda
+Odisha,15,Kuchinda,2024,Rabi Narayan Naik,Bharatiya Janata Party,95716,32220,Rajendra Kumar Chhatria
+Odisha,15,Kuchinda,2019,Kishore Chandra Naik,Biju Janata Dal,72601,3508,Rabi Narayan Naik
+Odisha,15,Kuchinda,2014,Rabinarayan Naik,Bharatiya Janata Party,68409,22064,Bhubaneswar Kisan
+Odisha,15,Kuchinda,2009,Rajendra Kumar Chhatria,Indian National Congress,49112,12712,Rabinarayan Naik
+Odisha,16,Rengali,2024,Sudarshan Haripal,Biju Janata Dal,73420,3212,Nauri Nayak
+Odisha,16,Rengali,2019,Nauri Nayak,Bharatiya Janata Party,74077,6743,Reena Tanty
+Odisha,16,Rengali,2014,Ramesh Patua,Biju Janata Dal,47210,1830,Nauri Nayak
+Odisha,16,Rengali,2009,Duryodhan Gardia,Indian National Congress,32656,13784,M.B. Pyariraj
+Odisha,17,Sambalpur,2024,Jayanarayan Mishra,Bharatiya Janata Party,59827,4105,Rohit Pujari
+Odisha,17,Sambalpur,2019,Jaya Narayan Mishra,Bharatiya Janata Party,57349,4380,Dr. Raseswari Panigrahi
+Odisha,17,Sambalpur,2014,Raseswari Panigrahi,Biju Janata Dal,48362,9958,Jayanarayan Mishra
+Odisha,17,Sambalpur,2009,Jayanarayan Mishra,Bharatiya Janata Party,34110,7010,Sureswar Mishra
+Odisha,18,Rairakhol,2024,Prasanna Acharya,Biju Janata Dal,61716,4960,Debendra Mohapatra
+Odisha,18,Rairakhol,2019,Rohit Pujari,Biju Janata Dal,57111,14632,Assaf Ali Khan
+Odisha,18,Rairakhol,2014,Rohit Pujari,Biju Janata Dal,53849,11909,Assaf Ali Khan
+Odisha,18,Rairakhol,2009,Prasanna Acharya,Biju Janata Dal,37718,9764,Assaf Ali Khan
+Odisha,19,Deogarh,2024,Romancha Ranjan Biswal,Biju Janata Dal,89074,15792,Subash Chandra Panigrahi
+Odisha,19,Deogarh,2019,Subash Chandra Panigrahi,Bharatiya Janata Party,74355,7106,Romancha Ranjan Biswal
+Odisha,19,Deogarh,2014,Nitesh Gangadeb,Bharatiya Janata Party,89636,38739,Anita Pradhan
+Odisha,19,Deogarh,2009,Sanjeeb Kumar Pradhan,Biju Janata Dal,54266,10705,Nitesh Ganga Deb
+Odisha,20,Telkoi,2024,Dr. Fakir Mohan Naik,Bharatiya Janata Party,83818,9439,Madhaba Sardar
+Odisha,20,Telkoi,2019,Premananda Nayak,Biju Janata Dal,74148,5920,Dhanurjaya Sidu
+Odisha,20,Telkoi,2014,Bedabyasa Nayak,Biju Janata Dal,66675,13954,Dhanurjaya Sidu
+Odisha,20,Telkoi,2009,Premananda Nayak,Biju Janata Dal,53279,17478,Brundaban Naik
+Odisha,21,Ghasipura,2024,Badri Narayan Patra,Biju Janata Dal,82516,13811,Soumya Ranjan Patnaik
+Odisha,21,Ghasipura,2019,Badri Narayan Patra,Biju Janata Dal,86816,32688,Niranjan Patnaik
+Odisha,21,Ghasipura,2014,Badri Narayan Patra,Biju Janata Dal,108900,88602,Satyabrata Panda
+Odisha,21,Ghasipura,2009,Badrinarayan Patra,Biju Janata Dal,77890,25554,Niranjan Patnaik
+Odisha,22,Anandapur,2024,Abhimanyu Sethi,Biju Janata Dal,71651,10966,Jayadev Jena
+Odisha,22,Anandapur,2019,Bhagirathi Sethy,Biju Janata Dal,89850,44193,Jayadev Jena
+Odisha,22,Anandapur,2014,Mayadhar Jena,Biju Janata Dal,82520,22224,Jayadev Jena
+Odisha,22,Anandapur,2009,Bhagirathi Sethy,Biju Janata Dal,72765,23805,Jayadev Jena
+Odisha,23,Patna,2024,Akhila Chandra Naik,Bharatiya Janata Party,97041,37979,Jagannath Naik
+Odisha,23,Patna,2019,Jagannath Naik,Biju Janata Dal,70310,7796,Bhabani Sankar Nayak
+Odisha,23,Patna,2014,Hrushikesh Naik,Biju Janata Dal,44584,8843,Bhabani Sankar Nayak
+Odisha,23,Patna,2009,Hrusikesh Naik,Biju Janata Dal,53408,24624,Sanatan Naik
+Odisha,24,Keonjhar,2024,Mohan Charan Majhi,Bharatiya Janata Party,87815,11577,Mina Majhi
+Odisha,24,Keonjhar,2019,Mohan Charan Majhi,Bharatiya Janata Party,72760,1124,Madhaba Sardar
+Odisha,24,Keonjhar,2014,Abhiram Naik,Biju Janata Dal,55959,8676,Mohan Charan Majhi
+Odisha,24,Keonjhar,2009,Subarna Naik,Biju Janata Dal,36471,7269,Mohan Charan Majhi
+Odisha,25,Champua,2024,Sanatan Mahakud,Biju Janata Dal,103120,39994,Murali Manohar Sharma
+Odisha,25,Champua,2019,Minakshi Mahanta,Biju Janata Dal,89525,26408,Murali Manohar Sharma
+Odisha,25,Champua,2014,Sanatan Mahakud,Independent,69635,14678,Kusha Apat
+Odisha,25,Champua,2009,Jitu Patnaik,Independent,27700,145,Sanatan Mahakud
+Odisha,26,Jashipur,2024,Ganesh Ram Singkhuntia,Bharatiya Janata Party,85384,34667,Chakradhar Hembram
+Odisha,26,Jashipur,2019,Ganesh Ram Sing Khuntia,Bharatiya Janata Party,58708,8552,Golakbihari Nayak
+Odisha,26,Jashipur,2014,Mangal Singh Mudi,Biju Janata Dal,39440,5794,Shambhu Nath Naik
+Odisha,26,Jashipur,2009,Kamala Kanta Nayak,Biju Janata Dal,35569,13190,Sambhunath Naik
+Odisha,27,Saraskana,2024,Bhadav Hansdah,Bharatiya Janata Party,59387,13652,Debashis Marndi
+Odisha,27,Saraskana,2019,Dr. BUDHAN MURMU,Bharatiya Janata Party,53197,6813,Amar Singh Tudu
+Odisha,27,Saraskana,2014,Bhadav Hansdah,Biju Janata Dal,46867,3839,Ramchandra Murmu
+Odisha,27,Saraskana,2009,Rama Chandra Hansdah,Nationalist Congress Party,39832,14590,Ram Chandra Murmu
+Odisha,28,Rairangpur,2024,Jalen Naik,Bharatiya Janata Party,62724,7693,Raisen Murmu
+Odisha,28,Rairangpur,2019,Naba Charan Majhi,Bharatiya Janata Party,60901,2847,Basanti Marndi
+Odisha,28,Rairangpur,2014,Saiba Sushil Kumar Hansdah,Biju Janata Dal,51062,15556,Droupadai Murmu
+Odisha,28,Rairangpur,2009,Shyam Charan Hansdah,Indian National Congress,24792,4602,Purna Chandra Marndi
+Odisha,29,Bangriposi,2024,Sanjali Murmu,Bharatiya Janata Party,87801,34476,Ranjita Marndi
+Odisha,29,Bangriposi,2019,Sudam Marndi,Biju Janata Dal,72050,11844,Sugda Murmu
+Odisha,29,Bangriposi,2014,Sudam Marndi,Biju Janata Dal,62406,31529,Purusotam Naik
+Odisha,29,Bangriposi,2009,Sarojini Hembram,Biju Janata Dal,43771,6331,Sudam Marndi
+Odisha,30,Karanjia,2024,Padma Charan Haiburu,Bharatiya Janata Party,65357,29499,Basanti Hembram
+Odisha,30,Karanjia,2019,Basanti Hembram,Biju Janata Dal,60064,8763,Padma Charan Haiburu
+Odisha,30,Karanjia,2014,Bijay Kumar Naik,Biju Janata Dal,38609,13551,Jyostna Bhansingh
+Odisha,30,Karanjia,2009,Bijay Kumar Naik,Biju Janata Dal,38934,21401,Jabamani Tudu
+Odisha,31,Udala,2024,Bhaskar Madhei,Bharatiya Janata Party,66401,6517,Srinath Soren
+Odisha,31,Udala,2019,Bhaskar Madhei,Bharatiya Janata Party,69725,1433,Srinath Soren
+Odisha,31,Udala,2014,Golakbihari Naik,Biju Janata Dal,49628,8529,Bhaskar Madhei
+Odisha,31,Udala,2009,Shrinath Soren,Biju Janata Dal,40597,11193,Ananga Charan Senapati
+Odisha,32,Badasahi,2024,Sanatan Bijuli,Bharatiya Janata Party,83276,37387,Anasuya Patra
+Odisha,32,Badasahi,2019,Sanatan Bijuli,Bharatiya Janata Party,69072,11119,Brundaban Das
+Odisha,32,Badasahi,2014,Ganeswar Patra,Biju Janata Dal,52694,16834,Jaminikanta Naik
+Odisha,32,Badasahi,2009,Manoranjan Sethi,Biju Janata Dal,48382,15499,Ganeswar Patra
+Odisha,33,Baripada,2024,Prakash Soren,Bharatiya Janata Party,78272,29385,Sananda Marndi
+Odisha,33,Baripada,2019,Prakash Soren,Bharatiya Janata Party,72225,19411,Sarojini Hembram
+Odisha,33,Baripada,2014,Sananda Marndi,Biju Janata Dal,54131,17114,Nisamani Baske
+Odisha,33,Baripada,2009,Sananda Marandi,Biju Janata Dal,33840,4760,Bhadav Hansdah
+Odisha,34,Morada,2024,Dr. Krushna Chandra Mahapatra,Bharatiya Janata Party,77980,33270,Preetinanda Kanungo
+Odisha,34,Morada,2019,Rajkishore Das,Biju Janata Dal,68551,6704,Dr. Krushna Chandra Mahapatra
+Odisha,34,Morada,2014,Praveen Chandra Bhanjdeo,Biju Janata Dal,52207,6956,Rajkishore Das
+Odisha,34,Morada,2009,Praveen Chandra Bhanjdeo,Biju Janata Dal,37609,6201,Bimal Lochan Das
+Odisha,35,Jaleswar,2024,Aswini Kumar Patra,Biju Janata Dal,83105,319,Brajamohan Pradhan
+Odisha,35,Jaleswar,2019,Aswini Kumar Patra,Biju Janata Dal,85435,35443,Jaynarayan Mohanty
+Odisha,35,Jaleswar,2014,Aswini Kumar Patra,Biju Janata Dal,86084,33860,Debiprasanna Chand
+Odisha,35,Jaleswar,2009,Debi Prasanna Chand,Indian National Congress,59685,6304,Aswini Kumar Patra
+Odisha,36,Bhograi,2024,Goutam Buddha Das,Biju Janata Dal,70198,6564,Satya Shiba Das
+Odisha,36,Bhograi,2019,Ananta Das,Biju Janata Dal,76796,16875,Satya Shiba Das
+Odisha,36,Bhograi,2014,Ananta Das,Biju Janata Dal,76761,19512,Satyashib Das
+Odisha,36,Bhograi,2009,Ananta Das,Biju Janata Dal,73474,17650,Kartikeswar Patra
+Odisha,37,Basta,2024,Subasini Jena,Biju Janata Dal,83314,20377,Bijan Nayak
+Odisha,37,Basta,2019,Nityananda Sahoo,Biju Janata Dal,71737,11864,Bijan Nayak
+Odisha,37,Basta,2014,Nityananda Sahoo,Biju Janata Dal,76737,6433,Jay Narayan Mohanty
+Odisha,37,Basta,2009,Raghunath Mohanty,Biju Janata Dal,74472,9530,Jaynarayan Mohanty
+Odisha,38,Balasore,2024,Manas Kumar Dutta,Bharatiya Janata Party,89360,28626,Swarup Kumar Das
+Odisha,38,Balasore,2019,Madan Mohan Dutta,Bharatiya Janata Party,74815,13406,Jiban Pradip Dash
+Odisha,38,Balasore,2014,Jiban Pradip Dash,Biju Janata Dal,47615,9791,Madan Mohan Dutta
+Odisha,38,Balasore,2009,Jiban Pradip Dash,Biju Janata Dal,55710,13490,Anup Kumar Das
+Odisha,39,Remuna,2024,Gobinda Chandra Das,Bharatiya Janata Party,92620,24168,Bidyasmita Mahalik
+Odisha,39,Remuna,2019,Sudhansu Sekhar Parida,Biju Janata Dal,79097,4118,Gobinda Chandra Das
+Odisha,39,Remuna,2014,Gobinda Chandra Das,Bharatiya Janata Party,70973,13829,Sudarshan Jena
+Odisha,39,Remuna,2009,Sudarshan Jena,Biju Janata Dal,55847,30723,Gobinda Chandra Das
+Odisha,40,Nilgiri,2024,Santosh Khatua,Bharatiya Janata Party,87928,19839,Sukanta Kumar Nayak
+Odisha,40,Nilgiri,2019,Sukanta Kumar Nayak,Bharatiya Janata Party,69517,1577,Santosh Khatua
+Odisha,40,Nilgiri,2014,Sukanta Kumar Nayak,Biju Janata Dal,50514,13700,Sushama Biswal
+Odisha,40,Nilgiri,2009,Pratap Chandra Sarangi,Independent,35525,3056,Pradipta Panda
+Odisha,41,Soro,2024,Madhab Dhada,Biju Janata Dal,63642,802,Parshuram Dhada
+Odisha,41,Soro,2019,Parshu Ram Dhada,Biju Janata Dal,54775,4936,Rakesh Kumar Malik
+Odisha,41,Soro,2014,Parshuram Dhada,Biju Janata Dal,57319,4911,Mrutyunjay Jena
+Odisha,41,Soro,2009,Surendra Prasad Pramanik,Indian National Congress,50159,360,Parshuram Dhada
+Odisha,42,Simulia,2024,Padma Lochan Panda,Bharatiya Janata Party,90676,13183,Subasini Sahoo
+Odisha,42,Simulia,2019,Jyoti Prakash Panigrahi,Biju Janata Dal,90083,14959,Padmalochan Panda
+Odisha,42,Simulia,2014,Jyoti Prakash Panigrahi,Biju Janata Dal,65854,7937,Padmalochan Panda
+Odisha,42,Simulia,2009,Parsuram Panigrahi,Biju Janata Dal,63479,10927,Padmalochan Panda
+Odisha,43,Bhandaripokhari,2024,Sanjib Kumar Mallick,Biju Janata Dal,72447,1551,Niranjan Patnaik
+Odisha,43,Bhandaripokhari,2019,Prafulla Samal,Biju Janata Dal,70180,8859,Niranjan Patnaik
+Odisha,43,Bhandaripokhari,2014,Prafulla Samal,Biju Janata Dal,70173,34097,Subrat Kumar Das
+Odisha,43,Bhandaripokhari,2009,Prafulla Samal,Biju Janata Dal,60250,20410,Badri Narayan Dhal
+Odisha,44,Bhadrak,2024,Sitansu Sekhar Mohapatra,Bharatiya Janata Party,82282,16068,Prafulla Samal
+Odisha,44,Bhadrak,2019,Sanjib Kumar Mallick,Biju Janata Dal,93668,33389,Dr. Pradip Nayak
+Odisha,44,Bhadrak,2014,Jugal Kishore Pattnaik,Biju Janata Dal,80582,23587,Naren Pallai
+Odisha,44,Bhadrak,2009,Jugal Kishore Pattnaik,Biju Janata Dal,75294,21428,Naren Pallai
+Odisha,45,Basudevpur,2024,Ashok Kumar Das,Indian National Congress,77843,631,Bishnubrata Routray
+Odisha,45,Basudevpur,2019,Bishnubrata Routray,Biju Janata Dal,78963,9581,Ashok Kumar Das
+Odisha,45,Basudevpur,2014,Shri Bijayshree Routray,Biju Janata Dal,77781,6506,Madhabananda Mallick
+Odisha,45,Basudevpur,2009,Bijayshree Routray,Biju Janata Dal,70856,6840,Madhabananda Mallick
+Odisha,46,Dhamnagar,2024,Suryabanshi Suraj,Bharatiya Janata Party,90555,8095,Dr. Sanjaya Kumar Das
+Odisha,46,Dhamnagar,2019,Bishnu Charan Sethi,Bharatiya Janata Party,80111,4625,Rajendra Kumar Das
+Odisha,46,Dhamnagar,2014,Muktikanta Mandal,Biju Janata Dal,71538,9192,Bishnu Charan Sethi
+Odisha,46,Dhamnagar,2009,Rajendra Kumar Das,Biju Janata Dal,48424,4944,Bishnu Charan Sethi
+Odisha,47,Chandabali,2024,Byomakesh Ray,Biju Janata Dal,83063,1916,Manmohan Samal
+Odisha,47,Chandabali,2019,Byomakesh Ray,Biju Janata Dal,77313,8080,Manmohan Samal
+Odisha,47,Chandabali,2014,Byomkesh Ray,Biju Janata Dal,68557,24883,Amiya Kumar Mahapatra
+Odisha,47,Chandabali,2009,Bijaya Nayak,Biju Janata Dal,58467,7613,Amiya Kumar Mahapatra
+Odisha,48,Binjharpur,2024,Pramila Mallik,Biju Janata Dal,74185,2856,Babita Mallick
+Odisha,48,Binjharpur,2019,Pramila Mallik,Biju Janata Dal,79087,21226,Babita Mallick
+Odisha,48,Binjharpur,2014,Pramila Mallik,Biju Janata Dal,74532,38190,Babita Mallick
+Odisha,48,Binjharpur,2009,Pramila Mallik,Biju Janata Dal,66507,31861,Babita Mallick
+Odisha,49,Bari,2024,Biswaranjan Mallick,Biju Janata Dal,101966,51465,Umesh Chandra Jena
+Odisha,49,Bari,2019,Sunanda Das,Biju Janata Dal,72559,4062,Biswaranjan Mallick
+Odisha,49,Bari,2014,Debasis Nayak,Biju Janata Dal,59800,7173,Biswaranjan Mallick
+Odisha,49,Bari,2009,Debasis Nayak,Biju Janata Dal,55842,11767,Naba Kishore Samal
+Odisha,50,Barachana,2024,Amar Kumar Nayak,Bharatiya Janata Party,71926,6310,Varsha Priyadarshini
+Odisha,50,Barachana,2019,Amar Prasad Satpathy,Biju Janata Dal,64084,1485,Amar Kumar Nayak
+Odisha,50,Barachana,2014,Amar Prasad Satpathy,Biju Janata Dal,53322,16939,Janmejoy Lenka
+Odisha,50,Barachana,2009,Amar Prasad Satpathy,Nationalist Congress Party,43473,10649,Sitakanta Mohapatra
+Odisha,51,Dharmasala,2024,Himanshu Sekhar Sahoo,Independent,79759,4150,Pranab Kumar Balabantaray
+Odisha,51,Dharmasala,2019,Pranab Kumar Balabantaray,Biju Janata Dal,101364,52739,Ramesh Chandra Parida
+Odisha,51,Dharmasala,2014,Pranab Kumar Balabantaray,Biju Janata Dal,109241,85786,Srinath Mishra
+Odisha,51,Dharmasala,2009,Kalpataru Das,Biju Janata Dal,79867,35133,Kangali Charan Panda
+Odisha,52,Jajpur,2024,Sujata Sahu,Biju Janata Dal,86049,2564,Goutam Ray
+Odisha,52,Jajpur,2019,Pranab Prakash Das,Biju Janata Dal,99738,40656,Goutam Ray
+Odisha,52,Jajpur,2014,Pranab Prakash Das,Biju Janata Dal,104458,84613,Santosh Kumar Nanda
+Odisha,52,Jajpur,2009,Pranab Prakash Das,Biju Janata Dal,61712,30245,Debabrata Kantha
+Odisha,53,Korei,2024,Akash Dasnayak,Bharatiya Janata Party,79658,5646,Sandhyarani Das
+Odisha,53,Korei,2019,Ashok Kumar Bal,Biju Janata Dal,73403,30724,Biswajeet Nayak
+Odisha,53,Korei,2014,Akash Das Nayak,Biju Janata Dal,73966,42867,Biswajeet Nayak
+Odisha,53,Korei,2009,Pritiranjan Gharai,Biju Janata Dal,61448,25112,Hemalata Khuntia
+Odisha,54,Sukinda,2024,Pradeep Bal Samanta,Bharatiya Janata Party,86733,9577,Pritiranjan Gharai
+Odisha,54,Sukinda,2019,Pritiranjan Gharai,Biju Janata Dal,77510,16730,Pradeep Bal Samanta
+Odisha,54,Sukinda,2014,Pritiranjan Gharai,Biju Janata Dal,58122,4704,Sarat Raut
+Odisha,54,Sukinda,2009,Prafulla Chandra Ghadai,Biju Janata Dal,58765,2403,Sarat Raut
+Odisha,55,Dhenkanal,2024,Krushna Chandra Patra,Bharatiya Janata Party,106529,20439,Sudhir Kumar Samal
+Odisha,55,Dhenkanal,2019,Sudhir Kumar Samal,Biju Janata Dal,89536,20640,Krushna Chandra Patra
+Odisha,55,Dhenkanal,2014,Saroj Kumar Samal,Biju Janata Dal,69083,3294,Krushna Chandra Patra
+Odisha,55,Dhenkanal,2009,Nabin Nanda,Nationalist Congress Party,51118,6933,Sudhir Kumar Samal
+Odisha,56,Hindol,2024,Simarani Nayak,Bharatiya Janata Party,97795,11827,Mahesh Sahoo
+Odisha,56,Hindol,2019,Simarani Nayak,Biju Janata Dal,93980,18905,Ashok Kumar Nayak
+Odisha,56,Hindol,2014,Seemarani Nayak,Biju Janata Dal,84351,50499,Laxmidhar Behera
+Odisha,56,Hindol,2009,Anjali Behera,Biju Janata Dal,60291,15039,Rebati Behera
+Odisha,57,Kamakhyanagar,2024,Satrughan Jena,Bharatiya Janata Party,84589,4662,Prafulla Kumar Mallik
+Odisha,57,Kamakhyanagar,2019,Prafulla Kumar Mallik,Biju Janata Dal,81695,16509,Satrughan Jena
+Odisha,57,Kamakhyanagar,2014,Prafulla Kumar Mallik,Biju Janata Dal,64163,16881,Bhabani Sankar Mohaptra
+Odisha,57,Kamakhyanagar,2009,Prafulla Kumar Mallik,Biju Janata Dal,53766,20594,Satrughan Jena
+Odisha,58,Parjanga,2024,Bibhuti Bhusan Pradhan,Bharatiya Janata Party,100595,32162,Dr. Nrusingha Charan Sahu
+Odisha,58,Parjanga,2019,Nrusingha Charan Sahu,Biju Janata Dal,78747,740,Bibhuti Bhusan Pradhan
+Odisha,58,Parjanga,2014,Nrusingha Charan Sahu,Biju Janata Dal,60523,3052,Bibhuti Pradhan
+Odisha,58,Parjanga,2009,Dr. Nrusingha Sahu,Biju Janata Dal,48131,5188,Bibuti Bhusan Pradhan
+Odisha,59,Pallahara,2024,Ashok Mohanty,Bharatiya Janata Party,71560,7563,Mukesh Kumar Pal
+Odisha,59,Pallahara,2019,Mukesh Kumar Pal,Biju Janata Dal,59350,6214,Ashok Mohanty
+Odisha,59,Pallahara,2014,Mahesh Sahoo,Biju Janata Dal,44264,5294,Ashok Mohanty
+Odisha,59,Pallahara,2009,Rabi Narayan Pani,Biju Janata Dal,40980,5467,Dharmendra Pradhan
+Odisha,60,Talcher,2024,Braja Kishore Pradhan,Biju Janata Dal,75621,32122,Kalandi Charan Samal
+Odisha,60,Talcher,2019,Brajakishore Pradhan,Biju Janata Dal,70044,24102,Kalandi Charan Samal
+Odisha,60,Talcher,2014,Brajakishore Pradhan,Biju Janata Dal,56465,14322,Kalandi Samal
+Odisha,60,Talcher,2009,Braja Kishore Pradhan,Independent,37048,8642,Mahesh Sahoo
+Odisha,61,Angul,2024,Pratap Chandra Pradhan,Bharatiya Janata Party,88868,17433,Sanjukta Singh
+Odisha,61,Angul,2019,Rajanikant Singh,Biju Janata Dal,65388,8823,Pratap Chandra Pradhan
+Odisha,61,Angul,2014,Rajanikanta Singh,Biju Janata Dal,72379,20343,Pratap Chandra Pradhan
+Odisha,61,Angul,2009,Rajani Kant Singh,Biju Janata Dal,61381,20463,Sangram Keshari Mishra
+Odisha,62,Chhendipada,2024,Agasti Behera,Bharatiya Janata Party,93629,15063,Susanta Kumar Behera
+Odisha,62,Chhendipada,2019,Susanta Kumar Behera,Biju Janata Dal,74911,6794,Agasti Behera
+Odisha,62,Chhendipada,2014,Susanta Kumar Behera,Biju Janata Dal,62035,9807,Agasti Behera
+Odisha,62,Chhendipada,2009,Khageswar Behera,Biju Janata Dal,54388,4906,Agasti Behera
+Odisha,63,Athamallik,2024,Nalini Kanta Pradhan,Biju Janata Dal,93957,16153,Sanjeeb Kumar Sahoo
+Odisha,63,Athamallik,2019,Ramesh Chandra Sai,Biju Janata Dal,86254,47184,Bhagirathi Pradhan
+Odisha,63,Athamallik,2014,Sanjeeb Kumar Sahoo,Biju Janata Dal,63226,19533,Surendra Kumar Pradhan
+Odisha,63,Athamallik,2009,Sanjeeb Kumar Sahoo,Biju Janata Dal,61388,18981,Mousumi Pradhan
+Odisha,64,Birmaharajpur,2024,Raghunath Jagadala,Bharatiya Janata Party,85680,21946,Padmanabha Behera
+Odisha,64,Birmaharajpur,2019,Padmanabha Behera,Biju Janata Dal,65202,13057,Raghunath Jagadala
+Odisha,64,Birmaharajpur,2014,Padmanabha Behera,Biju Janata Dal,67774,31290,Ananda Barik
+Odisha,64,Birmaharajpur,2009,Padmanabh Behera,Biju Janata Dal,61803,21401,Binod Patra
+Odisha,65,Sonepur,2024,Niranjan Pujari,Biju Janata Dal,98202,15239,Pramod Kumar Mahapatra
+Odisha,65,Sonepur,2019,Niranjan Pujari,Biju Janata Dal,99073,25726,Ashok Kumar Pujari
+Odisha,65,Sonepur,2014,Niranjan Pujari,Biju Janata Dal,93534,51485,Pramod Kumar Mahapatra
+Odisha,65,Sonepur,2009,Niranjan Pujari,Biju Janata Dal,68844,28307,Naba Krushna Danta
+Odisha,66,Loisingha,2024,Mukesh Mahaling,Bharatiya Janata Party,83313,18190,Nihar Ranjan Behera
+Odisha,66,Loisingha,2019,Mukesh Mahaling,Bharatiya Janata Party,71261,13668,Pradeep Kumar Behera
+Odisha,66,Loisingha,2014,Jogendra Behera,Biju Janata Dal,64340,22854,Pandaba Chandra Kumbhar
+Odisha,66,Loisingha,2009,Ramakanta Seth,Biju Janata Dal,49659,4093,Pandava Chandra Kumbhar
+Odisha,67,Patnagarh,2024,Kanak Vardhan Singh Deo,Bharatiya Janata Party,93823,1357,Saroj Kumar Meher
+Odisha,67,Patnagarh,2019,Saroj Kumar Meher,Biju Janata Dal,88533,11159,Kanak Vardhan Singh Deo
+Odisha,67,Patnagarh,2014,Kanak Vardhan Singh Deo,Bharatiya Janata Party,74372,13653,Prakriti Devi Singh Deo
+Odisha,67,Patnagarh,2009,Kanak Vardhan Singh Deo,Bharatiya Janata Party,63996,19382,Prakriti Devi Singh Deo
+Odisha,68,Bolangir,2024,Kalikesh Narayan Singh Deo,Biju Janata Dal,85265,13409,Samarendra Mishra
+Odisha,68,Bolangir,2019,Narasingha Mishra,Indian National Congress,71598,5341,Arkesh Narayan Singh Deo
+Odisha,68,Bolangir,2014,Narasingha Mishra,Indian National Congress,61730,12254,Anag Uday Singhdeo
+Odisha,68,Bolangir,2009,Anang Uday Singh Deo,Biju Janata Dal,52948,16866,Laxman Kumar Meher
+Odisha,69,Titlagarh,2024,Nabin Kumar Jain,Bharatiya Janata Party,97854,17399,Tukuni Sahu
+Odisha,69,Titlagarh,2019,Tukuni Sahu,Biju Janata Dal,73284,19637,Surendra Sing Bhoi
+Odisha,69,Titlagarh,2014,Tukuni Sahu,Biju Janata Dal,71858,14022,Surendra Singh Bhoi
+Odisha,69,Titlagarh,2009,Surendra Singh Bhoi,Indian National Congress,57753,4838,Jogendra Behera
+Odisha,70,Kantabanji,2024,Laxman Bag,Bharatiya Janata Party,90876,16344,Naveen Patnaik
+Odisha,70,Kantabanji,2019,Santosh Singh Saluja,Indian National Congress,64246,128,Laxman Bag
+Odisha,70,Kantabanji,2014,Ayub Khan,Biju Janata Dal,55252,3868,Santosh Singh Saluja
+Odisha,70,Kantabanji,2009,Santosh Singh Saluja,Indian National Congress,62495,5304,Haji Mahammad Ayub Khan
+Odisha,71,Nuapada,2025,Jay Dholakia,Bharatiya Janata Party (by-election),,,
+Odisha,71,Nuapada,2024,Rajendra Dholakia,Biju Janata Dal,61822,10881,Ghasiram Majhi
+Odisha,71,Nuapada,2019,Rajendra Dholakia,Biju Janata Dal,65647,20330,Ghasi Ram Majhi
+Odisha,71,Nuapada,2014,Basanta Kumar Panda,Bharatiya Janata Party,55817,9610,Rajendra Dholakia
+Odisha,71,Nuapada,2009,Rajendra Dholakia,Biju Janata Dal,56874,22620,Basanta Kumar Panda
+Odisha,72,Khariar,2024,Adhiraj Mohan Panigrahi,Biju Janata Dal,93246,9618,Hitesh Kumar Bagartti
+Odisha,72,Khariar,2019,Adhiraj Mohan Panigrahi,Indian National Congress,59308,2857,Lambodar Nial
+Odisha,72,Khariar,2014,Duryodhan Majhi,Bharatiya Janata Party,57533,7126,Adhiraj Mohan Panigrahi
+Odisha,72,Khariar,2009,Hitesh Kumar Bagartti,Bharatiya Janata Party,53238,11366,Duryodhan Majhi
+Odisha,73,Umerkote,2024,Nityananda Gond,Bharatiya Janata Party,70170,10373,Nabina Nayak
+Odisha,73,Umerkote,2019,Nityananda Gond,Bharatiya Janata Party,59895,9922,Subash Gond
+Odisha,73,Umerkote,2014,Subash Gond,Biju Janata Dal,50500,10522,Jatindra Nath Gond
+Odisha,73,Umerkote,2009,Jagabandhu Majhi,Biju Janata Dal,44326,14171,Dharmu Gond
+Odisha,74,Jharigam,2024,Narsing Bhatra,Bharatiya Janata Party,76748,3278,Ramesh Chandra Majhi
+Odisha,74,Jharigam,2019,Prakash Chandra Majhi,Biju Janata Dal,77881,31370,Uldhar Majhi
+Odisha,74,Jharigam,2014,Ramesh Chandra Majhi,Biju Janata Dal,65254,11196,Uldhar Majhi
+Odisha,74,Jharigam,2009,Ramesh Chandra Majhi,Biju Janata Dal,54767,22276,Jalandhar Majhi
+Odisha,75,Nabarangpur,2024,Gouri Shankar Majhi,Bharatiya Janata Party,90895,25094,Kausalya Pradhani
+Odisha,75,Nabarangpur,2019,Sadasiva Pradhani,Biju Janata Dal,64901,6878,Gouri Shankar Majhi
+Odisha,75,Nabarangpur,2014,Manohar Randhari,Biju Janata Dal,76659,11389,Sadan Nayak
+Odisha,75,Nabarangpur,2009,Manohar Randhari,Biju Janata Dal,51448,3334,Sadan Nayak
+Odisha,76,Dabugam,2024,Manohar Randhari,Biju Janata Dal,77511,21455,Lipika Majhi
+Odisha,76,Dabugam,2019,Manohar Randhari,Biju Janata Dal,73264,7363,Bhujabal Majhi
+Odisha,76,Dabugam,2014,Bhujabal Majhi,Indian National Congress,62957,6097,Motiram Nayak
+Odisha,76,Dabugam,2009,Bhujabal Majhi,Indian National Congress,44723,7374,Motiram Nayak
+Odisha,77,Lanjigarh,2024,Pradip Kumar Dishari,Biju Janata Dal,60254,6501,Balabhadra Majhi
+Odisha,77,Lanjigarh,2019,Pradip Kumar Dishari,Biju Janata Dal,62413,14308,Sibaji Majhi
+Odisha,77,Lanjigarh,2014,Balabhadra Majhi,Biju Janata Dal,65033,24895,Pradip Kumar Dishari
+Odisha,77,Lanjigarh,2009,Shibaji Majhi,Indian National Congress,46138,3039,Balabhadra Majhi
+Odisha,78,Junagarh,2024,Dibya Shankar Mishra,Biju Janata Dal,77037,1338,Manoj Kumar Meher
+Odisha,78,Junagarh,2019,Dibya Shankar Mishra,Biju Janata Dal,83789,27859,Manoj Kumar Meher
+Odisha,78,Junagarh,2014,Dibya Sankar Mishra,Biju Janata Dal,56443,9945,Anil Kumar Singh Deo
+Odisha,78,Junagarh,2009,Gobardhan Dash,Indian National Congress,45349,6537,Bira Sipka
+Odisha,79,Dharamgarh,2024,Sudhir Ranjan Pattjoshi,Bharatiya Janata Party,87890,18927,Puspendra Singh Deo
+Odisha,79,Dharamgarh,2019,Mousadhi Bag,Biju Janata Dal,68291,16098,Ananta Pratap Deo
+Odisha,79,Dharamgarh,2014,Puspendra Singh Deo,Biju Janata Dal,59931,16158,Rabindra Pattjoshi
+Odisha,79,Dharamgarh,2009,Puspendra Singh Deo,Biju Janata Dal,56470,22906,Rahasbihari Behera
+Odisha,80,Bhawanipatna,2024,Sagar Charan Das,Indian National Congress,67085,13741,Pradipta Kumar Naik
+Odisha,80,Bhawanipatna,2019,Pradipta Kumar Naik,Bharatiya Janata Party,63063,4684,Dusmanta Naik
+Odisha,80,Bhawanipatna,2014,Anam Naik,Biju Janata Dal,54825,10814,Dusmanta Naik
+Odisha,80,Bhawanipatna,2009,Dusmanta Naik,Indian National Congress,46215,2195,Pradipta Kumar Naik
+Odisha,81,Narla,2024,Manorama Mohanty,Biju Janata Dal,67532,5205,Bhakta Charan Das
+Odisha,81,Narla,2019,Bhupinder Singh,Biju Janata Dal,53264,9020,Aniruddha Padhan
+Odisha,81,Narla,2014,Dhaneswar Majhi,Biju Janata Dal,56783,15768,Jagannath Pattnayak
+Odisha,81,Narla,2009,Bhupinder Singh,Indian National Congress,49748,27512,Srikant Hota
+Odisha,82,Baliguda,2024,Chakramani Kanhar,Biju Janata Dal,43586,1671,Upendra Pradhan
+Odisha,82,Baliguda,2019,Chakramani Kanhar,Biju Janata Dal,43175,6910,Siman Mallick
+Odisha,82,Baliguda,2014,Rajib Patra,Biju Janata Dal,37606,2696,Klesa Pradhan
+Odisha,82,Baliguda,2009,Karendra Majhi,Bharatiya Janata Party,26180,3237,Sadananda Mallick
+Odisha,83,G. Udayagiri,2024,Prafulla Chandra Pradhan,Indian National Congress,53530,7857,Managobinda Pradhan
+Odisha,83,G. Udayagiri,2019,Saluga Pradhan,Biju Janata Dal,53238,11261,Shyamaghana Pradhan
+Odisha,83,G. Udayagiri,2014,Jacob Pradhan,Indian National Congress,48958,10289,Pradeep Kumar Pradhan
+Odisha,83,G. Udayagiri,2009,Manoj Kumar Pradhan,Bharatiya Janata Party,45009,23935,Ajayanti Pradhan
+Odisha,84,Phulbani,2024,Uma Charan Mallick,Bharatiya Janata Party,53900,2858,Jayashree Kanhar
+Odisha,84,Phulbani,2019,Angada Kanhar,Biju Janata Dal,65564,24416,Debanarayan Pradhan
+Odisha,84,Phulbani,2014,Duguni Kanhar,Biju Janata Dal,58273,25795,Debanarayan Pradhan
+Odisha,84,Phulbani,2009,Debendra Kanhar,Biju Janata Dal,38092,8729,Debanarayan Pradhan
+Odisha,85,Kantamal,2024,Kanhai Charan Danga,Bharatiya Janata Party,68356,7149,Mahidhar Rana
+Odisha,85,Kantamal,2019,Mahidhar Rana,Biju Janata Dal,43099,3650,Kanhai Charan Danga
+Odisha,85,Kantamal,2014,Mahidhar Rana,Biju Janata Dal,49202,25366,Harinarayan Pradhan
+Odisha,85,Kantamal,2009,Bhagban Kanhor,Biju Janata Dal,45979,14453,Kanhai Charan Danga
+Odisha,86,Boudh,2024,Saroj Kumar Pradhan,Bharatiya Janata Party,62494,2765,Pradip Kumar Amat
+Odisha,86,Boudh,2019,Pradip Kumar Amat,Biju Janata Dal,61536,10448,Susanta Kumar Pradhan
+Odisha,86,Boudh,2014,Pradip Kumar Amat,Biju Janata Dal,54618,11148,Susanta Kumar Pradhan
+Odisha,86,Boudh,2009,Pradip Kumar Amat,Biju Janata Dal,49439,28207,Susanta Kumar Pradhan
+Odisha,87,Baramba,2024,Bijaya Kumar Dalabehera,Independent,86018,23479,Debiprasad Mishra
+Odisha,87,Baramba,2019,Debiprasad Mishra,Biju Janata Dal,90564,18019,Bijaya Kumar Dalabehera
+Odisha,87,Baramba,2014,Debiprasad Mishra,Biju Janata Dal,91772,68011,Laxmi Devi
+Odisha,87,Baramba,2009,Debiprasad Mishra,Biju Janata Dal,79658,38189,Surendra Kumar Nanda
+Odisha,88,Banki,2024,Devi Ranjan Tripathy,Biju Janata Dal,69214,17026,Tusara Kanta Chakrabarty
+Odisha,88,Banki,2019,Devi Ranjan Tripathy,Biju Janata Dal,74599,24118,Debasis Patnaik
+Odisha,88,Banki,2014,Pravata Kumar Tripathy,Biju Janata Dal,85809,43758,Rabindra Kumar Mallick
+Odisha,88,Banki,2009,Pravata Kumar Tripathy,Biju Janata Dal,70731,23445,Debasis Patnaik
+Odisha,89,Athagarh,2024,Ranendra Pratap Swain,Biju Janata Dal,86006,3584,Abhaya Kumar Barik
+Odisha,89,Athagarh,2019,Ranendra Pratap Swain,Biju Janata Dal,98114,57995,Brajendra Kumar Ray
+Odisha,89,Athagarh,2014,Ranendra Pratap Swain,Biju Janata Dal,102605,68487,Bichitrananda Muduli
+Odisha,89,Athagarh,2009,Ramesh Rout,Independent,68881,25510,Bichitra Nanda Muduli
+Odisha,90,Barabati-Cuttack,2024,Sofia Firdous,Indian National Congress,53339,8001,Purna Chandra Mahapatra
+Odisha,90,Barabati-Cuttack,2019,Mohammed Moquim,Indian National Congress,50244,3827,Debashish Samantaray
+Odisha,90,Barabati-Cuttack,2014,Debashish Samantaray,Biju Janata Dal,57633,14298,Mohammed Moquim
+Odisha,90,Barabati-Cuttack,2009,Debashish Samantaray,Biju Janata Dal,52097,24485,Suresh Mohapatra
+Odisha,91,Choudwar-Cuttack,2024,Souvic Biswal,Biju Janata Dal,72325,17816,Nayan Kishore Mohanty
+Odisha,91,Choudwar-Cuttack,2019,Souvic Biswal,Biju Janata Dal,66386,22103,Nayan Kishore Mohanty
+Odisha,91,Choudwar-Cuttack,2014,Pravat Ranjan Biswal,Biju Janata Dal,70880,41385,Suresh Mohapatra
+Odisha,91,Choudwar-Cuttack,2009,Pravat Ranjan Biswal,Biju Janata Dal,58495,32777,Deepak Kumar Barik
+Odisha,92,Niali,2024,Chhabi Malik,Bharatiya Janata Party,90191,1452,Dr. Pramod Kumar Mallick
+Odisha,92,Niali,2019,Dr. Pramod Kumar Mallick,Biju Janata Dal,94013,27703,Chhabi Malik
+Odisha,92,Niali,2014,Pramod Kumar Mallick,Biju Janata Dal,88119,25809,Chhabi Malik
+Odisha,92,Niali,2009,Pramod Kumar Mallick,Biju Janata Dal,90658,50653,Artatrana Malik
+Odisha,93,Cuttack Sadar,2024,Prakash Chandra Sethi,Bharatiya Janata Party,79542,3809,Chandra Sarathi Behera
+Odisha,93,Cuttack Sadar,2019,Chandra Sarathi Behera,Biju Janata Dal,86329,26079,Dilip Kumar Mallick
+Odisha,93,Cuttack Sadar,2014,Chandra Sarathi Behera,Biju Janata Dal,71247,25791,Dilip Kumar Mallick
+Odisha,93,Cuttack Sadar,2009,Kalindi Behera,Biju Janata Dal,71631,49344,Ashima Mahananda
+Odisha,94,Salipur,2024,Prasanta Behera,Biju Janata Dal,87701,7594,Arindam Roy
+Odisha,94,Salipur,2019,Prasanta Behera,Biju Janata Dal,104154,32210,Prakash Chandra Behera
+Odisha,94,Salipur,2014,Prakash Chandra Behera,Indian National Congress,78343,2117,Prasanta Behera
+Odisha,94,Salipur,2009,Chandra Sarathi Behera,Biju Janata Dal,66375,1277,Prakash Chandra Behera
+Odisha,95,Mahanga,2024,Sarada Prasad Padhan,Independent,88632,7423,Ankit Pratap Jena
+Odisha,95,Mahanga,2019,Pratap Jena,Biju Janata Dal,106054,29585,Sarada Prasad Padhan
+Odisha,95,Mahanga,2014,Pratap Jena,Biju Janata Dal,89531,27874,Sarada Prasad Padhan
+Odisha,95,Mahanga,2009,Pratap Jena,Biju Janata Dal,89628,29220,Sk. Matlub Ali
+Odisha,96,Patkura,2024,Arvind Mohapatra,Biju Janata Dal,90905,13822,Tejeswar Parida
+Odisha,96,Patkura,2014,Bed Prakash Agarwalla,Biju Janata Dal,89853,47715,Jayanta Kumar Mohanty
+Odisha,96,Patkura,2009,Bed Prakash Agrawalla,Biju Janata Dal,71725,26735,Bijoy Mohapatra
+Odisha,97,Kendrapara,2024,Ganeswar Behera,Biju Janata Dal,90173,35418,Geetanjali Sethi
+Odisha,97,Kendrapara,2019,Shashi Bhusan Behera,Biju Janata Dal,66132,6585,Ganeswar Behera
+Odisha,97,Kendrapara,2014,Kishore Chandra Tarai,Biju Janata Dal,65037,5431,Ganeswar Behera
+Odisha,97,Kendrapara,2009,Sipra Mallick,Biju Janata Dal,62436,15931,Ganeswar Behera
+Odisha,98,Aul,2024,Pratap Keshari Deb,Biju Janata Dal,73678,19628,Debasmita Sharma
+Odisha,98,Aul,2019,Pratap Keshari Deb,Biju Janata Dal,99837,55851,Devendra Sharma
+Odisha,98,Aul,2014,Devendra Sharma,Indian National Congress,81254,3503,Pratap Keshari Deb
+Odisha,98,Aul,2009,Pratap Keshari Deb,Biju Janata Dal,72012,5877,Devendra Sharma
+Odisha,99,Rajanagar,2024,Dhruba Charan Sahoo,Biju Janata Dal,81237,18241,Lalit Kumar Behera
+Odisha,99,Rajanagar,2019,Dhruba Charan Sahoo,Biju Janata Dal,78926,18408,Anshuman Mohanty
+Odisha,99,Rajanagar,2014,Anshuman Mohanty,Indian National Congress,76806,5429,Dhruba Ch. Sahoo
+Odisha,99,Rajanagar,2009,Alekh Kumar Jena,Biju Janata Dal,63683,4335,Nalini Kanta Mohanty
+Odisha,100,Mahakalapada,2024,Durga Prasan Nayak,Bharatiya Janata Party,109653,33526,Atanu Sabyasachi Nayak
+Odisha,100,Mahakalapada,2019,Atanu Sabyasachi Nayak,Biju Janata Dal,93197,15663,Bijay Pradhan
+Odisha,100,Mahakalapada,2014,Atanu Sabyasachi Nayak,Biju Janata Dal,81050,23246,Bijoy Mohapatra
+Odisha,100,Mahakalapada,2009,Atanu Sabyasachi Nayak,Biju Janata Dal,70433,19595,Balaram Parida
+Odisha,101,Paradeep,2024,Sampad Chandra Swain,Bharatiya Janata Party,84518,15787,Geetanjali Routray
+Odisha,101,Paradeep,2019,Sambit Routray,Biju Janata Dal,69871,20992,Arindam Sarkhel
+Odisha,101,Paradeep,2014,Damodar Rout,Biju Janata Dal,85206,38600,Arindam Sarkhel
+Odisha,101,Paradeep,2009,Damodara Rout,Biju Janata Dal,66863,30351,Ramesh Samantaray
+Odisha,102,Tirtol,2024,Ramakanta Bhoi,Biju Janata Dal,83740,28495,Rajkishore Behera
+Odisha,102,Tirtol,2019,Bishnu Charan Das,Biju Janata Dal,93967,40386,Ramakanta Bhoi
+Odisha,102,Tirtol,2014,Rajashree Mallick,Biju Janata Dal,88953,35448,Rajkishore Behera
+Odisha,102,Tirtol,2009,Rabindra Nath Bhoi,Biju Janata Dal,82282,34182,Rajkishore Behera
+Odisha,103,Balikuda-Erasama,2024,Sarada Prasanna Jena,Biju Janata Dal,93517,25959,Satya Sarathi Mohanty
+Odisha,103,Balikuda-Erasama,2019,Raghunandan Das,Biju Janata Dal,103814,54583,Lalatendu Mohapatra
+Odisha,103,Balikuda-Erasama,2014,Prasanta Kumar Muduli,Biju Janata Dal,69335,29354,Lalatendu Mohapatra
+Odisha,103,Balikuda-Erasama,2009,Prasanta Kumar Muduli,Biju Janata Dal,89044,31385,Umesh Chandra Swain
+Odisha,104,Jagatsinghpur,2024,Amarendra Das,Bharatiya Janata Party,92555,22138,Prasanta Kumar Muduli
+Odisha,104,Jagatsinghpur,2019,Prasanta Kumar Muduli,Biju Janata Dal,70116,8642,Chiranjib Biswal
+Odisha,104,Jagatsinghpur,2014,Chiranjib Biswal,Indian National Congress,67067,2888,Bishnu Charan Das
+Odisha,104,Jagatsinghpur,2009,Bishnu Charan Das,Biju Janata Dal,67299,10077,Chiranjib Biswal
+Odisha,105,Kakatpur,2024,Tusharkanti Behera,Biju Janata Dal,84010,23151,Baidhar Malik
+Odisha,105,Kakatpur,2019,Tusharkanti Behera,Biju Janata Dal,91897,45691,Biswa Bhushan Das
+Odisha,105,Kakatpur,2014,Surendra Sethi,Biju Janata Dal,89963,41030,Rabindra Kumar Sethy
+Odisha,105,Kakatpur,2009,Rabi Mallick,Biju Janata Dal,74114,15221,Biswa Bhusan Das
+Odisha,106,Nimapara,2024,Pravati Parida,Bharatiya Janata Party,95430,4588,Dillip Kumar Nayak
+Odisha,106,Nimapara,2019,Samir Ranjan Dash,Biju Janata Dal,91160,32008,Pravati Parida
+Odisha,106,Nimapara,2014,Samir Ranjan Dash,Biju Janata Dal,86958,29637,Pravati Parida
+Odisha,106,Nimapara,2009,Samir Ranjan Dash,Biju Janata Dal,80762,39154,Satyabrata Patra
+Odisha,107,Puri,2024,Sunil Kumar Mohanty,Biju Janata Dal,74709,5178,Jayanta Kumar Sarangi
+Odisha,107,Puri,2019,Jayanta Kumar Sarangi,Bharatiya Janata Party,76747,4008,Maheswar Mohanty
+Odisha,107,Puri,2014,Maheswar Mohanty,Biju Janata Dal,76760,34721,Uma Ballav Rath
+Odisha,107,Puri,2009,Maheswar Mohanty,Biju Janata Dal,61328,13394,Uma Ballav Rath
+Odisha,108,Brahmagiri,2024,Upasna Mohapatra,Bharatiya Janata Party,95783,9830,Umakanta Samantaray
+Odisha,108,Brahmagiri,2019,Lalitendu Bidyadhar Mohapatra,Bharatiya Janata Party,88256,2130,Sanjay Kumar Das Burma
+Odisha,108,Brahmagiri,2014,Sanjay Kumar Das Burma,Biju Janata Dal,78982,1648,Lalatendu Bidyadhar Mohapatra
+Odisha,108,Brahmagiri,2009,Sanjay Kumar Das Burma,Biju Janata Dal,70533,4886,Lalatendu Bidyadhar Mohapatra
+Odisha,109,Satyabadi,2024,Om Prakash Mishra,Bharatiya Janata Party,87294,17708,Sanjay Kumar Das Burma
+Odisha,109,Satyabadi,2019,Umakanta Samantaray,Biju Janata Dal,80537,17812,Om Prakash Mishra
+Odisha,109,Satyabadi,2014,Umakanta Samantray,Independent,48319,1532,Rama Ranjan Baliarsingh
+Odisha,109,Satyabadi,2009,Prasad Kumar Harichandan,Indian National Congress,44862,8280,Umakanta Samantaray
+Odisha,110,Pipili,2024,Ashrit Pattanayak,Bharatiya Janata Party,99310,15162,Rudra Pratap Maharathy
+Odisha,110,Pipili,2019,Pradeep Maharathy,Biju Janata Dal,88518,15787,Ashrit Pattanayak
+Odisha,110,Pipili,2014,Pradeep Maharathy,Biju Janata Dal,82550,33474,Judhistir Samantaray
+Odisha,110,Pipili,2009,Pradeep Maharathy,Biju Janata Dal,74112,12505,Judhistir Samantaray
+Odisha,111,Jayadev,2024,Naba Kishor Mallick,Biju Janata Dal,76790,21473,Arabinda Dhali
+Odisha,111,Jayadev,2019,Arabinda Dhali,Biju Janata Dal,63000,18700,Naba Kishor Mallick
+Odisha,111,Jayadev,2014,Sashi Bhusan Behera,Biju Janata Dal,69637,40951,Benudhar Bhoi
+Odisha,111,Jayadev,2009,Arabinda Dhali,Biju Janata Dal,59888,43604,Narendranath Nayak
+Odisha,112,Bhubaneswar Central,2024,Ananta Narayan Jena,Biju Janata Dal,53759,37,Jagannath Pradhan
+Odisha,112,Bhubaneswar Central,2019,Ananta Narayan Jena,Biju Janata Dal,54022,11442,Jagannath Pradahan
+Odisha,112,Bhubaneswar Central,2014,Bijaya Kumar Mohanty,Biju Janata Dal,50107,22389,Jagannath Pradhan
+Odisha,112,Bhubaneswar Central,2009,Bijaya Kumar Mohanty,Biju Janata Dal,46417,34985,Biswabhusan Harichandan
+Odisha,113,Bhubaneswar North,2024,Susant Kumar Rout,Biju Janata Dal,78179,11343,Priyadarshi Mishra
+Odisha,113,Bhubaneswar North,2019,Susant Kumar Rout,Biju Janata Dal,71193,25414,Aparajita Mohanty
+Odisha,113,Bhubaneswar North,2014,Priyadarshi Mishra,Biju Janata Dal,73728,48757,Dillip Mohanty
+Odisha,113,Bhubaneswar North,2009,Bhagirathi Badajena,Biju Janata Dal,62778,51462,Golak Prasad Mahapatra
+Odisha,114,Ekamra-Bhubaneswar,2024,Babu Singh,Bharatiya Janata Party,74884,5023,Ashok Chandra Panda
+Odisha,114,Ekamra-Bhubaneswar,2019,Ashok Chandra Panda,Biju Janata Dal,75020,28657,Babu Singh
+Odisha,114,Ekamra-Bhubaneswar,2014,Ashok Chandra Panda,Biju Janata Dal,66376,36476,Amiya Dash
+Odisha,114,Ekamra-Bhubaneswar,2009,Ashok Chandra Panda,Biju Janata Dal,55095,43450,Pratap Kumar Jena
+Odisha,115,Jatani,2024,Bibhuti Bhusan Balabantaray,Biju Janata Dal,68162,25221,Biswaranjan Badajena
+Odisha,115,Jatani,2019,Suresh Kumar Rautray,Indian National Congress,68895,7539,Bibhuti Bhushan Balabantaray
+Odisha,115,Jatani,2014,Bhagirathi Badajena,Biju Janata Dal,60976,5747,Suresh Kumar Routray
+Odisha,115,Jatani,2009,Bibhuti Bhusan Balabantaray,Biju Janata Dal,55573,14925,Suresh Kumar Routaray
+Odisha,116,Begunia,2024,Pradip Kumar Sahu,Biju Janata Dal,90964,47814,Prakasha Chandra Bijuli
+Odisha,116,Begunia,2019,Rajendra Kumar Sahoo,Biju Janata Dal,73178,20048,Pradeep Kumar Sahoo
+Odisha,116,Begunia,2014,Prasanta Kumar Jagadev,Biju Janata Dal,73984,43425,Pradeep Kumar Sahoo
+Odisha,116,Begunia,2009,Prashanta Nanda,Nationalist Congress Party,45355,10617,Pradip Kumar Sahoo
+Odisha,117,Khurda,2024,Prasanta Kumar Jagadev,Bharatiya Janata Party,80564,8598,Rajendra Kumar Sahoo
+Odisha,117,Khurda,2019,Jyotirindra Nath Mitra,Biju Janata Dal,84553,10043,Kalucharan Khandeitaray
+Odisha,117,Khurda,2014,Rajendra Kumar Sahoo,Biju Janata Dal,72299,6597,Jyotirindra Nath Mitra
+Odisha,117,Khurda,2009,Rajendra Ku. Sahoo,Independent,36407,3235,Jyotirindra Nath Mitra
+Odisha,118,Chilika,2024,Prithiviraj Harichandan,Bharatiya Janata Party,83264,4566,Raghunath Sahu
+Odisha,118,Chilika,2019,Prasanta Kumar Jagadev,Biju Janata Dal,80133,10856,Prithiviraj Harichandan
+Odisha,118,Chilika,2014,Bibhutibhusan Harichandan,Bharatiya Janata Party,69433,541,Raghunath Sahu
+Odisha,118,Chilika,2009,Raghunath Sahu,Biju Janata Dal,57216,3066,Bibhuti Bhusan Harichandan
+Odisha,119,Ranpur,2024,Surama Padhy,Bharatiya Janata Party,81439,15544,Satyanarayan Pradhan
+Odisha,119,Ranpur,2019,Satyanarayan Pradhan,Biju Janata Dal,69849,4251,Surama Padhy
+Odisha,119,Ranpur,2014,Rabinarayan Mohapatra,Biju Janata Dal,60705,16426,Surama Padhy
+Odisha,119,Ranpur,2009,Satyanarayan Pradhan,Biju Janata Dal,54643,21601,Surama Padhy
+Odisha,120,Khandapada,2024,Dusmanta Kumar Swain,Bharatiya Janata Party,75557,7343,Sabitri Pradhan
+Odisha,120,Khandapada,2019,Soumya Ranjan Patnaik,Biju Janata Dal,100038,81430,Dusmanta Kumar Swain
+Odisha,120,Khandapada,2014,Anubhav Patnaik,Biju Janata Dal,62257,601,Soumya Ranjan Patnaik
+Odisha,120,Khandapada,2009,Siddharth Sekhar Singh,Biju Janata Dal,61654,16814,Soumya Ranjan Patnaik
+Odisha,121,Daspalla,2024,Ramesh Chandra Behera,Biju Janata Dal,62039,6296,Raghab Malik
+Odisha,121,Daspalla,2019,Ramesh Chandra Behera,Biju Janata Dal,75006,35291,Purna Chandra Nayak
+Odisha,121,Daspalla,2014,Purna Chandra Nayak,Biju Janata Dal,75832,57327,Indumati Nayak
+Odisha,121,Daspalla,2009,Kashinath Mallik,Biju Janata Dal,61142,38758,Lecturer Bullion
+Odisha,122,Nayagarh,2024,Aruna Kumar Sahoo,Biju Janata Dal,81959,439,Pratyusha Rajeshwari Singh
+Odisha,122,Nayagarh,2019,Aruna Kumar Sahoo,Biju Janata Dal,81592,14855,Irani Ray
+Odisha,122,Nayagarh,2014,Arun Kumar Sahoo,Biju Janata Dal,75538,20867,Lala Manoj Kumar Ray
+Odisha,122,Nayagarh,2009,Arun Kumar Sahu,Biju Janata Dal,67100,27341,Hemendra Chandra Singh
+Odisha,123,Bhanjanagar,2024,Pradyumna Kumar Nayak,Bharatiya Janata Party,83822,16324,Bikram Keshari Arukha
+Odisha,123,Bhanjanagar,2019,Bikram Keshari Arukha,Biju Janata Dal,76879,9103,Pradyumna Kumar Nayak
+Odisha,123,Bhanjanagar,2014,Bikram Keshari Arukha,Biju Janata Dal,82467,31701,Binayak Tripathy
+Odisha,123,Bhanjanagar,2009,Bikram Keshari Arukha,Biju Janata Dal,90515,73367,Debi Prasad Bishoyi
+Odisha,124,Polasara,2024,Gokulananda Mallik,Bharatiya Janata Party,85737,20946,Srikanta Sahu
+Odisha,124,Polasara,2019,Srikanta Sahu,Biju Janata Dal,80463,12739,Gokula Nanda Mallik
+Odisha,124,Polasara,2014,Srikant Sahu,Biju Janata Dal,66766,21217,Gokulananda Mallik
+Odisha,124,Polasara,2009,Niranjan Pradhan,Biju Janata Dal,55193,11322,Ram Krushna Patnaik
+Odisha,125,Kabisuryanagar,2024,Pratap Chandra Nayak,Bharatiya Janata Party,80995,30173,Latika Pradhan
+Odisha,125,Kabisuryanagar,2019,Latika Pradhan,Biju Janata Dal,92347,49028,Ranjan Polai
+Odisha,125,Kabisuryanagar,2014,V. Sugnana Kumari Deo,Biju Janata Dal,67161,21500,Hara Prasad Sahu
+Odisha,125,Kabisuryanagar,2009,V. Sugnana Kumari Deo,Biju Janata Dal,56960,23068,Kishor Pallei
+Odisha,126,Khalikote,2024,Purna Chandra Sethy,Bharatiya Janata Party,80230,23057,Suryamani Baidya
+Odisha,126,Khalikote,2019,Suryamani Baidya,Biju Janata Dal,86105,41545,Bharati Behera
+Odisha,126,Khalikote,2014,Purna Chandra Sethy,Biju Janata Dal,78845,57194,Pandaba Jalli
+Odisha,126,Khalikote,2009,Purna Chandra Sethy,Biju Janata Dal,65299,44629,Kasinath Behara
+Odisha,127,Chhatrapur,2024,Krushna Chandra Nayak,Bharatiya Janata Party,74983,11438,Subash Chandra Behera
+Odisha,127,Chhatrapur,2019,Subash Chandra Behera,Biju Janata Dal,74594,21051,Prasanta Kumar Kar
+Odisha,127,Chhatrapur,2014,Priyanshu Pradhan,Biju Janata Dal,53221,22019,Krushna Chandra Nayak
+Odisha,127,Chhatrapur,2009,Adikanda Sethi,Communist Party of India,46244,16557,Bhagaban Behera
+Odisha,128,Aska,2024,Saroj Kumar Padhi,Bharatiya Janata Party,59083,8059,Manjula Swain
+Odisha,128,Aska,2019,Manjula Swain,Biju Janata Dal,66872,27233,Debaraj Mohanty
+Odisha,128,Aska,2014,Debaraj Mohanty,Biju Janata Dal,59412,23499,Saroj Kumar Padhi
+Odisha,128,Aska,2009,Debaraj Mohanty,Biju Janata Dal,46059,29986,Saroja Kumar Padhi
+Odisha,129,Surada,2024,Nilamani Bisoyi,Bharatiya Janata Party,83625,28224,Sanghamitra Swain
+Odisha,129,Surada,2019,Purna Chandra Swain,Biju Janata Dal,76501,13996,Nilamani Bisoyi
+Odisha,129,Surada,2014,Purna Chandra Swain,Biju Janata Dal,67546,16000,Basanta Kumar Bisoyi
+Odisha,129,Surada,2009,Purna Chandra Swain,Biju Janata Dal,43299,4011,Nilamani Bisoyi
+Odisha,130,Sanakhemundi,2024,Ramesh Chandra Jena,Indian National Congress,65867,10662,Sulakshana Geetanjali Devi
+Odisha,130,Sanakhemundi,2019,Ramesh Chandra Jena,Indian National Congress,75021,23727,Nandini Devi
+Odisha,130,Sanakhemundi,2014,Nandini Devi,Biju Janata Dal,61773,8222,Ramesh Chandra Jena
+Odisha,130,Sanakhemundi,2009,Ramesh Chandra Jena,Indian National Congress,50487,23593,Kishore Chandra Singh Deo
+Odisha,131,Hinjili,2024,Naveen Patnaik,Biju Janata Dal,66459,4636,Sisir Kumar Mishra
+Odisha,131,Hinjili,2019,Naveen Patnaik,Biju Janata Dal,94065,60160,Pitambar Acharya
+Odisha,131,Hinjili,2014,Naveen Patnaik,Biju Janata Dal,89267,76586,Sibaram Patra
+Odisha,131,Hinjili,2009,Naveen Patnaik,Biju Janata Dal,72942,61273,Raghabo Parida
+Odisha,132,Gopalpur,2024,Bibhuti Bhushan Jena,Bharatiya Janata Party,72071,9062,Bikram Kumar Panda
+Odisha,132,Gopalpur,2019,D. Pradeep Kumar Panigrahy,Biju Janata Dal,61628,2673,Bibhuti Bhusan Jena
+Odisha,132,Gopalpur,2014,Pradeep Kumar Panigrahy,Biju Janata Dal,55265,20112,Bibhuti Bhusan Jena
+Odisha,132,Gopalpur,2009,Dr. Pradeep Kumar Panigrahy,Biju Janata Dal,37612,18758,Dr. Trinath Behera
+Odisha,133,Berhampur,2024,K. Anil Kumar,Bharatiya Janata Party,54997,18709,Dr. Ramesh Chandra Chyau Patnaik
+Odisha,133,Berhampur,2019,Bikram Kumar Panda,Biju Janata Dal,68113,35484,Kanhu Charan Pati
+Odisha,133,Berhampur,2014,Ramesh Chandra Chyau Patnaik,Biju Janata Dal,43211,1039,Bikram Kumar Panda
+Odisha,133,Berhampur,2009,Dr. Ramesh Chandra Chyau Patnaik,Biju Janata Dal,38407,3844,Bikram Kumar Panda
+Odisha,134,Digapahandi,2024,Sidhant Mohapatra,Bharatiya Janata Party,72908,16847,Biplab Patro
+Odisha,134,Digapahandi,2019,Surjya Narayan Patro,Biju Janata Dal,75016,40452,Pinky Pradhan
+Odisha,134,Digapahandi,2014,Surjya Narayan Patro,Biju Janata Dal,78949,45897,Saka Sujit Kumar
+Odisha,134,Digapahandi,2009,Surya Narayana Patro,Biju Janata Dal,65219,32763,V. Rabi Narayan Raju
+Odisha,135,Chikiti,2024,Manoranjan Dyan Samantara,Bharatiya Janata Party,69839,6522,Chinmayananda Srirup Deb
+Odisha,135,Chikiti,2019,Usha Devi,Biju Janata Dal,73353,20635,Manoranjan Dyan Samantara
+Odisha,135,Chikiti,2014,Usha Devi,Biju Janata Dal,74849,32148,Mano Ranjan Dyana Samantara
+Odisha,135,Chikiti,2009,Usha Devi,Biju Janata Dal,55099,14229,Chintamani Dyan Samantara
+Odisha,136,Mohana,2024,Dasarathi Gamango,Indian National Congress,62117,4059,Prasanta Kumar Mallik
+Odisha,136,Mohana,2019,Dasarathi Gomango,Indian National Congress,53705,2354,Purnabasi Nayak
+Odisha,136,Mohana,2014,Basanti Mallick,Biju Janata Dal,43006,115,Dasarathi Gamango
+Odisha,136,Mohana,2009,Chakradhara Paik,Indian National Congress,37697,917,Antarjami Gamanga
+Odisha,137,Paralakhemundi,2024,Rupesh Kumar Panigrahi,Biju Janata Dal,56027,3998,Koduru Narayana Rao
+Odisha,137,Paralakhemundi,2019,K. Narayana Rao,Bharatiya Janata Party,52415,15335,Tirupati Panigrahi
+Odisha,137,Paralakhemundi,2014,Kengam Surya Rao,Indian National Congress,61014,1419,Koduru Narayana Rao
+Odisha,137,Paralakhemundi,2009,K. Narayana Rao,Biju Janata Dal,58528,14941,Trinath Sahu
+Odisha,138,Gunupur,2024,Satyajeet Gomango,Indian National Congress,77637,29885,Raghunath Gomango
+Odisha,138,Gunupur,2019,Raghunath Gomango,Biju Janata Dal,48839,6270,Purusottam Gomango
+Odisha,138,Gunupur,2014,Trinath Gomango,Biju Janata Dal,59527,7386,Purusattam Gomango
+Odisha,138,Gunupur,2009,Ramamurty Mutika,Biju Janata Dal,41687,18749,Sisir Kumar Gamang
+Odisha,139,Bissam Cuttack,2024,Nilamadhab Hikaka,Indian National Congress,68446,9403,Jagannath Saraka
+Odisha,139,Bissam Cuttack,2019,Jagannath Saraka,Biju Janata Dal,66150,13332,Nilamadhaba Hikaka
+Odisha,139,Bissam Cuttack,2014,Jagannath Saraka,Biju Janata Dal,72366,29186,Dambarudhar Ulaka
+Odisha,139,Bissam Cuttack,2009,Damburudhara Ulaka,Indian National Congress,47555,349,Jagannath Saraka
+Odisha,140,Rayagada,2024,Kadraka Appala Swamy,Indian National Congress,87482,29186,Anusaya Majhi
+Odisha,140,Rayagada,2019,Makaranda Muduli,Independent,52844,4870,Lal Bihari Himirika
+Odisha,140,Rayagada,2014,Lalbihari Himirika,Biju Janata Dal,69629,8286,Makaranda Muduli
+Odisha,140,Rayagada,2009,Lal Bihari Himirika,Biju Janata Dal,52847,15661,Ulaka Rama Chandra
+Odisha,141,Lakshmipur,2024,Pabitra Saunta,Indian National Congress,59447,21262,Prabhu Jani
+Odisha,141,Lakshmipur,2019,Prabhu Jani,Biju Janata Dal,45211,229,Kailash Chandra Kulesika
+Odisha,141,Lakshmipur,2014,Kailash Chandra Kulesika,Indian National Congress,53429,22473,Hema Gomango
+Odisha,141,Lakshmipur,2009,Jhina Hikaka,Biju Janata Dal,25095,3406,Hema Gamang
+Odisha,142,Kotpad,2024,Rupu Bhatra,Bharatiya Janata Party,75275,26264,Chandra Sekhar Majhi
+Odisha,142,Kotpad,2019,Padmini Dian,Biju Janata Dal,62248,2631,Chandra Sekhar Majhi
+Odisha,142,Kotpad,2014,Chandra Sekhar Majhi,Indian National Congress,71018,31321,Ashok Kumar Pangi
+Odisha,142,Kotpad,2009,Basudev Majhi,Indian National Congress,45603,11234,Gopi Nath Nayak
+Odisha,143,Jeypore,2024,Tara Prsada Bahinipati,Indian National Congress,69592,13111,Indira Nanda
+Odisha,143,Jeypore,2019,Taraprasad Bahinipati,Indian National Congress,59785,5451,Rabi Narayan Nanda
+Odisha,143,Jeypore,2014,Tara Prasad Bahinipati,Indian National Congress,65378,8367,Rabi Narayan Nanda
+Odisha,143,Jeypore,2009,Rabi Narayan Nanda,Biju Janata Dal,57504,9316,Tara Prasad Bahinipati
+Odisha,144,Koraput,2024,Raghuram Machha,Bharatiya Janata Party,46805,2524,Raghu Ram Padal
+Odisha,144,Koraput,2019,Raghu Ram Padal,Biju Janata Dal,48171,6285,Krushna Kuldip
+Odisha,144,Koraput,2014,Krishna Chandra Sagaria,Indian National Congress,50672,4976,Raghuram Machha
+Odisha,144,Koraput,2009,Raghuram Padal,Biju Janata Dal,33235,1114,Krishna Chandra Sagaria
+Odisha,145,Pottangi,2024,Rama Chandra Kadam,Indian National Congress,52202,1919,Prafulla Kumar Pangi
+Odisha,145,Pottangi,2019,Pitam Padhi,Biju Janata Dal,51244,4255,Rama Chandra Kadam
+Odisha,145,Pottangi,2014,Prafulla Kumar Pangi,Biju Janata Dal,46839,10764,Rama Chandra Kadam
+Odisha,145,Pottangi,2009,Rama Chandra Kadam,Indian National Congress,41451,5436,Prafulla Kumar Pangi
+Odisha,146,Malkangiri,2024,Narasinga Madkami,Bharatiya Janata Party,78679,14890,Mala Madhi
+Odisha,146,Malkangiri,2019,Aditya Madhi,Bharatiya Janata Party,70263,25569,Mala Madhi
+Odisha,146,Malkangiri,2014,Manasmadkami,Biju Janata Dal,47737,3312,Mala Madhi
+Odisha,146,Malkangiri,2009,Mukunda Sodi,Biju Janata Dal,38788,10906,Nabin Chandra Madkami
+Odisha,147,Chitrakonda,2024,Mangu Khilla,Indian National Congress,55550,9159,Dambaru Sisa
+Odisha,147,Chitrakonda,2019,Purna Chandra Baka,Biju Janata Dal,41192,2545,Laxmipriya Nayak
+Odisha,147,Chitrakonda,2014,Dambaru Sisa,Biju Janata Dal,48000,24730,Sunadhar Kakari
+Odisha,147,Chitrakonda,2009,Mamta Madhi,Indian National Congress,22822,260,Dambaru Sisa

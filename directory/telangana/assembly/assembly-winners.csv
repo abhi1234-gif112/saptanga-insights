@@ -1,0 +1,479 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Telangana,1,Sirpur,2023,Dr. Palvai Harish Babu,Bharatiya Janata Party,63702,3088,Koneru Konappa
+Telangana,1,Sirpur,2018,Koneru Konappa,Telangana Rashtra Samithi,83088,24036,Dr. Palvai Harish Babu
+Telangana,1,Sirpur,2014,Koneru Konappa,Bahujan Samaj Party,49033,8837,Kaveti Sammaiah
+Telangana,1,Sirpur,2009,Kaveti Sammaiah,Telangana Rashtra Samithi,47978,7414,Koneru Konappa
+Telangana,2,Chennur,2023,Vivek Venkat Swamy,Indian National Congress,87541,37515,Balka Suman
+Telangana,2,Chennur,2018,Balka Suman,Telangana Rashtra Samithi,71980,28132,Venkatesh Netha Borlakunta
+Telangana,2,Chennur,2014,Nallala Odelu,Telangana Rashtra Samithi,64867,26164,Gaddam Vinod
+Telangana,2,Chennur,2009,Nallala Odelu,Telangana Rashtra Samithi,45012,11549,G. Vinod
+Telangana,3,Bellampalli,2023,Gaddam Vinod,Indian National Congress,82217,36878,Durgam Chinnaiah
+Telangana,3,Bellampalli,2018,Durgam Chinnaiah,Telangana Rashtra Samithi,55026,11276,Gaddam Vinod
+Telangana,3,Bellampalli,2014,Durgam Chinnaiah,Telangana Rashtra Samithi,73779,52528,Gunda Mallesh
+Telangana,3,Bellampalli,2009,Gunda Mallesh,Communist Party of India,41957,8892,Chilumula Shankar
+Telangana,4,Mancherial,2023,Kokkirala Premsagar Rao,Indian National Congress,105945,66116,Raghunath Verabelli
+Telangana,4,Mancherial,2018,Nadipelli Diwakar Rao,Telangana Rashtra Samithi,75360,4848,Kokkirala Premsagar Rao
+Telangana,4,Mancherial,2014,Diwakar Rao Nadipelli,Telangana Rashtra Samithi,95171,59250,Gaddam Aravinda Reddy
+Telangana,4,Mancherial,2009,Aravinda Reddy Gaddam,Telangana Rashtra Samithi,58340,13827,Diwakar Rao Nadipalli
+Telangana,5,Asifabad,2023,Kova Laxmi,Bharat Rashtra Samithi,83052,22810,Ajmera Shyam
+Telangana,5,Asifabad,2018,Athram Sakku,Indian National Congress,65788,171,Kova Laxmi
+Telangana,5,Asifabad,2014,Kova Laxmi,Telangana Rashtra Samithi,59094,19055,Atram Sakku
+Telangana,5,Asifabad,2009,Athram Sakku,Indian National Congress,42907,15286,Pendram Gopi
+Telangana,6,Khanapur,2023,Vedma. Bhojju,Indian National Congress,58870,4702,Johnson Naik Bhukya
+Telangana,6,Khanapur,2018,Ajmera Rekha,Telangana Rashtra Samithi,67138,20710,Ramesh Rathod
+Telangana,6,Khanapur,2014,Ajmeera Rekha,Telangana Rashtra Samithi,67442,38511,Rathod Ritesh
+Telangana,6,Khanapur,2009,Suman Rathod,Telugu Desam Party,56014,26432,Ajmeera Hari Naik
+Telangana,7,Adilabad,2023,Payal Shanker,Bharatiya Janata Party,67608,6692,Jogu Ramanna
+Telangana,7,Adilabad,2018,Jogu Ramanna,Telangana Rashtra Samithi,74050,26606,Payal Shanker
+Telangana,7,Adilabad,2014,Jogu Ramanna,Telangana Rashtra Samithi,58705,14711,Payal Shanker
+Telangana,7,Adilabad,2009,Jogu Ramanna,Telugu Desam Party,62235,25580,Chilkuri Ramchandra Reddy
+Telangana,8,Boath,2023,Anil Jadhav,Bharat Rashtra Samithi,76792,22800,Soyam Bapurao
+Telangana,8,Boath,2018,Bapu Rao Rathod,Telangana Rashtra Samithi,61125,6486,Bapu Rao Soyam
+Telangana,8,Boath,2014,Rathod Bapurao,Telangana Rashtra Samithi,62870,26993,Jadhav Anil Kumar
+Telangana,8,Boath,2009,Godam Nagesh,Telugu Desam Party,64895,30995,Anil Kumar Jadhav
+Telangana,9,Nirmal,2023,Alleti Maheshwar Reddy,Bharatiya Janata Party,106400,50703,Allola Indrakaran Reddy
+Telangana,9,Nirmal,2018,Allola Indrakaran Reddy,Telangana Rashtra Samithi,79985,9271,Alleti Maheshwar Reddy
+Telangana,9,Nirmal,2014,Allolla Indra Karan Reddy,Bahujan Samaj Party,61368,8497,Kuchadi Sriharirao
+Telangana,9,Nirmal,2009,Alleti Maheshwar Reddy,Praja Rajyam Party,44261,2545,Allola Indra Karan Reddy
+Telangana,10,Mudhole,2023,Ram Rao Pawar,Bharatiya Janata Party,98252,23999,Gaddigari Vittal Reddy
+Telangana,10,Mudhole,2018,Gaddigari Vittal Reddy,Telangana Rashtra Samithi,83703,43364,Padakanti Ramadevi
+Telangana,10,Mudhole,2014,Gaddigari Vittal Reddy,Indian National Congress,63322,14837,Dr. Padakanti Ramadevi
+Telangana,10,Mudhole,2009,Venugopala Chary. S,Telugu Desam Party,45019,183,Gaddigari Vittal Reddy
+Telangana,11,Armur,2023,Paidi Rakesh Reddy,Bharatiya Janata Party,72658,29669,Prodduturi Vinay Kumar Reddy
+Telangana,11,Armur,2018,Ashannagari Jeevan Reddy,Telangana Rashtra Samithi,72125,28795,Akula Lalitha
+Telangana,11,Armur,2014,Ashannagari Jeevan Reddy,Telangana Rashtra Samithi,67555,13964,K.R. Suresh Reddy
+Telangana,11,Armur,2009,Annapurna Aleti,Telugu Desam Party,49009,13059,K.R. Suresh Reddy
+Telangana,12,Bodhan,2023,P. Sudarshan Reddy,Indian National Congress,66963,3062,Mohammed Shakil Aamir
+Telangana,12,Bodhan,2018,Shakil Aamir Mohammed,Telangana Rashtra Samithi,74895,8101,Sudarshan Reddy Podduturi
+Telangana,12,Bodhan,2014,Shakil,Telangana Rashtra Samithi,67427,15884,Sudarshan Reddy Podduturi
+Telangana,12,Bodhan,2009,Sudershan Reddy,Indian National Congress,42494,1275,Shakeel.M.D.
+Telangana,13,Jukkal,2023,Laxmi Kantha Rao Thota,Indian National Congress,64489,1152,Hanmant Shinde
+Telangana,13,Jukkal,2018,Hanmanth Shinde,Telangana Rashtra Samithi,77584,35625,Gangaram Soudagar
+Telangana,13,Jukkal,2014,Hanmanth Shinde,Telangana Rashtra Samithi,72901,35507,Gangaram S
+Telangana,13,Jukkal,2009,Hanmanth Shinde,Telugu Desam Party,72971,34124,Savithri S
+Telangana,14,Banswada,2023,Srinivas Reddy Parige (Pocharam),Bharat Rashtra Samithi,76278,23464,Eanugu Ravinder Reddy
+Telangana,14,Banswada,2018,Pocharam Srinivas Reddy (Parige),Telangana Rashtra Samithi,77943,18485,Kasula Balaraju
+Telangana,14,Banswada,2014,Srinivas Reddy Parige,Telangana Rashtra Samithi,65868,23930,Balaraju Kasula
+Telangana,14,Banswada,2009,Pocharam Srinivas Reddy (Parige),Telugu Desam Party,69857,26103,Bajireddi Goverdhan
+Telangana,15,Yellareddy,2023,Madan Mohan Rao. K,Indian National Congress,86989,24001,Surendar Jajala
+Telangana,15,Yellareddy,2018,Jajala Surender,Indian National Congress,91510,35148,Eanugu Ravinder Reddy
+Telangana,15,Yellareddy,2014,Eanugu Ravinder Reddy,Telangana Rashtra Samithi,70760,24009,Jajala Surender
+Telangana,15,Yellareddy,2009,Eanugu Ravinder Reddy,Telangana Rashtra Samithi,77153,36859,Janardhan Goud Bogudameedhi
+Telangana,16,Kamareddy,2023,Katipally Venkata Ramana Reddy,Bharatiya Janata Party,66652,6741,Kalvakuntla Chandrashekar Rao
+Telangana,16,Kamareddy,2018,Gampa Govardhan,Telangana Rashtra Samithi,68167,4557,Mohd. Ali Shabbir
+Telangana,16,Kamareddy,2014,Gampa Govardhan,Telangana Rashtra Samithi,71961,8683,Mohd Ali Shabbir
+Telangana,16,Kamareddy,2009,Gampa Govardhan,Telugu Desam Party,86986,47708,Ali Mahammad Shabbir
+Telangana,17,Nizamabad Urban,2023,Dhanpal Suryanarayana,Bharatiya Janata Party,75240,15387,Mohammed Ali Shabbir
+Telangana,17,Nizamabad Urban,2018,Bigala Ganesh,Telangana Rashtra Samithi,71896,25841,Taher Bin Hamdan
+Telangana,17,Nizamabad Urban,2014,Bigala Ganesh,Telangana Rashtra Samithi,42148,10308,Mir Majaz Ali Shaik
+Telangana,17,Nizamabad Urban,2009,Endala Lakshmi Narayana,Bharatiya Janata Party,40475,11015,Dharmapuri Srinivas
+Telangana,18,Nizamabad Rural,2023,Bhoopathi Reddy Rekulapally,Indian National Congress,78378,21963,Goverdhan Bajireddy
+Telangana,18,Nizamabad Rural,2018,Baji Reddy Goverdhan,Telangana Rashtra Samithi,87976,29646,Rekulapally Bhoopathi Reddy
+Telangana,18,Nizamabad Rural,2014,Goverdhan Baji Reddy,Telangana Rashtra Samithi,78107,26547,Dharmapuri Srinivaas
+Telangana,18,Nizamabad Rural,2009,Mandava Venkateshwara Rao,Telugu Desam Party,71813,28727,Akula Lalitha
+Telangana,19,Balkonda,2023,Prashanth Reddy Vemula,Bharat Rashtra Samithi,70417,4533,Sunil Kumar Muthyala
+Telangana,19,Balkonda,2018,Vemula Prashanth Reddy,Telangana Rashtra Samithi,73662,32408,Sunil Kumar Muthyala
+Telangana,19,Balkonda,2014,Vemula Prashanth Reddy,Telangana Rashtra Samithi,69145,36248,Anil Kumar Eravatri
+Telangana,19,Balkonda,2009,Anil Kumar Eravathri,Praja Rajyam Party,46313,8159,Srinivas Reddy Shanigaram
+Telangana,20,Koratla,2023,Kalvakuntla Sanjay,Bharat Rashtra Samithi,72115,10305,Arvind Dharmapuri
+Telangana,20,Koratla,2018,Kalvakuntla Vidyasagar Rao,Telangana Rashtra Samithi,84605,31220,Juvvadi Narsinga Rao
+Telangana,20,Koratla,2014,Kalvakuntla Vidya Sagar Rao,Telangana Rashtra Samithi,58890,20585,Juvvadi Narsinga Rao
+Telangana,20,Koratla,2009,Kalvakuntla Vidyasagar Rao,Telangana Rashtra Samithi,41861,15545,Juvvadi Rathnakar Rao
+Telangana,21,Jagtial,2023,Dr. Sanjay,Bharat Rashtra Samithi,70243,15822,Jeevan Reddy. T
+Telangana,21,Jagtial,2018,M. Sanjay Kumar,Telangana Rashtra Samithi,104247,61185,Thatiparthi Jeevan Reddy
+Telangana,21,Jagtial,2014,Jeevan Reddy Thatiparthi,Indian National Congress,62616,7828,Dr. M. Sanjay Kumar
+Telangana,21,Jagtial,2009,L. Ramana,Telugu Desam Party,73264,29849,T. Jeevan Reddy
+Telangana,22,Dharmapuri,2023,Adluri Laxman Kumar,Indian National Congress,91393,22039,Koppula Eshwar
+Telangana,22,Dharmapuri,2018,Eshwar Koppula,Telangana Rashtra Samithi,70579,441,Adluri Laxman Kumar
+Telangana,22,Dharmapuri,2014,Koppula Eshwar,Telangana Rashtra Samithi,67836,18679,Adluri Laxman Kumar
+Telangana,22,Dharmapuri,2009,Eshwar Koppula,Telangana Rashtra Samithi,45848,1484,Adluri Laxman Kumar
+Telangana,23,Ramagundam,2023,Makkan Singh Raj Thakur,Indian National Congress,92227,56794,Korukanti Chander
+Telangana,23,Ramagundam,2018,Korukanti Chandar Patel,All India Forward Bloc,61400,26419,Somarapu Satyanarayana
+Telangana,23,Ramagundam,2014,Somarapu Satyanarayana,Telangana Rashtra Samithi,35789,2295,Korukanti Chander
+Telangana,23,Ramagundam,2009,Somarapu Satyanarayana,Independent,32479,2220,Kausika Harinath
+Telangana,24,Manthani,2023,Duddilla Sridhar Babu,Indian National Congress,103822,31380,Putta Madhukar
+Telangana,24,Manthani,2018,Duddilla Sridhar Babu,Indian National Congress,89045,16230,Putta Madhukar
+Telangana,24,Manthani,2014,Putta Madhukar,Telangana Rashtra Samithi,84037,19360,Duddilla Sridhar Babu
+Telangana,24,Manthani,2009,Duddilla Sridhar Babu,Indian National Congress,63770,13209,Putta Madhu
+Telangana,25,Peddapalle,2023,Chinthakunta Vijaya Ramana Rao,Indian National Congress,118888,55108,Dasari Manohar Reddy
+Telangana,25,Peddapalle,2018,Manohar Reddy Dasari,Telangana Rashtra Samithi,82765,8466,Chinthakunta Vijaya Ramana Rao
+Telangana,25,Peddapalle,2014,Manohar Reddy Dasari,Telangana Rashtra Samithi,96220,62677,T. Bhanu Prasad Rao
+Telangana,25,Peddapalle,2009,Chinthakunta Vijaya Ramana Rao,Telugu Desam Party,64319,23482,Mukunda Reddy Geetla
+Telangana,26,Karimnagar,2023,Gangula Kamalakar,Bharat Rashtra Samithi,92179,3163,Bandi Sanjay Kumar
+Telangana,26,Karimnagar,2018,Gangula Kamalakar,Telangana Rashtra Samithi,80983,14974,Bandi Sanjay Kumar
+Telangana,26,Karimnagar,2014,Gangula Kamalakar,Telangana Rashtra Samithi,77209,24754,Bandi Sanjay Kumar
+Telangana,26,Karimnagar,2009,Gangula Kamalakar,Telugu Desam Party,68738,30134,Chalimeda Lakshmi Narasimha Rao
+Telangana,27,Choppadandi,2023,Medipally Sathyam,Indian National Congress,90395,37439,Ravi Shankar Sunke
+Telangana,27,Choppadandi,2018,Ravi Shankar Sunke,Telangana Rashtra Samithi,91090,42127,Medipally Sathyam
+Telangana,27,Choppadandi,2014,Bodiga Shobha,Telangana Rashtra Samithi,86841,54981,Suddala Devaiah
+Telangana,27,Choppadandi,2009,Suddala Devaiah,Telugu Desam Party,68841,32988,Gunukonda Babu
+Telangana,28,Vemulawada,2023,Aadi Srinivas,Indian National Congress,71451,14581,Chalimeda Lakshmi Narasimha Rao
+Telangana,28,Vemulawada,2018,Ramesh Chennamaneni,Telangana Rashtra Samithi,84050,28186,Srinivas Aadi
+Telangana,28,Vemulawada,2014,Ramesh Chennamaneni,Telangana Rashtra Samithi,58414,5268,Aadi Srinivas
+Telangana,28,Vemulawada,2009,Ramesh Chennamaneni,Telugu Desam Party,36601,1821,Aadi Srinivas
+Telangana,29,Sircilla,2023,Kalvakuntla Taraka Rama Rao (K.T.R),Bharat Rashtra Samithi,89244,29687,K.K. Mahender Reddy
+Telangana,29,Sircilla,2018,Kalvakuntla Taraka Rama Rao,Telangana Rashtra Samithi,125213,89009,Kondam Karuna Mahender Reddy
+Telangana,29,Sircilla,2014,K. Tarakarama Rao (Ktr),Telangana Rashtra Samithi,92135,53004,Konduru Ravinder Rao
+Telangana,29,Sircilla,2009,Kalvakuntla Taraka Rama Rao,Telangana Rashtra Samithi,36783,171,K.K. Mahender Reddy
+Telangana,30,Manakondur,2023,Dr. Kavvampally Satyanarayana,Indian National Congress,96773,32365,Erupula Balakishan Rasamayi
+Telangana,30,Manakondur,2018,Balakishan Rasamayi,Telangana Rashtra Samithi,88997,31509,Arepally Mohan
+Telangana,30,Manakondur,2014,Rasamai Balakishan,Telangana Rashtra Samithi,85010,46922,Arepalli Mohan
+Telangana,30,Manakondur,2009,Arepalli Mohan,Indian National Congress,45304,2172,Voraganti Anand
+Telangana,31,Huzurabad,2023,Kaushik Reddy Padi,Bharat Rashtra Samithi,80333,16873,Eatala Rajendar
+Telangana,31,Huzurabad,2018,Eatala Rajendar,Telangana Rashtra Samithi,104840,43719,Kaushik Reddy Padi
+Telangana,31,Huzurabad,2014,Eatala Rajender,Telangana Rashtra Samithi,95315,57037,Kethiri Sudarshan Reddy
+Telangana,31,Huzurabad,2009,Eatala Rajender,Telangana Rashtra Samithi,56752,15035,V. Krishna Mohan Rao
+Telangana,32,Husnabad,2023,Ponnam Prabhakar,Indian National Congress,100955,19344,Satish Kumar Voditela
+Telangana,32,Husnabad,2018,Satish Kumar Voditela,Telangana Rashtra Samithi,117083,70530,Chadha Venkat Reddy
+Telangana,32,Husnabad,2014,Vodithela Sathish Kumar,Telangana Rashtra Samithi,96517,34269,Aligireddy Praveen Reddy
+Telangana,32,Husnabad,2009,Aligireddy Praveen Reddy,Indian National Congress,49370,13175,Capt. V. Laxmikantha Rao
+Telangana,33,Siddipet,2023,Thanneeru Harish Rao,Bharat Rashtra Samithi,105514,82308,Pujala Hari Krishna
+Telangana,33,Siddipet,2018,Thanneeru Harish Rao,Telangana Rashtra Samithi,131295,118699,Bhavani Marikanti
+Telangana,33,Siddipet,2014,Thanneeru Harish Rao,Telangana Rashtra Samithi,108699,93328,Taduri Srinivas Goud
+Telangana,33,Siddipet,2009,Thaneeru Harish Rao,Telangana Rashtra Samithi,85843,64677,Anjaiah Byri
+Telangana,34,Medak,2023,Mynampally Rohith,Indian National Congress,87126,10157,Padma Devender Reddy.M
+Telangana,34,Medak,2018,Padma Devender Reddy. M,Telangana Rashtra Samithi,97670,47983,Ammareddy Gari Upender Reddy
+Telangana,34,Medak,2014,M. Padma Devender Reddy,Telangana Rashtra Samithi,89654,39600,Vijaya Shanthi. M
+Telangana,34,Medak,2009,Mynampalli Hanumanth Rao,Telugu Desam Party,57942,21151,P. Shashidhar Reddy
+Telangana,35,Narayankhed,2023,Patlolla Sanjeeva Reddy,Indian National Congress,91373,6547,Mahareddy Bhupal Reddy
+Telangana,35,Narayankhed,2018,Maha Reddy Bhupal Reddy,Telangana Rashtra Samithi,95550,58508,Suresh Kumar Shetkar
+Telangana,35,Narayankhed,2014,Patlolla Kishta Reddy,Indian National Congress,62347,14746,Mahareddy Bhupal Reddy
+Telangana,35,Narayankhed,2009,Patlolla Kista Reddy,Indian National Congress,68472,27673,M. Vijayapal Reddy
+Telangana,36,Andole,2023,C. Damodar Rajanarsimha,Indian National Congress,114147,28193,Chanti Kranthi Kiran
+Telangana,36,Andole,2018,Kranthi Kiran Chanti,Telangana Rashtra Samithi,104229,16465,C. Damodar Rajanarsimha
+Telangana,36,Andole,2014,Babumohanpally,Telangana Rashtra Samithi,87087,3291,C. Damodar Rajanarsimha
+Telangana,36,Andole,2009,C. Damodar Raja Narsimha,Indian National Congress,78671,2906,P. Babu Mohan
+Telangana,37,Narsapur,2023,Vakiti Sunitha Laxma Reddy,Bharat Rashtra Samithi,88410,8855,Aavula Raji Reddy
+Telangana,37,Narsapur,2018,Chilumula Madan Reddy,Telangana Rashtra Samithi,105665,38320,Vakiti Sunitha
+Telangana,37,Narsapur,2014,Chilumula Madan Reddy,Telangana Rashtra Samithi,85890,14217,Vakiti Sunitha
+Telangana,37,Narsapur,2009,Vakiti Sunitha Laxmareddy,Indian National Congress,73924,13274,Chilmula Krishna Reddy
+Telangana,38,Zahirabad,2023,Koninty Manik Rao,Bharat Rashtra Samithi,97205,12790,A. Chandrasekhar
+Telangana,38,Zahirabad,2018,Koninty Manik Rao,Telangana Rashtra Samithi,96598,34473,Dr. Jetty Geeta
+Telangana,38,Zahirabad,2014,Dr. Jetty Geeta,Indian National Congress,57558,842,Koninty Manik Rao
+Telangana,38,Zahirabad,2009,Dr. J. Geeta,Indian National Congress,62758,2186,Y. Narotham
+Telangana,39,Sangareddy,2023,Chinta Prabhakar,Bharat Rashtra Samithi,83112,8217,T. Jayaprakash Reddy
+Telangana,39,Sangareddy,2018,Turupu Jayaprakash Reddy,Indian National Congress,76572,2589,Chinta Prabhakar
+Telangana,39,Sangareddy,2014,Chinta Prabhakar,Telangana Rashtra Samithi,82860,29522,Jayaprakash Reddy .T
+Telangana,39,Sangareddy,2009,Jaya Prakash Reddy .T,Indian National Congress,41101,6772,Chinta Prabhaker
+Telangana,40,Patancheru,2023,Gudem Mahipal Reddy,Bharat Rashtra Samithi,105387,7091,Kata Srinivas Goud
+Telangana,40,Patancheru,2018,Gudem Mahipal Reddy,Telangana Rashtra Samithi,116474,37699,Kata Srinivas Goud
+Telangana,40,Patancheru,2014,Gudem Maipal Reddy,Telangana Rashtra Samithi,73986,18886,M Sapanadev
+Telangana,40,Patancheru,2009,T. Nandeshwar Goud,Indian National Congress,42516,1247,M. Sapanadev
+Telangana,41,Dubbak,2023,Kotta Prabhakar Reddy,Bharat Rashtra Samithi,97879,53513,Madhavaneni Raghunandan Rao
+Telangana,41,Dubbak,2018,Solipeta Ramalinga Reddy,Telangana Rashtra Samithi,89299,62500,Maddula Nageshwar Reddy
+Telangana,41,Dubbak,2014,Solipteta Rama Linga Reddy,Telangana Rashtra Samithi,82231,37925,Cheruku Muthyam Reddy
+Telangana,41,Dubbak,2009,Cheruku Muthyam Reddy,Indian National Congress,52989,2640,Solipeta Rama Linga Reddy
+Telangana,42,Gajwel,2023,Kalvakuntla Chandrashekar Rao,Bharat Rashtra Samithi,111684,45031,Eatala Rajender
+Telangana,42,Gajwel,2018,Kalvakuntla Chandrashekar Rao,Telangana Rashtra Samithi,125444,58290,Vanteru Pratap Reddy
+Telangana,42,Gajwel,2014,Kalvakuntla Chandrashekar Rao,Telangana Rashtra Samithi,86694,19391,Pratap Reddy Vanteru
+Telangana,42,Gajwel,2009,Tumkunta Narsa Reddy,Indian National Congress,74443,7175,Lasmannagari Prathap Reddy
+Telangana,43,Medchal,2023,Chamakura Malla Reddy,Bharat Rashtra Samithi,186017,33419,Thotakura Vajresh Yadav (Jangaiah Yadav)
+Telangana,43,Medchal,2018,Ch. Malla Reddy,Telangana Rashtra Samithi,167324,87990,Kicchannagari Laxma Reddy
+Telangana,43,Medchal,2014,Malipedhi Sudheer Reddy,Telangana Rashtra Samithi,114235,43455,Thotakura Jangaiah Yadav
+Telangana,43,Medchal,2009,Kichannagari Laxma Reddy,Indian National Congress,69312,5570,Nakka Prabhakar Goud
+Telangana,44,Malkajgiri,2023,Marri Rajashekar Reddy,Bharat Rashtra Samithi,125049,49530,Mynampally Hanumanth Rao
+Telangana,44,Malkajgiri,2018,Hanumanth Rao Mynampally,Telangana Rashtra Samithi,114149,73698,Ramchander Rao Naraparaju
+Telangana,44,Malkajgiri,2014,C. Kanaka Reddy,Telangana Rashtra Samithi,77132,2768,Ram Chander Rao. N
+Telangana,44,Malkajgiri,2009,A. Rajender,Indian National Congress,56629,9195,C. Kanaka Reddy
+Telangana,45,Quthbullapur,2023,K.P. Vivekanand,Bharat Rashtra Samithi,187999,85576,Kuna Srisailam Goud
+Telangana,45,Quthbullapur,2018,K.P Vivekanand,Telangana Rashtra Samithi,154500,41500,Kuna Srisailam Goud
+Telangana,45,Quthbullapur,2014,K.P. Vivekanand,Telugu Desam Party,114363,39024,K Hanmanth Reddy
+Telangana,45,Quthbullapur,2009,Kuna Srisailam Goud,Independent,53753,23219,Koona Pandu Vivekanand
+Telangana,46,Kukatpalle,2023,Madhavaram Krishna Rao,Bharat Rashtra Samithi,135635,70387,Bandi Ramesh
+Telangana,46,Kukatpalle,2018,Madhavaram Krishna Rao,Telangana Rashtra Samithi,111612,41049,Nandamuri Venkata Suhasini
+Telangana,46,Kukatpalle,2014,Madhavaram Krishna Rao,Telugu Desam Party,99874,43186,G. Padma Rao
+Telangana,46,Kukatpalle,2009,Dr. Jaya Prakash Narayan,Lok Satta Party,71753,15643,Vaddepalli Narsing Rao
+Telangana,47,Uppal,2023,Bandari Lakshma Reddy,Bharat Rashtra Samithi,132929,49029,Parameshwar Reddy Mandumula
+Telangana,47,Uppal,2018,Bethi Subhas Reddy,Telangana Rashtra Samithi,117442,48168,Tulla Veerender Goud
+Telangana,47,Uppal,2014,Nvss Prabhakar,Bharatiya Janata Party,82395,14169,Bethi Subhas Reddy
+Telangana,47,Uppal,2009,Bandari Raji Reddy,Indian National Congress,57874,28183,M. Yadagiri Reddy
+Telangana,48,Ibrahimpatnam,2023,Malreddy Ranga Reddy,Indian National Congress,126506,36700,Manchireddy Kishan Reddy
+Telangana,48,Ibrahimpatnam,2018,Manchireddy Kishan Reddy,Telangana Rashtra Samithi,72581,376,Malreddy Ranga Reddy
+Telangana,48,Ibrahimpatnam,2014,Manchireddy Kishan Reddy,Telugu Desam Party,48397,11056,Malreddy Ramreddy
+Telangana,48,Ibrahimpatnam,2009,Manchireddy Kishan Reddy,Telugu Desam Party,56508,9216,Malreddy Ranga Reddy
+Telangana,49,Lal Bahadur Nagar,2023,Devireddy Sudhir Reddy,Bharat Rashtra Samithi,111380,22305,Sama Ranga Reddy
+Telangana,49,Lal Bahadur Nagar,2018,Devi Reddy Sudheer Reddy,Indian National Congress,114242,17939,Mudda Gowni Ram Mohan Goud
+Telangana,49,Lal Bahadur Nagar,2014,Ryaga Krishnaiah,Telugu Desam Party,84316,12525,Muddagowni Ram Mohan Goud
+Telangana,49,Lal Bahadur Nagar,2009,Sudheer Reddy Devireddy,Indian National Congress,67510,13142,S. V. Krishna Prasad
+Telangana,50,Maheswaram,2023,Patlolla Sabitha Indra Reddy,Bharat Rashtra Samithi,125578,26187,Andela Sriramulu Yadav
+Telangana,50,Maheswaram,2018,Patlolla Sabitha Indra Reddy,Indian National Congress,95481,9227,Teegala Krishna Reddy
+Telangana,50,Maheswaram,2014,Teegala Krishna Reddy,Telugu Desam Party,93305,30784,Malreddy Ranga Reddy
+Telangana,50,Maheswaram,2009,Patlolla Sabitha,Indian National Congress,65077,7833,T. Krisna Reddy
+Telangana,51,Rajendranagar,2023,T. Prakash Goud,Bharat Rashtra Samithi,121734,32096,Thokala Srinivas Reddy
+Telangana,51,Rajendranagar,2018,Tolkanti Prakash Goud,Telangana Rashtra Samithi,108964,58373,Ganesh Renukuntla
+Telangana,51,Rajendranagar,2014,T. Prakash Goud,Telugu Desam Party,77843,25881,Gnaneshwar
+Telangana,51,Rajendranagar,2009,T. Prakash Goud,Telugu Desam Party,49522,7485,Jnaneshwar
+Telangana,52,Serilingampally,2023,Arekapudi Gandhi,Bharat Rashtra Samithi,157332,46552,Jagadeeswar Goud
+Telangana,52,Serilingampally,2018,Arekapudi Gandhi,Telangana Rashtra Samithi,143307,44295,V. Ananda Prasad
+Telangana,52,Serilingampally,2014,Arekapudi Gandhi,Telugu Desam Party,129796,76257,Komaragoni Shanker Goud
+Telangana,52,Serilingampally,2009,Bikshapathi Yadav.M,Indian National Congress,61135,1327,Movva Satyanarayana
+Telangana,53,Chevella,2023,Kale Yadaiah,Bharat Rashtra Samithi,76218,268,Beem Bharath Pamena
+Telangana,53,Chevella,2018,Kale Yadaiah,Telangana Rashtra Samithi,99168,33552,K.S Ratnam
+Telangana,53,Chevella,2014,Kale Yadaiah,Indian National Congress,64182,781,Korani Sayanna Ratnam
+Telangana,53,Chevella,2009,K.S. Ratnam,Telugu Desam Party,62332,2249,Kale Yadaiah
+Telangana,54,Pargi,2023,Dr. T. Ram Mohan Reddy,Indian National Congress,98570,24033,K. Mahesh Reddy
+Telangana,54,Pargi,2018,K. Mahesh Reddy,Telangana Rashtra Samithi,83471,15840,T. Ram Mohan Reddy
+Telangana,54,Pargi,2014,Tammannagari Ram Mohan Reddy,Indian National Congress,68098,5163,Koppula Harishwar Reddy
+Telangana,54,Pargi,2009,Koppula Harsihwar Reddy,Telugu Desam Party,53099,14444,T. Ram Mohan Reddy
+Telangana,55,Vicarabad,2023,Gaddam Prasad Kumar,Indian National Congress,86885,12893,Dr. Anand Methuku
+Telangana,55,Vicarabad,2018,Dr. Anand Methuku,Telangana Rashtra Samithi,60574,2993,Gaddam Prasad Kumar
+Telangana,55,Vicarabad,2014,B. Sanjeeva Rao,Telangana Rashtra Samithi,64592,10072,G. Prasad Kumar
+Telangana,55,Vicarabad,2009,G. Prasad Kumar,Indian National Congress,58810,4859,A. Chandra Shekar
+Telangana,56,Tandur,2023,B. Manohar Reddy,Indian National Congress,84662,6583,Pilot Rohith Reddy
+Telangana,56,Tandur,2018,Rohith Reddy,Indian National Congress,70428,2875,Patnam Mahender Reddy
+Telangana,56,Tandur,2014,P. Mahender Reddy,Telangana Rashtra Samithi,61293,16074,Malkud Narayan Rao
+Telangana,56,Tandur,2009,P. Mahender Reddy,Telugu Desam Party,63737,13203,Malkud Ramesh
+Telangana,57,Musheerabad,2023,Muta Gopal,Bharat Rashtra Samithi,75207,37797,Anjan Kumar Yadav
+Telangana,57,Musheerabad,2018,Muta Gopal,Telangana Rashtra Samithi,72997,36910,Anil Kumar Yadav M
+Telangana,57,Musheerabad,2014,Dr.K Laxman,Bharatiya Janata Party,65209,27386,Muta Gopal
+Telangana,57,Musheerabad,2009,T. Manemma,Indian National Congress,45966,14843,Dr. K. Laxman
+Telangana,58,Malakpet,2023,Ahmed Bin Abdullah Balala,All India Majlis-e-Ittehadul Muslimeen,55805,26106,Shaik Akbar
+Telangana,58,Malakpet,2018,Ahmed Bin Abdullah Balala,All India Majlis-e-Ittehadul Muslimeen,53281,23512,Mohammed Muzaffar Ali Khan
+Telangana,58,Malakpet,2014,Ahmed Bin Abdullah Balala,All India Majlis-e-Ittehadul Muslimeen,58976,23263,B. Venkat Reddy
+Telangana,58,Malakpet,2009,Ahmed Bin Abdullah Balala @ Ahmed Balala,All India Majlis-e-Ittehadul Muslimeen,30839,8371,Md. Muzaffar Ali Khan
+Telangana,59,Amberpet,2023,Kaleru Venkatesh,Bharat Rashtra Samithi,74416,24537,Chenaboyanna Krishna Yadav
+Telangana,59,Amberpet,2018,Kaleru Venkatesham,Telangana Rashtra Samithi,61558,1016,G. Kishan Reddy
+Telangana,59,Amberpet,2014,G. Kishan Reddy,Bharatiya Janata Party,81430,62598,Aedla Sudhakar Reddy
+Telangana,59,Amberpet,2009,G. Kishan Reddy,Bharatiya Janata Party,59134,27243,Mohd. Fareeduddin
+Telangana,60,Khairatabad,2023,Danam Nagender,Bharat Rashtra Samithi,67368,22010,P Vijaya Reddy
+Telangana,60,Khairatabad,2018,Danam Nagender,Telangana Rashtra Samithi,63068,28402,Chintala Rama Chandra Reddy
+Telangana,60,Khairatabad,2014,Chintala Rama Chandra Reddy,Bharatiya Janata Party,53102,20846,Danam Nagender
+Telangana,60,Khairatabad,2009,Danam Nagender,Indian National Congress,50655,13858,K. Vijaya Rama Rao
+Telangana,61,Jubilee Hills,2025,Naveen Yadav Vallala,Indian National Congress (by-election),,,
+Telangana,61,Jubilee Hills,2023,Maganti Gopinath,Bharat Rashtra Samithi,80549,16337,Mohammed Azharuddin
+Telangana,61,Jubilee Hills,2018,Maganti Gopinath,Telangana Rashtra Samithi,68979,16004,P. Vishnuvardhan Reddy
+Telangana,61,Jubilee Hills,2014,Maganti Gopinath,Telugu Desam Party,50898,9242,Naveen Yadav V
+Telangana,61,Jubilee Hills,2009,P. Vishnuvardhan Reddy,Indian National Congress,54519,21741,Mohammed Saleem
+Telangana,62,Sanathnagar,2023,Talasani Srinivas Yadav,Bharat Rashtra Samithi,72557,41827,Marri Shashidhar Reddy
+Telangana,62,Sanathnagar,2018,Talasani Srinivas Yadav,Telangana Rashtra Samithi,66464,30651,Kuna Venkatesh Goud
+Telangana,62,Sanathnagar,2014,Talasani Srinivas Yadav,Telugu Desam Party,56475,27461,Dande Vithal
+Telangana,62,Sanathnagar,2009,Marri Shashidhar Reddy,Indian National Congress,37994,8325,T. Padma Rao
+Telangana,63,Nampally,2023,Mohammed Majid Hussain,All India Majlis-e-Ittehadul Muslimeen,62185,2037,Feroz Khan
+Telangana,63,Nampally,2018,Jaffar Hussain,All India Majlis-e-Ittehadul Muslimeen,57940,9675,Mohammed Feroz Khan
+Telangana,63,Nampally,2014,Jaffar Hussain,All India Majlis-e-Ittehadul Muslimeen,64066,17710,Mohammed Feroz Khan
+Telangana,63,Nampally,2009,Mohd. Virasat Rasool Khan,All India Majlis-e-Ittehadul Muslimeen,34439,6799,Mohd. Feroz Khan
+Telangana,64,Karwan,2023,Kausar Mohiuddin,All India Majlis-e-Ittehadul Muslimeen,83388,41986,Amar Singh
+Telangana,64,Karwan,2018,Kausar Mohiuddin,All India Majlis-e-Ittehadul Muslimeen,87586,50169,Amar Singh
+Telangana,64,Karwan,2014,Kausar Moinuddin,All India Majlis-e-Ittehadul Muslimeen,86391,37777,Baddam Bal Reddy
+Telangana,64,Karwan,2009,Mohd. Muqtada Khan,All India Majlis-e-Ittehadul Muslimeen,44950,19283,Devara Karunakar
+Telangana,65,Goshamahal,2023,T. Raja Singh,Bharatiya Janata Party,80182,21457,Nandu Bilal
+Telangana,65,Goshamahal,2018,T. Raja Singh,Bharatiya Janata Party,61854,17734,Prem Singh Rathore
+Telangana,65,Goshamahal,2014,T. Raja Singh,Bharatiya Janata Party,92757,46793,M. Mukesh Goud
+Telangana,65,Goshamahal,2009,M Mukesh Goud,Indian National Congress,55829,20488,Prem Singh Rathore
+Telangana,66,Charminar,2023,Mir Zulfeqar Ali,All India Majlis-e-Ittehadul Muslimeen,49103,22853,Megha Rani Agarwal
+Telangana,66,Charminar,2018,Mumtaz Ahmed Khan,All India Majlis-e-Ittehadul Muslimeen,53808,32586,T Uma Mahendra
+Telangana,66,Charminar,2014,Syed Ahmed Pasha Quadri,All India Majlis-e-Ittehadul Muslimeen,62941,36615,M A Basith
+Telangana,66,Charminar,2009,Syed Ahmed Pasha Quadri,All India Majlis-e-Ittehadul Muslimeen,43725,10695,Ali Bin Ibrahim Masqati
+Telangana,67,Chandrayangutta,2023,Akbar Uddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,99776,81660,Sitharam Reddy Muppi
+Telangana,67,Chandrayangutta,2018,Akbaruddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,95341,80263,Shahejadi Sayyad
+Telangana,67,Chandrayangutta,2014,Akbaruddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,80393,59274,Dr. Khayam Khan
+Telangana,67,Chandrayangutta,2009,Akbaruddin Owaisi,All India Majlis-e-Ittehadul Muslimeen,45492,15177,Dr. Khayam Khan
+Telangana,68,Yakutpura,2023,Jaffar Hussain,All India Majlis-e-Ittehadul Muslimeen,46153,878,Amjed Ullah Khan
+Telangana,68,Yakutpura,2018,Syed Ahmed Pasha Quadri,All India Majlis-e-Ittehadul Muslimeen,69595,46978,Sama Sunder Reddy
+Telangana,68,Yakutpura,2014,Mumtaz Ahmed Khan,All India Majlis-e-Ittehadul Muslimeen,66843,34423,Ch Roop Raj
+Telangana,68,Yakutpura,2009,Mumtaz Ahmed Khan,All India Majlis-e-Ittehadul Muslimeen,61698,43292,Hamza Bin Omer Al Jabri Bin Ateef
+Telangana,69,Bahadurpura,2023,Mohammed Mubeen,All India Majlis-e-Ittehadul Muslimeen,89451,67025,Mir Inayath Ali Baqri
+Telangana,69,Bahadurpura,2018,Mohd. Moazam Khan,All India Majlis-e-Ittehadul Muslimeen,96993,82518,Mir Inayath Ali Baqri
+Telangana,69,Bahadurpura,2014,Mohd. Moazam Khan,All India Majlis-e-Ittehadul Muslimeen,106874,95045,Md. Abdul Rahman @ Mahmood
+Telangana,69,Bahadurpura,2009,Mohd. Moazam Khan,All India Majlis-e-Ittehadul Muslimeen,65453,56735,Mir Ahmed Ali
+Telangana,70,Secunderabad,2023,Padma Rao.T,Bharat Rashtra Samithi,78223,45240,Adam Santhosh Kumar
+Telangana,70,Secunderabad,2018,T. Padma Rao,Telangana Rashtra Samithi,79309,45470,Kasani Gnaneshwar Mudhiraj
+Telangana,70,Secunderabad,2014,T. Padma Rao,Telangana Rashtra Samithi,57920,25979,Kuna Venkatesh Goud
+Telangana,70,Secunderabad,2009,Jayasudha Kapoor,Indian National Congress,45063,4395,Talasani Srinivas Yadav
+Telangana,71,Secunderabad Cantonment,2024,Narayanan Sri Ganesh,Indian National Congress (by-election),,,
+Telangana,71,Secunderabad Cantonment,2023,Lasya Nanditha Sayanna,Bharat Rashtra Samithi,59057,17169,Sriganesh. N
+Telangana,71,Secunderabad Cantonment,2018,G. Sayanna,Telangana Rashtra Samithi,65797,37563,Satyanarayana Sarvey
+Telangana,71,Secunderabad Cantonment,2014,G . Sayanna,Telugu Desam Party,44693,3275,Gajjela Nagesh
+Telangana,71,Secunderabad Cantonment,2009,Dr.P. Sankar Rao,Indian National Congress,36853,4183,G. Sayanna
+Telangana,72,Kodangal,2023,Anumula Revanth Reddy,Indian National Congress,107429,32532,Patnam Narender Reddy
+Telangana,72,Kodangal,2018,Patnam Narender Reddy,Telangana Rashtra Samithi,80754,9319,Anumula Revanth Reddy
+Telangana,72,Kodangal,2014,Anumula Revanth Reddy,Telugu Desam Party,54026,14614,Gurunath Reddy
+Telangana,72,Kodangal,2009,Anumula Revanth Reddy,Telugu Desam Party,61685,6989,Gurunath Reddy
+Telangana,73,Narayanpet,2023,Chittem Parnika Reddy,Indian National Congress,84708,7951,S. Rajender Reddy
+Telangana,73,Narayanpet,2018,S. Rajender Reddy,Telangana Rashtra Samithi,68767,15187,K. Shivakumar Reddy
+Telangana,73,Narayanpet,2014,S. Rajender Reddy,Telugu Desam Party,40107,2270,K. Shivakumar Reddy
+Telangana,73,Narayanpet,2009,Yelkoti Yella Reddy,Telugu Desam Party,45945,12143,Sugappa
+Telangana,74,Mahbubnagar,2023,Yennam Srinivas Reddy,Indian National Congress,87227,18738,V. Srinivas Goud
+Telangana,74,Mahbubnagar,2018,V. Srinivas Goud,Telangana Rashtra Samithi,86474,57775,M. Chandra Shekar
+Telangana,74,Mahbubnagar,2014,Srinivas Goud. V,Telangana Rashtra Samithi,45447,3139,Yennam Srinivas Reddy
+Telangana,74,Mahbubnagar,2009,N. Rajeshwar Reddy,Independent,38247,5137,Syed Ibrahim
+Telangana,75,Jadcherla,2023,Anirudh Reddy Janampalli,Indian National Congress,90865,15171,Charlakola Laxma Rreddy
+Telangana,75,Jadcherla,2018,Charlakola Laxma Reddy,Telangana Rashtra Samithi,94598,45082,Dr. Mallu Ravi
+Telangana,75,Jadcherla,2014,Charlakola Laxma Reddy,Telangana Rashtra Samithi,70654,14734,Dr. Mallu Ravi
+Telangana,75,Jadcherla,2009,M. Chandra Shekar,Telugu Desam Party,66857,13537,Dr. Mallu Ravi
+Telangana,76,Devarkadra,2023,Gavinolla Madhusudan Reddy (Gmr),Indian National Congress,88551,1392,Alla Venkateswar Reddy
+Telangana,76,Devarkadra,2018,Alla Venkateswar Reddy,Telangana Rashtra Samithi,96130,35248,Pavan Kumar
+Telangana,76,Devarkadra,2014,Alla Venkateshwar Reddy,Telangana Rashtra Samithi,66354,16922,Pavan Kumar
+Telangana,76,Devarkadra,2009,Seetha Dayakar Reddy,Telugu Desam Party,58576,19036,S. Swarna Sudhakar
+Telangana,77,Makthal,2023,Vakiti Srihari,Indian National Congress,74917,17525,Chittem Ram Mohan Reddy
+Telangana,77,Makthal,2018,Chittem Rammohan Reddy,Telangana Rashtra Samithi,78538,48291,Jalander Reddy
+Telangana,77,Makthal,2014,Chittem Ram Mohan Reddy,Indian National Congress,51632,10027,Yelkoti Yella Reddy
+Telangana,77,Makthal,2009,K. Dayakar Reddy,Telugu Desam Party,53261,5701,Chittem Ram Mohan Reddy
+Telangana,78,Wanaparthy,2023,Megha Reddy Tudi,Indian National Congress,107115,25320,Singireddy Niranjan Reddy
+Telangana,78,Wanaparthy,2018,Singireddy Niranjan Reddy,Telangana Rashtra Samithi,111956,51685,Chinna Reddy Gillela
+Telangana,78,Wanaparthy,2014,Dr.G. Chinna Reddy,Indian National Congress,59543,4291,Singireddy Niranjan Reddy
+Telangana,78,Wanaparthy,2009,Ravula Chandra Shekar Reddy,Telugu Desam Party,71190,10568,Dr.G. Chinna Reddy
+Telangana,79,Gadwal,2023,Bandla Krishna Mohan Reddy,Bharat Rashtra Samithi,94097,7036,Saritha
+Telangana,79,Gadwal,2018,Bandla Krishna Mohan Reddy,Telangana Rashtra Samithi,100057,28445,Aruna D.K
+Telangana,79,Gadwal,2014,Aruna D. K,Indian National Congress,83355,8260,Bandla Krishna Mohan Reddy
+Telangana,79,Gadwal,2009,Aruna D.K,Indian National Congress,63433,10427,Krishna Mohan Reddy . Bandla
+Telangana,80,Alampur,2023,Vijayudu,Bharat Rashtra Samithi,104060,30573,S.A. Sampath Kumar
+Telangana,80,Alampur,2018,Abraham V.M.,Telangana Rashtra Samithi,102105,44679,S.A. Sampath Kumar
+Telangana,80,Alampur,2014,S.A. Sampath Kumar,Indian National Congress,57419,6730,V.M. Abraham
+Telangana,80,Alampur,2009,Abraham.V.M.,Indian National Congress,49722,1183,Prasanna Kumar. R
+Telangana,81,Nagarkurnool,2023,Dr. Kuchkulla Rajesh Reddy,Indian National Congress,87161,5248,Marri Janardhan Reddy
+Telangana,81,Nagarkurnool,2018,Marri Janardhan Reddy,Telangana Rashtra Samithi,102493,54354,Dr. Janardhan Reddy Nagam
+Telangana,81,Nagarkurnool,2014,Marri Janardhan Reddy,Telangana Rashtra Samithi,62470,14435,Kuchakulla Damodar Reddy
+Telangana,81,Nagarkurnool,2009,Dr. Nagam Janardhan Reddy,Telugu Desam Party,68026,6593,Kuchakulla Damoder Reddy
+Telangana,82,Achampet,2023,Chikkudu Vamshi Krishna,Indian National Congress,115337,49326,Guvvala Balaraju
+Telangana,82,Achampet,2018,Guvvala Balaraju,Telangana Rashtra Samithi,87841,9556,Chikkudu Vamshikrishna
+Telangana,82,Achampet,2014,Guvvala Balaraju,Telangana Rashtra Samithi,62584,11820,Chikkudu Vamshikrishna
+Telangana,82,Achampet,2009,P. Ramulu,Telugu Desam Party,67361,4831,Dr.C. Vamshi Krishna
+Telangana,83,Kalwakurthy,2023,Kasireddy Narayan Reddy,Indian National Congress,75858,5410,Achari Thalloju
+Telangana,83,Kalwakurthy,2018,Gurka Jaipal Yadav,Telangana Rashtra Samithi,62892,3447,Achary Talloju
+Telangana,83,Kalwakurthy,2014,Challa Vamshichand Reddy,Indian National Congress,42782,78,Achary Talloju
+Telangana,83,Kalwakurthy,2009,G. Jaipal Yadav,Telugu Desam Party,56990,597,Yadma Kista Reddy
+Telangana,84,Shadnagar,2023,K Shankaraiah,Indian National Congress,77817,7128,Anjaiah Yelganamoni
+Telangana,84,Shadnagar,2018,Anjaiah Yelganamoni,Telangana Rashtra Samithi,72315,20425,Chowlapally Pratap Reddy
+Telangana,84,Shadnagar,2014,Anjaiah Yelganamoni,Telangana Rashtra Samithi,70315,17328,Chowlapally Prathap Reddy
+Telangana,84,Shadnagar,2009,Chowlapally Pratap Reddy,Indian National Congress,62222,9838,Anjaiah Yelganamoni
+Telangana,85,Kollapur,2023,Jupally Krishna Rao,Indian National Congress,93609,29931,Beeram Harshavardhan Reddy
+Telangana,85,Kollapur,2018,Beeram Harshavardhan Reddy,Indian National Congress,80617,12546,Jupally Krishna Rao
+Telangana,85,Kollapur,2014,Jupally Krishna Rao,Telangana Rashtra Samithi,72741,10498,Beeram Harshavardhan Reddy
+Telangana,85,Kollapur,2009,Jupally Krishna Rao,Indian National Congress,58046,1508,Chintalapally Jagadeeswar Rao
+Telangana,86,Devarakonda,2023,Balu Naik Nenavath,Indian National Congress,111344,30021,Ravindra Kumar Ramavath
+Telangana,86,Devarakonda,2018,Ramavath Ravindra Kumar,Telangana Rashtra Samithi,96454,38848,Balu Naik Nenavath
+Telangana,86,Devarakonda,2014,Ravindra Kumar Ramavath,Communist Party of India,57717,4216,Bheelya Naik Kethavath
+Telangana,86,Devarakonda,2009,Balu Naik Nenavath,Indian National Congress,64887,7468,Ravindra Kumar Ramavath
+Telangana,87,Nagarjuna Sagar,2023,Kunduru Jayaveer,Indian National Congress,119831,55849,Nomula Bhagath Kumar
+Telangana,87,Nagarjuna Sagar,2018,Nomula Narsimhaiah,Telangana Rashtra Samithi,83743,7726,Jana Reddy Kunduru
+Telangana,87,Nagarjuna Sagar,2014,Jana Reddy Kunduru,Indian National Congress,69684,16476,Nomula Narsimaiah
+Telangana,87,Nagarjuna Sagar,2009,Kunduru Jana Reddy,Indian National Congress,67958,6214,Tera Chinnapa Reddy
+Telangana,88,Miryalaguda,2023,Bathula Laxma Reddy,Indian National Congress,114462,48782,Nallamothu Bhaskar Rao
+Telangana,88,Miryalaguda,2018,Nallamothu Bhaskar Rao,Telangana Rashtra Samithi,83931,30652,R. Krishnaiah
+Telangana,88,Miryalaguda,2014,Bhaskar Rao Nallamothu,Indian National Congress,62059,6054,Alugubelli Amarender Reddy
+Telangana,88,Miryalaguda,2009,Julakanti Ranga Reddy,Communist Party of India (Marxist),52227,4363,Gangadhar Tirunagaru
+Telangana,89,Huzurnagar,2023,Uttam Kumar Reddy Nalamada,Indian National Congress,116707,44888,Saidi Reddy Shanampudi
+Telangana,89,Huzurnagar,2018,Uttam Kumar Reddy Nalamada,Indian National Congress,92996,7466,Shanampudi Saidireddy
+Telangana,89,Huzurnagar,2014,Uttam Kumar Reddy Nalamada,Indian National Congress,69879,23924,Kasoju Shankaramma
+Telangana,89,Huzurnagar,2009,Nalamada Uttam Kumar Reddy,Indian National Congress,80835,29194,Jagadeesh Reddy Guntakandla
+Telangana,90,Kodad,2023,Nalamada Padmavathi Reddy,Indian National Congress,125783,58172,Bollam. Mallaiah Yadav
+Telangana,90,Kodad,2018,Bollam Mallaiah Yadav,Telangana Rashtra Samithi,89115,756,Padmavathi Reddy Nalamada
+Telangana,90,Kodad,2014,Padmavathi Reddy Nalamada,Indian National Congress,81966,13374,Bollam Mallaiah Yadav
+Telangana,90,Kodad,2009,Chander Rao Venepalli,Telugu Desam Party,64742,9824,Md. Mahaboob Jani
+Telangana,91,Suryapet,2023,Guntakandla Jagadish Reddy,Bharat Rashtra Samithi,75143,4606,Damodar Reddy Ramreddy
+Telangana,91,Suryapet,2018,Guntakandla Jagadish Reddy,Telangana Rashtra Samithi,68650,5967,Damodar Reddy Ram Reddy
+Telangana,91,Suryapet,2014,Guntakandla Jagadish Reddy,Telangana Rashtra Samithi,43554,2219,Sankineni Venkateshwer Rao
+Telangana,91,Suryapet,2009,R. Damodar Reddy,Indian National Congress,57014,6197,Poreddy Chandra Sekhar Reddy
+Telangana,92,Nalgonda,2023,Komati Reddy Venkat Reddy,Indian National Congress,107405,54332,Kancharla. Bhupal Reddy
+Telangana,92,Nalgonda,2018,Kancharla Bhupal Reddy,Telangana Rashtra Samithi,98792,23698,Komati Reddy Venkat Reddy
+Telangana,92,Nalgonda,2014,Komatireddy Venkat Reddy,Indian National Congress,60774,10547,Kancharla Bhupal Reddy
+Telangana,92,Nalgonda,2009,Komatireddy Venkat Reddy,Indian National Congress,60665,8377,Nandyala Narsimha Reddy
+Telangana,93,Munugode,2023,Komatireddy Raj Gopal Reddy,Indian National Congress,119624,40590,Koosukuntla Prabhakar Reddy
+Telangana,93,Munugode,2018,Komatireddy Rajgopal Reddy,Indian National Congress,97239,22552,Koosukuntla Prabhakar Reddy
+Telangana,93,Munugode,2014,Koosukuntla Prabhakar Reddy,Telangana Rashtra Samithi,65496,38055,Palvai Sravanthi
+Telangana,93,Munugode,2009,Vujjini Yadagiri Rao,Communist Party of India,57383,3594,Govardhan Reddy Palvai
+Telangana,94,Bhongir,2023,Kumbam Anil Kumar Reddy,Indian National Congress,102742,26201,Pailla Shekar Reddy
+Telangana,94,Bhongir,2018,Pailla Shekar Reddy,Telangana Rashtra Samithi,85476,24063,Anil Kumar Reddy Kumbam
+Telangana,94,Bhongir,2014,Pailla Shekar Reddy,Telangana Rashtra Samithi,54686,15416,Jitta Bala Krishna Reddy
+Telangana,94,Bhongir,2009,Alimineti Uma Madhava Reddy,Telugu Desam Party,53073,9353,Jitta Bala Krishna Reddy
+Telangana,95,Nakrekal,2023,Vemula Veeresham,Indian National Congress,133540,68839,Chirumarthy Lingaiah
+Telangana,95,Nakrekal,2018,Chirumarthi Lingaiah,Indian National Congress,93699,8259,Vemula Veeresham
+Telangana,95,Nakrekal,2014,Vemula Veeresham,Telangana Rashtra Samithi,62445,2370,Chirumarthy Lingaiah
+Telangana,95,Nakrekal,2009,Chirumarthy Lingaiah,Indian National Congress,72023,12176,Mamidi Sarvaiah
+Telangana,96,Thungathurthi,2023,Mandula Samel,Indian National Congress,129535,51094,Gadari Kishore Kumar
+Telangana,96,Thungathurthi,2018,Gadari Kishore Kumar,Telangana Rashtra Samithi,90857,1847,Addanki Dayakar
+Telangana,96,Thungathurthi,2014,Gadari Kishore Kumar,Telangana Rashtra Samithi,64382,2379,Addanki Dayakar
+Telangana,96,Thungathurthi,2009,Mothukupally Narsimhulu,Telugu Desam Party,80888,11863,Gudipati Narsaiah
+Telangana,97,Alair,2023,Ilaiah Beerla,Indian National Congress,122140,49636,Gongidi Sunitha
+Telangana,97,Alair,2018,Gongidi Suneetha,Telangana Rashtra Samithi,94870,33086,Budida Bikshamaiah
+Telangana,97,Alair,2014,Gongidi Sunitha,Telangana Rashtra Samithi,91737,31477,Budida Bikshamaiah
+Telangana,97,Alair,2009,Budida Bikshmaiah,Indian National Congress,66905,12902,Kallem Yadagiri Reddy
+Telangana,98,Jangoan,2023,Palla Rajeshwar Reddy,Bharat Rashtra Samithi,98975,15783,Kommuri Pratap Reddy
+Telangana,98,Jangoan,2018,Muthireddy Yadagiri Reddy,Telangana Rashtra Samithi,91592,29568,Lakshmaiah Ponnala
+Telangana,98,Jangoan,2014,Muthireddy Yadagiri Reddy,Telangana Rashtra Samithi,84074,32695,Ponnala Lakshmaiah
+Telangana,98,Jangoan,2009,Ponnala Lakshmaiah,Indian National Congress,61218,236,Kommuri Pratap Reddy
+Telangana,99,Ghanpur Station,2023,Kadiyam Srihari,Bharat Rashtra Samithi,101696,7779,Indira Singapuram
+Telangana,99,Ghanpur Station,2018,Dr. Thatikonda Rajaiah,Telangana Rashtra Samithi,98612,35790,Indira Singapuram
+Telangana,99,Ghanpur Station,2014,Thatikonda Rajaiah,Telangana Rashtra Samithi,103662,58829,Dr. Gunde Vijaya Rama Rao
+Telangana,99,Ghanpur Station,2009,Rajaiah Thatikonda,Indian National Congress,68162,11210,Kadiyam Sreehari
+Telangana,100,Palakurthi,2023,Yashaswini Mamidala,Indian National Congress,126848,47634,Dayakar Rao Errabelli
+Telangana,100,Palakurthi,2018,Errabelli Dayakar Rao,Telangana Rashtra Samithi,117504,53053,Janga Ragava Reddy
+Telangana,100,Palakurthi,2014,Dayaker Rao Errabelli,Telugu Desam Party,57799,4313,Dugyala Shrinivas Rao
+Telangana,100,Palakurthi,2009,Errabelli Dayakar Rao,Telugu Desam Party,65280,2663,Dugyala Srinivas Rao
+Telangana,101,Dornakal,2023,Jatoth Ram Chander Naik,Indian National Congress,115587,53131,Dharamsoth Redya Naik
+Telangana,101,Dornakal,2018,Dharam Soth Redya Naik,Telangana Rashtra Samithi,88307,17381,Jatoth Ram Chandru Naik
+Telangana,101,Dornakal,2014,D.S. Redya Naik,Indian National Congress,84170,23531,Sathyavathi Rathod
+Telangana,101,Dornakal,2009,Satyavathi Rathod,Telugu Desam Party,69282,4623,Dharamsoth Redya Naik
+Telangana,102,Mahabubabad,2023,Dr. Murali Naik Bhukya,Indian National Congress,116644,50171,Banoth Shankar Naik
+Telangana,102,Mahabubabad,2018,Banoth Shankar Naik,Telangana Rashtra Samithi,85397,13534,Balaram Naik Porika
+Telangana,102,Mahabubabad,2014,Banoth Shankar Nayak,Telangana Rashtra Samithi,78370,9315,Kavitha Malothu
+Telangana,102,Mahabubabad,2009,Kavitha Maloth,Indian National Congress,66209,15367,Azmeera Chandulal
+Telangana,103,Narsampet,2023,Donthi Madhava Reddy,Indian National Congress,104185,18889,Peddi Sudarshan Reddy
+Telangana,103,Narsampet,2018,Peddi Sudarshan Reddy,Telangana Rashtra Samithi,94430,16975,Donthi Madhava Reddy
+Telangana,103,Narsampet,2014,Donthi Madhava Reddy,Independent,76144,18376,Peddi Sudarshan Reddy
+Telangana,103,Narsampet,2009,Prakash Reddy Revuri,Telugu Desam Party,75400,8623,Donthi Madhava Reddy
+Telangana,104,Parkal,2023,Revuri Prakash Reddy,Indian National Congress,72573,7941,Challa. Dharma Reddy.
+Telangana,104,Parkal,2018,Challa. Dharma Reddy,Telangana Rashtra Samithi,105903,46519,Konda Surakha
+Telangana,104,Parkal,2014,Challa Dharma Reddy,Telugu Desam Party,67432,9108,Sahoder Reddy Muddasani
+Telangana,104,Parkal,2009,Konda Surekha,Indian National Congress,69135,12800,Bikshapathy Moluguri
+Telangana,105,Warangal West,2023,Naini Rajender Reddy,Indian National Congress,72649,15331,Dasyam Vinay Bhasker
+Telangana,105,Warangal West,2018,Dasyam Vinay Bhasker,Telangana Rashtra Samithi,81006,36451,Revuri Prakash Reddy
+Telangana,105,Warangal West,2014,Dasyam Vinay Bhasker,Telangana Rashtra Samithi,83492,56304,Swarna Errabelli
+Telangana,105,Warangal West,2009,Dasyam Vinaya Bhasker,Telangana Rashtra Samithi,45807,6684,Kondapalli Dayasagar Rao
+Telangana,106,Warangal East,2023,Konda Surekha,Indian National Congress,67757,15652,Errabelli Pradeep Kumar Rao
+Telangana,106,Warangal East,2018,Narendar Nannapuneni,Telangana Rashtra Samithi,83922,28782,Ravi Chandra Vaddiraju
+Telangana,106,Warangal East,2014,Konda Surekha,Telangana Rashtra Samithi,88641,55085,Baswaraju Saraiah
+Telangana,106,Warangal East,2009,Baswaraju Saraiah,Indian National Congress,41952,7255,Errabelli Pradeep Kumar Rao
+Telangana,107,Waradhanapet,2023,K.R. Nagaraj.K,Indian National Congress,106696,19458,Aroori Ramesh
+Telangana,107,Waradhanapet,2018,Aroori Ramesh,Telangana Rashtra Samithi,131252,99240,Devaiah Pagidipati
+Telangana,107,Waradhanapet,2014,Aroori Ramesh,Telangana Rashtra Samithi,117708,86883,Kondeti Shridhar
+Telangana,107,Waradhanapet,2009,Kondeti Sridhar,Indian National Congress,57871,6584,Dr. Gunde Vijaya Rama Rao
+Telangana,108,Bhupalpalle,2023,Gandra Satyanarayana Rao,Indian National Congress,123116,52699,Gandra Venkata Ramana Reddy
+Telangana,108,Bhupalpalle,2018,Gandra Venkata Ramana Reddy,Indian National Congress,69918,15635,Gandra Sathyanarayana Rao(Sathanna)
+Telangana,108,Bhupalpalle,2014,Madhusudana Chary Sirikonda,Telangana Rashtra Samithi,65113,7214,Gandra Venkata Ramana Reddy
+Telangana,108,Bhupalpalle,2009,Gandra Venkata Ramana Reddy,Indian National Congress,69570,11972,Madhu Sudhana Chary Sirikonda
+Telangana,109,Mulug,2023,Anasuya Seethakka Danasari,Indian National Congress,102267,33700,Bade Nagajyothi
+Telangana,109,Mulug,2018,Anasuya Dansari,Indian National Congress,88971,22671,Azmeera Chandulal
+Telangana,109,Mulug,2014,Azmeera Chandulal,Telangana Rashtra Samithi,58325,16399,Podem Veeraiah
+Telangana,109,Mulug,2009,Anasuya Dansari,Telugu Desam Party,64285,18775,Podem Veeraiah
+Telangana,110,Pinapaka,2023,Payam Venkateswarlu,Indian National Congress,90510,34506,Kantha Rao Rega
+Telangana,110,Pinapaka,2018,Kantha Rao Rega,Indian National Congress,72283,19565,Payam Venkateswarlu
+Telangana,110,Pinapaka,2014,Payam Venkateswarlu,Yuvajana Sramika Rythu Congress Party (YSRCP),42475,14065,Dr. Shankar. N
+Telangana,110,Pinapaka,2009,Rega Kantha Rao,Indian National Congress,40028,349,Payam Venkateswarlu
+Telangana,111,Yellandu,2023,Koram Kanakaiah,Indian National Congress,109171,57309,Banoth Hari Priya
+Telangana,111,Yellandu,2018,Haripriya Banoth,Indian National Congress,70644,2887,Kanakaiah Koram
+Telangana,111,Yellandu,2014,Koram Kanakaiah,Indian National Congress,44945,11507,Banothu Haripriya
+Telangana,111,Yellandu,2009,Abbaiah Vooke,Telugu Desam Party,41605,2946,Kanakaiah Koram
+Telangana,112,Khammam,2023,Tummala Nageswara Rao,Indian National Congress,136016,49381,Ajay Kumar Puvvada
+Telangana,112,Khammam,2018,Ajay Kumar Puvvada,Telangana Rashtra Samithi,102760,10991,Nama Nageswara Rao
+Telangana,112,Khammam,2014,Ajay Kumar Puvvada,Indian National Congress,70465,5682,Thummala Nageswar Rao
+Telangana,112,Khammam,2009,Thummala Nageswara Rao,Telugu Desam Party,55555,2472,Jalagam Venkat Rao
+Telangana,113,Palair,2023,Ponguleti Srinivasa Reddy,Indian National Congress,127820,56650,Kandala Upender Reddy
+Telangana,113,Palair,2018,Kandala Upender Reddy,Indian National Congress,89407,7669,Tummala Nageswar Rao
+Telangana,113,Palair,2014,Ramireddy Venkatareddy,Indian National Congress,69707,21863,Baby Swarna Kumari Maddineni
+Telangana,113,Palair,2009,Venkata Reddy Ramreddy,Indian National Congress,64555,5666,Thammineni Veerabhadram
+Telangana,114,Madhira,2023,Bhatti Vikramarka Mallu,Indian National Congress,108970,35452,Kamal Raju Lingala
+Telangana,114,Madhira,2018,Bhatti Vikramarka Mallu,Indian National Congress,80598,3567,Kamal Raju Lingala
+Telangana,114,Madhira,2014,Bhatti Vikramarka Mallu,Indian National Congress,65135,12329,Kamal Raju Lingala
+Telangana,114,Madhira,2009,Bhatti Vikramarka Mallu,Indian National Congress,59394,1417,Kamala Raju Lingala
+Telangana,115,Wyra,2023,Ramdas Maloth,Indian National Congress,93913,33045,Madanlal Banoth
+Telangana,115,Wyra,2018,Lavudya Ramulu,Independent,52650,2013,Banoth Madan Lal
+Telangana,115,Wyra,2014,Banoth Madan Lal,Yuvajana Sramika Rythu Congress Party (YSRCP),59318,10583,Banoth Balaji
+Telangana,115,Wyra,2009,Chandravathi Banoth,Communist Party of India,53090,13626,Dr. Bhukya Ramachandra Nayak
+Telangana,116,Sathupalle,2023,Matta Ragamayee,Indian National Congress,111245,19440,Sandra Venkata Veeraiah
+Telangana,116,Sathupalle,2018,Sandra Venkata Veeraiah,Telugu Desam Party,100044,19002,Pidamarthi Ravi
+Telangana,116,Sathupalle,2014,Sandra Venkata Veeraiah,Telugu Desam Party,75490,2485,Matta Dayanand Vijay Kumar
+Telangana,116,Sathupalle,2009,Sandra Venkata Veeraiah,Telugu Desam Party,79491,14008,Chandrasekhar Sambhani
+Telangana,117,Kothagudem,2023,Kunamneni Sambasiva Rao,Communist Party of India,80336,26547,Jalagam Venkat Rao
+Telangana,117,Kothagudem,2018,Vanama Venkateswara Rao,Indian National Congress,81118,4139,Jalagam Venkat Rao
+Telangana,117,Kothagudem,2014,Venkat Rao Jalagam,Telangana Rashtra Samithi,50688,16521,Vanama Venkateshwara Rao
+Telangana,117,Kothagudem,2009,Kunamneni Sambasiva Rao,Communist Party of India,47028,2004,Vanama Venkateswara Rao
+Telangana,118,Aswaraopeta,2023,Adinarayana. Jare,Indian National Congress,74993,28905,Mecha Nageswara Rao
+Telangana,118,Aswaraopeta,2018,Mecha Nageswara Rao,Telugu Desam Party,61124,13117,Thati Venkateswarlu
+Telangana,118,Aswaraopeta,2014,Thati Venkateswarlu,Yuvajana Sramika Rythu Congress Party (YSRCP),49546,930,Mecha Nageswara Rao
+Telangana,118,Aswaraopeta,2009,Mithrasena Vaggela,Indian National Congress,46183,5107,Payam Venkaiah
+Telangana,119,Bhadrachalam,2023,Dr. Tellam Venkata Rao,Bharat Rashtra Samithi,53252,5719,Podem Veeraiah
+Telangana,119,Bhadrachalam,2018,Podem Veeraiah,Indian National Congress,47746,11785,Tellam Venkata Rao
+Telangana,119,Bhadrachalam,2014,Sunnam Rajaiah,Communist Party of India (Marxist),57750,1815,K.P.R.K. Phaneeswaramma
+Telangana,119,Bhadrachalam,2009,Kunja Satyavathi,Indian National Congress,51466,6383,Sunnam Rajaiah

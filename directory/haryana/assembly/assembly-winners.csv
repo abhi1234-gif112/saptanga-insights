@@ -1,0 +1,361 @@
+state,seat_no,seat,year,winner,party,votes,margin,runner_up
+Haryana,1,Kalka,2024,Shakti Rani Sharma,Bharatiya Janata Party,60612,10883,Pardeep Chaudhary
+Haryana,1,Kalka,2019,Pardeep Chaudhary,Indian National Congress,57948,5931,Latika Sharma
+Haryana,1,Kalka,2014,Latika Sharma,Bharatiya Janata Party,50347,19027,Pardeep Chaudhary
+Haryana,1,Kalka,2009,Pardeep Chaudhary,Indian National Lok Dal,41625,21187,Satvinder Singh Rana
+Haryana,2,Panchkula,2024,Chander Mohan,Indian National Congress,67397,1997,Gian Chand Gupta
+Haryana,2,Panchkula,2019,Gian Chand Gupta,Bharatiya Janata Party,61537,5633,Chander Mohan
+Haryana,2,Panchkula,2014,Gian Chand Gupta,Bharatiya Janata Party,69916,44602,Kul Bhushan Goyal
+Haryana,2,Panchkula,2009,Devender Kumar Bansal,Indian National Congress,29192,12260,Yograj Singh
+Haryana,3,Naraingarh,2024,Shalley Chaudhary,Indian National Congress,62180,15094,Dr. Pawan Saini
+Haryana,3,Naraingarh,2019,Shalley,Indian National Congress,53470,20600,Surender Singh
+Haryana,3,Naraingarh,2014,Nayab Singh,Bharatiya Janata Party,55931,24361,Ram Kishan
+Haryana,3,Naraingarh,2009,Ram Kishan,Indian National Congress,37298,8320,Ram Singh
+Haryana,4,Ambala Cantt,2024,Anil Vij,Bharatiya Janata Party,59858,7277,Chitra Sarwara
+Haryana,4,Ambala Cantt,2019,Anil Vij,Bharatiya Janata Party,64571,20165,Chitra Sarwara
+Haryana,4,Ambala Cantt,2014,Anil Vij,Bharatiya Janata Party,66605,15462,Ch. Nirmal Singh
+Haryana,4,Ambala Cantt,2009,Anil Vij,Bharatiya Janata Party,49219,6338,Nirmal Singh
+Haryana,5,Ambala City,2024,Nirmal Singh Mohra,Indian National Congress,84475,11131,Aseem Goel Naneola
+Haryana,5,Ambala City,2019,Aseem Goel Naneola,Bharatiya Janata Party,64896,8952,Nirmal Singh Mohra
+Haryana,5,Ambala City,2014,Aseem Goel,Bharatiya Janata Party,60216,23252,Venod Sharma
+Haryana,5,Ambala City,2009,Venod Sharma,Indian National Congress,69435,35550,Bibi Charanjeet Kaur Mallour
+Haryana,6,Mulana,2024,Pooja,Indian National Congress,79089,12865,Santosh Chauhan Sarwan
+Haryana,6,Mulana,2019,Varun Chaudhary,Indian National Congress,67051,1688,Rajbir Singh
+Haryana,6,Mulana,2014,Santosh Chauhan Sarwan,Bharatiya Janata Party,49970,5649,Rajbir Singh
+Haryana,6,Mulana,2009,Rajbir Singh Barara,Indian National Lok Dal,47185,2937,Phool Chand Mullana
+Haryana,7,Sadhaura,2024,Renu Bala,Indian National Congress,57534,1699,Balwant Singh
+Haryana,7,Sadhaura,2019,Renu Bala,Indian National Congress,65806,17020,Balwant Singh
+Haryana,7,Sadhaura,2014,Balwant Singh,Bharatiya Janata Party,63772,14146,Pinki Chhapper
+Haryana,7,Sadhaura,2009,Rajpal,Indian National Congress,47263,8613,Balwant Singh
+Haryana,8,Jagadhri,2024,Akram Khan,Indian National Congress,67403,6868,Kanwar Pal
+Haryana,8,Jagadhri,2019,Kanwar Pal,Bharatiya Janata Party,66376,16373,Akram Khan
+Haryana,8,Jagadhri,2014,Kanwar Pal,Bharatiya Janata Party,74203,34156,Akram Khan
+Haryana,8,Jagadhri,2009,Akram Khan,Bahujan Samaj Party,39868,4328,Subhash Chand
+Haryana,9,Yamunanagar,2024,Ghanshyam Dass,Bharatiya Janata Party,73185,22437,Raman Tyagi
+Haryana,9,Yamunanagar,2019,Ghanshyam Dass,Bharatiya Janata Party,64848,1455,Dilbag Singh
+Haryana,9,Yamunanagar,2014,Ghanshyam Dass,Bharatiya Janata Party,79743,28245,Dilbagh Singh
+Haryana,9,Yamunanagar,2009,Dilbagh Singh,Indian National Lok Dal,46984,13573,Devinder Chawla
+Haryana,10,Radaur,2024,Shyam Singh Rana,Bharatiya Janata Party,73348,13132,Dr. Bishan Lal Saini
+Haryana,10,Radaur,2019,Bishan Lal,Indian National Congress,54087,2541,Karan Dev
+Haryana,10,Radaur,2014,Shyam Singh,Bharatiya Janata Party,67076,38707,Raj Kumar Bubka
+Haryana,10,Radaur,2009,Dr. Bishan Lal Saini,Indian National Lok Dal,29593,4395,Suresh Kumar
+Haryana,11,Ladwa,2024,Nayab Singh,Bharatiya Janata Party,70177,16054,Mewa Singh
+Haryana,11,Ladwa,2019,Mewa Singh,Indian National Congress,57665,12637,Dr. Pawan Saini
+Haryana,11,Ladwa,2014,Dr. Pawan Saini,Bharatiya Janata Party,42445,2992,Bachan Kaur Barshami
+Haryana,11,Ladwa,2009,Sher Singh Barshami,Indian National Lok Dal,32505,2505,Kailasho Saini
+Haryana,12,Shahbad,2024,Ram Karan,Indian National Congress,61050,6441,Subhash Chand
+Haryana,12,Shahbad,2019,Ram Karan,Jannayak Janata Party,69233,37127,Krishan Kumar
+Haryana,12,Shahbad,2014,Krishan Kumar,Bharatiya Janata Party,45715,562,Ram Karan
+Haryana,12,Shahbad,2009,Anil Dhantori,Indian National Congress,30843,3741,Jitender Kumar
+Haryana,13,Thanesar,2024,Ashok Kumar Arora,Indian National Congress,70076,3243,Subhash Sudha
+Haryana,13,Thanesar,2019,Subhash Sudha,Bharatiya Janata Party,55759,842,Ashok Kumar Arora
+Haryana,13,Thanesar,2014,Subhash Sudha,Bharatiya Janata Party,68080,25638,Ashok Kumar Arora
+Haryana,13,Thanesar,2009,Ashok Kumar Arora,Indian National Lok Dal,29516,8285,Ramesh Gupta
+Haryana,14,Pehowa,2024,Mandeep Chatha,Indian National Congress,64548,6553,Jai Bhagwan Sharma (Dd)
+Haryana,14,Pehowa,2019,Sandeep Singh,Bharatiya Janata Party,42613,5314,Mandeep Singh Chattha
+Haryana,14,Pehowa,2014,Jaswinder Singh Sandhu,Indian National Lok Dal,49110,9347,Jai Bhagwan Sharma ( D.D.)
+Haryana,14,Pehowa,2009,Harmohinder Singh,Indian National Congress,35429,4080,Jaswinder Singh
+Haryana,15,Guhla,2024,Devender Hans,Indian National Congress,64611,22880,Kulwant Ram Bazigar
+Haryana,15,Guhla,2019,Ishwar Singh,Jannayak Janata Party,36518,4574,Chaudhary Dilu Ram
+Haryana,15,Guhla,2014,Kulwant Ram Bazigar,Bharatiya Janata Party,36598,2440,Dillu Ram
+Haryana,15,Guhla,2009,Phool Singh,Indian National Lok Dal,37016,5253,Dillu Ram
+Haryana,16,Kalayat,2024,Vikas Saharan,Indian National Congress,48142,13419,Kamlesh Dhanda
+Haryana,16,Kalayat,2019,Kamlesh Dhanda,Bharatiya Janata Party,53805,8974,Jai Parkash
+Haryana,16,Kalayat,2014,Bhai Jai Parkash (J.P.),Independent,51106,8390,Ram Pal Majra
+Haryana,16,Kalayat,2009,Rampal Majra,Indian National Lok Dal,55614,9400,Tejender Pal Singh
+Haryana,17,Kaithal,2024,Aditya Surjewala,Indian National Congress,83744,8124,Leela Ram
+Haryana,17,Kaithal,2019,Leela Ram,Bharatiya Janata Party,72664,1246,Randeep Singh Surjewala
+Haryana,17,Kaithal,2014,Randeep Singh Surjewala,Indian National Congress,65524,23675,Kailash Bhagat
+Haryana,17,Kaithal,2009,Randeep Singh Surjewala,Indian National Congress,59889,22502,Kailash Bhagat
+Haryana,18,Pundri,2024,Satpal Jamba,Bharatiya Janata Party,42805,2197,Satbir Bhana
+Haryana,18,Pundri,2019,Randhir Singh Gollen,Independent,41008,12824,Satbir Bhana
+Haryana,18,Pundri,2014,Dinesh Kaushik,Independent,38312,4832,Randhir Singh Gollen
+Haryana,18,Pundri,2009,Sultan,Independent,38929,4051,Dinesh Kaushik
+Haryana,19,Nilokheri,2024,Bhagwan Dass,Bharatiya Janata Party,77902,18845,Dharam Pal
+Haryana,19,Nilokheri,2019,Dharam Pal Gonder,Independent,42979,2222,Bhagwan Dass
+Haryana,19,Nilokheri,2014,Bhagwan Dass Kabir Panthi,Bharatiya Janata Party,58354,34410,Mamu Ram
+Haryana,19,Nilokheri,2009,Mamu Ram,Indian National Lok Dal,47001,16723,Meena Rani
+Haryana,20,Indri,2024,Ram Kumar Kashyap,Bharatiya Janata Party,80465,15149,Rakesh Kamboj
+Haryana,20,Indri,2019,Ram Kumar,Bharatiya Janata Party,54221,7431,Rakesh Kamboj
+Haryana,20,Indri,2014,Karan Dev Kamboj,Bharatiya Janata Party,45756,23875,Usha Kashyap
+Haryana,20,Indri,2009,Ashok Kashyap,Indian National Lok Dal,36886,9097,Bhim Sain Mehta
+Haryana,21,Karnal,2024,Jagmohan Anand,Bharatiya Janata Party,90006,33652,Sumita Virk
+Haryana,21,Karnal,2019,Manohar Lal,Bharatiya Janata Party,79906,45188,Tarlochan Singh
+Haryana,21,Karnal,2014,Manohar Lal Khattar,Bharatiya Janata Party,82485,63773,Jai Parkash Gupta Karnal
+Haryana,21,Karnal,2009,Sumita Singh,Indian National Congress,35894,3731,Jai Parkash
+Haryana,22,Gharaunda,2024,Harvinder Kalyan,Bharatiya Janata Party,87236,4531,Varinder Singh Rathore
+Haryana,22,Gharaunda,2019,Harvinder Kalyan,Bharatiya Janata Party,67209,17402,Anil Kumar
+Haryana,22,Gharaunda,2014,Harvinder Kalyan,Bharatiya Janata Party,55247,17883,Narender Sangwan
+Haryana,22,Gharaunda,2009,Narender Sangwan,Indian National Lok Dal,35256,1660,Varinder Singh Rathore
+Haryana,23,Assandh,2024,Yoginder Singh Rana,Bharatiya Janata Party,54761,2306,Shamsher Singh Gogi
+Haryana,23,Assandh,2019,Shamsher Singh Gogi,Indian National Congress,32114,1703,Narender Singh
+Haryana,23,Assandh,2014,Bakhshish Singh Virk,Bharatiya Janata Party,30723,4608,Maratha Virender Verma
+Haryana,23,Assandh,2009,Pt. Zile Ram Chochra,Haryana Janhit Congress (BL),20266,3540,Raghbir Singh Virk
+Haryana,24,Panipat Rural,2024,Mahipal Dhanda,Bharatiya Janata Party,101079,50212,Sachin Kundu
+Haryana,24,Panipat Rural,2019,Mahipal Dhanda,Bharatiya Janata Party,67086,21961,Devender Kadian
+Haryana,24,Panipat Rural,2014,Mahipal Dhanda,Bharatiya Janata Party,62074,36132,Dhara Singh Rawal
+Haryana,24,Panipat Rural,2009,Om Prakash Jain,Independent,23770,6636,Bimla Kadian
+Haryana,25,Panipat City,2024,Parmod Kumar Vij,Bharatiya Janata Party,81750,35672,Varinder Kumar Shah
+Haryana,25,Panipat City,2019,Parmod Kumar Vij,Bharatiya Janata Party,76863,39545,Sanjay Aggarwal
+Haryana,25,Panipat City,2014,Rohita Rewri,Bharatiya Janata Party,92757,53721,Virender Kumar Shah
+Haryana,25,Panipat City,2009,Balbir Pal Shah,Indian National Congress,36294,12159,Sanjay Bhatia
+Haryana,26,Israna,2024,Krishan Lal Panwar,Bharatiya Janata Party,67538,13895,Balbir Singh Balmiki
+Haryana,26,Israna,2019,Balbir Singh,Indian National Congress,61376,20015,Krishan Lal Panwar
+Haryana,26,Israna,2014,Krishan Lal Panwar,Bharatiya Janata Party,40277,1828,Balbir Singh
+Haryana,26,Israna,2009,Krishan Lal Panwar,Indian National Lok Dal,43905,2180,Balbir
+Haryana,27,Samalkha,2024,Manmohan Bhadana,Bharatiya Janata Party,81293,19315,Dharam Singh Chhoker
+Haryana,27,Samalkha,2019,Dharam Singh Chhoker,Indian National Congress,81898,14942,Shashi Kant Kaushik
+Haryana,27,Samalkha,2014,Ravinder Machhrouli,Independent,53294,20373,Dharm Singh Chhoker
+Haryana,27,Samalkha,2009,Dharm Singh,Haryana Janhit Congress (BL),39463,13451,Sanjay Chhoker
+Haryana,28,Ganaur,2024,Devender Kadyan,Independent,77248,35209,Kuldip Sharma
+Haryana,28,Ganaur,2019,Nirmal Rani,Bharatiya Janata Party,57830,10280,Kuldip Sharma
+Haryana,28,Ganaur,2014,Kuldip Sharma,Indian National Congress,46146,7543,Nirmal Rani
+Haryana,28,Ganaur,2009,Kuldeep Sharma,Indian National Congress,42180,10036,Krishan Gopal Tyagi
+Haryana,29,Rai,2024,Krishna Gahlawat,Bharatiya Janata Party,64614,4673,Jai Bhagwan Antil
+Haryana,29,Rai,2019,Mohan Lal Badoli,Bharatiya Janata Party,45377,2662,Jai Tirath
+Haryana,29,Rai,2014,Jai Tirath,Indian National Congress,36703,3,Inderjeet
+Haryana,29,Rai,2009,Jai Tirath,Indian National Congress,35514,4666,Inderjit
+Haryana,30,Kharkhauda,2024,Pawan Kharkhoda,Bharatiya Janata Party,58084,5635,Jaiveer Singh
+Haryana,30,Kharkhauda,2019,Jaiveer Singh,Indian National Congress,38577,1544,Pawan Kumar
+Haryana,30,Kharkhauda,2014,Jaiveer Singh,Indian National Congress,37829,14182,Pawan Kumar
+Haryana,30,Kharkhauda,2009,Jaiveer,Indian National Congress,43684,25284,Raju
+Haryana,31,Sonipat,2024,Nikhil Madaan,Bharatiya Janata Party,84827,29627,Surender Panwar
+Haryana,31,Sonipat,2019,Surender Panwar,Indian National Congress,79438,32878,Kavita Jain
+Haryana,31,Sonipat,2014,Kavita Jain,Bharatiya Janata Party,56832,25810,Dev Raj Diwan
+Haryana,31,Sonipat,2009,Kavita Jain,Bharatiya Janata Party,37954,2657,Anil Kumar Thakkar
+Haryana,32,Gohana,2024,Arvind Kumar Sharma,Bharatiya Janata Party,57055,10429,Jagbir Singh Malik
+Haryana,32,Gohana,2019,Jagbir Singh Malik,Indian National Congress,39531,4152,Raj Kumar Saini
+Haryana,32,Gohana,2014,Jagbir Singh Malik,Indian National Congress,41393,3228,Dr. Krishan Chander Banger
+Haryana,32,Gohana,2009,Jagbir Singh Malik,Indian National Congress,35249,13016,Atul Malik
+Haryana,33,Baroda,2024,Induraj Singh Narwal,Indian National Congress,54462,5642,Kapoor Singh Narwal
+Haryana,33,Baroda,2019,SRI Krishan Hooda,Indian National Congress,42566,4840,Yogeshwar Dutt
+Haryana,33,Baroda,2014,Sri Krishan,Indian National Congress,50530,5183,Dr. Kapoor Singh Narwal
+Haryana,33,Baroda,2009,Sri Krishan,Indian National Congress,56225,25343,Kapoor Singh Narwal
+Haryana,34,Julana,2024,Vinesh,Indian National Congress,65080,6015,Yogesh Kumar
+Haryana,34,Julana,2019,Amarjeet Dhanda,Jannayak Janata Party,61942,24193,Parminder Singh Dhull
+Haryana,34,Julana,2014,Parminder Singh Dhull,Indian National Lok Dal,54632,22806,Dharmender Singh Dhull
+Haryana,34,Julana,2009,Parminder Singh Dhull,Indian National Lok Dal,45576,12811,Sher Singh
+Haryana,35,Safidon,2024,Ram Kumar Gautam,Bharatiya Janata Party,58983,4037,Subhash Gangoli
+Haryana,35,Safidon,2019,Subhash Gangoli,Indian National Congress,57468,3658,Bachan Singh Arya
+Haryana,35,Safidon,2014,Jasbir Deswal,Independent,29369,1422,Dr. Vandana Sharma
+Haryana,35,Safidon,2009,Kali Ram Patwari,Indian National Lok Dal,38618,15436,Bachan Singh Arya
+Haryana,36,Jind,2024,Dr Krishan Lal Middha,Bharatiya Janata Party,68920,15860,Mahavir Gupta
+Haryana,36,Jind,2019,Dr. Krishan Lal Middha,Bharatiya Janata Party,58370,12508,Mahabir Gupta
+Haryana,36,Jind,2014,Dr. Hari Chand Middha,Indian National Lok Dal,31631,2257,Surinder Singh Barwala
+Haryana,36,Jind,2009,Dr. Hari Chand Middha,Indian National Lok Dal,34057,7862,Mange Ram Gupta
+Haryana,37,Uchana Kalan,2024,Devender Chatar Bhuj Attri,Bharatiya Janata Party,48968,32,Brijendra Singh
+Haryana,37,Uchana Kalan,2019,Dushyant Chautala,Jannayak Janata Party,92504,47452,Prem Lata
+Haryana,37,Uchana Kalan,2014,Prem Lata,Bharatiya Janata Party,79674,7480,Dushyant Chautala
+Haryana,37,Uchana Kalan,2009,Om Parkash Chautala,Indian National Lok Dal,62669,621,Birender Singh
+Haryana,38,Narwana,2024,Krishan Kumar,Bharatiya Janata Party,59474,11499,Satbir Dablain
+Haryana,38,Narwana,2019,Ram Niwas,Jannayak Janata Party,79578,30692,Santosh Rani
+Haryana,38,Narwana,2014,Pirthi Singh,Indian National Lok Dal,72166,9152, Santosh Rani
+Haryana,38,Narwana,2009,Pirthi Singh,Indian National Lok Dal,63703,20640,Ramphal
+Haryana,39,Tohana,2024,Paramvir Singh,Indian National Congress,88522,10836,Devender Singh Babli
+Haryana,39,Tohana,2019,Devender Singh Babli,Jannayak Janata Party,100752,52302,Subhash Barala
+Haryana,39,Tohana,2014,Subhash Barala,Bharatiya Janata Party,49462,6906,Nishan Singh
+Haryana,39,Tohana,2009,Paramvir Singh,Indian National Congress,46752,3852,Nishan Singh
+Haryana,40,Fatehabad,2024,Balwan Singh Doulatpuria,Indian National Congress,86172,2252,Dura Ram
+Haryana,40,Fatehabad,2019,Dura Ram,Bharatiya Janata Party,77369,3300,Dr. Virender Siwatch
+Haryana,40,Fatehabad,2014,Balwan Singh Daulatpuria,Indian National Lok Dal,60539,3505,Dura Ram
+Haryana,40,Fatehabad,2009,Prahlad Singh Gillan Khera,Independent,48637,2802,Dura Ram
+Haryana,41,Ratia,2024,Jarnail Singh,Indian National Congress,86426,21442,Sunita Duggal
+Haryana,41,Ratia,2019,Lakshman Napa,Bharatiya Janata Party,55160,1216,Jarnail Singh
+Haryana,41,Ratia,2014,Prof. Ravinder Baliala,Indian National Lok Dal,50905,453,Sunita Duggal
+Haryana,41,Ratia,2009,Gian Chand,Indian National Lok Dal,50095,3382,Jarnail Singh
+Haryana,42,Kalanwali,2024,Shishpal Keharwala,Indian National Congress,66728,22959,Rajinder Singh Desujodha
+Haryana,42,Kalanwali,2019,Shishpal Singh,Indian National Congress,53059,19243,Rajinder Singh Desujodha
+Haryana,42,Kalanwali,2014,Balkaur Singh,Shiromani Akali Dal,54112,12965,Shishpal Keharwala
+Haryana,42,Kalanwali,2009,Charanjeet Singh,Shiromani Akali Dal,59064,12544,Dr. Sushil Kumar Indora
+Haryana,43,Dabwali,2024,Aditya Devilal,Indian National Lok Dal,56074,610,Amit Sihag
+Haryana,43,Dabwali,2019,Amit Sihag,Indian National Congress,66885,15647,Aditya
+Haryana,43,Dabwali,2014,Naina Singh Chautala,Indian National Lok Dal,68029,8545,Dr. Kamalvir Singh
+Haryana,43,Dabwali,2009,Ajay Singh Chautala,Indian National Lok Dal,64868,12108,Dr. K.V. Singh
+Haryana,44,Rania,2024,Arjun Chautala,Indian National Lok Dal,43914,4191,Sarv Mitter
+Haryana,44,Rania,2019,Ranjit Singh,Independent,53825,19431,Gobind Kanda
+Haryana,44,Rania,2014,Ram Chand Kamboj,Indian National Lok Dal,43971,4315,Gobind Kanda
+Haryana,44,Rania,2009,Krishan Lal,Indian National Lok Dal,48241,3651,Ranjit Singh
+Haryana,45,Sirsa,2024,Gokul Setia,Indian National Congress,79020,7234,Gopal Kanda
+Haryana,45,Sirsa,2019,Gopal Kanda,Haryana Lokhit Party,44915,602,Gokul Setia
+Haryana,45,Sirsa,2014,Makhan Lal Singla,Indian National Lok Dal,46573,2938,Gopal Kanda
+Haryana,45,Sirsa,2009,Gopal Kanda,Independent,38147,6469,Padam Chand
+Haryana,46,Ellenabad,2024,Bharat Singh Beniwal,Indian National Congress,77865,15000,Abhay Singh Chautala
+Haryana,46,Ellenabad,2019,Abhay Singh Chautala,Indian National Lok Dal,57055,11922,Pawan Beniwal
+Haryana,46,Ellenabad,2014,Abhay Singh Chautala,Indian National Lok Dal,69162,11539,Pawan Beniwal
+Haryana,46,Ellenabad,2009,Om Parkash Chautala,Indian National Lok Dal,64567,16423,Bharat Singh Beniwal
+Haryana,47,Adampur,2024,Chander Parkash,Indian National Congress,65371,1268,Bhavya Bishnoi
+Haryana,47,Adampur,2019,Kuldeep Bishnoi,Indian National Congress,63693,29471,Sonali Phogat
+Haryana,47,Adampur,2014,Kuldeep Bishnoi,Haryana Janhit Congress (BL),56757,17249,Kulveer Singh Beniwal
+Haryana,47,Adampur,2009,Kuldeep Bishnoi,Haryana Janhit Congress (BL),48224,6015,Jai Prakash
+Haryana,48,Uklana,2024,Naresh Selwal,Indian National Congress,78448,28092,Anoop Dhanak
+Haryana,48,Uklana,2019,Anoop Dhanak,Jannayak Janata Party,65369,23693,Asha Khedar
+Haryana,48,Uklana,2014,Anoop Dhanak,Indian National Lok Dal,58120,17927,Seema Gaibipur
+Haryana,48,Uklana,2009,Naresh Selwal,Indian National Congress,45973,3738,Seema Devi
+Haryana,49,Narnaund,2024,Jassi Petwar,Indian National Congress,84801,12578,Capt. Abhimanyu
+Haryana,49,Narnaund,2019,Ram Kumar Gautam,Jannayak Janata Party,73435,12029,Captain Abhimanyu
+Haryana,49,Narnaund,2014,Captain Abhimanyu,Bharatiya Janata Party,53770,5761,Raj Singh Mor
+Haryana,49,Narnaund,2009,Saroj,Indian National Lok Dal,48322,10097,Ram Kumar
+Haryana,50,Hansi,2024,Vinod Bhayana,Bharatiya Janata Party,78686,21460,Rahul Makkar
+Haryana,50,Hansi,2019,Vinod Bhayana,Bharatiya Janata Party,53191,22260,Rahul Makkar
+Haryana,50,Hansi,2014,Renuka Bishnoi,Haryana Janhit Congress (BL),46335,14652,Umed Singh Lohan
+Haryana,50,Hansi,2009,Vinod Bhayana,Haryana Janhit Congress (BL),36529,6283,Prof. Chattar Pal Singh
+Haryana,51,Barwala,2024,Ranbir Gangwa,Bharatiya Janata Party,66843,26942,Ramniwas Ghorela
+Haryana,51,Barwala,2019,Jogi Ram Sihag,Jannayak Janata Party,45868,3908,Surender Punia
+Haryana,51,Barwala,2014,Ved Narang,Indian National Lok Dal,34941,10261,Surender Punia
+Haryana,51,Barwala,2009,Ram Niwas Ghorela,Indian National Congress,29998,9396,Sheela Bhayan
+Haryana,52,Hisar,2024,Savitri Jindal,Independent,49231,18941,Ram Niwas Rara
+Haryana,52,Hisar,2019,Dr. Kamal Gupta,Bharatiya Janata Party,49675,15832,Ram Niwas Rara
+Haryana,52,Hisar,2014,Dr. Kamal Gupta,Bharatiya Janata Party,42285,13646,Savitri Jindal
+Haryana,52,Hisar,2009,Savitri Jindal,Indian National Congress,32866,14728,Gautam Sardana
+Haryana,53,Nalwa,2024,Randhir Panihar,Bharatiya Janata Party,66330,12144,Anil Maan
+Haryana,53,Nalwa,2019,Ranbir Gangwa,Bharatiya Janata Party,47523,9672,Randhir Panihar
+Haryana,53,Nalwa,2014,Ranbir Gangwa,Indian National Lok Dal,41950,7115,Chander Mohan
+Haryana,53,Nalwa,2009,Sampat Singh,Indian National Congress,38138,10901,Jasma Devi
+Haryana,54,Loharu,2024,Rajbir Fartia,Indian National Congress,81336,792,Jai Parkash Dalal
+Haryana,54,Loharu,2019,Jai Parkash Dalal,Bharatiya Janata Party,61365,17677,Somvir Singh
+Haryana,54,Loharu,2014,Om Parkash Barwa,Indian National Lok Dal,40693,2095,Jai Parkash Dalal
+Haryana,54,Loharu,2009,Dharam Pal,Indian National Lok Dal,30887,623,Jai Parkash Dalal
+Haryana,55,Badhra,2024,Umed Singh,Bharatiya Janata Party,59315,7585,Somvir Singh
+Haryana,55,Badhra,2019,Naina Singh,Jannayak Janata Party,52938,13704,Ranbir Singh Mahendra
+Haryana,55,Badhra,2014,Sukhvinder,Bharatiya Janata Party,39139,5006,Ranbir Singh Mahendra
+Haryana,55,Badhra,2009,Raghbir Singh,Indian National Lok Dal,34280,709,Ranbir Singh Mahendra
+Haryana,56,Dadri,2024,Sunil Satpal Sangwan,Bharatiya Janata Party,65568,1957,Manisha Sangwan
+Haryana,56,Dadri,2019,Sombir,Independent,43849,14272,Satpal Sangwan
+Haryana,56,Dadri,2014,Rajdeep,Indian National Lok Dal,43400,1610,Somvir
+Haryana,56,Dadri,2009,Satpal,Haryana Janhit Congress (BL),27790,145,Rajdeep
+Haryana,57,Bhiwani,2024,Ghanshyam Saraf,Bharatiya Janata Party,67087,32714,Om Prakash
+Haryana,57,Bhiwani,2019,Ghanshyam Saraf,Bharatiya Janata Party,61704,27884,Dr. Shiv Shanker Bhardwaj
+Haryana,57,Bhiwani,2014,Ghanshyam Saraf,Bharatiya Janata Party,50020,28597,Nirmla Saraf
+Haryana,57,Bhiwani,2009,Ghansyam Saraf,Bharatiya Janata Party,27337,2645,Dr. Shiv Shanker Bhardwaj
+Haryana,58,Tosham,2024,Shruti Choudhry,Bharatiya Janata Party,76414,14257,Anirudh Chaudhary
+Haryana,58,Tosham,2019,Kiran Choudhry,Indian National Congress,72699,18059,Shashi Ranjan Parmar
+Haryana,58,Tosham,2014,Kiran Choudhry,Indian National Congress,58218,19741,Kamla Rani
+Haryana,58,Tosham,2009,Kiran Choudhary,Indian National Congress,62290,46107,Col. Gajraj Singh
+Haryana,59,Bawani Khera,2024,Kapoor Singh,Bharatiya Janata Party,80077,21779,Pradeep Narwal
+Haryana,59,Bawani Khera,2019,Bishamber Singh,Bharatiya Janata Party,52387,10895,Ramkishan Fauji
+Haryana,59,Bawani Khera,2014,Bishamber Singh,Bharatiya Janata Party,47323,2559,Daya Bhurtana
+Haryana,59,Bawani Khera,2009,Ram Kishan Fouji,Indian National Congress,35039,6273,Azad Singh
+Haryana,60,Meham,2024,Balram Dangi,Indian National Congress,56865,18060,Balraj Kundu
+Haryana,60,Meham,2019,Balraj Kundu,Independent,49418,12047,Anand Singh Dangi
+Haryana,60,Meham,2014,Anand Singh Dangi,Indian National Congress,50728,9657,Shamsher Singh Kharkara
+Haryana,60,Meham,2009,Anand Singh,Indian National Congress,43964,6966,Shamsher
+Haryana,61,Garhi Sampla-Kiloi,2024,Bhupinder Singh Hooda,Indian National Congress,108539,71465,Manju
+Haryana,61,Garhi Sampla-Kiloi,2019,Bhupinder Singh Hooda,Indian National Congress,97755,58312,Satish Nandal
+Haryana,61,Garhi Sampla-Kiloi,2014,Bhupinder Singh Hooda,Indian National Congress,80693,47185,Satish Kumar Nandal
+Haryana,61,Garhi Sampla-Kiloi,2009,Bhupinder Singh,Indian National Congress,89849,72100,Satish Kumar
+Haryana,62,Rohtak,2024,Bharat Bhushan Batra,Indian National Congress,59419,1341,Manish Kumar Grover
+Haryana,62,Rohtak,2019,Bharat Bhushan Batra,Indian National Congress,50437,2735,Manish Kumar Grover
+Haryana,62,Rohtak,2014,Manish Kumar Grover,Bharatiya Janata Party,57718,11132,Bharat Bhushan Batra
+Haryana,62,Rohtak,2009,Bharat Bhushan Batra,Indian National Congress,47051,19595,Manish Grover
+Haryana,63,Kalanaur,2024,Shakuntla Khatak,Indian National Congress,69348,12232,Renu Dabla
+Haryana,63,Kalanaur,2019,Shakuntla Khatak,Indian National Congress,62151,10624,Ramavtar Balmiki
+Haryana,63,Kalanaur,2014,Shakuntla Khatak,Indian National Congress,50451,3972,Ram Avtar Balmiki
+Haryana,63,Kalanaur,2009,Shakuntla,Indian National Congress,52142,27860,Naga Ram
+Haryana,64,Bahadurgarh,2024,Rajesh Joon,Independent,73191,41999,Dinesh Kaushik
+Haryana,64,Bahadurgarh,2019,Rajinder Singh Joon,Indian National Congress,55825,15491,Naresh Kaushik
+Haryana,64,Bahadurgarh,2014,Naresh Kaushik,Bharatiya Janata Party,38341,4882,Rajinder Singh Joon
+Haryana,64,Bahadurgarh,2009,Rajinder Singh Joon,Indian National Congress,38641,19352,Nafe Singh Rathi
+Haryana,65,Badli,2024,Kuldeep Vats,Indian National Congress,68160,16820,Omprakash Dhankar
+Haryana,65,Badli,2019,Kuldeep Vats,Indian National Congress,45441,11245,Omprakash Dhankhar
+Haryana,65,Badli,2014,Om Parkash Dhankar,Bharatiya Janata Party,41549,9266,Kuldeep Vats
+Haryana,65,Badli,2009,Naresh Kumar,Indian National Congress,33186,13358,Brijender Singh Chahar
+Haryana,66,Jhajjar,2024,Geeta Bhukkal,Indian National Congress,66345,13555,Kaptan Birdhana
+Haryana,66,Jhajjar,2019,Geeta Bhukkal,Indian National Congress,46480,14999,Rakesh Kumar
+Haryana,66,Jhajjar,2014,Geeta Bhukkal,Indian National Congress,51697,26584,Sadhu Ram
+Haryana,66,Jhajjar,2009,Geeta,Indian National Congress,48806,27783,Kanta Devi
+Haryana,67,Beri,2024,Dr. Raghuvir Singh Kadian,Indian National Congress,60630,35470,Sanjay Kablana
+Haryana,67,Beri,2019,Dr. RAGHUVIR SINGH KADIAN,Indian National Congress,46022,12952,Vikram Kadian
+Haryana,67,Beri,2014,Dr. Raghuvir Singh Kadian,Indian National Congress,36793,4493,Chatar Singh
+Haryana,67,Beri,2009,Dr. Raghubir Singh,Indian National Congress,37742,5176,Chatar Singh
+Haryana,68,Ateli,2024,Arti Singh Rao,Bharatiya Janata Party,57737,3085,Attar Lal
+Haryana,68,Ateli,2019,Sitaram,Bharatiya Janata Party,55793,18406,Atar Lal
+Haryana,68,Ateli,2014,Santosh Yadav,Bharatiya Janata Party,64659,48601,Satbir
+Haryana,68,Ateli,2009,Anita Yadav,Indian National Congress,24103,973,Santosh Yadav
+Haryana,69,Mahendragarh,2024,Kanwar Singh,Bharatiya Janata Party,63036,2648,Rao Dan Singh
+Haryana,69,Mahendragarh,2019,Rao Dan Singh,Indian National Congress,46478,10220,Ram Bilas Sharma
+Haryana,69,Mahendragarh,2014,Ram Bilash Sharma,Bharatiya Janata Party,83724,34491,Dan Singh Rao
+Haryana,69,Mahendragarh,2009,Dan Singh,Indian National Congress,42286,5453,Ram Bilash Sharma
+Haryana,70,Narnaul,2024,Om Prakash Yadav,Bharatiya Janata Party,57635,17171,Rao Narender Singh
+Haryana,70,Narnaul,2019,Om Prakash Yadav,Bharatiya Janata Party,42732,14715,Kamlesh Saini
+Haryana,70,Narnaul,2014,Om Prakash,Bharatiya Janata Party,31664,4573,Kamlesh
+Haryana,70,Narnaul,2009,Narender Singh,Haryana Janhit Congress (BL),25011,3392,Bhana Ram
+Haryana,71,Nangal Chaudhry,2024,Manju Choudhary,Indian National Congress,61989,6930,Dr. Abhe Singh Yadav
+Haryana,71,Nangal Chaudhry,2019,Dr. Abhe Singh Yadav,Bharatiya Janata Party,55529,20615,Mula Ram
+Haryana,71,Nangal Chaudhry,2014,Abhe Singh Yadav,Bharatiya Janata Party,33929,981,Manju
+Haryana,71,Nangal Chaudhry,2009,Bahadur Singh,Indian National Lok Dal,32984,11663,Radhey Shyam
+Haryana,72,Bawal,2024,Dr. Krishan Kumar,Bharatiya Janata Party,86858,20011,Dr. M.L. Ranga
+Haryana,72,Bawal,2019,DR. Banwari Lal,Bharatiya Janata Party,69049,32245,Dr. M.L. Ranga
+Haryana,72,Bawal,2014,Dr. Banwari Lal,Bharatiya Janata Party,72792,37391,Shyam Sunder
+Haryana,72,Bawal,2009,Rameshwar Dayal,Indian National Lok Dal,58473,22001,Shakuntla Bhagwaria
+Haryana,73,Kosli,2024,Anil Yadav,Bharatiya Janata Party,92185,17209,Jagdish Yadav
+Haryana,73,Kosli,2019,Laxman Singh Yadav,Bharatiya Janata Party,78813,38624,Yaduvender Singh
+Haryana,73,Kosli,2014,Bikram Singh Thekedar,Bharatiya Janata Party,63264,10767,Jagdish Yadav
+Haryana,73,Kosli,2009,Yaduvender Singh,Indian National Congress,47896,3423,Jagdish Yadav
+Haryana,74,Rewari,2024,Laxman Singh Yadav,Bharatiya Janata Party,83747,28769,Chiranjeev Rao
+Haryana,74,Rewari,2019,Chiranjeev Rao,Indian National Congress,43870,1317,Sunil Kumar
+Haryana,74,Rewari,2014,Randhir Singh Kapriwas,Bharatiya Janata Party,81103,45466,Satish Yadav
+Haryana,74,Rewari,2009,Ajay Singh,Indian National Congress,48557,13288,Satish
+Haryana,75,Pataudi,2024,Bimla Chaudhary,Bharatiya Janata Party,98519,46530,Pearl Choudhary
+Haryana,75,Pataudi,2019,Satya Parkash,Bharatiya Janata Party,60633,36579,Narender Singh Pahari
+Haryana,75,Pataudi,2014,Bimla Chaudhary,Bharatiya Janata Party,75198,38963,Ganga Ram
+Haryana,75,Pataudi,2009,Ganga Ram,Indian National Lok Dal,49323,24747,Bhupinder
+Haryana,76,Badshahpur,2024,Rao Narbir Singh,Bharatiya Janata Party,145503,60705,Vardhan Yadav
+Haryana,76,Badshahpur,2019,Rakesh Daultabad,Independent,106827,10186,Manish Yadav
+Haryana,76,Badshahpur,2014,Narbir Singh,Bharatiya Janata Party,86672,18132,Rakesh Daultabad
+Haryana,76,Badshahpur,2009,Dharam Pal,Indian National Congress,50557,11385,Rakesh
+Haryana,77,Gurgaon,2024,Mukesh Sharma,Bharatiya Janata Party,122615,68045,Naveen Goyal
+Haryana,77,Gurgaon,2019,Sudhir Singla,Bharatiya Janata Party,81953,33315,Mohit Grover
+Haryana,77,Gurgaon,2014,Umesh Aggarwal,Bharatiya Janata Party,106106,84095,Gopi Chand Gahlot
+Haryana,77,Gurgaon,2009,Sukhbeer,Independent,41013,2140,Dharambir
+Haryana,78,Sohna,2024,Tejpal Tanwar,Bharatiya Janata Party,61243,11877,Rohtas Singh
+Haryana,78,Sohna,2019,Sanjay Singh,Bharatiya Janata Party,59117,12453,Rohtas Singh
+Haryana,78,Sohna,2014,Tejpal Tawar,Bharatiya Janata Party,53797,24547,Kishore Yadav
+Haryana,78,Sohna,2009,Dharambir,Indian National Congress,20443,505,Zakir Hussain
+Haryana,79,Nuh,2024,Aftab Ahmed,Indian National Congress,91833,46963,Tahir Hussain
+Haryana,79,Nuh,2019,Aftab Ahmed,Indian National Congress,52311,4038,Zakir Hussain
+Haryana,79,Nuh,2014,Zakir Hussain,Indian National Lok Dal,64221,32796,Aftab Ahmed
+Haryana,79,Nuh,2009,Aftab Ahmed,Indian National Congress,33925,16904,Sanjay
+Haryana,80,Ferozepur Jhirka,2024,Mamman Khan,Indian National Congress,130497,98441,Naseem Ahmed
+Haryana,80,Ferozepur Jhirka,2019,Mamman Khan,Indian National Congress,84546,37004,Naseem Ahmed
+Haryana,80,Ferozepur Jhirka,2014,Naseem Ahmed,Indian National Lok Dal,40320,3245,Mamman Khan
+Haryana,80,Ferozepur Jhirka,2009,Naseem Ahmed,Indian National Lok Dal,42824,18194,Er. Mamman Khan
+Haryana,81,Punahana,2024,Mohammad Ilyas,Indian National Congress,85300,31916,Rahish Khan
+Haryana,81,Punahana,2019,Mohd Ilyas,Indian National Congress,35092,816,Rahish Khan
+Haryana,81,Punahana,2014,Rahish Khan,Independent,34281,3141,Mohammed Ilyas
+Haryana,81,Punahana,2009,Mohammed Ilyas,Indian National Lok Dal,18865,2688,Dayawati
+Haryana,82,Hathin,2024,Mohd Israil,Indian National Congress,79907,32396,Manoj Kumar
+Haryana,82,Hathin,2019,Praveen Dagar,Bharatiya Janata Party,46744,2887,Mohammad Israil
+Haryana,82,Hathin,2014,Kehar Singh,Indian National Lok Dal,44703,6372,Harsh Kumar
+Haryana,82,Hathin,2009,Jaleb Khan,Independent,33774,6473,Harsh Kumar
+Haryana,83,Hodal,2024,Harinder Singh,Bharatiya Janata Party,68865,2595,Udai Bhan
+Haryana,83,Hodal,2019,Jagdish Nayar,Bharatiya Janata Party,55864,3387,Udai Bhan
+Haryana,83,Hodal,2014,Udai Bhan,Indian National Congress,50723,11680,Jagdish Nayar
+Haryana,83,Hodal,2009,Jagdish Nayar,Indian National Lok Dal,46515,2621,Uday Bhan
+Haryana,84,Palwal,2024,Gaurav Gautam,Bharatiya Janata Party,109118,33605,Karan Singh Dalal
+Haryana,84,Palwal,2019,Deepak Mangla,Bharatiya Janata Party,89426,28296,Karan Singh
+Haryana,84,Palwal,2014,Karan Singh Dalal,Indian National Congress,57423,5642,Deepak Mangla
+Haryana,84,Palwal,2009,Subhash Choudhary,Indian National Lok Dal,51712,6672,Karan Singh Dalal
+Haryana,85,Prithla,2024,Raghubir Tewatia,Indian National Congress,70262,20541,Tek Chand Sharma
+Haryana,85,Prithla,2019,Nayan Pal Rawat,Independent,64625,16429,Raghubir Tewatia
+Haryana,85,Prithla,2014,Tek Chand Sharma,Bahujan Samaj Party,37178,1179,Nayan Pal Rawat
+Haryana,85,Prithla,2009,Raghubir Singh,Indian National Congress,34647,3155,Tek Chand Sharma
+Haryana,86,Faridabad Nit,2024,Satish Kumar Phagna,Bharatiya Janata Party,91992,33217,Neeraj Sharma
+Haryana,86,Faridabad Nit,2019,Neeraj Sharma,Indian National Congress,61697,3242,Nagender Bhadana
+Haryana,86,Faridabad Nit,2014,Nagender Bhadana,Indian National Lok Dal,45740,2914,Pandit Shiv Charan Lal Sharma
+Haryana,86,Faridabad Nit,2009,Pt. Shiv Charan Lal Sharma,Independent,23461,7875,Akagar Chand Chaudhry
+Haryana,87,Badkhal,2024,Dhanesh Adlakha,Bharatiya Janata Party,79476,6181,Vijay Pratap Singh
+Haryana,87,Badkhal,2019,Seema Trikha,Bharatiya Janata Party,58550,2545,Vijay Pratap Singh
+Haryana,87,Badkhal,2014,Seema Trikha,Bharatiya Janata Party,70218,36609,Mahender Partap Singh
+Haryana,87,Badkhal,2009,Mahender Partap Singh,Indian National Congress,33150,12679,Seema Trikha
+Haryana,88,Ballabgarh,2024,Mool Chand Sharma,Bharatiya Janata Party,61806,17730,Sharda Rathore
+Haryana,88,Ballabgarh,2019,Mool Chand Sharma,Bharatiya Janata Party,66708,41713,Anand Kaushik
+Haryana,88,Ballabgarh,2014,Mool Chand Sharma,Bharatiya Janata Party,69074,53098,Lakhan Kumar Singla
+Haryana,88,Ballabgarh,2009,Sharda Rathore,Indian National Congress,35535,23844,Surender Tewatia
+Haryana,89,Faridabad,2024,Vipul Goel,Bharatiya Janata Party,93651,48388,Lakhan Kumar Singla
+Haryana,89,Faridabad,2019,Narender Gupta,Bharatiya Janata Party,65887,21713,Lakhan Kumar Singla
+Haryana,89,Faridabad,2014,Vipul Goel,Bharatiya Janata Party,72679,44781,Anand Kaushik
+Haryana,89,Faridabad,2009,Anand Kaushik,Indian National Congress,33744,10841,Parvesh Mehta
+Haryana,90,Tigaon,2024,Rajesh Nagar,Bharatiya Janata Party,94229,37401,Lalit Nagar
+Haryana,90,Tigaon,2019,Rajesh Nagar,Bharatiya Janata Party,97126,33841,Lalit Nagar
+Haryana,90,Tigaon,2014,Lalit Nagar,Indian National Congress,55408,2938,Rajesh Nagar
+Haryana,90,Tigaon,2009,Krishan Pal,Bharatiya Janata Party,39746,818,Lalit Nagar
