@@ -1087,7 +1087,7 @@
     "note": "Kuldeep Singh Dhillon of the Congress won a by-election in November 2024, after Gurmeet Singh Meet Hayer of the Aam Aadmi Party was elected to the Lok Sabha."
    },
    "46": {
-    "note": "Elected in 2022 for the Shiromani Akali Dal. Later joined the Aam Aadmi Party. The assembly's party count still includes him with the party that won the seat, so that is what we show."
+    "note": "Elected in 2022 for the Shiromani Akali Dal. Joined the Aam Aadmi Party in August 2024 and returned to the Akali Dal on 30 December 2026, according to news reports. The assembly's printed member list shows him with the Akali Dal, so that is what we show."
    },
    "68": {
     "note": "Elected in 2022 for the Shiromani Akali Dal. Some lists now show him with the Akali Dal (Waris Punjab De). We show the party that won the seat."
@@ -1153,6 +1153,30 @@
   },
   "sources": [
    [
+    "Punjab Vidhan Sabha Secretariat: list of all members with seat and party, in the record of the November 2025 session (published April 2026)",
+    "https://cms.neva.gov.in/NeVA/PB/FileStructures//Notices/4bf85b79-d648-4231-b173-cae397890925.pdf"
+   ],
+   [
+    "The Tribune, 3 November 2026: Speaker accepts three resignations",
+    "https://www.tribuneindia.com/news/punjab/chetan-singh-jouramajra-resigns-as-mla-after-quitting-aap-party-strength-down-to-91-in-assembly"
+   ],
+   [
+    "ThePrint, 30 November 2026: Chamkaur Sahib seat declared vacant",
+    "https://theprint.in/india/punjab-chamkaur-sahib-seat-declared-vacant-after-speaker-accepts-resignation-of-aap-mla-charanjit-singh/3113601/"
+   ],
+   [
+    "The Tribune, 6 December 2026: Faridkot seat vacant",
+    "https://www.tribuneindia.com/news/bathinda/faridkot-seat-vacant-after-mlas-resignation"
+   ],
+   [
+    "NewsFusion, 22 December 2026: Speaker accepts the Tarn Taran resignation, party strength 84",
+    "https://www.newsfusion.com/news/86354793/punjab-speaker-accepts-sandhu-s-resignation-aap-strength-in-assembly-falls-to-84"
+   ],
+   [
+    "Free Press Journal, 30 December 2026: Banga MLA returns to the Akali Dal",
+    "https://www.freepressjournal.in/india/ahead-of-2027-polls-aap-mla-sukhwinder-sukhi-quits-joins-sad"
+   ],
+   [
     "Wikipedia: 16th Punjab Assembly (members and changes)",
     "https://en.wikipedia.org/wiki/16th_Punjab_Assembly"
    ],
@@ -1169,7 +1193,7 @@
     "https://netakaun.com/en/india"
    ]
   ],
-  "verified": "2026-12-30",
+  "verified": "2026-12-31",
   "party_fix": {},
   "reserved": {
    "SC": 34
@@ -1217,6 +1241,9 @@
     "party": "BJP",
     "elected": "3 June 2022",
     "note": "Pushkar Singh Dhami of the BJP won a by-election in June 2022, after Kailash Chandra Gahtori resigned in April 2022."
+   },
+   "32": {
+    "note": "Elected in 2022 as an independent. Sent his resignation as MLA to the Speaker on 28 October 2026. The Speaker confirmed receiving it. We found no report that it was accepted, so he is shown as the member."
    }
   },
   "sources": [
@@ -1235,6 +1262,10 @@
    [
     "Netakaun: number of sitting MLAs in every state (cross-check)",
     "https://netakaun.com/en/india"
+   ],
+   [
+    "ETV Bharat, 28 October 2026: Speaker confirms receiving the Khanpur MLA's resignation",
+    "https://www.etvbharat.com/hi/state/khanpur-mla-umesh-kumar-resigns-assembly-speaker-ritu-khanduri-confirms-uts26102804861"
    ]
   ],
   "verified": "2026-12-30",
