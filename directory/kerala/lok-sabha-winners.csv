@@ -1,6 +1,6 @@
 state,seat,year,election,winner,party,votes,margin,runner_up
 Kerala,Alappuzha,2024,general election,K. C Venugopal,Indian National Congress,404560,63513,A. M Ariff
-Kerala,Alappuzha,2019,general election,Adv. A M ARIFF,Communist Party of India (Marxist),445970,10474,Adv. SHANIMOL OSMAN
+Kerala,Alappuzha,2019,general election,Adv. A M Ariff,Communist Party of India (Marxist),445970,10474,Adv. Shanimol Osman
 Kerala,Alappuzha,2014,general election,K C Venugopal,Indian National Congress,462525,19407,C B Chandrababu
 Kerala,Alappuzha,2009,general election,K.C Venugopal,Indian National Congress,468679,57635,Dr. K.S Manoj
 Kerala,Alappuzha,2004,general election,Dr. K. S. Manoj,Communist Party of India (Marxist),335494,1009,V M Sudheeran
@@ -17,7 +17,7 @@ Kerala,Alathur,2019,general election,Ramya Haridas,Indian National Congress,5338
 Kerala,Alathur,2014,general election,P.K. Biju,Communist Party of India (Marxist),411808,37312,Sheeba
 Kerala,Alathur,2009,general election,P.K Biju,Communist Party of India (Marxist),387352,20960,N.K Sudheer
 Kerala,Attingal,2024,general election,Adoor Prakash,Indian National Congress,328051,684,Adv V Joy
-Kerala,Attingal,2019,general election,Adv. ADOOR PRAKASH,Indian National Congress,380995,38247,Dr. A. SAMPATH
+Kerala,Attingal,2019,general election,Adv. Adoor Prakash,Indian National Congress,380995,38247,Dr. A. Sampath
 Kerala,Attingal,2014,general election,Dr.A . Sampath,Communist Party of India (Marxist),392478,69378,Adv. Bindhu Krishna
 Kerala,Attingal,2009,general election,Adv. A Sampath,Communist Party of India (Marxist),328036,18341,Prof.G Balachandran
 Kerala,Chalakudy,2024,general election,Benny Behanan,Indian National Congress,394171,63754,Prof C Raveendranath
@@ -42,10 +42,10 @@ Kerala,Ernakulam,1977,general election,Henry Austin,Indian National Congress,227
 Kerala,Ernakulam,1971,general election,Henry Austin,Indian National Congress,190602,22670,V. Viswanatha Menon
 Kerala,Ernakulam,1967,general election,V. V. Menon,Communist Party of India (Marxist),176624,16606,A. M. Thomas
 Kerala,Ernakulam,1962,general election,A. M. Thomas,Indian National Congress,181105,23399,M. M. Abdul Khader
-Kerala,Ernakulam,1957,general election,Thomas ( Alungal ),Indian National Congress,142202,10623,Abdul Kadar
+Kerala,Ernakulam,1957,general election,Thomas (Alungal ),Indian National Congress,142202,10623,Abdul Kadar
 Kerala,Ernakulam (1951-52 seat),1951,general election,A. M. Thomas,Indian National Congress,103834,1736,
 Kerala,Idukki,2024,general election,Adv. Dean Kuriakose,Indian National Congress,432372,133727,Adv. Joice George
-Kerala,Idukki,2019,general election,Adv. DEAN KURIAKOSE,Indian National Congress,498493,171053,JOICE GEORGE Adv
+Kerala,Idukki,2019,general election,Adv. Dean Kuriakose,Indian National Congress,498493,171053,Joice George Adv
 Kerala,Idukki,2014,general election,Adv. Joice George,Independent,382019,50542,Adv. Dean Kuriakose
 Kerala,Idukki,2009,general election,Adv. P.T Thomas,Indian National Congress,408484,74796,Adv. K. Francis George
 Kerala,Idukki,2004,general election,K. Francis George,Kerala Congress,353905,69384,Benny Behanan
@@ -187,7 +187,7 @@ Kerala,Pathanamthitta,2009,general election,Anto Antony Punnathaniyil,Indian Nat
 Kerala,Ponnani,2024,general election,Dr. M.P Abdussamad Samadani,Indian Union Muslim League,562516,235760,K.S Hamza
 Kerala,Ponnani,2019,general election,E. T. Mohammed Basheer,Indian Union Muslim League,521824,193273,P.V. Anvar Puthan Veetil
 Kerala,Ponnani,2014,general election,E. T. Mohammed Basheer,Indian Union Muslim League,378503,25410,V. Abdurahman
-Kerala,Ponnani,2009,general election,E.T. Muhammed Basheer,Muslim League Kerala State Committee,385801,82684,Dr. HUSSAIN RANDATHANI
+Kerala,Ponnani,2009,general election,E.T. Muhammed Basheer,Muslim League Kerala State Committee,385801,82684,Dr. Hussain Randathani
 Kerala,Ponnani,2004,general election,E. Ahammed,Muslim League Kerala State Committee,354051,102758,P P Suneer
 Kerala,Ponnani,1999,general election,G.M. Banatwalla,Muslim League Kerala State Committee,372572,129478,P.P. Suneer
 Kerala,Ponnani,1998,general election,G.M. Banatwalla,Muslim League Kerala State Committee,344461,104244,Minu Mumthas
@@ -201,7 +201,7 @@ Kerala,Ponnani,1971,general election,M. K. Krishnan,Communist Party of India (Ma
 Kerala,Ponnani,1967,general election,C. K. Chakrapani,Communist Party of India (Marxist),157753,62780,V. Eacharan
 Kerala,Ponnani,1962,general election,Imbichi Bava Ezhukudikkal,Communist Party of India,128288,57799,K. S. Achuthan
 Kerala,Thiruvananthapuram,2024,general election,Shashi Tharoor,Indian National Congress,358155,16077,Rajeev Chandrasekhar
-Kerala,Thiruvananthapuram,2019,general election,Dr. SHASHI THAROOR,Indian National Congress,416131,99989,Kummanam Rajasekharan
+Kerala,Thiruvananthapuram,2019,general election,Dr. Shashi Tharoor,Indian National Congress,416131,99989,Kummanam Rajasekharan
 Kerala,Thiruvananthapuram,2014,general election,Dr. Shashi Tharoor,Indian National Congress,297806,15470,O Rajagopal
 Kerala,Thiruvananthapuram,2009,general election,Shashi Tharoor,Indian National Congress,326725,99998,Adv. P Ramachandran Nair
 Kerala,Thiruvananthapuram,2005,by-election,Pannyan Raveendran,Communist Party of India,,,

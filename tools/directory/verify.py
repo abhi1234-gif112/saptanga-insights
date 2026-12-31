@@ -42,6 +42,16 @@ for r in fr:
     if r["hist"][0] != [r["year"], r["wparty"]]: bad.append(f"seat finder: history of {r['name']} does not start with the last election")
     f = D / fd["states"][r["s"]]["slug"] / ("assembly" if r["h"] == "A" else "") / r["u"] / "index.html"
     if not f.exists(): bad.append(f"seat finder: no page for {r['name']}")
+for r in fr:
+    for k in ("member", "winner", "runner"):
+        if re.search(r"\|\||\b[A-Z]{4,}\b|A/s|[a-z]\(", r[k]) or r[k].count("(") != r[k].count(")"): bad.append(f"garbled name in {r['name']}: {r[k]}")
+sl_ = json.loads((D / "search.json").read_text())
+if len(sl_["rows"]) < 5700: bad.append(f"search list is short: {len(sl_['rows'])}")
+for r in sl_["rows"]:
+    if not (D / r[2].split("#")[0] / "index.html").exists(): bad.append(f"search list: no page for {r[0]} {r[2]}")
+for s in slugs.values():  # the first year on today's boundaries must be explained when an older report is missing
+    f = H / "data" / f"assembly_{s}.json"; y = json.loads(f.read_text()) if f.exists() else None
+    if y and any("not in the database" in n and str(y["years"][-1]) > n.split(":")[0][-4:] for n in y["notes"]) and not mlas[next(k for k, v in slugs.items() if v == s)].get("start_note"): bad.append(f"{s}: an older election is missing but the pages do not say so")
 pages = {p: p.read_text() for p in D.rglob("index.html")}
 titles, descs = Counter(), Counter()
 ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}
@@ -59,6 +69,8 @@ for p, t in pages.items():
     for u in re.findall(r'<img[^>]* src="/insights/([^"?]*)"', t):
         if not (R / u).exists(): bad.append(f"{n}: missing picture {u}")
     for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t): json.loads(x)
+    if "<!--same:" in t: bad.append(f"{n}: same-name mark left in the page")
+    if "/assembly/" in n and 'content="noindex' in t: bad.append(f"{n}: hidden from search engines")
     if "Last verified" not in t or "<h2>Sources" not in t: bad.append(f"{n}: no sources or date")
     if re.search(r"\bcrorepati|criminal case|net worth|declared assets", t, re.I): bad.append(f"{n}: assets or cases text")
     if re.search(r"\bNone\b(?!:| of them)|\bnan\b|\{[a-z]+\}", re.sub(r"<(script|style).*?</\1>", "", t, flags=re.S)): bad.append(f"{n}: stray placeholder")

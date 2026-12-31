@@ -1,5 +1,5 @@
 {
- "note": "All 36 states and union territories went live on 30 Dec 2026, on Abhi's request to finish the whole country at once. Nothing is left to add in stages 1 and 2: the daily job is now to keep them true (DAILY.md, part 5).",
+ "note": "All 36 states and union territories went live on 30 Dec 2026. Nothing is left to add in stages 1 and 2: the daily job keeps them true (DAILY.md, \"The daily job\").",
  "stage1_lok_sabha_and_districts": [
   {
    "state": "Uttar Pradesh",
@@ -265,6 +265,46 @@
   "No outline yet: 20 Gujarat city seats, Indore-2 to Indore-5, all assembly seats of Assam and Jammu and Kashmir, Lok Sabha seats of Assam and Jammu and Kashmir, today's districts of Delhi and Ladakh.",
   "Margins of assembly by-elections since 2022 are mostly missing.",
   "West Bengal: ECI's decision on the All India Trinamool Congress name and symbol; the Speaker's decision on 20 MPs.",
-  "Mayors: only Uttar Pradesh."
- ]
+  "Mayors: only Uttar Pradesh.",
+  "Gujarat: assembly winners of 2012 (first election on today's boundaries) are missing; the ECI report is a scanned image.",
+  "ECI hand checks (eci_checks.json) are missing for the Lok Sabha seats of Andhra Pradesh, Assam, Chandigarh, Chhattisgarh, Delhi, Gujarat, Karnataka, Tamil Nadu, Telangana, and Dadra and Nagar Haveli and Daman and Diu. Assembly margins have no hand check in any state."
+ ],
+ "upkeep": {
+  "note": "full_check = the day every member of a state was compared with the assembly's own list. Empty at the start: the first build used Wikipedia and news sources.",
+  "order": [
+   "punjab",
+   "uttar-pradesh",
+   "goa",
+   "uttarakhand",
+   "manipur",
+   "himachal-pradesh",
+   "gujarat",
+   "meghalaya",
+   "nagaland",
+   "tripura",
+   "karnataka",
+   "mizoram",
+   "chhattisgarh",
+   "madhya-pradesh",
+   "rajasthan",
+   "telangana",
+   "sikkim",
+   "arunachal-pradesh",
+   "andhra-pradesh",
+   "odisha",
+   "jammu-and-kashmir",
+   "haryana",
+   "maharashtra",
+   "jharkhand",
+   "delhi",
+   "bihar",
+   "west-bengal",
+   "assam",
+   "tamil-nadu",
+   "kerala",
+   "puducherry"
+  ],
+  "full_check": {},
+  "notes": {}
+ }
 }

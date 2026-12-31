@@ -15,11 +15,11 @@ function fill(){var s=v('s'),h=v('h'),d={},p={};R.forEach(function(o){if(o.h!==h
 opts($('f-dt'),Object.keys(d).sort().map(function(x){return[x,x]}),s&&s!=='due'?'All districts':'Pick one state first');$('f-dt').disabled=!s||s==='due';
 opts($('f-p'),Object.keys(p).sort(function(a,b){return nm(a)<nm(b)?-1:1}).map(function(c){return[c,nm(c)+(ab(c)!==nm(c)?' ('+ab(c)+')':'')]}),'All parties')}
 function inState(o,s){return!s||(s==='due'?o.st.due:o.st.slug===s)}
-function run(){var f={};F.forEach(function(i){f[i]=v(i)});var q=f.q.trim().toLowerCase(),m=f.m.split('-');
+function run(){var f={};F.forEach(function(i){f[i]=v(i)});var q=f.q.trim().toLowerCase(),V=[q];if(q)D.alt.forEach(function(g){g.forEach(function(a){a=a.toLowerCase();var hit=q.indexOf(a)>=0?a:q.length>3&&a.indexOf(q)===0?q:'';if(hit)g.forEach(function(b){b=b.toLowerCase();if(b!==a)V.push(q.replace(hit,b))})})});var m=f.m.split('-');
 L=R.filter(function(o){if(o.h!==f.h||!inState(o,f.s))return false;if(f.dt&&o.district.split(', ').indexOf(f.dt)<0)return false;
 if(f.p&&(f.as==='now'?o.party:f.as==='won'?o.wparty:o.rparty)!==f.p)return false;if(f.r&&(o.res||'G')!==f.r)return false;
 if(f.m&&(o.mp==null||o.mp<+m[0]||o.mp>=+m[1]))return false;if(f.w==='chg'&&!o.chg)return false;if(f.w==='2'&&o.run<2)return false;if(f.w==='3'&&o.run<3)return false;
-if(f.k==='v'&&o.flag!=='v')return false;if(f.k==='b'&&o.flag!=='b')return false;if(f.k==='p'&&o.flag!=='p')return false;return!q||o.txt.indexOf(q)>=0});
+if(f.k==='v'&&o.flag!=='v')return false;if(f.k==='b'&&o.flag!=='b')return false;if(f.k==='p'&&o.flag!=='p')return false;return!q||V.some(function(x){return o.txt.indexOf(x)>=0})});
 var big=function(k,s){return function(a,b){return(a[k]==null?1:0)-(b[k]==null?1:0)||s*(a[k]-b[k])}},cmp={m:big('mp',1),M:big('mp',-1),t:big('turnout',1),T:big('turnout',-1),e:big('electors',-1),n:function(a,b){return a.s-b.s||a.no-b.no}}[f.o];
 L.sort(function(a,b){return cmp(a,b)||a.s-b.s||a.no-b.no});shown=50;draw();
 var h=F.filter(function(i){return f[i]&&f[i]!==DEF[i]&&!(i==='as'&&!f.p)}).map(function(i){return i+'='+encodeURIComponent(f[i])}).join('&');try{history.replaceState(null,'',h?'#'+h:location.pathname)}catch(e){}}

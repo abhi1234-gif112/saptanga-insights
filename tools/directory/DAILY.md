@@ -1,10 +1,23 @@
 # Daily run
 
-**Since 30 Dec 2026 every state and union territory is live** (543 Lok Sabha seats, all districts, 4,123 assembly seats). There is no next state to add. The daily job is part 5, "Keep live states true", then one item from `open_points` in `data/queue.json`. Parts 1 to 4 stay here for rebuilding a state, for example after a new delimitation.
+**Since 30 Dec 2026 every state and union territory is live** (543 Lok Sabha seats, all districts, 4,123 assembly seats). There is no next state to add. The daily job is the section just below. Parts 1 to 4 stay here for rebuilding a state, for example after a new delimitation.
 
 Order of scripts when a state is rebuilt: `prepare_data.py` (one or two states at a time: it needs about 2 GB each) -> `prepare_names.py` -> `prepare_assembly.py` -> `prepare_municipal.py` -> `build.py` -> `covers.py` -> `build.py` -> `verify.py`.
 
-What to check each day, in this order: sitting MPs and MLAs who died, resigned, were disqualified, won a by-election or whose merger a Speaker accepted (search news, then Wikipedia's "2027 elections in India" list of vacant seats and "By-elections to the 18th Lok Sabha"). Change `current_mps.json` / `current_mlas.json`. A party change counts only when the Speaker or the assembly has accepted it; otherwise keep the party that won the seat and add a neutral `note`. The number of sitting members per state on netakaun.com/en/india is a quick cross-check.
+## The daily job (since 31 Dec 2026)
+
+1. **Changes since the last run.** Look for sitting MPs and MLAs who died, resigned, were disqualified, were reinstated by a court or a Speaker, won a by-election, or whose merger a Speaker accepted. Search the news, then Wikipedia's "2027 elections in India" (vacant seats) and "By-elections to the 18th Lok Sabha". Search the states voting in 2027 one by one: Punjab, Uttar Pradesh, Goa, Uttarakhand, Manipur, then Himachal Pradesh and Gujarat. Then one search for the rest of India.
+   - Change `current_mps.json` / `current_mlas.json` only when two independent sources agree, or one official source says so. An announcement is not enough for a resignation: the Speaker must have accepted it.
+   - A party change counts only when the Speaker or the assembly has accepted it. Otherwise keep the party that won the seat and add a neutral `note`.
+   - "Convicted", "expelled" or "suspended" does not mean the seat is vacant. Look for the assembly secretariat's notice. (Dharwad was wrongly shown vacant until 30 Dec 2026.)
+2. **One state checked in full.** Take the first state in `upkeep.order` of `queue.json` whose date in `upkeep.full_check` is missing or oldest. Compare every member, party and vacancy with the assembly's own website, or the CEO's or Assembly's published list; use Wikipedia or Netakaun only as the second source. Only then set that state's `verified` to today and record the date in `upkeep.full_check`. If the assembly's site cannot be read, write that in `upkeep.notes`, do not move the date, and take the next state.
+   - Never set `verified` for a state that was not checked in full. A single change does not count as a full check.
+3. **One open point**, if time is left: `open_points` in `queue.json`.
+4. Build, verify, look at the changed pages, publish (part 4). If nothing changed, publish nothing.
+
+When the ECI announces a state's results, that state needs a rebuild with the new results (`prepare_assembly.py`, `prepare_assembly_history.py`) once the ECI file is in the results repository. Tell Abhi; do not type results in by hand.
+
+Watch now: Dharwad (Karnataka), where a new disqualification notice may come; the two Manipur MLAs and three Uttar Pradesh MLAs who joined the BJP without a recorded Speaker's decision; the 20 Trinamool MPs.
 
 ## Party symbols
 `data/party_symbols.json` + `symbols/`. Pictures are from Wikimedia Commons: keep author and licence for each. Shown only next to current members. Leave a symbol out while the ECI has frozen it, or when it is not confirmed.
@@ -52,7 +65,7 @@ Rules for every page: neutral facts only, sources and "last verified" on every p
 4. Open the live state page and one seat page to confirm.
 
 ## 5. Keep live states true
-Search for changes since yesterday among MPs of live states (death, resignation, by-election result, Speaker's decision on a merger). Update `changes` and that state's `verified` only when that state's whole list was actually rechecked. Recheck one older live state fully each Sunday.
+Replaced by "The daily job" at the top.
 
 ## Known traps
 - Manipur (live): the open assembly layer is misplaced around Imphal, so all 60 district links come from the CEO's district electoral maps. For any state, test the layer against the CEO's list before trusting it.

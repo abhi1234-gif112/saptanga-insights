@@ -2,3 +2,5 @@
 RedirectMatch 404 /\.git
 # Build scripts and raw data are not web pages
 RedirectMatch 404 ^/insights/tools(/|$)
+# Address corrected on 31 December 2026
+RedirectMatch 301 ^/insights/directory/lakshadweep/lakshadweep-district-district/?$ /insights/directory/lakshadweep/lakshadweep-district/
