@@ -1,0 +1,481 @@
+state,seat_no,seat,year,place,candidate,party,votes,share_pct
+Himachal Pradesh,1,Churah,2022,1,Hans Raj,Bharatiya Janata Party,32095,51.82
+Himachal Pradesh,1,Churah,2022,2,Yashwant Singh,Indian National Congress,29453,47.56
+Himachal Pradesh,1,Churah,2022,3,Nand Kumar Jaryal,Aam Aadmi Party,385,0.62
+Himachal Pradesh,1,Churah,2022,,None of the above (NOTA),,394,
+Himachal Pradesh,2,Bharmour,2022,1,Dr. Janak Raj,Bharatiya Janata Party,30336,54.01
+Himachal Pradesh,2,Bharmour,2022,2,Thakur Singh Bharmouri,Indian National Congress,25164,44.80
+Himachal Pradesh,2,Bharmour,2022,3,Puja,Himachal Jan Kranti Party,242,0.43
+Himachal Pradesh,2,Bharmour,2022,4,Parkash Chand,Aam Aadmi Party,237,0.42
+Himachal Pradesh,2,Bharmour,2022,5,Rasila Ram,Himachal Janata Party,187,0.33
+Himachal Pradesh,2,Bharmour,2022,,None of the above (NOTA),,343,
+Himachal Pradesh,3,Chamba,2022,1,Neeraj Nayar,Indian National Congress,32783,53.75
+Himachal Pradesh,3,Chamba,2022,2,Neelam Nayyar,Bharatiya Janata Party,25001,40.99
+Himachal Pradesh,3,Chamba,2022,3,Indira Kapoor,Independent,2443,4.01
+Himachal Pradesh,3,Chamba,2022,4,Shasi Kant,Aam Aadmi Party,356,0.58
+Himachal Pradesh,3,Chamba,2022,5,Paras Ram,Bahujan Samaj Party,247,0.40
+Himachal Pradesh,3,Chamba,2022,6,Uttam Chand,Bharatiya Veer Dal,159,0.26
+Himachal Pradesh,3,Chamba,2022,,None of the above (NOTA),,539,
+Himachal Pradesh,4,Dalhousie,2022,1,D. S. Thakur,Bharatiya Janata Party,33488,57.87
+Himachal Pradesh,4,Dalhousie,2022,2,Asha Kumari,Indian National Congress,23570,40.73
+Himachal Pradesh,4,Dalhousie,2022,3,Ashok Bakaria,Rashtriya Devbhumi Party,358,0.62
+Himachal Pradesh,4,Dalhousie,2022,4,Rinku,Independent,241,0.42
+Himachal Pradesh,4,Dalhousie,2022,5,Manish Sareen,Aam Aadmi Party,207,0.36
+Himachal Pradesh,4,Dalhousie,2022,,None of the above (NOTA),,382,
+Himachal Pradesh,5,Bhattiyat,2022,1,Kuldeep Singh Pathania,Indian National Congress,25989,44.08
+Himachal Pradesh,5,Bhattiyat,2022,2,Bikram Singh Jaryal,Bharatiya Janata Party,24422,41.42
+Himachal Pradesh,5,Bhattiyat,2022,3,Nirmal Singh Pandey,Independent,7741,13.13
+Himachal Pradesh,5,Bhattiyat,2022,4,Amrita Chaudhry,Hindu Samaj Party,607,1.03
+Himachal Pradesh,5,Bhattiyat,2022,5,Naresh Kumar,Aam Aadmi Party,197,0.33
+Himachal Pradesh,5,Bhattiyat,2022,,None of the above (NOTA),,468,
+Himachal Pradesh,6,Nurpur,2022,1,Ranbir Singh (Nikka),Bharatiya Janata Party,44132,62.72
+Himachal Pradesh,6,Nurpur,2022,2,Ajay Mahajan,Indian National Congress,25380,36.07
+Himachal Pradesh,6,Nurpur,2022,3,Sali Ram,Bahujan Samaj Party,325,0.46
+Himachal Pradesh,6,Nurpur,2022,4,Manisha Kumari,Aam Aadmi Party,286,0.41
+Himachal Pradesh,6,Nurpur,2022,5,Subhash Singh Dhadwal,Independent,239,0.34
+Himachal Pradesh,6,Nurpur,2022,,None of the above (NOTA),,302,
+Himachal Pradesh,7,Indora,2022,1,Malender Rajan,Indian National Congress,30797,45.87
+Himachal Pradesh,7,Indora,2022,2,Reeta Devi,Bharatiya Janata Party,28547,42.52
+Himachal Pradesh,7,Indora,2022,3,Manohar Lal,Independent,4442,6.62
+Himachal Pradesh,7,Indora,2022,4,Jagdish Singh,Aam Aadmi Party,1474,2.20
+Himachal Pradesh,7,Indora,2022,5,Nirmal Parshad,Independent,1470,2.19
+Himachal Pradesh,7,Indora,2022,6,Hans Raj,Bahujan Samaj Party,261,0.39
+Himachal Pradesh,7,Indora,2022,7,Laxman Dass,Hindu Samaj Party,145,0.22
+Himachal Pradesh,7,Indora,2022,,None of the above (NOTA),,482,
+Himachal Pradesh,8,Fatehpur,2022,1,Bhawani Singh Pathania,Indian National Congress,33238,51.98
+Himachal Pradesh,8,Fatehpur,2022,2,Rakesh Pathania,Bharatiya Janata Party,25884,40.48
+Himachal Pradesh,8,Fatehpur,2022,3,Kripal Singh Parmar,Independent,2811,4.40
+Himachal Pradesh,8,Fatehpur,2022,4,Dr. Rajan Sushant,Aam Aadmi Party,1302,2.04
+Himachal Pradesh,8,Fatehpur,2022,5,Tilak Raj,Bahujan Samaj Party,298,0.47
+Himachal Pradesh,8,Fatehpur,2022,6,Dr. Ashok Kumar Somal,Independent,156,0.24
+Himachal Pradesh,8,Fatehpur,2022,7,Adv. Sanjay Sharma,Independent,141,0.22
+Himachal Pradesh,8,Fatehpur,2022,8,Vijay Koundal,Independent,118,0.18
+Himachal Pradesh,8,Fatehpur,2022,,None of the above (NOTA),,185,
+Himachal Pradesh,9,Jawali,2022,1,Chander Kumar,Indian National Congress,38243,51.47
+Himachal Pradesh,9,Jawali,2022,2,Sanjay Guleria,Bharatiya Janata Party,35212,47.39
+Himachal Pradesh,9,Jawali,2022,3,Arun Kumar,Himachal Jan Kranti Party,306,0.41
+Himachal Pradesh,9,Jawali,2022,4,Baldev Raj,Aam Aadmi Party,277,0.37
+Himachal Pradesh,9,Jawali,2022,5,Bir Singh,Bahujan Samaj Party,258,0.35
+Himachal Pradesh,9,Jawali,2022,,None of the above (NOTA),,373,
+Himachal Pradesh,10,Dehra,2022,1,Hoshyar Singh,Independent,22997,38.26
+Himachal Pradesh,10,Dehra,2022,2,Dr. Rajesh Sharma,Indian National Congress,19120,31.81
+Himachal Pradesh,10,Dehra,2022,3,Ramesh Chand,Bharatiya Janata Party,16730,27.84
+Himachal Pradesh,10,Dehra,2022,4,Varun Kumar,Independent,560,0.93
+Himachal Pradesh,10,Dehra,2022,5,Manish Kumar,Aam Aadmi Party,483,0.80
+Himachal Pradesh,10,Dehra,2022,6,Harbans Singh,Bahujan Samaj Party,213,0.35
+Himachal Pradesh,10,Dehra,2022,,None of the above (NOTA),,472,
+Himachal Pradesh,11,Jaswan-Pragpur,2022,1,Bikram Singh,Bharatiya Janata Party,22658,38.44
+Himachal Pradesh,11,Jaswan-Pragpur,2022,2,Surinder Singh Mankotia,Indian National Congress,20869,35.41
+Himachal Pradesh,11,Jaswan-Pragpur,2022,3,Sanjay Prashar,Independent,13405,22.74
+Himachal Pradesh,11,Jaswan-Pragpur,2022,4,Mukesh Kumar,Independent,1658,2.81
+Himachal Pradesh,11,Jaswan-Pragpur,2022,5,Prem Chand,Bahujan Samaj Party,189,0.32
+Himachal Pradesh,11,Jaswan-Pragpur,2022,6,Sahil Chouhan,Aam Aadmi Party,163,0.28
+Himachal Pradesh,11,Jaswan-Pragpur,2022,,None of the above (NOTA),,259,
+Himachal Pradesh,12,Jawalamukhi,2022,1,Sanjay Rattan,Indian National Congress,27827,46.63
+Himachal Pradesh,12,Jawalamukhi,2022,2,Ravinder Singh,Bharatiya Janata Party,21423,35.90
+Himachal Pradesh,12,Jawalamukhi,2022,3,Atul Kaushal,Independent,9511,15.94
+Himachal Pradesh,12,Jawalamukhi,2022,4,Hoshiar Singh,Aam Aadmi Party,616,1.03
+Himachal Pradesh,12,Jawalamukhi,2022,5,Sushil Kumar,Bahujan Samaj Party,201,0.34
+Himachal Pradesh,12,Jawalamukhi,2022,6,Sunil Kumar,Independent,93,0.16
+Himachal Pradesh,12,Jawalamukhi,2022,,None of the above (NOTA),,201,
+Himachal Pradesh,13,Jaisinghpur,2022,1,Yadvinder Goma,Indian National Congress,28058,50.70
+Himachal Pradesh,13,Jaisinghpur,2022,2,Ravinder Kumar Dhiman,Bharatiya Janata Party,25362,45.83
+Himachal Pradesh,13,Jaisinghpur,2022,3,Sushil Kumar,Rashtriya Devbhumi Party,943,1.70
+Himachal Pradesh,13,Jaisinghpur,2022,4,Santosh Kumar,Aam Aadmi Party,697,1.26
+Himachal Pradesh,13,Jaisinghpur,2022,5,Surender Singh,Independent,155,0.28
+Himachal Pradesh,13,Jaisinghpur,2022,6,Dr. Kehar Singh,Independent,124,0.22
+Himachal Pradesh,13,Jaisinghpur,2022,,None of the above (NOTA),,298,
+Himachal Pradesh,14,Sullah,2022,1,Vipin Singh Parmar,Bharatiya Janata Party,36670,48.60
+Himachal Pradesh,14,Sullah,2022,2,Jagjiwan Paul,Independent,29558,39.18
+Himachal Pradesh,14,Sullah,2022,3,Jagdish Chand Sapehia,Indian National Congress,6828,9.05
+Himachal Pradesh,14,Sullah,2022,4,Ravinder Singh,Aam Aadmi Party,963,1.28
+Himachal Pradesh,14,Sullah,2022,5,Chander Bhan,Independent,760,1.01
+Himachal Pradesh,14,Sullah,2022,6,Suman Kumar,Independent,232,0.31
+Himachal Pradesh,14,Sullah,2022,7,Rekha Rani,Independent,211,0.28
+Himachal Pradesh,14,Sullah,2022,8,Suresh Kumar,Bahujan Samaj Party,165,0.22
+Himachal Pradesh,14,Sullah,2022,9,Dr. Swaroop Singh Rana,Independent,64,0.08
+Himachal Pradesh,14,Sullah,2022,,None of the above (NOTA),,394,
+Himachal Pradesh,15,Nagrota,2022,1,R.S. Bali,Indian National Congress,42079,60.21
+Himachal Pradesh,15,Nagrota,2022,2,Arun Kumar (Kuka),Bharatiya Janata Party,26187,37.47
+Himachal Pradesh,15,Nagrota,2022,3,Uma Kant,Aam Aadmi Party,1332,1.91
+Himachal Pradesh,15,Nagrota,2022,4,Sikander Kumar,Independent,292,0.42
+Himachal Pradesh,15,Nagrota,2022,,None of the above (NOTA),,385,
+Himachal Pradesh,16,Kangra,2022,1,Pawan Kumar Kajal,Bharatiya Janata Party,35239,56.05
+Himachal Pradesh,16,Kangra,2022,2,Choudhary Surinder Kaku,Indian National Congress,15405,24.50
+Himachal Pradesh,16,Kangra,2022,3,Kulbhash Chand,Independent,7994,12.71
+Himachal Pradesh,16,Kangra,2022,4,Amit Verma,Independent,3033,4.82
+Himachal Pradesh,16,Kangra,2022,5,Raj Kumar,Aam Aadmi Party,866,1.38
+Himachal Pradesh,16,Kangra,2022,6,Vijay Kumar,Bahujan Samaj Party,338,0.54
+Himachal Pradesh,16,Kangra,2022,,None of the above (NOTA),,464,
+Himachal Pradesh,17,Shahpur,2022,1,Kewal Singh,Indian National Congress,36603,55.82
+Himachal Pradesh,17,Shahpur,2022,2,Sarveen Choudhary,Bharatiya Janata Party,24360,37.15
+Himachal Pradesh,17,Shahpur,2022,3,Joginder Singh (Panku Kangdia),Independent,2298,3.50
+Himachal Pradesh,17,Shahpur,2022,4,Abhishek Singh,Aam Aadmi Party,1576,2.40
+Himachal Pradesh,17,Shahpur,2022,5,Ramesh Gautam,Independent,330,0.50
+Himachal Pradesh,17,Shahpur,2022,6,Banarshi Dass Dogra,Bahujan Samaj Party,306,0.47
+Himachal Pradesh,17,Shahpur,2022,7,Ashish Sharma,Hindu Samaj Party,96,0.15
+Himachal Pradesh,17,Shahpur,2022,,None of the above (NOTA),,519,
+Himachal Pradesh,18,Dharamshala,2022,1,Sudhir Sharma,Indian National Congress,27323,45.87
+Himachal Pradesh,18,Dharamshala,2022,2,Rakesh Choudhary,Bharatiya Janata Party,24038,40.35
+Himachal Pradesh,18,Dharamshala,2022,3,Vipan Nehria,Independent,7416,12.45
+Himachal Pradesh,18,Dharamshala,2022,4,Kulwant Singh Rana,Aam Aadmi Party,527,0.88
+Himachal Pradesh,18,Dharamshala,2022,5,Subhash Chand Shukla,Independent,170,0.29
+Himachal Pradesh,18,Dharamshala,2022,6,Dr. Abhay Kumar Ashok,Independent,98,0.16
+Himachal Pradesh,18,Dharamshala,2022,,None of the above (NOTA),,438,
+Himachal Pradesh,19,Palampur,2022,1,Ashish Butail,Indian National Congress,30874,54.08
+Himachal Pradesh,19,Palampur,2022,2,Trilok Kapoor,Bharatiya Janata Party,25546,44.74
+Himachal Pradesh,19,Palampur,2022,3,Sanjay Bhardwaj,Aam Aadmi Party,430,0.75
+Himachal Pradesh,19,Palampur,2022,4,Suresh Kumar,Bahujan Samaj Party,244,0.43
+Himachal Pradesh,19,Palampur,2022,,None of the above (NOTA),,382,
+Himachal Pradesh,20,Baijnath,2022,1,Kishori Lal,Indian National Congress,29338,50.91
+Himachal Pradesh,20,Baijnath,2022,2,Mulkh Raj Premi,Bharatiya Janata Party,25892,44.93
+Himachal Pradesh,20,Baijnath,2022,3,Parmodh Chand,Aam Aadmi Party,1109,1.92
+Himachal Pradesh,20,Baijnath,2022,4,Ajay Kumar,Bahujan Samaj Party,536,0.93
+Himachal Pradesh,20,Baijnath,2022,5,Gurdas Ram,Independent,531,0.92
+Himachal Pradesh,20,Baijnath,2022,6,Vishesh Verma,Swabhiman Party,226,0.39
+Himachal Pradesh,20,Baijnath,2022,,None of the above (NOTA),,669,
+Himachal Pradesh,21,Lahaul and Spiti,2022,1,Ravi Thakur,Indian National Congress,9948,53.10
+Himachal Pradesh,21,Lahaul and Spiti,2022,2,Dr. Ram Lal Markanda,Bharatiya Janata Party,8332,44.48
+Himachal Pradesh,21,Lahaul and Spiti,2022,3,Sudarshan Jaspa,Aam Aadmi Party,454,2.42
+Himachal Pradesh,21,Lahaul and Spiti,2022,,None of the above (NOTA),,67,
+Himachal Pradesh,22,Manali,2022,1,Bhuvneshwar Gaur,Indian National Congress,29892,49.66
+Himachal Pradesh,22,Manali,2022,2,Govind Singh Thakur,Bharatiya Janata Party,26935,44.74
+Himachal Pradesh,22,Manali,2022,3,Mahinder Singh,Independent,1345,2.23
+Himachal Pradesh,22,Manali,2022,4,Amar Chand,Rashtriya Devbhumi Party,997,1.66
+Himachal Pradesh,22,Manali,2022,5,Anurag Prarthi,Aam Aadmi Party,730,1.21
+Himachal Pradesh,22,Manali,2022,6,Tara Chand,Bahujan Samaj Party,300,0.50
+Himachal Pradesh,22,Manali,2022,,None of the above (NOTA),,238,
+Himachal Pradesh,23,Kullu,2022,1,Sunder Singh Thakur,Indian National Congress,30286,42.77
+Himachal Pradesh,23,Kullu,2022,2,Narotam Singh,Bharatiya Janata Party,26183,36.97
+Himachal Pradesh,23,Kullu,2022,3,Ram Singh,Independent,11937,16.86
+Himachal Pradesh,23,Kullu,2022,4,Sher Singh,Aam Aadmi Party,1119,1.58
+Himachal Pradesh,23,Kullu,2022,5,Hotam Singh,Communist Party of India (Marxist),1102,1.56
+Himachal Pradesh,23,Kullu,2022,6,Lot Rama Thakur,Independent,192,0.27
+Himachal Pradesh,23,Kullu,2022,,None of the above (NOTA),,346,
+Himachal Pradesh,24,Banjar,2022,1,Surender Shourie,Bharatiya Janata Party,25038,40.77
+Himachal Pradesh,24,Banjar,2022,2,Khimi Ram,Indian National Congress,20704,33.71
+Himachal Pradesh,24,Banjar,2022,3,Hiteshwar Singh,Independent,14932,24.31
+Himachal Pradesh,24,Banjar,2022,4,Neeraj Saini,Aam Aadmi Party,267,0.43
+Himachal Pradesh,24,Banjar,2022,5,Jhabe Ram Kaushal,Bahujan Samaj Party,263,0.43
+Himachal Pradesh,24,Banjar,2022,6,Chet Ram,Himachal Jan Kranti Party,212,0.35
+Himachal Pradesh,24,Banjar,2022,,None of the above (NOTA),,492,
+Himachal Pradesh,25,Anni,2022,1,Lokender Kumar,Bharatiya Janata Party,24133,36.05
+Himachal Pradesh,25,Anni,2022,2,Paras Ram,Independent,17355,25.92
+Himachal Pradesh,25,Anni,2022,3,Bansi Lal,Indian National Congress,14224,21.25
+Himachal Pradesh,25,Anni,2022,4,Kishori Lal,Independent,6893,10.30
+Himachal Pradesh,25,Anni,2022,5,Devki Nand,Communist Party of India (Marxist),3574,5.34
+Himachal Pradesh,25,Anni,2022,6,Inder Pal,Aam Aadmi Party,769,1.15
+Himachal Pradesh,25,Anni,2022,,None of the above (NOTA),,520,
+Himachal Pradesh,26,Karsog,2022,1,Deep Raj,Bharatiya Janata Party,34512,57.71
+Himachal Pradesh,26,Karsog,2022,2,Mahesh Raj,Indian National Congress,23978,40.09
+Himachal Pradesh,26,Karsog,2022,3,Kishori Lal,Communist Party of India (Marxist),480,0.80
+Himachal Pradesh,26,Karsog,2022,4,Bhagwant Singh,Aam Aadmi Party,471,0.79
+Himachal Pradesh,26,Karsog,2022,5,Chaman Lal,Bahujan Samaj Party,209,0.35
+Himachal Pradesh,26,Karsog,2022,6,Ghanshyam Azad,Independent,156,0.26
+Himachal Pradesh,26,Karsog,2022,,None of the above (NOTA),,363,
+Himachal Pradesh,27,Sundernagar,2022,1,Rakesh Jamwal,Bharatiya Janata Party,29432,44.30
+Himachal Pradesh,27,Sundernagar,2022,2,Sohan Lal,Indian National Congress,21307,32.07
+Himachal Pradesh,27,Sundernagar,2022,3,Abhishek Thakur,Independent,14704,22.13
+Himachal Pradesh,27,Sundernagar,2022,4,Narayan Singh,Bahujan Samaj Party,275,0.41
+Himachal Pradesh,27,Sundernagar,2022,5,Thakur Singh,Sainik Samaj Party,195,0.29
+Himachal Pradesh,27,Sundernagar,2022,6,Tek Chand,Independent,149,0.22
+Himachal Pradesh,27,Sundernagar,2022,7,Advocate Pooja Thakur,Aam Aadmi Party,148,0.22
+Himachal Pradesh,27,Sundernagar,2022,8,Het Ram,Independent,140,0.21
+Himachal Pradesh,27,Sundernagar,2022,9,Ran Vijay Singh,Rashtriya Devbhumi Party,90,0.14
+Himachal Pradesh,27,Sundernagar,2022,,None of the above (NOTA),,211,
+Himachal Pradesh,28,Nachan,2022,1,Vinod Kumar,Bharatiya Janata Party,33200,46.69
+Himachal Pradesh,28,Nachan,2022,2,Naresh Kumar,Indian National Congress,24244,34.10
+Himachal Pradesh,28,Nachan,2022,3,Gian Chand,Independent,10133,14.25
+Himachal Pradesh,28,Nachan,2022,4,Jasveer Singh,Independent,2691,3.78
+Himachal Pradesh,28,Nachan,2022,5,Nand Lal,Bahujan Samaj Party,319,0.45
+Himachal Pradesh,28,Nachan,2022,6,Jabna Kumari,Aam Aadmi Party,290,0.41
+Himachal Pradesh,28,Nachan,2022,7,Saunu Ram,Independent,226,0.32
+Himachal Pradesh,28,Nachan,2022,,None of the above (NOTA),,456,
+Himachal Pradesh,29,Seraj,2022,1,Jai Ram Thakur,Bharatiya Janata Party,53562,76.02
+Himachal Pradesh,29,Seraj,2022,2,Chet Ram,Indian National Congress,15379,21.83
+Himachal Pradesh,29,Seraj,2022,3,Mahender Rana,Communist Party of India (Marxist),818,1.16
+Himachal Pradesh,29,Seraj,2022,4,Gita Nand,Aam Aadmi Party,339,0.48
+Himachal Pradesh,29,Seraj,2022,5,Indra Devi,Bahujan Samaj Party,264,0.37
+Himachal Pradesh,29,Seraj,2022,6,Narender Kumar,Independent,98,0.14
+Himachal Pradesh,29,Seraj,2022,,None of the above (NOTA),,292,
+Himachal Pradesh,30,Darang,2022,1,Puran Chand Thakur,Bharatiya Janata Party,36572,50.16
+Himachal Pradesh,30,Darang,2022,2,Kaul Singh,Indian National Congress,35954,49.31
+Himachal Pradesh,30,Darang,2022,3,Ramesh Kumar,Bahujan Samaj Party,385,0.53
+Himachal Pradesh,30,Darang,2022,,None of the above (NOTA),,579,
+Himachal Pradesh,31,Jogindernagar,2022,1,Prakash Rana,Bharatiya Janata Party,33782,48.13
+Himachal Pradesh,31,Jogindernagar,2022,2,Thakur Surender Paul,Indian National Congress,29443,41.95
+Himachal Pradesh,31,Jogindernagar,2022,3,Kushal Bhardwaj,Communist Party of India (Marxist),3137,4.47
+Himachal Pradesh,31,Jogindernagar,2022,4,Sanjeev Bhandari,Independent,2494,3.55
+Himachal Pradesh,31,Jogindernagar,2022,5,Ravinder Pal Singh,Aam Aadmi Party,383,0.55
+Himachal Pradesh,31,Jogindernagar,2022,6,Kamal Kant,Rashtriya Devbhumi Party,259,0.37
+Himachal Pradesh,31,Jogindernagar,2022,7,Narender Kumar,Bahujan Samaj Party,244,0.35
+Himachal Pradesh,31,Jogindernagar,2022,8,Thakur Surender Singh Advocate,Independent,206,0.29
+Himachal Pradesh,31,Jogindernagar,2022,9,Baba Lal Giri,Independent,99,0.14
+Himachal Pradesh,31,Jogindernagar,2022,10,Kulbhushan Thakur,Independent,82,0.12
+Himachal Pradesh,31,Jogindernagar,2022,11,Mehar Chand,Rashtriya Lokneeti Party,57,0.08
+Himachal Pradesh,31,Jogindernagar,2022,,None of the above (NOTA),,377,
+Himachal Pradesh,32,Dharampur,2022,1,Chander Shekhar,Indian National Congress,31063,52.08
+Himachal Pradesh,32,Dharampur,2022,2,Rajat Thakur,Bharatiya Janata Party,28037,47.01
+Himachal Pradesh,32,Dharampur,2022,3,Rakesh Mandhotra,Aam Aadmi Party,230,0.39
+Himachal Pradesh,32,Dharampur,2022,4,Prakash Chand Bhardwaj,Bahujan Samaj Party,170,0.29
+Himachal Pradesh,32,Dharampur,2022,5,Chander Shekhar,Independent,141,0.24
+Himachal Pradesh,32,Dharampur,2022,,None of the above (NOTA),,216,
+Himachal Pradesh,33,Mandi,2022,1,Anil Sharma,Bharatiya Janata Party,31303,53.78
+Himachal Pradesh,33,Mandi,2022,2,Champa Thakur,Indian National Congress,21297,36.59
+Himachal Pradesh,33,Mandi,2022,3,"Praveen Sharma ""Pinnu""",Independent,4106,7.05
+Himachal Pradesh,33,Mandi,2022,4,Shyam Lal,Aam Aadmi Party,559,0.96
+Himachal Pradesh,33,Mandi,2022,5,Chet Ram,Bahujan Samaj Party,272,0.47
+Himachal Pradesh,33,Mandi,2022,6,Rajeev Kumar,Independent,251,0.43
+Himachal Pradesh,33,Mandi,2022,7,Major Khem Singh Thakur,Independent,157,0.27
+Himachal Pradesh,33,Mandi,2022,8,Laxmender Singh,Independent,148,0.25
+Himachal Pradesh,33,Mandi,2022,9,Sanjay Kumar,Rashtriya Devbhumi Party,109,0.19
+Himachal Pradesh,33,Mandi,2022,,None of the above (NOTA),,448,
+Himachal Pradesh,34,Balh,2022,1,Inder Singh,Bharatiya Janata Party,31792,49.50
+Himachal Pradesh,34,Balh,2022,2,Prakash Chaudhary,Indian National Congress,30485,47.46
+Himachal Pradesh,34,Balh,2022,3,Tara Chand,Aam Aadmi Party,1406,2.19
+Himachal Pradesh,34,Balh,2022,4,Prof. Prem Kumar Hawal,Bahujan Samaj Party,300,0.47
+Himachal Pradesh,34,Balh,2022,5,Jiwan Ram,Rashtriya Devbhumi Party,245,0.38
+Himachal Pradesh,34,Balh,2022,,None of the above (NOTA),,498,
+Himachal Pradesh,35,Sarkaghat,2022,1,Dalip Thakur,Bharatiya Janata Party,27346,43.12
+Himachal Pradesh,35,Sarkaghat,2022,2,Pawan Kumar,Indian National Congress,25539,40.27
+Himachal Pradesh,35,Sarkaghat,2022,3,Munish Sharma,Independent,9860,15.55
+Himachal Pradesh,35,Sarkaghat,2022,4,Kailash Chand,Rashtriya Devbhumi Party,262,0.41
+Himachal Pradesh,35,Sarkaghat,2022,5,Dhameshwar Ram,Aam Aadmi Party,210,0.33
+Himachal Pradesh,35,Sarkaghat,2022,6,Ramesh Chand,Bahujan Samaj Party,202,0.32
+Himachal Pradesh,35,Sarkaghat,2022,,None of the above (NOTA),,342,
+Himachal Pradesh,36,Bhoranj,2022,1,Suresh Kumar,Indian National Congress,24779,43.38
+Himachal Pradesh,36,Bhoranj,2022,2,Dr. Anil Dhiman,Bharatiya Janata Party,24719,43.27
+Himachal Pradesh,36,Bhoranj,2022,3,Pawan Kumar,Independent,6861,12.01
+Himachal Pradesh,36,Bhoranj,2022,4,Rajni Kaushal,Aam Aadmi Party,463,0.81
+Himachal Pradesh,36,Bhoranj,2022,5,Jarnail Singh,Bahujan Samaj Party,302,0.53
+Himachal Pradesh,36,Bhoranj,2022,,None of the above (NOTA),,293,
+Himachal Pradesh,37,Sujanpur,2022,1,Rajinder Rana,Indian National Congress,27679,50.00
+Himachal Pradesh,37,Sujanpur,2022,2,Ranjit Singh Rana,Bharatiya Janata Party,27280,49.28
+Himachal Pradesh,37,Sujanpur,2022,3,Anil Rana,Aam Aadmi Party,212,0.38
+Himachal Pradesh,37,Sujanpur,2022,4,Gian Chand,Bahujan Samaj Party,103,0.19
+Himachal Pradesh,37,Sujanpur,2022,5,Rajesh Kumar,Independent,86,0.16
+Himachal Pradesh,37,Sujanpur,2022,,None of the above (NOTA),,237,
+Himachal Pradesh,38,Hamirpur,2022,1,Ashish Sharma,Independent,25916,47.30
+Himachal Pradesh,38,Hamirpur,2022,2,Dr. Pushpinder Verma,Indian National Congress,13017,23.76
+Himachal Pradesh,38,Hamirpur,2022,3,Narinder Thakur,Bharatiya Janata Party,12794,23.35
+Himachal Pradesh,38,Hamirpur,2022,4,Naresh Kumar Darji,Independent,1217,2.22
+Himachal Pradesh,38,Hamirpur,2022,5,Dr. Kashmir Singh Thakur,Communist Party of India (Marxist),627,1.14
+Himachal Pradesh,38,Hamirpur,2022,6,Ashish Kumar,Independent,557,1.02
+Himachal Pradesh,38,Hamirpur,2022,7,Sushil Kumar Surroch,Aam Aadmi Party,298,0.54
+Himachal Pradesh,38,Hamirpur,2022,8,Abhinay Bhardwaj,Rashtriya Devbhumi Party,231,0.42
+Himachal Pradesh,38,Hamirpur,2022,9,Praveen Kumar Kaushal,Bahujan Samaj Party,136,0.25
+Himachal Pradesh,38,Hamirpur,2022,,None of the above (NOTA),,246,
+Himachal Pradesh,39,Barsar,2022,1,Inder Dutt Lakhanpal,Indian National Congress,30293,48.38
+Himachal Pradesh,39,Barsar,2022,2,Maya Sharma,Bharatiya Janata Party,16501,26.36
+Himachal Pradesh,39,Barsar,2022,3,Sanjeev Kumar,Independent,15252,24.36
+Himachal Pradesh,39,Barsar,2022,4,Rattan Chand Katoch,Bahujan Samaj Party,208,0.33
+Himachal Pradesh,39,Barsar,2022,5,Gulshan Soni,Aam Aadmi Party,158,0.25
+Himachal Pradesh,39,Barsar,2022,6,Paramjit Dhatwalia,Himachal Jan Kranti Party,132,0.21
+Himachal Pradesh,39,Barsar,2022,7,Naresh Kumar,Rashtriya Devbhumi Party,66,0.11
+Himachal Pradesh,39,Barsar,2022,,None of the above (NOTA),,297,
+Himachal Pradesh,40,Nadaun,2022,1,Sukhvinder Singh Sukhu,Indian National Congress,36142,51.01
+Himachal Pradesh,40,Nadaun,2022,2,Vijay Agnihotri,Bharatiya Janata Party,32779,46.27
+Himachal Pradesh,40,Nadaun,2022,3,Shankey Thukral,Aam Aadmi Party,1487,2.10
+Himachal Pradesh,40,Nadaun,2022,4,Desh Raj Daroch,Bahujan Samaj Party,225,0.32
+Himachal Pradesh,40,Nadaun,2022,5,Ranjit Singh Jeetu,Independent,116,0.16
+Himachal Pradesh,40,Nadaun,2022,6,Surender Kumar Gautam,Independent,98,0.14
+Himachal Pradesh,40,Nadaun,2022,,None of the above (NOTA),,192,
+Himachal Pradesh,41,Chintpurni,2022,1,Sudarshan Singh Babloo,Indian National Congress,32712,53.00
+Himachal Pradesh,41,Chintpurni,2022,2,Balbir Singh,Bharatiya Janata Party,27854,45.13
+Himachal Pradesh,41,Chintpurni,2022,3,Ram Paul,Aam Aadmi Party,767,1.24
+Himachal Pradesh,41,Chintpurni,2022,4,Virender Kumar,Bahujan Samaj Party,226,0.37
+Himachal Pradesh,41,Chintpurni,2022,5,Kewal Kumar,Independent,158,0.26
+Himachal Pradesh,41,Chintpurni,2022,,None of the above (NOTA),,355,
+Himachal Pradesh,42,Gagret,2022,1,Chaitanya Sharma,Indian National Congress,40767,61.52
+Himachal Pradesh,42,Gagret,2022,2,Rajesh Thakur,Bharatiya Janata Party,25082,37.85
+Himachal Pradesh,42,Gagret,2022,3,Manohar Lal Dadwal,Aam Aadmi Party,145,0.22
+Himachal Pradesh,42,Gagret,2022,4,Vinod Dadwal (Pintu),Rashtriya Devbhumi Party,125,0.19
+Himachal Pradesh,42,Gagret,2022,5,Lekh Raj Katnoria,Bahujan Samaj Party,97,0.15
+Himachal Pradesh,42,Gagret,2022,6,Raghubir Singh,Himachal Jan Kranti Party,45,0.07
+Himachal Pradesh,42,Gagret,2022,,None of the above (NOTA),,404,
+Himachal Pradesh,43,Haroli,2022,1,Mukesh Agnihotri,Indian National Congress,38652,55.47
+Himachal Pradesh,43,Haroli,2022,2,Ram Kumar,Bharatiya Janata Party,29504,42.34
+Himachal Pradesh,43,Haroli,2022,3,Naresh Kumar,Bahujan Samaj Party,636,0.91
+Himachal Pradesh,43,Haroli,2022,4,Ravinder Mann,Aam Aadmi Party,601,0.86
+Himachal Pradesh,43,Haroli,2022,5,Ashhwani Kumar Rana,Rashtriya Devbhumi Party,290,0.42
+Himachal Pradesh,43,Haroli,2022,,None of the above (NOTA),,175,
+Himachal Pradesh,44,Una,2022,1,Satpal Singh Satti,Bharatiya Janata Party,33974,50.23
+Himachal Pradesh,44,Una,2022,2,Satpal Singh Raizada,Indian National Congress,32238,47.66
+Himachal Pradesh,44,Una,2022,3,Rajiv Gautam,Aam Aadmi Party,737,1.09
+Himachal Pradesh,44,Una,2022,4,Ramesh Chand,Bahujan Samaj Party,341,0.50
+Himachal Pradesh,44,Una,2022,5,Chander Mohan,Independent,185,0.27
+Himachal Pradesh,44,Una,2022,6,Kamal Kumar,Independent,162,0.24
+Himachal Pradesh,44,Una,2022,,None of the above (NOTA),,240,
+Himachal Pradesh,45,Kutlehar,2022,1,Davinder Kumar Bhutto,Indian National Congress,36636,55.15
+Himachal Pradesh,45,Kutlehar,2022,2,Virender Kanwar,Bharatiya Janata Party,29057,43.74
+Himachal Pradesh,45,Kutlehar,2022,3,Anil Mankotia,Aam Aadmi Party,596,0.90
+Himachal Pradesh,45,Kutlehar,2022,4,Capt. Jaidyal Singh Pal,Independent,141,0.21
+Himachal Pradesh,45,Kutlehar,2022,,None of the above (NOTA),,378,
+Himachal Pradesh,46,Jhanduta,2022,1,Jeet Ram Katwal,Bharatiya Janata Party,28268,46.91
+Himachal Pradesh,46,Jhanduta,2022,2,Vivek Kumar,Indian National Congress,22469,37.29
+Himachal Pradesh,46,Jhanduta,2022,3,Raj Kumar Kaundal,Independent,8358,13.87
+Himachal Pradesh,46,Jhanduta,2022,4,Sudhir Kumar Suman,Aam Aadmi Party,427,0.71
+Himachal Pradesh,46,Jhanduta,2022,5,Manoj Kumar,Rashtriya Devbhumi Party,282,0.47
+Himachal Pradesh,46,Jhanduta,2022,6,Amar Nath,Bahujan Samaj Party,245,0.41
+Himachal Pradesh,46,Jhanduta,2022,7,Jitender Pal,Independent,206,0.34
+Himachal Pradesh,46,Jhanduta,2022,,None of the above (NOTA),,246,
+Himachal Pradesh,47,Ghumarwin,2022,1,Rajesh Dharmani,Indian National Congress,35378,52.14
+Himachal Pradesh,47,Ghumarwin,2022,2,Rajinder Garg,Bharatiya Janata Party,29767,43.87
+Himachal Pradesh,47,Ghumarwin,2022,3,Rakesh Kumar Chopra,Aam Aadmi Party,1633,2.41
+Himachal Pradesh,47,Ghumarwin,2022,4,Yogesh Thakur,Rashtriya Devbhumi Party,467,0.69
+Himachal Pradesh,47,Ghumarwin,2022,5,Prem Lal Banga,Bahujan Samaj Party,319,0.47
+Himachal Pradesh,47,Ghumarwin,2022,6,Manohar Lal,Independent,128,0.19
+Himachal Pradesh,47,Ghumarwin,2022,7,Varun Kumar Thakur,Independent,89,0.13
+Himachal Pradesh,47,Ghumarwin,2022,8,Nand Lal,Independent,69,0.10
+Himachal Pradesh,47,Ghumarwin,2022,,None of the above (NOTA),,242,
+Himachal Pradesh,48,Bilaspur,2022,1,Trilok Jamwal,Bharatiya Janata Party,30988,47.96
+Himachal Pradesh,48,Bilaspur,2022,2,Bumber Thakur,Indian National Congress,30712,47.54
+Himachal Pradesh,48,Bilaspur,2022,3,Subhash Sharma,Independent,1499,2.32
+Himachal Pradesh,48,Bilaspur,2022,4,Amar Singh,Aam Aadmi Party,388,0.60
+Himachal Pradesh,48,Bilaspur,2022,5,Puja Pal,Rashtriya Devbhumi Party,367,0.57
+Himachal Pradesh,48,Bilaspur,2022,6,Amar Nath,Bahujan Samaj Party,306,0.47
+Himachal Pradesh,48,Bilaspur,2022,7,Bal Ram,Swabhiman Party,154,0.24
+Himachal Pradesh,48,Bilaspur,2022,8,Lata Chandel,Independent,110,0.17
+Himachal Pradesh,48,Bilaspur,2022,9,Piyush Kanga,Independent,83,0.13
+Himachal Pradesh,48,Bilaspur,2022,,None of the above (NOTA),,270,
+Himachal Pradesh,49,Sri Naina Deviji,2022,1,Randhir Sharma,Bharatiya Janata Party,29403,47.40
+Himachal Pradesh,49,Sri Naina Deviji,2022,2,Ram Lal Thakur,Indian National Congress,29232,47.13
+Himachal Pradesh,49,Sri Naina Deviji,2022,3,Deepak Kumar,Rashtriya Devbhumi Party,2114,3.41
+Himachal Pradesh,49,Sri Naina Deviji,2022,4,Narinder Singh,Aam Aadmi Party,653,1.05
+Himachal Pradesh,49,Sri Naina Deviji,2022,5,Bhag Singh,Communist Party of India,627,1.01
+Himachal Pradesh,49,Sri Naina Deviji,2022,,None of the above (NOTA),,225,
+Himachal Pradesh,50,Arki,2022,1,Sanjay,Indian National Congress,30897,42.28
+Himachal Pradesh,50,Arki,2022,2,Rajender,Independent,26075,35.68
+Himachal Pradesh,50,Arki,2022,3,Govind Ram,Bharatiya Janata Party,13444,18.40
+Himachal Pradesh,50,Arki,2022,4,Jai Dev Singh,Rashtriya Devbhumi Party,1747,2.39
+Himachal Pradesh,50,Arki,2022,5,Jeet Ram,Aam Aadmi Party,316,0.43
+Himachal Pradesh,50,Arki,2022,6,Kamlesh,Bahujan Samaj Party,306,0.42
+Himachal Pradesh,50,Arki,2022,7,Sanjay Kumar,Independent,285,0.39
+Himachal Pradesh,50,Arki,2022,,None of the above (NOTA),,466,
+Himachal Pradesh,51,Nalagarh,2022,1,K. L. Thakur,Independent,33427,44.86
+Himachal Pradesh,51,Nalagarh,2022,2,Hardeep Singh Bawa,Indian National Congress,20163,27.06
+Himachal Pradesh,51,Nalagarh,2022,3,Lakhwinder Singh Rana,Bharatiya Janata Party,17273,23.18
+Himachal Pradesh,51,Nalagarh,2022,4,Jagdish Chand,Rashtriya Devbhumi Party,1146,1.54
+Himachal Pradesh,51,Nalagarh,2022,5,Dharam Pal,Aam Aadmi Party,1108,1.49
+Himachal Pradesh,51,Nalagarh,2022,6,Paras Bains,Bahujan Samaj Party,555,0.74
+Himachal Pradesh,51,Nalagarh,2022,7,Jagpal Singh Rana,Independent,534,0.72
+Himachal Pradesh,51,Nalagarh,2022,8,Kishori Lal,Swabhiman Party,305,0.41
+Himachal Pradesh,51,Nalagarh,2022,,None of the above (NOTA),,590,
+Himachal Pradesh,52,Doon,2022,1,Ram Kumar,Indian National Congress,32038,52.08
+Himachal Pradesh,52,Doon,2022,2,Paramjeet Singh Pammi,Bharatiya Janata Party,25227,41.01
+Himachal Pradesh,52,Doon,2022,3,Des Raj Chauhan,Independent,1895,3.08
+Himachal Pradesh,52,Doon,2022,4,Balwant Singh,Rashtriya Devbhumi Party,1425,2.32
+Himachal Pradesh,52,Doon,2022,5,Swarn Singh Saini,Aam Aadmi Party,659,1.07
+Himachal Pradesh,52,Doon,2022,6,Nagender Chand,Bahujan Samaj Party,276,0.45
+Himachal Pradesh,52,Doon,2022,,None of the above (NOTA),,224,
+Himachal Pradesh,53,Solan,2022,1,Dhani Ram Shandil,Indian National Congress,30089,52.10
+Himachal Pradesh,53,Solan,2022,2,Rajesh Kashyap,Bharatiya Janata Party,26231,45.42
+Himachal Pradesh,53,Solan,2022,3,Anju,Aam Aadmi Party,1108,1.92
+Himachal Pradesh,53,Solan,2022,4,Rajinder,Bahujan Samaj Party,323,0.56
+Himachal Pradesh,53,Solan,2022,,None of the above (NOTA),,634,
+Himachal Pradesh,54,Kasauli,2022,1,Vinod Sultanpuri,Indian National Congress,28200,52.44
+Himachal Pradesh,54,Kasauli,2022,2,Rajiv Saizal,Bharatiya Janata Party,21432,39.85
+Himachal Pradesh,54,Kasauli,2022,3,Harmel Singh,Aam Aadmi Party,1809,3.36
+Himachal Pradesh,54,Kasauli,2022,4,Rajeev Kumar Kaundel,Rashtriya Devbhumi Party,1677,3.12
+Himachal Pradesh,54,Kasauli,2022,5,Om Prakash,Independent,331,0.62
+Himachal Pradesh,54,Kasauli,2022,6,Rajinder,Himachal Jan Kranti Party,211,0.39
+Himachal Pradesh,54,Kasauli,2022,7,Ram Rattan,Bahujan Samaj Party,117,0.22
+Himachal Pradesh,54,Kasauli,2022,,None of the above (NOTA),,348,
+Himachal Pradesh,55,Pachhad,2022,1,Reena,Bharatiya Janata Party,21215,34.79
+Himachal Pradesh,55,Pachhad,2022,2,Dayal Pyari,Indian National Congress,17358,28.46
+Himachal Pradesh,55,Pachhad,2022,3,Gangu Ram Musafir,Independent,13187,21.62
+Himachal Pradesh,55,Pachhad,2022,4,Susheel Kumar Bhrigu,Rashtriya Devbhumi Party,8113,13.30
+Himachal Pradesh,55,Pachhad,2022,5,Ajay Singh,Aam Aadmi Party,568,0.93
+Himachal Pradesh,55,Pachhad,2022,6,Ashish Kumar,Communist Party of India (Marxist),543,0.89
+Himachal Pradesh,55,Pachhad,2022,,None of the above (NOTA),,466,
+Himachal Pradesh,56,Nahan,2022,1,Ajay Solanki,Indian National Congress,35291,50.41
+Himachal Pradesh,56,Nahan,2022,2,Dr. Rajeev Bindal,Bharatiya Janata Party,33652,48.07
+Himachal Pradesh,56,Nahan,2022,3,Sunil Sharma,Aam Aadmi Party,387,0.55
+Himachal Pradesh,56,Nahan,2022,4,Salender Singh,Rashtriya Devbhumi Party,297,0.42
+Himachal Pradesh,56,Nahan,2022,5,Ayodhya Prasad Verma,Bahujan Samaj Party,260,0.37
+Himachal Pradesh,56,Nahan,2022,6,Ramjan,Independent,118,0.17
+Himachal Pradesh,56,Nahan,2022,,None of the above (NOTA),,470,
+Himachal Pradesh,57,Sri Renukaji,2022,1,Vinay Kumar,Indian National Congress,28642,48.38
+Himachal Pradesh,57,Sri Renukaji,2022,2,Narain Singh,Bharatiya Janata Party,27782,46.93
+Himachal Pradesh,57,Sri Renukaji,2022,3,Jagmohan Singh,Rashtriya Devbhumi Party,2092,3.53
+Himachal Pradesh,57,Sri Renukaji,2022,4,Ram Kishan,Aam Aadmi Party,686,1.16
+Himachal Pradesh,57,Sri Renukaji,2022,,None of the above (NOTA),,485,
+Himachal Pradesh,58,Paonta Sahib,2022,1,Sukh Ram Chaudhary,Bharatiya Janata Party,31008,47.28
+Himachal Pradesh,58,Paonta Sahib,2022,2,Kirnesh Jung,Indian National Congress,22412,34.18
+Himachal Pradesh,58,Paonta Sahib,2022,3,Manish Thakur,Aam Aadmi Party,5090,7.76
+Himachal Pradesh,58,Paonta Sahib,2022,4,Manish Tomar,Independent,3417,5.21
+Himachal Pradesh,58,Paonta Sahib,2022,5,Roshan Lal Chaudhary,Independent,1872,2.85
+Himachal Pradesh,58,Paonta Sahib,2022,6,Suneel Chaudhary,Independent,896,1.37
+Himachal Pradesh,58,Paonta Sahib,2022,7,Ashwani Verma,Rashtriya Devbhumi Party,367,0.56
+Himachal Pradesh,58,Paonta Sahib,2022,8,Rameshwar Sharma,Independent,315,0.48
+Himachal Pradesh,58,Paonta Sahib,2022,9,Seema,Bahujan Samaj Party,203,0.31
+Himachal Pradesh,58,Paonta Sahib,2022,,None of the above (NOTA),,495,
+Himachal Pradesh,59,Shillai,2022,1,Harshwardhan Chauhan,Indian National Congress,32093,49.57
+Himachal Pradesh,59,Shillai,2022,2,Baldev Singh,Bharatiya Janata Party,31711,48.98
+Himachal Pradesh,59,Shillai,2022,3,Naathu Ram Chauhan,Aam Aadmi Party,488,0.75
+Himachal Pradesh,59,Shillai,2022,4,Suresh Kumar,Rashtriya Devbhumi Party,454,0.70
+Himachal Pradesh,59,Shillai,2022,,None of the above (NOTA),,525,
+Himachal Pradesh,60,Chopal,2022,1,Sh. Balbir Singh Verma,Bharatiya Janata Party,25873,41.95
+Himachal Pradesh,60,Chopal,2022,2,Sh. Rajneesh Kimta,Indian National Congress,20840,33.79
+Himachal Pradesh,60,Chopal,2022,3,Dr. Subhash Chand Manglate,Independent,13706,22.22
+Himachal Pradesh,60,Chopal,2022,4,Sh. Ashok Kumar,Independent,463,0.75
+Himachal Pradesh,60,Chopal,2022,5,Sh. Uday Singhta,Aam Aadmi Party,413,0.67
+Himachal Pradesh,60,Chopal,2022,6,Bhagat Lal,Bahujan Samaj Party,382,0.62
+Himachal Pradesh,60,Chopal,2022,,None of the above (NOTA),,550,
+Himachal Pradesh,61,Theog,2022,1,Kuldeep Singh Rathore,Indian National Congress,19447,29.63
+Himachal Pradesh,61,Theog,2022,2,Ajay Shyam,Bharatiya Janata Party,14178,21.60
+Himachal Pradesh,61,Theog,2022,3,Indu Varma,Independent,13848,21.10
+Himachal Pradesh,61,Theog,2022,4,Rakesh Singha,Communist Party of India (Marxist),12210,18.60
+Himachal Pradesh,61,Theog,2022,5,Vijay Pal Khachi,Independent,4576,6.97
+Himachal Pradesh,61,Theog,2022,6,Amit Mehta,Independent,581,0.89
+Himachal Pradesh,61,Theog,2022,7,Attar Singh Chandel,Aam Aadmi Party,487,0.74
+Himachal Pradesh,61,Theog,2022,8,Jia Lal Sadhak,Bahujan Samaj Party,304,0.46
+Himachal Pradesh,61,Theog,2022,,None of the above (NOTA),,349,
+Himachal Pradesh,62,Kasumpti,2022,1,Anirudh Singh,Indian National Congress,25759,55.83
+Himachal Pradesh,62,Kasumpti,2022,2,Suresh Bhardwaj,Bharatiya Janata Party,17104,37.07
+Himachal Pradesh,62,Kasumpti,2022,3,Kuldip Singh Tanwar,Communist Party of India (Marxist),2670,5.79
+Himachal Pradesh,62,Kasumpti,2022,4,Dr. Rajesh Chanana,Aam Aadmi Party,307,0.67
+Himachal Pradesh,62,Kasumpti,2022,5,Kameshwar,Bahujan Samaj Party,159,0.34
+Himachal Pradesh,62,Kasumpti,2022,6,Ram Prakash,Rashtriya Devbhumi Party,136,0.29
+Himachal Pradesh,62,Kasumpti,2022,,None of the above (NOTA),,335,
+Himachal Pradesh,63,Shimla,2022,1,Harish Janartha,Indian National Congress,15803,51.74
+Himachal Pradesh,63,Shimla,2022,2,Sanjay Sood,Bharatiya Janata Party,12766,41.80
+Himachal Pradesh,63,Shimla,2022,3,Tikender Singh Panwar,Communist Party of India (Marxist),1400,4.58
+Himachal Pradesh,63,Shimla,2022,4,Chaman Rakesh Azta,Aam Aadmi Party,328,1.07
+Himachal Pradesh,63,Shimla,2022,5,Abhishek Barowalia,Independent,120,0.39
+Himachal Pradesh,63,Shimla,2022,6,Kalyan Singh,Rashtriya Devbhumi Party,78,0.26
+Himachal Pradesh,63,Shimla,2022,7,Rajesh Kumar Gill,Bahujan Samaj Party,46,0.15
+Himachal Pradesh,63,Shimla,2022,,None of the above (NOTA),,237,
+Himachal Pradesh,64,Shimla Rural,2022,1,Vikramaditya Singh,Indian National Congress,35269,60.49
+Himachal Pradesh,64,Shimla Rural,2022,2,Ravi Kumar Mehta,Bharatiya Janata Party,21409,36.72
+Himachal Pradesh,64,Shimla Rural,2022,3,Puran Dutt,Rashtriya Devbhumi Party,915,1.57
+Himachal Pradesh,64,Shimla Rural,2022,4,Balvinder Kumar Singh,Bahujan Samaj Party,271,0.46
+Himachal Pradesh,64,Shimla Rural,2022,5,Prem Kumar,Aam Aadmi Party,244,0.42
+Himachal Pradesh,64,Shimla Rural,2022,6,Praveen Kumar,Independent,196,0.34
+Himachal Pradesh,64,Shimla Rural,2022,,None of the above (NOTA),,293,
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,1,Rohit Thakur,Indian National Congress,31393,52.81
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,2,Chetan Singh Bragta,Bharatiya Janata Party,26324,44.29
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,3,Vishal Shankta,Communist Party of India (Marxist),1256,2.11
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,4,Ram Pal,Bahujan Samaj Party,239,0.40
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,5,Shrikant Chauhan,Aam Aadmi Party,163,0.27
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,6,Suman Kadam,Independent,65,0.11
+Himachal Pradesh,65,Jubbal-Kotkhai,2022,,None of the above (NOTA),,187,
+Himachal Pradesh,66,Rampur,2022,1,Nand Lal,Indian National Congress,28397,49.39
+Himachal Pradesh,66,Rampur,2022,2,Kaul Singh,Bharatiya Janata Party,27830,48.41
+Himachal Pradesh,66,Rampur,2022,3,Uday Singh,Aam Aadmi Party,706,1.23
+Himachal Pradesh,66,Rampur,2022,4,Desh Raj,Bahujan Samaj Party,444,0.77
+Himachal Pradesh,66,Rampur,2022,5,Pritam Dev,Independent,117,0.20
+Himachal Pradesh,66,Rampur,2022,,None of the above (NOTA),,377,
+Himachal Pradesh,67,Rohru,2022,1,Mohan Lal Brakta,Indian National Congress,34327,62.37
+Himachal Pradesh,67,Rohru,2022,2,Shashi Bala,Bharatiya Janata Party,14988,27.23
+Himachal Pradesh,67,Rohru,2022,3,Rajender Singh,Independent,3597,6.54
+Himachal Pradesh,67,Rohru,2022,4,Ashwani Kumar,Aam Aadmi Party,1400,2.54
+Himachal Pradesh,67,Rohru,2022,5,Prakash Andta,Bahujan Samaj Party,520,0.94
+Himachal Pradesh,67,Rohru,2022,6,Narender Singh,Rashtriya Devbhumi Party,209,0.38
+Himachal Pradesh,67,Rohru,2022,,None of the above (NOTA),,413,
+Himachal Pradesh,68,Kinnaur,2022,1,Jagat Singh Negi,Indian National Congress,20696,47.18
+Himachal Pradesh,68,Kinnaur,2022,2,Surat Negi,Bharatiya Janata Party,13732,31.31
+Himachal Pradesh,68,Kinnaur,2022,3,Tejwant Singh Negi,Independent,8574,19.55
+Himachal Pradesh,68,Kinnaur,2022,4,Tersem Singh,Aam Aadmi Party,580,1.32
+Himachal Pradesh,68,Kinnaur,2022,5,Anil Kapoor,Bahujan Samaj Party,280,0.64
+Himachal Pradesh,68,Kinnaur,2022,,None of the above (NOTA),,223,

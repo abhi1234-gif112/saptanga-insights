@@ -1,0 +1,377 @@
+state,seat_no,seat,year,place,candidate,party,votes,share_pct
+Meghalaya,1,Nartiang,2023,1,Sniawbhalang Dhar,National People's Party,16969,42.01
+Meghalaya,1,Nartiang,2023,2,Emlang Laloo,Indian National Congress,14846,36.75
+Meghalaya,1,Nartiang,2023,3,Generous Paslein,Independent,7404,18.33
+Meghalaya,1,Nartiang,2023,4,Dawan Lyngdoh,United Democratic Party,893,2.21
+Meghalaya,1,Nartiang,2023,5,Rimiki Sari,Bharatiya Janata Party,282,0.70
+Meghalaya,2,Jowai,2023,1,Wailadmiki Shylla,National People's Party,14079,38.79
+Meghalaya,2,Jowai,2023,2,Awhai Andrew Shullai,All India Trinamool Congress,11412,31.44
+Meghalaya,2,Jowai,2023,3,Moonlight Pariat,United Democratic Party,10260,28.27
+Meghalaya,2,Jowai,2023,4,Allan Keith Suchiang,Bharatiya Janata Party,326,0.90
+Meghalaya,2,Jowai,2023,5,Daniel Dann,Indian National Congress,216,0.60
+Meghalaya,3,Raliang,2023,1,Coming One Ymbon,National People's Party,13626,38.82
+Meghalaya,3,Raliang,2023,2,Lakhon Biam,Bharatiya Janata Party,8289,23.61
+Meghalaya,3,Raliang,2023,3,J Treilang Suchiang,United Democratic Party,5250,14.96
+Meghalaya,3,Raliang,2023,4,Richard Singh Lyngdoh,Indian National Congress,4154,11.83
+Meghalaya,3,Raliang,2023,5,Shemhok Garod,People's Democratic Front,2513,7.16
+Meghalaya,3,Raliang,2023,6,Robinus Syngkon,All India Trinamool Congress,1269,3.62
+Meghalaya,4,Mowkaiaw,2023,1,Nujorki Sungoh,United Democratic Party,14508,39.87
+Meghalaya,4,Mowkaiaw,2023,2,Habahun Dkhar,National People's Party,10607,29.15
+Meghalaya,4,Mowkaiaw,2023,3,Nehemayah Tyngkan,Indian National Congress,10290,28.28
+Meghalaya,4,Mowkaiaw,2023,4,Lasting Suchiang,All India Trinamool Congress,872,2.40
+Meghalaya,4,Mowkaiaw,2023,5,Currentis Rabon,Bharatiya Janata Party,110,0.30
+Meghalaya,5,Sutnga Saipung,2023,1,Santa Mary Shylla,National People's Party,16974,39.48
+Meghalaya,5,Sutnga Saipung,2023,2,Vincent .H. Pala,Indian National Congress,15146,35.23
+Meghalaya,5,Sutnga Saipung,2023,3,Shitlang Pale,United Democratic Party,10453,24.31
+Meghalaya,5,Sutnga Saipung,2023,4,Krison Langstang,Bharatiya Janata Party,424,0.99
+Meghalaya,6,Khliehriat,2023,1,Kyrmen Shylla,United Democratic Party,23514,55.09
+Meghalaya,6,Khliehriat,2023,2,Nehlang Lyngdoh,National People's Party,17908,41.96
+Meghalaya,6,Khliehriat,2023,3,Damewanhi L Rymbai,Voice of the People Party,861,2.02
+Meghalaya,6,Khliehriat,2023,4,Bhayes Chyrmang,Bharatiya Janata Party,174,0.41
+Meghalaya,6,Khliehriat,2023,5,Jhanika Siangshai,Indian National Congress,114,0.27
+Meghalaya,6,Khliehriat,2023,6,Sunida Bareh,All India Trinamool Congress,109,0.26
+Meghalaya,7,Amlarem,2023,1,Lahkmen Rymbui,United Democratic Party,17803,49.60
+Meghalaya,7,Amlarem,2023,2,Stephanson Mukhim,National People's Party,17746,49.44
+Meghalaya,7,Amlarem,2023,3,Arbiangkam Kharsohmat,Indian National Congress,138,0.38
+Meghalaya,7,Amlarem,2023,4,Firstborn Manner,Bharatiya Janata Party,108,0.30
+Meghalaya,7,Amlarem,2023,5,Alban K. Gashnga,All India Trinamool Congress,100,0.28
+Meghalaya,8,Mawhati,2023,1,Charles Marngar,Indian National Congress,13273,37.58
+Meghalaya,8,Mawhati,2023,2,Shemphang Lyngdoh,National People's Party,8029,22.73
+Meghalaya,8,Mawhati,2023,3,Baiahunlang Makdoh,United Democratic Party,6556,18.56
+Meghalaya,8,Mawhati,2023,4,Evalyni Kharbani,Hill State People's Democratic Party,4590,13.00
+Meghalaya,8,Mawhati,2023,5,Dr. Evarist Myrsing,Bharatiya Janata Party,1376,3.90
+Meghalaya,8,Mawhati,2023,6,Dr. Saralin Dorphang,All India Trinamool Congress,729,2.06
+Meghalaya,8,Mawhati,2023,7,Roswel Shadap,People's Democratic Front,560,1.59
+Meghalaya,8,Mawhati,2023,8,Osbert B. Rynjah,Independent,208,0.59
+Meghalaya,9,Nongpoh,2023,1,Mayralborn Syiem,United Democratic Party,14940,45.86
+Meghalaya,9,Nongpoh,2023,2,Rona Khymdeit,Indian National Congress,8254,25.34
+Meghalaya,9,Nongpoh,2023,3,Macdalyn Sawkmie Mawlong,National People's Party,7446,22.86
+Meghalaya,9,Nongpoh,2023,4,Marian Maring,Bharatiya Janata Party,1079,3.31
+Meghalaya,9,Nongpoh,2023,5,Long Singh Bey,All India Trinamool Congress,661,2.03
+Meghalaya,9,Nongpoh,2023,6,Bismo Ingtih,Independent,195,0.60
+Meghalaya,10,Jirang,2023,1,Sosthenes Sohtun,National People's Party,12690,36.74
+Meghalaya,10,Jirang,2023,2,Adrian Lambert Mylliem,Indian National Congress,11067,32.04
+Meghalaya,10,Jirang,2023,3,Badhok Nongmalieh,United Democratic Party,4107,11.89
+Meghalaya,10,Jirang,2023,4,Sunmoon D. Marak,All India Trinamool Congress,3928,11.37
+Meghalaya,10,Jirang,2023,5,Riya Sangma,Bharatiya Janata Party,2075,6.01
+Meghalaya,10,Jirang,2023,6,Forcaster Nongrang,Independent,268,0.78
+Meghalaya,10,Jirang,2023,7,Lee Trevor Bareh,Independent,226,0.65
+Meghalaya,10,Jirang,2023,8,Serimina D. Marak,Republican Party of India (A),175,0.51
+Meghalaya,11,Umsning,2023,1,Dr. Celestine Lyngdoh,Indian National Congress,9907,29.48
+Meghalaya,11,Umsning,2023,2,Sunshine Makri,United Democratic Party,8743,26.01
+Meghalaya,11,Umsning,2023,3,Jason Sawkmie Mawlong,National People's Party,7945,23.64
+Meghalaya,11,Umsning,2023,4,Dr. Ricky A. J. Syngkon,Voice of the People Party,5456,16.23
+Meghalaya,11,Umsning,2023,5,Donlang Sohkhlet,People's Democratic Front,585,1.74
+Meghalaya,11,Umsning,2023,6,Primson Makdoh,Hill State People's Democratic Party,353,1.05
+Meghalaya,11,Umsning,2023,7,Duruth Majaw,Bharatiya Janata Party,324,0.96
+Meghalaya,11,Umsning,2023,8,Gilbert Nongrum,All India Trinamool Congress,296,0.88
+Meghalaya,12,Umroi,2023,1,Damanbait Lamare,National People's Party,14213,50.15
+Meghalaya,12,Umroi,2023,2,George B. Lyngdoh,All India Trinamool Congress,12527,44.20
+Meghalaya,12,Umroi,2023,3,Stanlywiss Rymbai,Indian National Congress,1081,3.81
+Meghalaya,12,Umroi,2023,4,Shanbor Ramde,Bharatiya Janata Party,404,1.43
+Meghalaya,12,Umroi,2023,5,Baiateilang Lapang,People's Democratic Front,118,0.42
+Meghalaya,13,Mawryngkneng,2023,1,Heaving Stone Kharpran,Voice of the People Party,11424,33.36
+Meghalaya,13,Mawryngkneng,2023,2,Osaphi Smithson Jyrwa,United Democratic Party,10182,29.73
+Meghalaya,13,Mawryngkneng,2023,3,Pyniaid Sing Syiem,National People's Party,9541,27.86
+Meghalaya,13,Mawryngkneng,2023,4,Banshanlang Lawai,All India Trinamool Congress,1559,4.55
+Meghalaya,13,Mawryngkneng,2023,5,Highlander Kharmalki,Bharatiya Janata Party,968,2.83
+Meghalaya,13,Mawryngkneng,2023,6,Esron Marwein,Indian National Congress,433,1.26
+Meghalaya,13,Mawryngkneng,2023,7,Wyraiwan Sohtun,Hill State People's Democratic Party,136,0.40
+Meghalaya,14,Pynthorumkhrah,2023,1,Alexander Laloo Hek,Bharatiya Janata Party,9321,36.17
+Meghalaya,14,Pynthorumkhrah,2023,2,Pynshngainlang Syiem,Indian National Congress,6783,26.32
+Meghalaya,14,Pynthorumkhrah,2023,3,Mayborn Grace Lyngdoh,Voice of the People Party,5720,22.20
+Meghalaya,14,Pynthorumkhrah,2023,4,Rocky Hek,National People's Party,3356,13.02
+Meghalaya,14,Pynthorumkhrah,2023,5,Raymond Basaiawmoit,All India Trinamool Congress,247,0.96
+Meghalaya,14,Pynthorumkhrah,2023,6,Samborlang Diengdoh,Independent,168,0.65
+Meghalaya,14,Pynthorumkhrah,2023,7,Jubanlang Kharbihkhiew,Independent,102,0.40
+Meghalaya,14,Pynthorumkhrah,2023,8,Rup Pariat,Independent,74,0.29
+Meghalaya,15,Mawlai,2023,1,Brightstarwell Marbaniang,Voice of the People Party,24262,59.92
+Meghalaya,15,Mawlai,2023,2,Teiborlang Pathaw,National People's Party,8614,21.27
+Meghalaya,15,Mawlai,2023,3,Process T. Sawkmie,United Democratic Party,5142,12.70
+Meghalaya,15,Mawlai,2023,4,Marbud Dkhar,Indian National Congress,1506,3.72
+Meghalaya,15,Mawlai,2023,5,Wandonbok Jyrwa,Bharatiya Janata Party,450,1.11
+Meghalaya,15,Mawlai,2023,6,Tarcisious Mawlot,Independent,264,0.65
+Meghalaya,15,Mawlai,2023,7,Stepbournekupar Ryndem,All India Trinamool Congress,255,0.63
+Meghalaya,16,East Shillong,2023,1,Dr. Mazel Ampareen Lyngdoh,National People's Party,6637,39.56
+Meghalaya,16,East Shillong,2023,2,Manuel Badwar,Indian National Congress,4926,29.36
+Meghalaya,16,East Shillong,2023,3,Wankitbok Pohshna,Bharatiya Janata Party,2643,15.75
+Meghalaya,16,East Shillong,2023,4,Avner Medon Pariat,Voice of the People Party,1974,11.77
+Meghalaya,16,East Shillong,2023,5,Ajoy Nongrum,All India Trinamool Congress,264,1.57
+Meghalaya,16,East Shillong,2023,6,Wanpynhun Kharsyntiew,Independent,243,1.45
+Meghalaya,16,East Shillong,2023,7,Romeo Phira Rani,People's Democratic Front,90,0.54
+Meghalaya,17,North Shillong,2023,1,Adelbert Nongrum,Voice of the People Party,5583,29.75
+Meghalaya,17,North Shillong,2023,2,Mariahom Kharkrang,Bharatiya Janata Party,4550,24.25
+Meghalaya,17,North Shillong,2023,3,Dr. Aman Warr,United Democratic Party,3791,20.20
+Meghalaya,17,North Shillong,2023,4,Ransom Sutnga,National People's Party,1975,10.52
+Meghalaya,17,North Shillong,2023,5,J. Antonius Lyngdoh,Indian National Congress,1555,8.29
+Meghalaya,17,North Shillong,2023,6,Elgiva Gwyneth Rynjah,All India Trinamool Congress,816,4.35
+Meghalaya,17,North Shillong,2023,7,L. Michael Kharsyntiew,Independent,385,2.05
+Meghalaya,17,North Shillong,2023,8,Kyrsoibor Pyrtuh,Independent,111,0.59
+Meghalaya,18,West Shillong,2023,1,Paul Lyngdoh,United Democratic Party,7917,42.60
+Meghalaya,18,West Shillong,2023,2,Mohendro Rapsang,National People's Party,4432,23.85
+Meghalaya,18,West Shillong,2023,3,Ernest Mawrie,Bharatiya Janata Party,3771,20.29
+Meghalaya,18,West Shillong,2023,4,Raja Jyrwa,Voice of the People Party,1859,10.00
+Meghalaya,18,West Shillong,2023,5,Bethleen Dkhar,Indian National Congress,417,2.24
+Meghalaya,18,West Shillong,2023,6,Iwan Maria,All India Trinamool Congress,187,1.01
+Meghalaya,19,South Shillong,2023,1,Sanbor Shullai,Bharatiya Janata Party,14213,67.12
+Meghalaya,19,South Shillong,2023,2,Danny Langstieh,Voice of the People Party,2604,12.30
+Meghalaya,19,South Shillong,2023,3,Angela G. Rangad,Independent,1714,8.09
+Meghalaya,19,South Shillong,2023,4,Ian Andrew Lyngdoh Nongkynrih,All India Trinamool Congress,1560,7.37
+Meghalaya,19,South Shillong,2023,5,Venetia Pearl Mawlong,Indian National Congress,1086,5.13
+Meghalaya,20,Mylliem,2023,1,Ronnie V. Lyngdoh,Indian National Congress,8904,28.92
+Meghalaya,20,Mylliem,2023,2,Aibandaplin F. Lyngdoh,Voice of the People Party,8866,28.79
+Meghalaya,20,Mylliem,2023,3,Hamletson Dohling,National People's Party,8712,28.29
+Meghalaya,20,Mylliem,2023,4,Mitchel Wankhar,United Democratic Party,2619,8.51
+Meghalaya,20,Mylliem,2023,5,Pynshai Manik Syiem,Independent,614,1.99
+Meghalaya,20,Mylliem,2023,6,Gilbert Guidingstar Laloo,All India Trinamool Congress,566,1.84
+Meghalaya,20,Mylliem,2023,7,Samuel Hashah,Bharatiya Janata Party,435,1.41
+Meghalaya,20,Mylliem,2023,8,Richard Nongbsap,Independent,75,0.24
+Meghalaya,21,Nongthymmai,2023,1,Charles Pyngrope,All India Trinamool Congress,7452,30.22
+Meghalaya,21,Nongthymmai,2023,2,Jemino Mawthoh,United Democratic Party,6253,25.36
+Meghalaya,21,Nongthymmai,2023,3,Winston Tony Lyngdoh,Voice of the People Party,4473,18.14
+Meghalaya,21,Nongthymmai,2023,4,David Kharsati,Bharatiya Janata Party,3274,13.28
+Meghalaya,21,Nongthymmai,2023,5,Jasmine Mary Lyngdoh,National People's Party,2054,8.33
+Meghalaya,21,Nongthymmai,2023,6,Banida Shisha Kharkongor,Indian National Congress,1045,4.24
+Meghalaya,21,Nongthymmai,2023,7,Wankit Kupar Kharumnuid,Independent,108,0.44
+Meghalaya,22,Nongkrem,2023,1,Ardent Miller Basaiawmoit,Voice of the People Party,13286,41.02
+Meghalaya,22,Nongkrem,2023,2,Lambor Malngiang,United Democratic Party,9099,28.09
+Meghalaya,22,Nongkrem,2023,3,Dasakhiatbha Lamare,National People's Party,7491,23.13
+Meghalaya,22,Nongkrem,2023,4,Egenstar Kurkalang,People's Democratic Front,1375,4.25
+Meghalaya,22,Nongkrem,2023,5,David T. Kharkongor,Bharatiya Janata Party,531,1.64
+Meghalaya,22,Nongkrem,2023,6,Sardonik Nongkhlaw,Indian National Congress,293,0.90
+Meghalaya,22,Nongkrem,2023,7,Joannes J.T.L. Lamare,All India Trinamool Congress,176,0.54
+Meghalaya,22,Nongkrem,2023,8,B. M. Lanong,Independent,138,0.43
+Meghalaya,23,Sohiong,2023,1,Synshar Kupar Roy Lyngdoh Thabah,United Democratic Party,16679,52.30
+Meghalaya,23,Sohiong,2023,2,Samlin Malngiang,National People's Party,13257,41.57
+Meghalaya,23,Sohiong,2023,3,S. Osborne Kharjana,Indian National Congress,1762,5.53
+Meghalaya,23,Sohiong,2023,4,Stodingstar Thabah,All India Trinamool Congress,89,0.28
+Meghalaya,23,Sohiong,2023,5,Sandondor Ryntathiang,Hill State People's Democratic Party,62,0.19
+Meghalaya,23,Sohiong,2023,6,Seraph Eric Kharbuki,Bharatiya Janata Party,40,0.13
+Meghalaya,23,Sohiong,2023,,None of the above (NOTA),,272,
+Meghalaya,24,Mawphlang,2023,1,Matthew Beyondstar Kurbah,United Democratic Party,6690,21.50
+Meghalaya,24,Mawphlang,2023,2,Auspicious Lyngdoh Mawphlang,People's Democratic Front,6586,21.17
+Meghalaya,24,Mawphlang,2023,3,Dannyson Kurbah,Indian National Congress,5594,17.98
+Meghalaya,24,Mawphlang,2023,4,Doristar Marbaniang,Voice of the People Party,4811,15.46
+Meghalaya,24,Mawphlang,2023,5,Kennedy Cornelius Khyriem,National People's Party,4733,15.21
+Meghalaya,24,Mawphlang,2023,6,Mawkordor Rynjah,All India Trinamool Congress,1507,4.84
+Meghalaya,24,Mawphlang,2023,7,Wossarroi Rani,Bharatiya Janata Party,1196,3.84
+Meghalaya,25,Mawsynram,2023,1,Ollan Singh Suin,United Democratic Party,10987,33.42
+Meghalaya,25,Mawsynram,2023,2,Himalaya Muktan Shangpliang,Bharatiya Janata Party,10032,30.52
+Meghalaya,25,Mawsynram,2023,3,Alvin Khyriem Sawkmie,National People's Party,10002,30.43
+Meghalaya,25,Mawsynram,2023,4,Gopal Stone Hynniewta,Indian National Congress,1056,3.21
+Meghalaya,25,Mawsynram,2023,5,Vincent T Sangma,All India Trinamool Congress,689,2.10
+Meghalaya,25,Mawsynram,2023,6,Starfing Jove Langpen Pdahkasiej,Hill State People's Democratic Party,105,0.32
+Meghalaya,26,Shella,2023,1,Balajied Kupar Synrem,United Democratic Party,13274,43.87
+Meghalaya,26,Shella,2023,2,Grace Mary Kharpuri,National People's Party,12840,42.44
+Meghalaya,26,Shella,2023,3,Arena Hynniewta,Bharatiya Janata Party,2670,8.82
+Meghalaya,26,Shella,2023,4,Playness Khiewtam,All India Trinamool Congress,882,2.91
+Meghalaya,26,Shella,2023,5,Wellborn Bynnud,Indian National Congress,592,1.96
+Meghalaya,27,Pynursla,2023,1,Prestone Tynsong,National People's Party,13745,39.70
+Meghalaya,27,Pynursla,2023,2,Nehru Suting,Indian National Congress,5605,16.19
+Meghalaya,27,Pynursla,2023,3,Anthony Justine Kongwang,United Democratic Party,5377,15.53
+Meghalaya,27,Pynursla,2023,4,Don Kupar Massar,Independent,4828,13.95
+Meghalaya,27,Pynursla,2023,5,Manbhalang Thabah,Voice of the People Party,3482,10.06
+Meghalaya,27,Pynursla,2023,6,Edmund Khongngai,All India Trinamool Congress,1204,3.48
+Meghalaya,27,Pynursla,2023,7,Rowelly Khongsni,Bharatiya Janata Party,377,1.09
+Meghalaya,28,Sohra,2023,1,Gavin Miguel Mylliem,People's Democratic Front,11358,42.50
+Meghalaya,28,Sohra,2023,2,Titosstar Well Chyne,United Democratic Party,11343,42.45
+Meghalaya,28,Sohra,2023,3,Alan West Kharkongor,National People's Party,1598,5.98
+Meghalaya,28,Sohra,2023,4,Harold Firming Khongsit,All India Trinamool Congress,1137,4.25
+Meghalaya,28,Sohra,2023,5,G. Phaiyolin Nongrum,Voice of the People Party,916,3.43
+Meghalaya,28,Sohra,2023,6,Lakyntiew Sohkhlet,Indian National Congress,229,0.86
+Meghalaya,28,Sohra,2023,7,Michael Ronnie Kshiar,Bharatiya Janata Party,142,0.53
+Meghalaya,29,Mawkynrew,2023,1,Banteidor Lyngdoh,People's Democratic Front,11789,35.50
+Meghalaya,29,Mawkynrew,2023,2,Martle N. Mukhim,Hill State People's Democratic Party,7652,23.04
+Meghalaya,29,Mawkynrew,2023,3,Kansing Lyngshiang,National People's Party,7360,22.16
+Meghalaya,29,Mawkynrew,2023,4,Remington Pyngrope,United Democratic Party,5385,16.22
+Meghalaya,29,Mawkynrew,2023,5,Pynhunlang Nongrum,Indian National Congress,465,1.40
+Meghalaya,29,Mawkynrew,2023,6,Dondor Marbaniang,All India Trinamool Congress,463,1.39
+Meghalaya,29,Mawkynrew,2023,7,Counsellor Mukhim,Bharatiya Janata Party,93,0.28
+Meghalaya,30,Mairang,2023,1,Metbah Lyngdoh,United Democratic Party,19066,48.68
+Meghalaya,30,Mairang,2023,2,Batskhem Ryntathiang,Indian National Congress,18911,48.28
+Meghalaya,30,Mairang,2023,3,Shanlang Warjri,Voice of the People Party,944,2.41
+Meghalaya,30,Mairang,2023,4,Mark Rinaldy Sawkmie,Bharatiya Janata Party,245,0.63
+Meghalaya,31,Mawthadraishan,2023,1,Shakliar Warjri,Hill State People's Democratic Party,17366,42.96
+Meghalaya,31,Mawthadraishan,2023,2,Brolding Nongsiej,United Democratic Party,15013,37.14
+Meghalaya,31,Mawthadraishan,2023,3,Biolinda L. Nonglait,National People's Party,7658,18.95
+Meghalaya,31,Mawthadraishan,2023,4,Fourteenson Lyngkhoi,Indian National Congress,260,0.64
+Meghalaya,31,Mawthadraishan,2023,5,Darikmen L. Marshillong,Bharatiya Janata Party,123,0.30
+Meghalaya,32,Nongstoin,2023,1,Gabriel Wahlang,Indian National Congress,13847,35.26
+Meghalaya,32,Nongstoin,2023,2,Macmillan Byrsat,National People's Party,11223,28.58
+Meghalaya,32,Nongstoin,2023,3,Polestar Nongsiej,United Democratic Party,7505,19.11
+Meghalaya,32,Nongstoin,2023,4,Bobby Boldrick Kharchandy,Voice of the People Party,3755,9.56
+Meghalaya,32,Nongstoin,2023,5,Sanjied Kynsai Shangrit,Hill State People's Democratic Party,1390,3.54
+Meghalaya,32,Nongstoin,2023,6,Macmillan Kharbani,All India Trinamool Congress,1091,2.78
+Meghalaya,32,Nongstoin,2023,7,Diosstarness Jyndiang,Bharatiya Janata Party,253,0.64
+Meghalaya,32,Nongstoin,2023,8,Stainbinel Wanniang,Independent,209,0.53
+Meghalaya,33,Rambrai Jyrngam,2023,1,Remington Gabil Momin,Independent,9057,26.75
+Meghalaya,33,Rambrai Jyrngam,2023,2,K. Phlastingwel Pangniang,Hill State People's Democratic Party,8947,26.43
+Meghalaya,33,Rambrai Jyrngam,2023,3,Kimfa Sidney Marbaniang,National People's Party,7272,21.48
+Meghalaya,33,Rambrai Jyrngam,2023,4,A Goldenstar Nonglong,Indian National Congress,5805,17.15
+Meghalaya,33,Rambrai Jyrngam,2023,5,Fernandez S. Dkhar,All India Trinamool Congress,1554,4.59
+Meghalaya,33,Rambrai Jyrngam,2023,6,Spasterlin Nongrem,Bharatiya Janata Party,689,2.04
+Meghalaya,33,Rambrai Jyrngam,2023,7,Francis Pondit R. Sangma,Independent,373,1.10
+Meghalaya,33,Rambrai Jyrngam,2023,8,Sillash M. Sangma,Independent,159,0.47
+Meghalaya,34,Mawshynrut,2023,1,Methodius Dkhar,Hill State People's Democratic Party,19368,52.96
+Meghalaya,34,Mawshynrut,2023,2,Gigur Myrthong,National People's Party,14181,38.78
+Meghalaya,34,Mawshynrut,2023,3,Justine G. Momin,All India Trinamool Congress,2515,6.88
+Meghalaya,34,Mawshynrut,2023,4,Beejoy Kynter,Bharatiya Janata Party,286,0.78
+Meghalaya,34,Mawshynrut,2023,5,Andrew Charles Gare,Indian National Congress,220,0.60
+Meghalaya,35,Ranikor,2023,1,Pius Marwein,United Democratic Party,16502,50.94
+Meghalaya,35,Ranikor,2023,2,Martin M. Danggo,Bharatiya Janata Party,10853,33.50
+Meghalaya,35,Ranikor,2023,3,Mighter Marwein,Independent,3035,9.37
+Meghalaya,35,Ranikor,2023,4,Overlin Imiong,Voice of the People Party,988,3.05
+Meghalaya,35,Ranikor,2023,5,Victorealness Syiemlieh,Indian National Congress,494,1.52
+Meghalaya,35,Ranikor,2023,6,Tengsim G. Momin,All India Trinamool Congress,152,0.47
+Meghalaya,35,Ranikor,2023,7,Krenath N. Marak,Independent,142,0.44
+Meghalaya,35,Ranikor,2023,8,Savio Phrangsngi Dkhar,Independent,115,0.35
+Meghalaya,35,Ranikor,2023,9,Bichitro Hajong,Independent,114,0.35
+Meghalaya,36,Mawkyrwat,2023,1,Renikton Lyngdoh Tongkhar,United Democratic Party,10678,31.25
+Meghalaya,36,Mawkyrwat,2023,2,Carnes Sohshang,Indian National Congress,9406,27.53
+Meghalaya,36,Mawkyrwat,2023,3,Medalsing Lyngdoh,Hill State People's Democratic Party,6082,17.80
+Meghalaya,36,Mawkyrwat,2023,4,Sounder Strong Cajee,All India Trinamool Congress,4579,13.40
+Meghalaya,36,Mawkyrwat,2023,5,H. Stalyne Diengdoh,National People's Party,3207,9.39
+Meghalaya,36,Mawkyrwat,2023,6,Bity Jyrwa,Bharatiya Janata Party,151,0.44
+Meghalaya,36,Mawkyrwat,2023,7,Banpynskhemlang Wahlang,Independent,67,0.20
+Meghalaya,37,Kharkutta,2023,1,Rupert Momin,National People's Party,17426,47.71
+Meghalaya,37,Kharkutta,2023,2,Cherak Watre Momin,All India Trinamool Congress,15896,43.52
+Meghalaya,37,Kharkutta,2023,3,Chireng Peter R. Marak,Indian National Congress,1746,4.78
+Meghalaya,37,Kharkutta,2023,4,Elstone D. Marak,Bharatiya Janata Party,932,2.55
+Meghalaya,37,Kharkutta,2023,5,Luderberg Ch. Momin,United Democratic Party,525,1.44
+Meghalaya,38,Mendipathar,2023,1,Marthon J Sangma,National People's Party,9363,37.85
+Meghalaya,38,Mendipathar,2023,2,Timjim K. Momin,Indian National Congress,5538,22.39
+Meghalaya,38,Mendipathar,2023,3,Sengnab Momin,Bharatiya Janata Party,4132,16.70
+Meghalaya,38,Mendipathar,2023,4,Pardinand D. Shira,All India Trinamool Congress,3312,13.39
+Meghalaya,38,Mendipathar,2023,5,Elbarth Marak,Gana Suraksha Party,1375,5.56
+Meghalaya,38,Mendipathar,2023,6,Subrotho G Marak,United Democratic Party,1017,4.11
+Meghalaya,39,Resubelpara,2023,1,Timothy D. Shira,National People's Party,10948,41.55
+Meghalaya,39,Resubelpara,2023,2,Rinaldo K. Sangma,All India Trinamool Congress,7483,28.40
+Meghalaya,39,Resubelpara,2023,3,Tweel K. Marak,Indian National Congress,5064,19.22
+Meghalaya,39,Resubelpara,2023,4,Sukharam K. Sangma,Bharatiya Janata Party,1957,7.43
+Meghalaya,39,Resubelpara,2023,5,Starline Momin,Independent,602,2.28
+Meghalaya,39,Resubelpara,2023,6,Taposh D. Marak,United Democratic Party,292,1.11
+Meghalaya,40,Bajengdoba,2023,1,Pongseng Marak,National People's Party,9900,34.52
+Meghalaya,40,Bajengdoba,2023,2,Brigady Napak Marak,Indian National Congress,7584,26.44
+Meghalaya,40,Bajengdoba,2023,3,Tengrak R. Marak,All India Trinamool Congress,7431,25.91
+Meghalaya,40,Bajengdoba,2023,4,Chadambe Tengkam B Marak,Independent,1996,6.96
+Meghalaya,40,Bajengdoba,2023,5,Rocky R Marak,Independent,744,2.59
+Meghalaya,40,Bajengdoba,2023,6,Henendra A. Sangma,Bharatiya Janata Party,537,1.87
+Meghalaya,40,Bajengdoba,2023,7,Rakman Ch Marak,United Democratic Party,491,1.71
+Meghalaya,41,Songsak,2023,1,Dr. Mukul Sangma,All India Trinamool Congress,12689,44.82
+Meghalaya,41,Songsak,2023,2,Nihim D Shira,National People's Party,12317,43.51
+Meghalaya,41,Songsak,2023,3,Champion R. Sangma,Indian National Congress,2232,7.88
+Meghalaya,41,Songsak,2023,4,Thomas Marak,Bharatiya Janata Party,776,2.74
+Meghalaya,41,Songsak,2023,5,Sarenni Marak,Republican Party of India,296,1.05
+Meghalaya,42,Rongjeng,2023,1,Jim M Sangma,National People's Party,8836,29.77
+Meghalaya,42,Rongjeng,2023,2,Walseng M. Sangma,Independent,8708,29.34
+Meghalaya,42,Rongjeng,2023,3,Sengnam M. Marak,All India Trinamool Congress,4400,14.82
+Meghalaya,42,Rongjeng,2023,4,Rapiush Ch. Sangma,Bharatiya Janata Party,3302,11.12
+Meghalaya,42,Rongjeng,2023,5,Jebing G Momin,Indian National Congress,3131,10.55
+Meghalaya,42,Rongjeng,2023,6,Andreash G. Momin,United Democratic Party,1306,4.40
+Meghalaya,43,William Nagar,2023,1,Marcuise N Marak,National People's Party,10976,37.35
+Meghalaya,43,William Nagar,2023,2,Deborah C. Marak,Indian National Congress,7133,24.28
+Meghalaya,43,William Nagar,2023,3,Rudreswar Ch. Momin,Independent,5137,17.48
+Meghalaya,43,William Nagar,2023,4,Alphonsush R. Marak,All India Trinamool Congress,4809,16.37
+Meghalaya,43,William Nagar,2023,5,Robinus T Sangma,Janata Dal (United),733,2.49
+Meghalaya,43,William Nagar,2023,6,Raknang Ch. Momin,Bharatiya Janata Party,457,1.56
+Meghalaya,43,William Nagar,2023,7,Ballensing Ch Marak,Republican Party of India,138,0.47
+Meghalaya,44,Raksamgre,2023,1,Limison D. Sangma,National People's Party,12184,44.36
+Meghalaya,44,Raksamgre,2023,2,Benedic R. Marak,Bharatiya Janata Party,9366,34.10
+Meghalaya,44,Raksamgre,2023,3,Dr. Prabir D. Sangma,All India Trinamool Congress,4075,14.84
+Meghalaya,44,Raksamgre,2023,4,Frederick D. Sangma,Indian National Congress,1413,5.14
+Meghalaya,44,Raksamgre,2023,5,Sushil Gayary,United Democratic Party,261,0.95
+Meghalaya,44,Raksamgre,2023,6,Thosengcheba A. Sangma,Republican Party of India (A),168,0.61
+Meghalaya,45,Tikrikilla,2023,1,Jimmy D. Sangma,National People's Party,13218,41.81
+Meghalaya,45,Tikrikilla,2023,2,Dr. Mukul Sangma,All India Trinamool Congress,7905,25.00
+Meghalaya,45,Tikrikilla,2023,3,Rahinath Barchung,Bharatiya Janata Party,7849,24.83
+Meghalaya,45,Tikrikilla,2023,4,Dr. Kapin Ch. Boro,Indian National Congress,1233,3.90
+Meghalaya,45,Tikrikilla,2023,5,Noor Nongrum,Independent,1098,3.47
+Meghalaya,45,Tikrikilla,2023,6,Julius T. Sangma,United Democratic Party,313,0.99
+Meghalaya,46,Phulbari,2023,1,Abu Taher Mondal,National People's Party,14969,51.02
+Meghalaya,46,Phulbari,2023,2,S G Esmatur Mominin,All India Trinamool Congress,11729,39.98
+Meghalaya,46,Phulbari,2023,3,Edmund K. Sangma,Bharatiya Janata Party,1856,6.33
+Meghalaya,46,Phulbari,2023,4,Zinbaward N. Sangma,United Democratic Party,400,1.36
+Meghalaya,46,Phulbari,2023,5,Sailendra R. Sangma,Indian National Congress,318,1.08
+Meghalaya,46,Phulbari,2023,6,Ful Boksha Sheikh,Janata Dal (United),68,0.23
+Meghalaya,47,Rajabala,2023,1,Dr. Mizanur Rahman Kazi,All India Trinamool Congress,12628,38.07
+Meghalaya,47,Rajabala,2023,2,Md Abdus Saleh,National People's Party,12618,38.04
+Meghalaya,47,Rajabala,2023,3,Ashahel D. Shira,United Democratic Party,6870,20.71
+Meghalaya,47,Rajabala,2023,4,Bakul Chandra Hajong,Bharatiya Janata Party,439,1.32
+Meghalaya,47,Rajabala,2023,5,Nijum Sangma,Independent,419,1.26
+Meghalaya,47,Rajabala,2023,6,Carla R. Sangma,Indian National Congress,193,0.58
+Meghalaya,48,Selsella,2023,1,Arbinstone B Marak,National People's Party,16595,50.13
+Meghalaya,48,Selsella,2023,2,Agassi R. Marak,All India Trinamool Congress,7854,23.72
+Meghalaya,48,Selsella,2023,3,Ferlin C.A. Sangma,Bharatiya Janata Party,6954,21.01
+Meghalaya,48,Selsella,2023,4,Reynold M Sangma,Indian National Congress,1184,3.58
+Meghalaya,48,Selsella,2023,5,Tengsrang Marak,Independent,206,0.62
+Meghalaya,48,Selsella,2023,6,Pollop R Marak,Independent,185,0.56
+Meghalaya,48,Selsella,2023,7,Subhankar Koch,United Democratic Party,128,0.39
+Meghalaya,49,Dadenggre,2023,1,Rupa M. Marak,All India Trinamool Congress,15702,48.18
+Meghalaya,49,Dadenggre,2023,2,James Pangsang Kongkal Sangma,National People's Party,15684,48.12
+Meghalaya,49,Dadenggre,2023,3,Braining R. Marak,Bharatiya Janata Party,481,1.48
+Meghalaya,49,Dadenggre,2023,4,Chesterfield Sangma,Indian National Congress,367,1.13
+Meghalaya,49,Dadenggre,2023,5,Witjeng N. Sangma,Republican Party of India (A),359,1.10
+Meghalaya,50,North Tura,2023,1,Thomas A. Sangma,National People's Party,11386,42.75
+Meghalaya,50,North Tura,2023,2,Adam Kid M. Sangma,Bharatiya Janata Party,7501,28.17
+Meghalaya,50,North Tura,2023,3,Rupert M. Sangma,All India Trinamool Congress,4743,17.81
+Meghalaya,50,North Tura,2023,4,Billykid A. Sangma,Indian National Congress,2113,7.93
+Meghalaya,50,North Tura,2023,5,Dr. Pilne A. Sangma,United Democratic Party,665,2.50
+Meghalaya,50,North Tura,2023,6,Bina Rosaline A. Sangma,Janata Dal (United),224,0.84
+Meghalaya,51,South Tura,2023,1,Conrad Kongkal Sangma,National People's Party,13342,52.68
+Meghalaya,51,South Tura,2023,2,Bernard N. Marak,Bharatiya Janata Party,8326,32.87
+Meghalaya,51,South Tura,2023,3,Richard M Marak,All India Trinamool Congress,2312,9.13
+Meghalaya,51,South Tura,2023,4,John Leslee K. Sangma,United Democratic Party,776,3.06
+Meghalaya,51,South Tura,2023,5,Brenzield Ch Marak,Indian National Congress,572,2.26
+Meghalaya,52,Rangsakona,2023,1,Subir Marak,National People's Party,13605,41.96
+Meghalaya,52,Rangsakona,2023,2,Zenith .M. Sangma,All India Trinamool Congress,12817,39.53
+Meghalaya,52,Rangsakona,2023,3,Dipul R. Marak,Bharatiya Janata Party,4571,14.10
+Meghalaya,52,Rangsakona,2023,4,Edmund S Sangma,Indian National Congress,820,2.53
+Meghalaya,52,Rangsakona,2023,5,Indrash M. Marak,Republican Party of India (A),353,1.09
+Meghalaya,52,Rangsakona,2023,6,Bipul Ch. Sangma,United Democratic Party,255,0.79
+Meghalaya,53,Ampati,2023,1,Miani D. Shira,All India Trinamool Congress,13446,45.04
+Meghalaya,53,Ampati,2023,2,Stevie M. Marak,National People's Party,11169,37.41
+Meghalaya,53,Ampati,2023,3,Premananda Koch,Bharatiya Janata Party,4762,15.95
+Meghalaya,53,Ampati,2023,4,Uttora Guri Sangma,Indian National Congress,476,1.59
+Meghalaya,54,Mahendraganj,2023,1,Sanjay A. Sangma,National People's Party,13560,41.47
+Meghalaya,54,Mahendraganj,2023,2,Dikkanchi D Shira,All India Trinamool Congress,11842,36.22
+Meghalaya,54,Mahendraganj,2023,3,Tingku N Marak,Bharatiya Janata Party,6701,20.49
+Meghalaya,54,Mahendraganj,2023,4,Sayeedullah Nongrum,Indian National Congress,331,1.01
+Meghalaya,54,Mahendraganj,2023,5,Aditya Hajong,Independent,163,0.50
+Meghalaya,54,Mahendraganj,2023,6,Serazul H Kharkongor,Independent,100,0.31
+Meghalaya,55,Salmanpara,2023,1,Ian Botham K. Sangma,National People's Party,11352,42.26
+Meghalaya,55,Salmanpara,2023,2,Winnerson D. Sangma,All India Trinamool Congress,6114,22.76
+Meghalaya,55,Salmanpara,2023,3,Boston Marak,Bharatiya Janata Party,5600,20.85
+Meghalaya,55,Salmanpara,2023,4,Ronald Rikman Sangma,United Democratic Party,2766,10.30
+Meghalaya,55,Salmanpara,2023,5,Sinbath Ch Marak,Indian National Congress,1029,3.83
+Meghalaya,56,Gambegre,2023,1,Saleng A. Sangma,Indian National Congress,11252,39.76
+Meghalaya,56,Gambegre,2023,2,Sadhiarani M. Sangma,All India Trinamool Congress,8381,29.61
+Meghalaya,56,Gambegre,2023,3,Rakesh Sangma,National People's Party,7628,26.95
+Meghalaya,56,Gambegre,2023,4,Jhim Carter .M. Sangma,Republican Party of India (A),367,1.30
+Meghalaya,56,Gambegre,2023,5,Daniel M Sangma,Bharatiya Janata Party,315,1.11
+Meghalaya,56,Gambegre,2023,6,Sairill D. Marak,Garo National Council,198,0.70
+Meghalaya,56,Gambegre,2023,7,Sukberline S. Sangma,Independent,161,0.57
+Meghalaya,57,Dalu,2023,1,Brening A. Sangma,National People's Party,5834,31.07
+Meghalaya,57,Dalu,2023,2,Akki A Sangma,Bharatiya Janata Party,5307,28.26
+Meghalaya,57,Dalu,2023,3,Sengkal A Sangma,All India Trinamool Congress,3104,16.53
+Meghalaya,57,Dalu,2023,4,Sarbha R. Marak,Independent,2069,11.02
+Meghalaya,57,Dalu,2023,5,Promod S. Koch,Independent,694,3.70
+Meghalaya,57,Dalu,2023,6,Kenethson Sangma,United Democratic Party,635,3.38
+Meghalaya,57,Dalu,2023,7,Panseng R. Marak,Republican Party of India (A),447,2.38
+Meghalaya,57,Dalu,2023,8,Diraj D. Marak,Independent,355,1.89
+Meghalaya,57,Dalu,2023,9,Roger Benny A Sangma,Indian National Congress,333,1.77
+Meghalaya,58,Rongara Siju,2023,1,Rakkam A. Sangma,National People's Party,11569,39.49
+Meghalaya,58,Rongara Siju,2023,2,Rophul S Marak,Indian National Congress,8311,28.37
+Meghalaya,58,Rongara Siju,2023,3,Dr Rajesh M Marak,All India Trinamool Congress,7938,27.10
+Meghalaya,58,Rongara Siju,2023,4,Calis G Momin,Bharatiya Janata Party,1279,4.37
+Meghalaya,58,Rongara Siju,2023,5,Teseng A Sangma,United Democratic Party,197,0.67
+Meghalaya,59,Chokpot,2023,1,Sengchim N. Sangma,National People's Party,9503,33.72
+Meghalaya,59,Chokpot,2023,2,Nikman Ch. Marak,Garo National Council,9150,32.47
+Meghalaya,59,Chokpot,2023,3,Lazarus M Sangma,All India Trinamool Congress,5615,19.93
+Meghalaya,59,Chokpot,2023,4,Karak R. Sangma,Indian National Congress,3293,11.69
+Meghalaya,59,Chokpot,2023,5,Novembirth Ch. Marak,Bharatiya Janata Party,618,2.19
+Meghalaya,60,Baghmara,2023,1,Kartush R. Marak,Independent,9013,31.11
+Meghalaya,60,Baghmara,2023,2,Samuel M Sangma,Bharatiya Janata Party,6788,23.43
+Meghalaya,60,Baghmara,2023,3,Satto R. Marak,National People's Party,5493,18.96
+Meghalaya,60,Baghmara,2023,4,Nathawal S. Marak,Independent,4658,16.08
+Meghalaya,60,Baghmara,2023,5,Dr. Saljagringrang R. Marak,All India Trinamool Congress,2759,9.52
+Meghalaya,60,Baghmara,2023,6,Alphonse Ch. Sangma,Indian National Congress,257,0.89

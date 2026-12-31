@@ -267,7 +267,8 @@
   "West Bengal: ECI's decision on the All India Trinamool Congress name and symbol; the Speaker's decision on 20 MPs.",
   "Mayors: only Uttar Pradesh.",
   "Gujarat: assembly winners of 2012 (first election on today's boundaries) are missing; the ECI report is a scanned image.",
-  "ECI hand checks (eci_checks.json) are missing for the Lok Sabha seats of Andhra Pradesh, Assam, Chandigarh, Chhattisgarh, Delhi, Gujarat, Karnataka, Tamil Nadu, Telangana, and Dadra and Nagar Haveli and Daman and Diu. Assembly margins have no hand check in any state."
+  "ECI hand checks (eci_checks.json) are missing for the Lok Sabha seats of Andhra Pradesh, Assam, Chandigarh, Chhattisgarh, Delhi, Gujarat, Karnataka, Tamil Nadu, Telangana, and Dadra and Nagar Haveli and Daman and Diu. Assembly margins have no hand check in any state.",
+  "About 560 candidates of small parties are shown with the ECI's party code, because the full name was not in the lists we used (party_names_minor.json). ECI publishes a list of parties for each election."
  ],
  "upkeep": {
   "note": "full_check = the day every member of a state was compared with the assembly's own list. Empty at the start: the first build used Wikipedia and news sources.",
@@ -308,13 +309,39 @@
   "notes": {}
  },
  "candidate_lists": {
-  "note": "States whose seat pages list every candidate of the last assembly election (prepare_candidates.py).",
+  "note": "Every state's seat pages list all candidates of its last assembly election (prepare_candidates.py). Run it again after each assembly election.",
   "live": {
-   "punjab": "2026-12-31",
+   "manipur": "2026-12-31",
    "uttar-pradesh": "2026-12-31",
    "goa": "2026-12-31",
+   "punjab": "2026-12-31",
    "uttarakhand": "2026-12-31",
-   "manipur": "2026-12-31"
+   "himachal-pradesh": "2026-12-31",
+   "gujarat": "2026-12-31",
+   "meghalaya": "2026-12-31",
+   "nagaland": "2026-12-31",
+   "tripura": "2026-12-31",
+   "karnataka": "2026-12-31",
+   "mizoram": "2026-12-31",
+   "chhattisgarh": "2026-12-31",
+   "madhya-pradesh": "2026-12-31",
+   "rajasthan": "2026-12-31",
+   "telangana": "2026-12-31",
+   "sikkim": "2026-12-31",
+   "arunachal-pradesh": "2026-12-31",
+   "andhra-pradesh": "2026-12-31",
+   "odisha": "2026-12-31",
+   "jammu-and-kashmir": "2026-12-31",
+   "haryana": "2026-12-31",
+   "maharashtra": "2026-12-31",
+   "jharkhand": "2026-12-31",
+   "delhi": "2026-12-31",
+   "bihar": "2026-12-31",
+   "west-bengal": "2026-12-31",
+   "assam": "2026-12-31",
+   "tamil-nadu": "2026-12-31",
+   "kerala": "2026-12-31",
+   "puducherry": "2026-12-31"
   }
  }
 }

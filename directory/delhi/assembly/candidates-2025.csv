@@ -1,0 +1,770 @@
+state,seat_no,seat,year,place,candidate,party,votes,share_pct
+Delhi,1,Narela,2025,1,Raj Karan Khatri,Bharatiya Janata Party,87215,50.19
+Delhi,1,Narela,2025,2,Sharad Kumar,Aam Aadmi Party,78619,45.24
+Delhi,1,Narela,2025,3,Aruna,Indian National Congress,6782,3.90
+Delhi,1,Narela,2025,4,Anil Kumar Singh,Communist Party of India (Marxist-Leninist) Liberation,328,0.19
+Delhi,1,Narela,2025,5,Vikas Bhardwaj,Independent,301,0.17
+Delhi,1,Narela,2025,6,Md Khalid,Aazad Samaj Party (Kanshi Ram),278,0.16
+Delhi,1,Narela,2025,7,Budiya,Independent,242,0.14
+Delhi,1,Narela,2025,,None of the above (NOTA),,981,
+Delhi,2,Burari,2025,1,Sanjeev Jha,Aam Aadmi Party,121181,48.05
+Delhi,2,Burari,2025,2,Shailendra Kumar,Janata Dal (United),100580,39.88
+Delhi,2,Burari,2025,3,Mangesh Tyagi,Indian National Congress,19920,7.90
+Delhi,2,Burari,2025,4,Ratan Tyagi,Nationalist Congress Party,3852,1.53
+Delhi,2,Burari,2025,5,Ganga Ram,Bahujan Samaj Party,2214,0.88
+Delhi,2,Burari,2025,6,Anil Kapoor,Janhit Dal,869,0.34
+Delhi,2,Burari,2025,7,Sonu Kaushik,Aapki Apni Party (Peoples),739,0.29
+Delhi,2,Burari,2025,8,Vijay Kumar Jha,RJCTMJM,589,0.23
+Delhi,2,Burari,2025,9,Sunil Kumar Vyathit,Aam Aadmi Sangharsh Party (S),569,0.23
+Delhi,2,Burari,2025,10,Abhishek Kumar Singh (Master Ji),Rashtriya Janshakti Party (Secular),531,0.21
+Delhi,2,Burari,2025,11,Gulab Singhal,Bhim Sena,318,0.13
+Delhi,2,Burari,2025,12,Pramod,Sarvodaya Prabhat Party,315,0.12
+Delhi,2,Burari,2025,13,Mukesh Prasad,Bhartiya Janta Dal (Integrated),288,0.11
+Delhi,2,Burari,2025,14,Dhurva Kumar,Right to Recall Party,224,0.09
+Delhi,2,Burari,2025,,None of the above (NOTA),,2548,
+Delhi,3,Timarpur,2025,1,Surya Prakash Khatri,Bharatiya Janata Party,55941,46.28
+Delhi,3,Timarpur,2025,2,Surinder Pal Singh (Bittoo),Aam Aadmi Party,54773,45.31
+Delhi,3,Timarpur,2025,3,Lokendra Kalyan Singh,Indian National Congress,8361,6.92
+Delhi,3,Timarpur,2025,4,Surender Pal,Bahujan Samaj Party,985,0.81
+Delhi,3,Timarpur,2025,5,Tarun Kumar,Republican Sena,167,0.14
+Delhi,3,Timarpur,2025,6,Deepak Chawla,Republican Party of India (Athawale),113,0.09
+Delhi,3,Timarpur,2025,7,Rajkumar Bharti,Peoples Party of India (Democratic),112,0.09
+Delhi,3,Timarpur,2025,8,Ram Raj Singh,Rashtriya Janshakti Party (Secular),109,0.09
+Delhi,3,Timarpur,2025,9,Sangh Priya Siddhartha,Bhim Sena,107,0.09
+Delhi,3,Timarpur,2025,10,Rakesh Ranjan Shrivastav,Janhit Dal,91,0.08
+Delhi,3,Timarpur,2025,11,Wasim Akram,Indian National Socialistic Action Forces,69,0.06
+Delhi,3,Timarpur,2025,12,Bijender Kumar,JNSMHP,50,0.04
+Delhi,3,Timarpur,2025,,None of the above (NOTA),,663,
+Delhi,4,Adarsh Nagar,2025,1,Raj Kumar Bhatia,Bharatiya Janata Party,52510,52.47
+Delhi,4,Adarsh Nagar,2025,2,Mukesh Kumar Goel,Aam Aadmi Party,41028,40.99
+Delhi,4,Adarsh Nagar,2025,3,Shivank Singal,Indian National Congress,5460,5.46
+Delhi,4,Adarsh Nagar,2025,4,Abdul Zabbar,Bahujan Samaj Party,344,0.34
+Delhi,4,Adarsh Nagar,2025,5,Ram Niwas,Independent,140,0.14
+Delhi,4,Adarsh Nagar,2025,6,Sanjeev Kumar Rana,Communist Party of India,133,0.13
+Delhi,4,Adarsh Nagar,2025,7,Vijay Kr. Aggarwal,Independent,116,0.12
+Delhi,4,Adarsh Nagar,2025,8,Neetu Singh,Independent,111,0.11
+Delhi,4,Adarsh Nagar,2025,9,Ayush Gupta,Independent,64,0.06
+Delhi,4,Adarsh Nagar,2025,10,Priya,"Aam Janmat Party,",56,0.06
+Delhi,4,Adarsh Nagar,2025,11,Prem Chand,Rashtrawadi Janlok Party (Satya),41,0.04
+Delhi,4,Adarsh Nagar,2025,12,Sanjay Yadav Advocate,Peoples Party of India (Democratic),35,0.03
+Delhi,4,Adarsh Nagar,2025,13,Vishal Singh,National Youth Party,27,0.03
+Delhi,4,Adarsh Nagar,2025,14,Md. Rahmat Ali,Navarang Congress Party,18,0.02
+Delhi,4,Adarsh Nagar,2025,,None of the above (NOTA),,377,
+Delhi,5,Badli,2025,1,Aahir Deepak Chaudharyy,Bharatiya Janata Party,61192,40.75
+Delhi,5,Badli,2025,2,Ajesh Yadav,Aam Aadmi Party,46029,30.65
+Delhi,5,Badli,2025,3,Devender Yadav,Indian National Congress,41071,27.35
+Delhi,5,Badli,2025,4,Ravinder Kumar,Bahujan Samaj Party,725,0.48
+Delhi,5,Badli,2025,5,Parmod Kumar,Socialist Unity Centre of India (COMMUNIST),250,0.17
+Delhi,5,Badli,2025,6,Devender Kumar Yadav,Independent,235,0.16
+Delhi,5,Badli,2025,7,Jai Pal,Independent,214,0.14
+Delhi,5,Badli,2025,8,Arun Kumar,Independent,158,0.11
+Delhi,5,Badli,2025,9,Mulayam Singh,Nationalist Congress Party,92,0.06
+Delhi,5,Badli,2025,10,Gopal Kumar Sinha,Bharatiya Sampuran Krantikari Party,76,0.05
+Delhi,5,Badli,2025,11,Rajender,"Aam Janmat Party,",68,0.05
+Delhi,5,Badli,2025,12,R. C. Sharma,Sarvodaya Prabhat Party,64,0.04
+Delhi,5,Badli,2025,,None of the above (NOTA),,692,
+Delhi,6,Rithala,2025,1,Kulwant Rana,Bharatiya Janata Party,104371,56.13
+Delhi,6,Rithala,2025,2,Mohinder Goyal,Aam Aadmi Party,74755,40.21
+Delhi,6,Rithala,2025,3,Sushant Mishra,Indian National Congress,5258,2.83
+Delhi,6,Rithala,2025,4,Neyaz Khan,Bahujan Samaj Party,619,0.33
+Delhi,6,Rithala,2025,5,Ashok Jain,YBRP,213,0.11
+Delhi,6,Rithala,2025,6,Vidya Patti,Independent,167,0.09
+Delhi,6,Rithala,2025,7,Nishtha,Jai Maha Bharath Party,155,0.08
+Delhi,6,Rithala,2025,8,Vishal Gupta,Independent,117,0.06
+Delhi,6,Rithala,2025,9,Ayasha Khatoon,Peoples Party of India (Democratic),114,0.06
+Delhi,6,Rithala,2025,10,Ajay Kumar Singh,Independent,104,0.06
+Delhi,6,Rithala,2025,11,Jitander Singh,Asankhya Samaj Party,56,0.03
+Delhi,6,Rithala,2025,,None of the above (NOTA),,1235,
+Delhi,7,Bawana,2025,1,Ravinder Indraj Singh,Bharatiya Janata Party,119515,52.30
+Delhi,7,Bawana,2025,2,Jai Bhagwan Upkar,Aam Aadmi Party,88040,38.53
+Delhi,7,Bawana,2025,3,Surender Kumar,Indian National Congress,18713,8.19
+Delhi,7,Bawana,2025,4,Heera Lal,Bahujan Samaj Party,1557,0.68
+Delhi,7,Bawana,2025,5,Hari Kishan Mechanic,Independent,279,0.12
+Delhi,7,Bawana,2025,6,Dheeraj Kumar,Peoples Party of India (Democratic),216,0.09
+Delhi,7,Bawana,2025,7,Babita,Asankhya Samaj Party,190,0.08
+Delhi,7,Bawana,2025,,None of the above (NOTA),,1346,
+Delhi,8,Mundka,2025,1,Gajender Drall,Bharatiya Janata Party,89839,47.34
+Delhi,8,Mundka,2025,2,Jasbir Karala,Aam Aadmi Party,79289,41.78
+Delhi,8,Mundka,2025,3,Dharampal Lakra,Indian National Congress,10290,5.42
+Delhi,8,Mundka,2025,4,Rambir Shokeen,Independent,8655,4.56
+Delhi,8,Mundka,2025,5,Suman Lata Sehrawat,Bahujan Samaj Party,548,0.29
+Delhi,8,Mundka,2025,6,Sunita Shekhar Chawariya,Independent,408,0.22
+Delhi,8,Mundka,2025,7,Sunil Kumar,National Loktantrik Party,166,0.09
+Delhi,8,Mundka,2025,8,Rajni,Independent,129,0.07
+Delhi,8,Mundka,2025,9,Andeep Drall,Independent,115,0.06
+Delhi,8,Mundka,2025,10,Mahavir,All India Forward Bloc,94,0.05
+Delhi,8,Mundka,2025,11,Yogender Singh alias Yogi Mathur,Akhil Bharatiya Socialist Party,87,0.05
+Delhi,8,Mundka,2025,12,Santosh,Indian National Socialistic Action Forces,84,0.04
+Delhi,8,Mundka,2025,13,Sanjaya Kumar Yadav,Right to Recall Party,61,0.03
+Delhi,8,Mundka,2025,,None of the above (NOTA),,1088,
+Delhi,9,Kirari,2025,1,Anil Jha,Aam Aadmi Party,105780,52.61
+Delhi,9,Kirari,2025,2,Bajrang Shukla,Bharatiya Janata Party,83909,41.74
+Delhi,9,Kirari,2025,3,Rajesh Kumar Gupta,Indian National Congress,6864,3.41
+Delhi,9,Kirari,2025,4,Jugbir Singh,Bahujan Samaj Party,2128,1.06
+Delhi,9,Kirari,2025,5,Malik Neyaz Ahmad,Aazad Samaj Party (Kanshi Ram),885,0.44
+Delhi,9,Kirari,2025,6,Prakash Srivastav,Independent,588,0.29
+Delhi,9,Kirari,2025,7,Rakesh,Independent,473,0.24
+Delhi,9,Kirari,2025,8,Sudesh Sharma,Rashtriya Manav Party,212,0.11
+Delhi,9,Kirari,2025,9,Afsana Sarwar,Peace Party,208,0.10
+Delhi,9,Kirari,2025,,None of the above (NOTA),,1366,
+Delhi,10,Sultanpur Majra,2025,1,Mukesh Kumar Ahlawat,Aam Aadmi Party,58767,52.32
+Delhi,10,Sultanpur Majra,2025,2,Karam Singh Karma,Bharatiya Janata Party,41641,37.07
+Delhi,10,Sultanpur Majra,2025,3,Jai Kishan,Indian National Congress,8688,7.73
+Delhi,10,Sultanpur Majra,2025,4,Kulwant Rana,Bahujan Samaj Party,1885,1.68
+Delhi,10,Sultanpur Majra,2025,5,Jitender,Jai Maha Bharath Party,555,0.49
+Delhi,10,Sultanpur Majra,2025,6,Deepak Kumar,Independent,177,0.16
+Delhi,10,Sultanpur Majra,2025,7,Ramswaroop Samria,Independent,152,0.14
+Delhi,10,Sultanpur Majra,2025,8,Karan Singh,Swaraj Bhartiya Nyay Party,151,0.13
+Delhi,10,Sultanpur Majra,2025,9,Babu Lal,Bharatiya Sampuran Krantikari Party,91,0.08
+Delhi,10,Sultanpur Majra,2025,10,Preeti,YBRP,82,0.07
+Delhi,10,Sultanpur Majra,2025,11,Sangeeta,Rashtriya Lok Samta Party,72,0.06
+Delhi,10,Sultanpur Majra,2025,12,Laxmi,Republican Party of India (Athawale),70,0.06
+Delhi,10,Sultanpur Majra,2025,,None of the above (NOTA),,494,
+Delhi,11,Nangloi Jat,2025,1,Manoj Kumar Shokeen,Bharatiya Janata Party,75272,47.52
+Delhi,11,Nangloi Jat,2025,2,Raghuvinder Shokeen,Aam Aadmi Party,49021,30.95
+Delhi,11,Nangloi Jat,2025,3,Rohit Choudhary,Indian National Congress,32028,20.22
+Delhi,11,Nangloi Jat,2025,4,Mukesh Kumar,Bahujan Samaj Party,795,0.50
+Delhi,11,Nangloi Jat,2025,5,Yatender Sharma,Azad Adhikar Sena,390,0.25
+Delhi,11,Nangloi Jat,2025,6,Dilip Kumar Sharma,Independent,373,0.24
+Delhi,11,Nangloi Jat,2025,7,Ram Sajivan,Peoples Party of India (Democratic),205,0.13
+Delhi,11,Nangloi Jat,2025,8,Kanchan Sharma,Rashtriya Manav Party,162,0.10
+Delhi,11,Nangloi Jat,2025,9,Mahender Singh Rathor,Rashtriya Lok Samta Party,152,0.10
+Delhi,11,Nangloi Jat,2025,,None of the above (NOTA),,924,
+Delhi,12,Mangol Puri,2025,1,Raj Kumar Chauhan,Bharatiya Janata Party,62007,50.54
+Delhi,12,Mangol Puri,2025,2,Dharam Rakshak alias Rakesh Jatav,Aam Aadmi Party,55752,45.44
+Delhi,12,Mangol Puri,2025,3,Hanuman Sahay alias Hanuman Chauhan,Indian National Congress,3784,3.08
+Delhi,12,Mangol Puri,2025,4,Mukesh Kumar,Bahujan Samaj Party,724,0.59
+Delhi,12,Mangol Puri,2025,5,Jai Bhagwan,Independent,250,0.20
+Delhi,12,Mangol Puri,2025,6,Khilkhilakar,Bahujan Shoshit Samaj Sangharsh Samta Party,171,0.14
+Delhi,12,Mangol Puri,2025,,None of the above (NOTA),,762,
+Delhi,13,Rohini,2025,1,Vijender Gupta,Bharatiya Janata Party,70365,65.64
+Delhi,13,Rohini,2025,2,Pardeep Mittal,Aam Aadmi Party,32549,30.36
+Delhi,13,Rohini,2025,3,Sumesh Gupta,Indian National Congress,3765,3.51
+Delhi,13,Rohini,2025,4,Harshad Chadha,Bahujan Samaj Party,197,0.18
+Delhi,13,Rohini,2025,5,Abhishek,Jai Maha Bharath Party,118,0.11
+Delhi,13,Rohini,2025,6,Amit Saini,JNSMHP,92,0.09
+Delhi,13,Rohini,2025,7,Rajbir,Independent,62,0.06
+Delhi,13,Rohini,2025,8,Narender Singh Panwar,Independent,54,0.05
+Delhi,13,Rohini,2025,,None of the above (NOTA),,1031,
+Delhi,14,Shalimar Bagh,2025,1,Rekha Gupta,Bharatiya Janata Party,68200,60.36
+Delhi,14,Shalimar Bagh,2025,2,Bandana Kumari,Aam Aadmi Party,38605,34.17
+Delhi,14,Shalimar Bagh,2025,3,Parveen Kumar Jain,Indian National Congress,4892,4.33
+Delhi,14,Shalimar Bagh,2025,4,Shyam Kumar,Bahujan Samaj Party,411,0.36
+Delhi,14,Shalimar Bagh,2025,5,Saurabh Gupta,Independent,358,0.32
+Delhi,14,Shalimar Bagh,2025,6,Rina Devi,Independent,252,0.22
+Delhi,14,Shalimar Bagh,2025,7,Rajesh Kumar,Independent,143,0.13
+Delhi,14,Shalimar Bagh,2025,8,Mohd. Usman,Independent,98,0.09
+Delhi,14,Shalimar Bagh,2025,9,Ranjeet Verma,New India United Party,35,0.03
+Delhi,14,Shalimar Bagh,2025,,None of the above (NOTA),,770,
+Delhi,15,Shakur Basti,2025,1,Karnail Singh,Bharatiya Janata Party,56869,57.46
+Delhi,15,Shakur Basti,2025,2,Satyendar Jain,Aam Aadmi Party,35871,36.24
+Delhi,15,Shakur Basti,2025,3,Satish Kumar Luthra,Indian National Congress,5784,5.84
+Delhi,15,Shakur Basti,2025,4,Vijay Kumar,Bahujan Samaj Party,164,0.17
+Delhi,15,Shakur Basti,2025,5,Tamana,YBRP,115,0.12
+Delhi,15,Shakur Basti,2025,6,Rajesh Gupta,Bharat Lok Sewak Party,100,0.10
+Delhi,15,Shakur Basti,2025,7,Jugal Chawla,Independent,76,0.08
+Delhi,15,Shakur Basti,2025,,None of the above (NOTA),,673,
+Delhi,16,Tri Nagar,2025,1,Tilak Ram Gupta,Bharatiya Janata Party,59073,53.70
+Delhi,16,Tri Nagar,2025,2,Preeti Jitender Tomar,Aam Aadmi Party,43177,39.25
+Delhi,16,Tri Nagar,2025,3,Satender Sharma,Indian National Congress,6897,6.27
+Delhi,16,Tri Nagar,2025,4,Pawan Garg,Bahujan Samaj Party,566,0.51
+Delhi,16,Tri Nagar,2025,5,Subhash,Asankhya Samaj Party,181,0.16
+Delhi,16,Tri Nagar,2025,6,Surendra Singh Basoya,Peoples Party of India (Democratic),115,0.10
+Delhi,16,Tri Nagar,2025,,None of the above (NOTA),,688,
+Delhi,17,Wazirpur,2025,1,Poonam Sharma,Bharatiya Janata Party,54721,51.56
+Delhi,17,Wazirpur,2025,2,Rajesh Gupta,Aam Aadmi Party,43296,40.79
+Delhi,17,Wazirpur,2025,3,Ragini Nayak,Indian National Congress,6348,5.98
+Delhi,17,Wazirpur,2025,4,Hira Lal,Bahujan Samaj Party,1047,0.99
+Delhi,17,Wazirpur,2025,5,Aakash Goel,Independent,234,0.22
+Delhi,17,Wazirpur,2025,6,Devender Kumar,Communist Party of India,190,0.18
+Delhi,17,Wazirpur,2025,7,Mukesh Jain,Independent,173,0.16
+Delhi,17,Wazirpur,2025,8,Mahesh Bansal,Right to Recall Party,64,0.06
+Delhi,17,Wazirpur,2025,9,Sheela Devi,GEP,63,0.06
+Delhi,17,Wazirpur,2025,,None of the above (NOTA),,652,
+Delhi,18,Model Town,2025,1,Ashok Goel,Bharatiya Janata Party,52108,54.49
+Delhi,18,Model Town,2025,2,Akhilesh Pati Tripathi,Aam Aadmi Party,38693,40.46
+Delhi,18,Model Town,2025,3,Kanwar Karan Singh,Indian National Congress,3908,4.09
+Delhi,18,Model Town,2025,4,Chunni Lal,Bahujan Samaj Party,372,0.39
+Delhi,18,Model Town,2025,5,Roman Rashid,Independent,224,0.23
+Delhi,18,Model Town,2025,6,Chander Pal,Independent,119,0.12
+Delhi,18,Model Town,2025,7,Vivek Giri,Aapki Apni Party (Peoples),118,0.12
+Delhi,18,Model Town,2025,8,Pankaj Kumar,Rashtravadi Janata Party,58,0.06
+Delhi,18,Model Town,2025,9,Awdhesh Kumar Jha,Right to Recall Party,33,0.03
+Delhi,18,Model Town,2025,,None of the above (NOTA),,685,
+Delhi,19,Sadar Bazar,2025,1,Som Dutt,Aam Aadmi Party,56177,47.68
+Delhi,19,Sadar Bazar,2025,2,Manoj Kumar Jindal,Bharatiya Janata Party,49870,42.33
+Delhi,19,Sadar Bazar,2025,3,Anil Bhardwaj,Indian National Congress,10057,8.54
+Delhi,19,Sadar Bazar,2025,4,Shail Kumari,Bahujan Samaj Party,709,0.60
+Delhi,19,Sadar Bazar,2025,5,Meenakshi Kumari,Bharatiya Liberal Party,247,0.21
+Delhi,19,Sadar Bazar,2025,6,Madhu Bala,Jai Maha Bharath Party,213,0.18
+Delhi,19,Sadar Bazar,2025,7,Asha Rani,Socialist Unity Centre of India (COMMUNIST),184,0.16
+Delhi,19,Sadar Bazar,2025,8,Anita Bansal,Asankhya Samaj Party,123,0.10
+Delhi,19,Sadar Bazar,2025,9,Ca Soharsh Gulgulia Jain,JTSP,100,0.08
+Delhi,19,Sadar Bazar,2025,10,Laxmi Thakur Singhal,ABHNVBHRTP,84,0.07
+Delhi,19,Sadar Bazar,2025,11,Umesh Rathor,Atulya Bharat Party,50,0.04
+Delhi,19,Sadar Bazar,2025,,None of the above (NOTA),,586,
+Delhi,20,Chandni Chowk,2025,1,Punardeep Singh Sawhney (Sabby),Aam Aadmi Party,38993,54.98
+Delhi,20,Chandni Chowk,2025,2,Satish Jain,Bharatiya Janata Party,22421,31.61
+Delhi,20,Chandni Chowk,2025,3,Mudit Agarwal,Indian National Congress,9065,12.78
+Delhi,20,Chandni Chowk,2025,4,Kali Charan,Bahujan Samaj Party,246,0.35
+Delhi,20,Chandni Chowk,2025,5,Khalid Ur Rehman,Nationalist Congress Party,81,0.11
+Delhi,20,Chandni Chowk,2025,6,Rahul Tiwari,Right to Recall Party,69,0.10
+Delhi,20,Chandni Chowk,2025,7,Mohammad Mursaleen,Indian National Socialistic Action Forces,45,0.06
+Delhi,20,Chandni Chowk,2025,,None of the above (NOTA),,253,
+Delhi,21,Matia Mahal,2025,1,Aaley Mohammed Iqbal,Aam Aadmi Party,58120,68.98
+Delhi,21,Matia Mahal,2025,2,Deepti Indora,Bharatiya Janata Party,15396,18.27
+Delhi,21,Matia Mahal,2025,3,Asim Ahmed Khan,Indian National Congress,10295,12.22
+Delhi,21,Matia Mahal,2025,4,Tej Ram,Bahujan Samaj Party,130,0.15
+Delhi,21,Matia Mahal,2025,5,Amar Nath,Independent,93,0.11
+Delhi,21,Matia Mahal,2025,6,Mohammad Ahmed Saifi,Independent,60,0.07
+Delhi,21,Matia Mahal,2025,7,Mohd Javed,Nationalist Congress Party,56,0.07
+Delhi,21,Matia Mahal,2025,8,Bhagwan Dass,Independent,35,0.04
+Delhi,21,Matia Mahal,2025,9,Firdous Ahmad,Independent,31,0.04
+Delhi,21,Matia Mahal,2025,10,Moazam Khan,Independent,31,0.04
+Delhi,21,Matia Mahal,2025,11,Zainuddin,Independent,11,0.01
+Delhi,21,Matia Mahal,2025,,None of the above (NOTA),,217,
+Delhi,22,Ballimaran,2025,1,Imran Hussain,Aam Aadmi Party,57004,58.18
+Delhi,22,Ballimaran,2025,2,Kamal Bagri,Bharatiya Janata Party,27181,27.74
+Delhi,22,Ballimaran,2025,3,Haroon Yusuf,Indian National Congress,13059,13.33
+Delhi,22,Ballimaran,2025,4,Abrar,Aam Aadmi Parivartan Party,224,0.23
+Delhi,22,Ballimaran,2025,5,Sonu,Bahujan Samaj Party,190,0.19
+Delhi,22,Ballimaran,2025,6,Babu Lal,Independent,131,0.13
+Delhi,22,Ballimaran,2025,7,Hansa,Independent,77,0.08
+Delhi,22,Ballimaran,2025,8,Mohd. Shadab,Independent,72,0.07
+Delhi,22,Ballimaran,2025,9,Md Haroon,Nationalist Congress Party,38,0.04
+Delhi,22,Ballimaran,2025,,None of the above (NOTA),,301,
+Delhi,23,Karol Bagh,2025,1,Vishesh Ravi,Aam Aadmi Party,52297,51.15
+Delhi,23,Karol Bagh,2025,2,Dushyant Gautam,Bharatiya Janata Party,44867,43.88
+Delhi,23,Karol Bagh,2025,3,Rahul Kumar,Indian National Congress,4252,4.16
+Delhi,23,Karol Bagh,2025,4,Ranjeet,Bahujan Samaj Party,626,0.61
+Delhi,23,Karol Bagh,2025,5,Shiv Kumar,Rashtriya Aikta Manch,116,0.11
+Delhi,23,Karol Bagh,2025,6,Deepak Kumar,Independent,88,0.09
+Delhi,23,Karol Bagh,2025,,None of the above (NOTA),,548,
+Delhi,24,Patel Nagar,2025,1,Pravesh Ratn,Aam Aadmi Party,57512,49.33
+Delhi,24,Patel Nagar,2025,2,Raaj Kumar Anand,Bharatiya Janata Party,53463,45.85
+Delhi,24,Patel Nagar,2025,3,Krishna Tirath,Indian National Congress,4654,3.99
+Delhi,24,Patel Nagar,2025,4,Ram Avtar,Bahujan Samaj Party,714,0.61
+Delhi,24,Patel Nagar,2025,5,Ashok Kumar,Aazad Samaj Party (Kanshi Ram),255,0.22
+Delhi,24,Patel Nagar,2025,,None of the above (NOTA),,772,
+Delhi,25,Moti Nagar,2025,1,Harish Khurana,Bharatiya Janata Party,57565,52.97
+Delhi,25,Moti Nagar,2025,2,Shivcharan Goel,Aam Aadmi Party,45908,42.24
+Delhi,25,Moti Nagar,2025,3,Rajender Singh,Indian National Congress,3334,3.07
+Delhi,25,Moti Nagar,2025,4,Avinash Gupta,Bahujan Samaj Party,851,0.78
+Delhi,25,Moti Nagar,2025,5,Sadre Alam,Independent,416,0.38
+Delhi,25,Moti Nagar,2025,6,Gauri Shankar,Independent,170,0.16
+Delhi,25,Moti Nagar,2025,7,Gourav Bothra,Right to Recall Party,124,0.11
+Delhi,25,Moti Nagar,2025,8,Harish,Independent,76,0.07
+Delhi,25,Moti Nagar,2025,9,Vishal Sahni,Voters Party International,70,0.06
+Delhi,25,Moti Nagar,2025,10,Vijay Kumar Sharma,Rashtriya Manav Party,63,0.06
+Delhi,25,Moti Nagar,2025,11,Sanaullah,Nationalist Congress Party,60,0.06
+Delhi,25,Moti Nagar,2025,12,Mahesh Dubey,Bharatiya Liberal Party,35,0.03
+Delhi,25,Moti Nagar,2025,,None of the above (NOTA),,689,
+Delhi,26,Madipur,2025,1,Kailash Gangwal,Bharatiya Janata Party,52019,46.40
+Delhi,26,Madipur,2025,2,Rakhi Birla,Aam Aadmi Party,41120,36.68
+Delhi,26,Madipur,2025,3,J. P. Panwar,Indian National Congress,17958,16.02
+Delhi,26,Madipur,2025,4,Roop Singh Ahirwar,Bahujan Samaj Party,321,0.29
+Delhi,26,Madipur,2025,5,Dharamveer,Independent,206,0.18
+Delhi,26,Madipur,2025,6,Randhir Singh Tandi,Jai Maha Bharath Party,204,0.18
+Delhi,26,Madipur,2025,7,Ravi,Independent,113,0.10
+Delhi,26,Madipur,2025,8,Rohit Kashyap,Hamara Sahi Vikalp Party,105,0.09
+Delhi,26,Madipur,2025,9,Randhir Kumar,Asankhya Samaj Party,66,0.06
+Delhi,26,Madipur,2025,,None of the above (NOTA),,778,
+Delhi,27,Rajouri Garden,2025,1,Manjinder Singh Sirsa,Bharatiya Janata Party,64132,56.24
+Delhi,27,Rajouri Garden,2025,2,A Dhanwati Chandela A,Aam Aadmi Party,45942,40.29
+Delhi,27,Rajouri Garden,2025,3,Dharam Pal Chandela,Indian National Congress,3198,2.80
+Delhi,27,Rajouri Garden,2025,4,Shashi Pabha,Bahujan Samaj Party,288,0.25
+Delhi,27,Rajouri Garden,2025,5,Karan Talwar,Aam Aadmi Parivartan Party,225,0.20
+Delhi,27,Rajouri Garden,2025,6,Jaya Raman,Sanjhi Virasat Party,89,0.08
+Delhi,27,Rajouri Garden,2025,7,Vishal Sangwan,Right to Recall Party,84,0.07
+Delhi,27,Rajouri Garden,2025,8,Kamla Devi,Aapki Apni Party (Peoples),65,0.06
+Delhi,27,Rajouri Garden,2025,,None of the above (NOTA),,783,
+Delhi,28,Hari Nagar,2025,1,Shyam Sharma,Bharatiya Janata Party,50179,49.04
+Delhi,28,Hari Nagar,2025,2,Surinder Kumar Setia,Aam Aadmi Party,43547,42.56
+Delhi,28,Hari Nagar,2025,3,Prem Ballabh,Indian National Congress,4252,4.16
+Delhi,28,Hari Nagar,2025,4,Raj Kumari Dhillon,Independent,3398,3.32
+Delhi,28,Hari Nagar,2025,5,Bindu Kumar,Bahujan Samaj Party,569,0.56
+Delhi,28,Hari Nagar,2025,6,Mayank Mehta,Independent,98,0.10
+Delhi,28,Hari Nagar,2025,7,Sabir Khan,Independent,91,0.09
+Delhi,28,Hari Nagar,2025,8,Mohan Lal Bhardwaj,Bharatheeya Jawan Kisan Party,83,0.08
+Delhi,28,Hari Nagar,2025,9,Preetam Chand,Rashtriya Janshakti Party (Secular),81,0.08
+Delhi,28,Hari Nagar,2025,10,Ashok Kumar,Independent,29,0.03
+Delhi,28,Hari Nagar,2025,,None of the above (NOTA),,713,
+Delhi,29,Tilak Nagar,2025,1,Jarnail Singh,Aam Aadmi Party,52134,54.37
+Delhi,29,Tilak Nagar,2025,2,Shveta Saini,Bharatiya Janata Party,40478,42.21
+Delhi,29,Tilak Nagar,2025,3,Parvinder Singh alias P S Bawa,Indian National Congress,2747,2.86
+Delhi,29,Tilak Nagar,2025,4,Ashok Kumar Gautam,Bahujan Samaj Party,301,0.31
+Delhi,29,Tilak Nagar,2025,5,Shweta,Independent,145,0.15
+Delhi,29,Tilak Nagar,2025,6,Rajiv Kumar Babbar,Independent,91,0.09
+Delhi,29,Tilak Nagar,2025,,None of the above (NOTA),,607,
+Delhi,30,Janakpuri,2025,1,Ashish Sood,Bharatiya Janata Party,68986,55.58
+Delhi,30,Janakpuri,2025,2,Parveen Kumar,Aam Aadmi Party,50220,40.46
+Delhi,30,Janakpuri,2025,3,Harbani Kaur,Indian National Congress,3345,2.69
+Delhi,30,Janakpuri,2025,4,Ravi Partap Rao,Bahujan Samaj Party,461,0.37
+Delhi,30,Janakpuri,2025,5,Praveen Kumar,Independent,210,0.17
+Delhi,30,Janakpuri,2025,6,Praveen Kumar,Independent,193,0.16
+Delhi,30,Janakpuri,2025,7,Altaf Ahmad,Independent,183,0.15
+Delhi,30,Janakpuri,2025,8,Mohd Ojer,Azad Adhikar Sena,91,0.07
+Delhi,30,Janakpuri,2025,9,Md Naveen,Nationalist Congress Party,80,0.06
+Delhi,30,Janakpuri,2025,10,Chaman Lal Verma,Aam Janshakti Party,70,0.06
+Delhi,30,Janakpuri,2025,11,Dharam Veer,Suheldev Bharatiya Samaj Party,61,0.05
+Delhi,30,Janakpuri,2025,12,Tarun Kumar Sharma,Independent,60,0.05
+Delhi,30,Janakpuri,2025,13,Ashish Sood,Independent,57,0.05
+Delhi,30,Janakpuri,2025,14,Kashmir Chand,Buland Bharat Party,48,0.04
+Delhi,30,Janakpuri,2025,15,Nizamuddin Khan,Adarshwaadi Congress Party,43,0.03
+Delhi,30,Janakpuri,2025,16,Raj Kumar,All India National Raksha Sena,20,0.02
+Delhi,30,Janakpuri,2025,,None of the above (NOTA),,691,
+Delhi,31,Vikaspuri,2025,1,Pankaj Kumar Singh,Bharatiya Janata Party,135564,49.81
+Delhi,31,Vikaspuri,2025,2,Mahinder Yadav,Aam Aadmi Party,122688,45.07
+Delhi,31,Vikaspuri,2025,3,Jitender Solanki,Indian National Congress,8465,3.11
+Delhi,31,Vikaspuri,2025,4,Krishna Thakur,Bahujan Samaj Party,2642,0.97
+Delhi,31,Vikaspuri,2025,5,Shejo Varghese,Communist Party of India,687,0.25
+Delhi,31,Vikaspuri,2025,6,Umesh Chauhan,Aazad Samaj Party (Kanshi Ram),443,0.16
+Delhi,31,Vikaspuri,2025,7,Sharda Dixit,Socialist Unity Centre of India (COMMUNIST),420,0.15
+Delhi,31,Vikaspuri,2025,8,Hira Lal Sah,Independent,391,0.14
+Delhi,31,Vikaspuri,2025,9,Lala Ram,Bhartiya Panchsheel Party,297,0.11
+Delhi,31,Vikaspuri,2025,10,Aman Saini,Independent,286,0.11
+Delhi,31,Vikaspuri,2025,11,Ranjeet Kumar,Rashtriya Manav Party,139,0.05
+Delhi,31,Vikaspuri,2025,12,Prem Pal Singh,Rashtriya Janshakti Party (Secular),97,0.04
+Delhi,31,Vikaspuri,2025,13,Raju Richariya,Rashtriya Rashtrawadi Party,69,0.03
+Delhi,31,Vikaspuri,2025,,None of the above (NOTA),,1460,
+Delhi,32,Uttam Nagar,2025,1,Pawan Sharma,Bharatiya Janata Party,103613,53.17
+Delhi,32,Uttam Nagar,2025,2,Posh Balyan,Aam Aadmi Party,73873,37.91
+Delhi,32,Uttam Nagar,2025,3,Mukesh Sharma,Indian National Congress,15565,7.99
+Delhi,32,Uttam Nagar,2025,4,Mani Ram,Bahujan Samaj Party,991,0.51
+Delhi,32,Uttam Nagar,2025,5,Dinesh Kumar Sah,Independent,206,0.11
+Delhi,32,Uttam Nagar,2025,6,Journalist Ramesh Kumar Jain alias Nirbhik,Independent,196,0.10
+Delhi,32,Uttam Nagar,2025,7,Dushyant Thakur,YBRP,185,0.09
+Delhi,32,Uttam Nagar,2025,8,Shyam Babu,Gareeb Aadmi Party,168,0.09
+Delhi,32,Uttam Nagar,2025,9,Rajiv Bhrigukumar,RASLJP,79,0.04
+Delhi,32,Uttam Nagar,2025,,None of the above (NOTA),,1217,
+Delhi,33,Dwarka,2025,1,Parduymn Singh Rajput,Bharatiya Janata Party,69137,49.82
+Delhi,33,Dwarka,2025,2,Vinay Mishra,Aam Aadmi Party,61308,44.18
+Delhi,33,Dwarka,2025,3,Adarsh Shastri,Indian National Congress,6773,4.88
+Delhi,33,Dwarka,2025,4,Pardeep Kumar,Bahujan Samaj Party,545,0.39
+Delhi,33,Dwarka,2025,5,Rameshwar Mahto,Rashtriya Manav Party,223,0.16
+Delhi,33,Dwarka,2025,6,Ashok Jindal,Independent,172,0.12
+Delhi,33,Dwarka,2025,7,Aravendra Kumar,Suheldev Bharatiya Samaj Party,131,0.09
+Delhi,33,Dwarka,2025,8,Rajneesh Kumar Jha,National Youth Party,130,0.09
+Delhi,33,Dwarka,2025,9,Gautam Singh Bihari,Independent,104,0.07
+Delhi,33,Dwarka,2025,10,Mehar Charan,Samaj Vikas Kranti Party,76,0.05
+Delhi,33,Dwarka,2025,11,Ravi Rathore,Republican Sena,74,0.05
+Delhi,33,Dwarka,2025,12,G. Thulaseedharan,PpGP,58,0.04
+Delhi,33,Dwarka,2025,13,Yogesh Swami,Right to Recall Party,44,0.03
+Delhi,33,Dwarka,2025,,None of the above (NOTA),,729,
+Delhi,34,Matiala,2025,1,Sandeep Sehrawat,Bharatiya Janata Party,146295,52.84
+Delhi,34,Matiala,2025,2,Sumesh Shokeen,Aam Aadmi Party,117572,42.46
+Delhi,34,Matiala,2025,3,Raghvinder Singh,Indian National Congress,9685,3.50
+Delhi,34,Matiala,2025,4,Kamlesh Kumar,Bahujan Samaj Party,1134,0.41
+Delhi,34,Matiala,2025,5,Yogesh Kumar,Independent,569,0.21
+Delhi,34,Matiala,2025,6,Punam Pandey,Independent,501,0.18
+Delhi,34,Matiala,2025,7,Arvind Kumar Pandey,Rashtriya Janshakti Party (Secular),345,0.12
+Delhi,34,Matiala,2025,8,Rajni Sharma,Independent,174,0.06
+Delhi,34,Matiala,2025,9,Prabhat Kumar,OBCP,162,0.06
+Delhi,34,Matiala,2025,10,Vinod Kumar Chauhan,Suheldev Bharatiya Samaj Party,157,0.06
+Delhi,34,Matiala,2025,11,Yogesh Kumar Sharma,Right to Recall Party,121,0.04
+Delhi,34,Matiala,2025,12,Mohinder Singh,Rashtriya Rashtrawadi Party,88,0.03
+Delhi,34,Matiala,2025,13,Niraj Kumar,National Youth Party,73,0.03
+Delhi,34,Matiala,2025,,None of the above (NOTA),,2018,
+Delhi,35,Najafgarh,2025,1,Neelam Pahalwan,Bharatiya Janata Party,101708,56.82
+Delhi,35,Najafgarh,2025,2,Tarun Kumar,Aam Aadmi Party,72699,40.62
+Delhi,35,Najafgarh,2025,3,Sushma Devi Yadav,Indian National Congress,2902,1.62
+Delhi,35,Najafgarh,2025,4,Rohit,Bahujan Samaj Party,903,0.50
+Delhi,35,Najafgarh,2025,5,Mange Ram Sangwan,Independent,225,0.13
+Delhi,35,Najafgarh,2025,6,Jalandhar Pandit,"Proutist Bloc, India",214,0.12
+Delhi,35,Najafgarh,2025,7,Manoj Kumar,Independent,173,0.10
+Delhi,35,Najafgarh,2025,8,Bharat Singh,Peoples Party of India (Democratic),93,0.05
+Delhi,35,Najafgarh,2025,9,Rahul Kumar,Right to Recall Party,71,0.04
+Delhi,35,Najafgarh,2025,,None of the above (NOTA),,1346,
+Delhi,36,Bijwasan,2025,1,Kailash Gahlot,Bharatiya Janata Party,64951,50.06
+Delhi,36,Bijwasan,2025,2,Surender Bhardwaj,Aam Aadmi Party,53675,41.37
+Delhi,36,Bijwasan,2025,3,Col Devinder Kumar Sehrawat,Indian National Congress,9409,7.25
+Delhi,36,Bijwasan,2025,4,Kamal Singh,Bahujan Samaj Party,702,0.54
+Delhi,36,Bijwasan,2025,5,Monis Kureshi,Independent,225,0.17
+Delhi,36,Bijwasan,2025,6,Nishant Sehrawat,Independent,193,0.15
+Delhi,36,Bijwasan,2025,7,Punam Pandey,Rashtravadi Loktantrik Party (India),153,0.12
+Delhi,36,Bijwasan,2025,8,Amrina,Independent,113,0.09
+Delhi,36,Bijwasan,2025,9,Narender Singh,Republican Sena,96,0.07
+Delhi,36,Bijwasan,2025,10,Som Dutt Sharma,Independent,92,0.07
+Delhi,36,Bijwasan,2025,11,Naveen Kumar,Hamara Sahi Vikalp Party,91,0.07
+Delhi,36,Bijwasan,2025,12,Lalita Trivedi,Bhartiya Krishak Dal,48,0.04
+Delhi,36,Bijwasan,2025,,None of the above (NOTA),,756,
+Delhi,37,Palam,2025,1,Kuldeep Solanki,Bharatiya Janata Party,82046,50.80
+Delhi,37,Palam,2025,2,Joginder Solanki,Aam Aadmi Party,73094,45.26
+Delhi,37,Palam,2025,3,Mange Ram,Indian National Congress,4697,2.91
+Delhi,37,Palam,2025,4,Geeta,Bahujan Samaj Party,810,0.50
+Delhi,37,Palam,2025,5,Dilip Kumar,Communist Party of India,326,0.20
+Delhi,37,Palam,2025,6,Prashant Chauhan,Independent,302,0.19
+Delhi,37,Palam,2025,7,Manu Gautam,Peoples Party of India (Democratic),221,0.14
+Delhi,37,Palam,2025,,None of the above (NOTA),,1119,
+Delhi,38,Delhi Cantt,2025,1,Virender Singh Kadian,Aam Aadmi Party,22191,47.09
+Delhi,38,Delhi Cantt,2025,2,Bhuvan Tanwar,Bharatiya Janata Party,20162,42.78
+Delhi,38,Delhi Cantt,2025,3,Pradeep Kumar Upmanyu,Indian National Congress,4252,9.02
+Delhi,38,Delhi Cantt,2025,4,Namit Kumar Gautam,Bahujan Samaj Party,232,0.49
+Delhi,38,Delhi Cantt,2025,5,Ashok Agyani,Independent,149,0.32
+Delhi,38,Delhi Cantt,2025,6,Surender Kumar,Peoples Party of India (Democratic),72,0.15
+Delhi,38,Delhi Cantt,2025,7,Sachin,Bharatiya Sampuran Krantikari Party,70,0.15
+Delhi,38,Delhi Cantt,2025,,None of the above (NOTA),,330,
+Delhi,39,Rajinder Nagar,2025,1,Umang Bajaj,Bharatiya Janata Party,46671,48.29
+Delhi,39,Rajinder Nagar,2025,2,Durgesh Pathak,Aam Aadmi Party,45440,47.02
+Delhi,39,Rajinder Nagar,2025,3,Vineet Yadav,Indian National Congress,4015,4.15
+Delhi,39,Rajinder Nagar,2025,4,Praveen Kumar Bharti,Aazad Samaj Party (Kanshi Ram),155,0.16
+Delhi,39,Rajinder Nagar,2025,5,Shiv Prasad Verma,Bahujan Samaj Party,150,0.16
+Delhi,39,Rajinder Nagar,2025,6,Umang,Independent,144,0.15
+Delhi,39,Rajinder Nagar,2025,7,Pankaj Jagya,Republican Party of India (Athawale),65,0.07
+Delhi,39,Rajinder Nagar,2025,,None of the above (NOTA),,571,
+Delhi,40,New Delhi,2025,1,Parvesh Sahib Singh,Bharatiya Janata Party,30088,49.07
+Delhi,40,New Delhi,2025,2,Arvind Kejriwal,Aam Aadmi Party,25999,42.40
+Delhi,40,New Delhi,2025,3,Sandeep Dikshit,Indian National Congress,4568,7.45
+Delhi,40,New Delhi,2025,4,Virender,Bahujan Samaj Party,142,0.23
+Delhi,40,New Delhi,2025,5,Dr. Munish Kumar Raizada,Bharatiya Liberal Party,76,0.12
+Delhi,40,New Delhi,2025,6,Anuradha Rana,Independent,72,0.12
+Delhi,40,New Delhi,2025,7,Anita,Independent,55,0.09
+Delhi,40,New Delhi,2025,8,Santosh Rai,ABHNVBHRTP,53,0.09
+Delhi,40,New Delhi,2025,9,Duggirala Nageswara Rao,Jatiya Jana Sena Party,39,0.06
+Delhi,40,New Delhi,2025,10,Naresh Kumar,Aapki Apni Party (Peoples),37,0.06
+Delhi,40,New Delhi,2025,11,Dr. Abhilasha,Independent,31,0.05
+Delhi,40,New Delhi,2025,12,Santosh Kumar,Right to Recall Party,30,0.05
+Delhi,40,New Delhi,2025,13,Jagdeesh Prasad,SAMBHP,22,0.04
+Delhi,40,New Delhi,2025,14,Arun Kumar Sharma,Delhi Janta Party,21,0.03
+Delhi,40,New Delhi,2025,15,Sanjay Rawat,Independent,17,0.03
+Delhi,40,New Delhi,2025,16,Ravinder Singh Rawat,Haryana Jansena Party,15,0.02
+Delhi,40,New Delhi,2025,17,Bhawana,Independent,11,0.02
+Delhi,40,New Delhi,2025,18,Haider Ali,Independent,9,0.01
+Delhi,40,New Delhi,2025,19,Pankaj Sharma,Independent,9,0.01
+Delhi,40,New Delhi,2025,20,Sangha Nand Bauddh,Bhim Sena,8,0.01
+Delhi,40,New Delhi,2025,21,Mukesh Jain,Rashtrawadi Janlok Party (Satya),8,0.01
+Delhi,40,New Delhi,2025,22,Nitya Nand Singh,Rashtriya Manav Party,8,0.01
+Delhi,40,New Delhi,2025,23,Ishwar Chand,Bharatrashtra Democratic Party,4,0.01
+Delhi,40,New Delhi,2025,,None of the above (NOTA),,314,
+Delhi,41,Jangpura,2025,1,Tarvinder Singh Marwah,Bharatiya Janata Party,38859,45.68
+Delhi,41,Jangpura,2025,2,Manish Sisodia,Aam Aadmi Party,38184,44.89
+Delhi,41,Jangpura,2025,3,Farhad Suri,Indian National Congress,7350,8.64
+Delhi,41,Jangpura,2025,4,Ashok Bambani,Independent,171,0.20
+Delhi,41,Jangpura,2025,5,Ravindra Singh Raviyodaya,Bahujan Samaj Party,155,0.18
+Delhi,41,Jangpura,2025,6,Bijender,Haryana Jansena Party,119,0.14
+Delhi,41,Jangpura,2025,7,Sunil Kumar Kukreja,Independent,80,0.09
+Delhi,41,Jangpura,2025,8,Rakesh Sagar,Blue India Party,78,0.09
+Delhi,41,Jangpura,2025,9,Anil Kumar,Bhartiya Rashtrawadi Party,74,0.09
+Delhi,41,Jangpura,2025,,None of the above (NOTA),,441,
+Delhi,42,Kasturba Nagar,2025,1,Neeraj Basoya,Bharatiya Janata Party,38067,45.31
+Delhi,42,Kasturba Nagar,2025,2,Abhishek Dutt,Indian National Congress,27019,32.16
+Delhi,42,Kasturba Nagar,2025,3,Ramesh Pahelwan,Aam Aadmi Party,18617,22.16
+Delhi,42,Kasturba Nagar,2025,4,Parteek Gupta,Independent,158,0.19
+Delhi,42,Kasturba Nagar,2025,5,Mahesh Kumar,Bahujan Samaj Party,150,0.18
+Delhi,42,Kasturba Nagar,2025,,None of the above (NOTA),,472,
+Delhi,43,Malviya Nagar,2025,1,Satish Upadhyay,Bharatiya Janata Party,39564,46.82
+Delhi,43,Malviya Nagar,2025,2,Somnath Bharti,Aam Aadmi Party,37433,44.30
+Delhi,43,Malviya Nagar,2025,3,Jitender Kumar Kochar,Indian National Congress,6770,8.01
+Delhi,43,Malviya Nagar,2025,4,Charanjeet Kaur,Bahujan Samaj Party,238,0.28
+Delhi,43,Malviya Nagar,2025,5,Meghnad S.,Independent,192,0.23
+Delhi,43,Malviya Nagar,2025,6,Dr. Bhupendra Chaurasiya,YBRP,162,0.19
+Delhi,43,Malviya Nagar,2025,7,Bhavish Dhankar,Bhartiya Rashtriya Jansatta,144,0.17
+Delhi,43,Malviya Nagar,2025,,None of the above (NOTA),,532,
+Delhi,44,R. K. Puram,2025,1,Anil Kumar Sharma,Bharatiya Janata Party,43260,56.96
+Delhi,44,R. K. Puram,2025,2,Pramila Tokas,Aam Aadmi Party,28807,37.93
+Delhi,44,R. K. Puram,2025,3,Vishesh Kumar,Indian National Congress,3079,4.05
+Delhi,44,R. K. Puram,2025,4,Sunil Kain,Bahujan Samaj Party,202,0.27
+Delhi,44,R. K. Puram,2025,5,Ramesh Advocate,Independent,100,0.13
+Delhi,44,R. K. Puram,2025,6,Neeraj Chourasiya,YBRP,99,0.13
+Delhi,44,R. K. Puram,2025,7,Permila,Independent,88,0.12
+Delhi,44,R. K. Puram,2025,8,Lokesh Kumar Masterji,Rashtriya Rashtrawadi Party,76,0.10
+Delhi,44,R. K. Puram,2025,9,Rai Singh,Independent,76,0.10
+Delhi,44,R. K. Puram,2025,10,Kuldeep Singh Ahlawat,Independent,55,0.07
+Delhi,44,R. K. Puram,2025,11,Vijay Kumar,Peoples Party of India (Democratic),52,0.07
+Delhi,44,R. K. Puram,2025,12,Saravanan,Rashtriya Manav Party,35,0.05
+Delhi,44,R. K. Puram,2025,13,Abha Jha,Bhartiya Mahasangh Party,25,0.03
+Delhi,44,R. K. Puram,2025,,None of the above (NOTA),,549,
+Delhi,45,Mehrauli,2025,1,Gajender Singh Yadav,Bharatiya Janata Party,48349,41.97
+Delhi,45,Mehrauli,2025,2,Mahender Chaudhary,Aam Aadmi Party,46567,40.43
+Delhi,45,Mehrauli,2025,3,Balyogi Baba Balaknath,Independent,9731,8.45
+Delhi,45,Mehrauli,2025,4,Pushpa Singh,Indian National Congress,9338,8.11
+Delhi,45,Mehrauli,2025,5,Yogeshwar Singh Bisht,Bahujan Samaj Party,778,0.68
+Delhi,45,Mehrauli,2025,6,Mahavir Singh,MTRBHMSWP,181,0.16
+Delhi,45,Mehrauli,2025,7,Sharda Singh,Right to Recall Party,140,0.12
+Delhi,45,Mehrauli,2025,8,Vijay Lal Tamta,Peoples Party of India (Democratic),104,0.09
+Delhi,45,Mehrauli,2025,,None of the above (NOTA),,846,
+Delhi,46,Chhatarpur,2025,1,Kartar Singh Tanwar,Bharatiya Janata Party,80469,49.24
+Delhi,46,Chhatarpur,2025,2,Brahm Singh Tanwar,Aam Aadmi Party,74230,45.42
+Delhi,46,Chhatarpur,2025,3,Rajender Singh Tanwar,Indian National Congress,6601,4.04
+Delhi,46,Chhatarpur,2025,4,Brij Lal,Bahujan Samaj Party,750,0.46
+Delhi,46,Chhatarpur,2025,5,Dinesh Tanwar,Aapki Apni Party (Peoples),293,0.18
+Delhi,46,Chhatarpur,2025,6,Dharmender,Independent,269,0.16
+Delhi,46,Chhatarpur,2025,7,Sanjay Negi,Independent,221,0.14
+Delhi,46,Chhatarpur,2025,8,Islam Ali,Aazad Samaj Party (Kanshi Ram),181,0.11
+Delhi,46,Chhatarpur,2025,9,Narender,Nationalist Congress Party,173,0.11
+Delhi,46,Chhatarpur,2025,10,Daya Ram Gurjar,Independent,167,0.10
+Delhi,46,Chhatarpur,2025,11,Richa Kumari,Republican Sena,77,0.05
+Delhi,46,Chhatarpur,2025,,None of the above (NOTA),,868,
+Delhi,47,Deoli,2025,1,Prem Chauhan,Aam Aadmi Party,86889,55.84
+Delhi,47,Deoli,2025,2,Deepak Tanwar,Lok Janshakti Party (Ram Vilas),50209,32.27
+Delhi,47,Deoli,2025,3,Rajesh Chauhan,Indian National Congress,12211,7.85
+Delhi,47,Deoli,2025,4,Asmita,Bahujan Samaj Party,2581,1.66
+Delhi,47,Deoli,2025,5,Raja Ram,Bhartiya Rashtrawadi Party,2229,1.43
+Delhi,47,Deoli,2025,6,Bachan Ram,MTRBHMSWP,947,0.61
+Delhi,47,Deoli,2025,7,Devika,RASLJP,538,0.35
+Delhi,47,Deoli,2025,,None of the above (NOTA),,2130,
+Delhi,48,Ambedkar Nagar,2025,1,Dr. Ajay Dutt,Aam Aadmi Party,46285,47.87
+Delhi,48,Ambedkar Nagar,2025,2,Khushi Ram Chunar,Bharatiya Janata Party,42055,43.49
+Delhi,48,Ambedkar Nagar,2025,3,Jai Prakash,Indian National Congress,7172,7.42
+Delhi,48,Ambedkar Nagar,2025,4,Sewa Dass,Bahujan Samaj Party,397,0.41
+Delhi,48,Ambedkar Nagar,2025,5,Arun,Haryana Jansena Party,302,0.31
+Delhi,48,Ambedkar Nagar,2025,6,Darsan Singh,Aazad Samaj Party (Kanshi Ram),261,0.27
+Delhi,48,Ambedkar Nagar,2025,7,Ashok Kumar,Independent,102,0.11
+Delhi,48,Ambedkar Nagar,2025,8,Rajiv Kumar,Bhartiya Rashtrawadi Party,85,0.09
+Delhi,48,Ambedkar Nagar,2025,9,Gulshan Bharti,Right to Recall Party,32,0.03
+Delhi,48,Ambedkar Nagar,2025,,None of the above (NOTA),,498,
+Delhi,49,Sangam Vihar,2025,1,Chandan Kumar Choudhary,Bharatiya Janata Party,54049,43.18
+Delhi,49,Sangam Vihar,2025,2,Dinesh Mohaniya,Aam Aadmi Party,53705,42.90
+Delhi,49,Sangam Vihar,2025,3,Harsh Choudhary,Indian National Congress,15863,12.67
+Delhi,49,Sangam Vihar,2025,4,Mohd Zakiullah,Bahujan Samaj Party,796,0.64
+Delhi,49,Sangam Vihar,2025,5,Jagdish Kumar Verma,Independent,195,0.16
+Delhi,49,Sangam Vihar,2025,6,Sudhir Negi,MTRBHMSWP,143,0.11
+Delhi,49,Sangam Vihar,2025,7,Mahender Kumar,Independent,136,0.11
+Delhi,49,Sangam Vihar,2025,8,Sirajuddin,Aazad Samaj Party (Kanshi Ram),83,0.07
+Delhi,49,Sangam Vihar,2025,9,Qamar Ali,Nationalist Congress Party,78,0.06
+Delhi,49,Sangam Vihar,2025,10,Ravinder Singh,Republican Sena,68,0.05
+Delhi,49,Sangam Vihar,2025,11,Satpal,Independent,61,0.05
+Delhi,49,Sangam Vihar,2025,,None of the above (NOTA),,537,
+Delhi,50,Greater Kailash,2025,1,Shikha Roy,Bharatiya Janata Party,49594,48.05
+Delhi,50,Greater Kailash,2025,2,Saurabh Bharadwaj,Aam Aadmi Party,46406,44.96
+Delhi,50,Greater Kailash,2025,3,Garvit Singhvi,Indian National Congress,6711,6.50
+Delhi,50,Greater Kailash,2025,4,Niyati Choudhary,Bahujan Samaj Party,235,0.23
+Delhi,50,Greater Kailash,2025,5,Satish Kumar Gulliya,Bhartiya Rashtrawadi Party,171,0.17
+Delhi,50,Greater Kailash,2025,6,Ramesh Jagannath Shah,Delhi Janta Party,96,0.09
+Delhi,50,Greater Kailash,2025,,None of the above (NOTA),,671,
+Delhi,51,Kalkaji,2025,1,Atishi,Aam Aadmi Party,52154,49.05
+Delhi,51,Kalkaji,2025,2,Ramesh Bidhuri,Bharatiya Janata Party,48633,45.74
+Delhi,51,Kalkaji,2025,3,Alka Lamba,Indian National Congress,4392,4.13
+Delhi,51,Kalkaji,2025,4,Pritam Singh,Bahujan Samaj Party,421,0.40
+Delhi,51,Kalkaji,2025,5,Tanya Singh,Bhartiya Rashtrawadi Party,193,0.18
+Delhi,51,Kalkaji,2025,6,Deepak Kapila,Azad Adhikar Sena,174,0.16
+Delhi,51,Kalkaji,2025,7,Sanjay,Independent,89,0.08
+Delhi,51,Kalkaji,2025,8,Rajan Singh,Aam Janta Party (India),85,0.08
+Delhi,51,Kalkaji,2025,9,Parveen Choudhry,Independent,58,0.05
+Delhi,51,Kalkaji,2025,10,Ravi,Independent,39,0.04
+Delhi,51,Kalkaji,2025,11,Iqbal Ahmed Siddiqui,Independent,31,0.03
+Delhi,51,Kalkaji,2025,12,Sangh Mitra,Bhim Sena,28,0.03
+Delhi,51,Kalkaji,2025,13,Rajesh Kumar,VJSP,23,0.02
+Delhi,51,Kalkaji,2025,,None of the above (NOTA),,556,
+Delhi,52,Tughlakabad,2025,1,Sahi Ram,Aam Aadmi Party,62155,54.33
+Delhi,52,Tughlakabad,2025,2,Rohtash Kumar,Bharatiya Janata Party,47444,41.47
+Delhi,52,Tughlakabad,2025,3,Virender Singh,Indian National Congress,2313,2.02
+Delhi,52,Tughlakabad,2025,4,Amjad Hasan,Bahujan Samaj Party,1606,1.40
+Delhi,52,Tughlakabad,2025,5,Parveen Chauhan,Samata Party,323,0.28
+Delhi,52,Tughlakabad,2025,6,Naresh Kumar,Right to Recall Party,199,0.17
+Delhi,52,Tughlakabad,2025,7,Rekha Singh,Independent,143,0.12
+Delhi,52,Tughlakabad,2025,8,Khursheed Abbas Zaidi,Rashtriya Bahujan Congress Party,133,0.12
+Delhi,52,Tughlakabad,2025,9,Chaman Lal,Peoples Party of India (Democratic),86,0.08
+Delhi,52,Tughlakabad,2025,,None of the above (NOTA),,536,
+Delhi,53,Badarpur,2025,1,Ram Singh Netaji,Aam Aadmi Party,112991,54.54
+Delhi,53,Badarpur,2025,2,Narayan Dutt Sharma,Bharatiya Janata Party,87103,42.04
+Delhi,53,Badarpur,2025,3,Arjun Singh Bhadana,Indian National Congress,3145,1.52
+Delhi,53,Badarpur,2025,4,Pardeep,Bahujan Samaj Party,1965,0.95
+Delhi,53,Badarpur,2025,5,Rahul Rai,Samata Party,466,0.22
+Delhi,53,Badarpur,2025,6,Jagdish Chand,Communist Party of India (Marxist),367,0.18
+Delhi,53,Badarpur,2025,7,Imran Saifi,Nationalist Congress Party,322,0.16
+Delhi,53,Badarpur,2025,8,Deepak Rawat,Independent,219,0.11
+Delhi,53,Badarpur,2025,9,Hari Ram,Rashtriya Bahujan Congress Party,185,0.09
+Delhi,53,Badarpur,2025,10,Om Prakash Gupta,Independent,176,0.08
+Delhi,53,Badarpur,2025,11,Ram Bahadur,ABMVP,134,0.06
+Delhi,53,Badarpur,2025,12,Brijpal,Bharatiya Sampuran Krantikari Party,107,0.05
+Delhi,53,Badarpur,2025,,None of the above (NOTA),,915,
+Delhi,54,Okhla,2025,1,Amanatullah Khan,Aam Aadmi Party,88943,42.57
+Delhi,54,Okhla,2025,2,Manish Chaudhary,Bharatiya Janata Party,65304,31.26
+Delhi,54,Okhla,2025,3,Shifa Ur Rehman Khan,All India Majlis-e-Ittehadul Muslimeen,39558,18.93
+Delhi,54,Okhla,2025,4,Ariba Khan,Indian National Congress,12739,6.10
+Delhi,54,Okhla,2025,5,Satish Kumar,Bahujan Samaj Party,756,0.36
+Delhi,54,Okhla,2025,6,Sher Mohammad,Azad Samaj Party,290,0.14
+Delhi,54,Okhla,2025,7,Sheikh Arsalan Ullah Chishti,Independent,270,0.13
+Delhi,54,Okhla,2025,8,Md Injamamul Hassan,Communist Party of India,259,0.12
+Delhi,54,Okhla,2025,9,Rizwana Khatoon,Socialist Unity Centre of India (COMMUNIST),221,0.11
+Delhi,54,Okhla,2025,10,Hammad Khan,Independent,180,0.09
+Delhi,54,Okhla,2025,11,Firdos Alam,Bhartiya Insan Party,148,0.07
+Delhi,54,Okhla,2025,12,Kaneez Fatima,Aihra National Party,126,0.06
+Delhi,54,Okhla,2025,13,Mohd Islam,Right to Recall Party,83,0.04
+Delhi,54,Okhla,2025,14,Jamaluddin,Buland Bharat Party,41,0.02
+Delhi,54,Okhla,2025,,None of the above (NOTA),,604,
+Delhi,55,Trilokpuri,2025,1,Ravi Kant,Bharatiya Janata Party,58217,46.35
+Delhi,55,Trilokpuri,2025,2,Anjana Parcha,Aam Aadmi Party,57825,46.04
+Delhi,55,Trilokpuri,2025,3,Amardeep,Indian National Congress,6147,4.89
+Delhi,55,Trilokpuri,2025,4,Vicky,Aazad Samaj Party (Kanshi Ram),1681,1.34
+Delhi,55,Trilokpuri,2025,5,Nand Lal,Bahujan Samaj Party,1322,1.05
+Delhi,55,Trilokpuri,2025,6,Naveen Ram,Independent,272,0.22
+Delhi,55,Trilokpuri,2025,7,Sarita Singh,Akhil Bharatiya Socialist Party,136,0.11
+Delhi,55,Trilokpuri,2025,,None of the above (NOTA),,683,
+Delhi,56,Kondli,2025,1,Kuldeep Kumar (Monu),Aam Aadmi Party,61792,48.29
+Delhi,56,Kondli,2025,2,Priyanka Gautam,Bharatiya Janata Party,55499,43.37
+Delhi,56,Kondli,2025,3,Akshay Kumar,Indian National Congress,7230,5.65
+Delhi,56,Kondli,2025,4,Mukesh Kumar,Bahujan Samaj Party,2438,1.91
+Delhi,56,Kondli,2025,5,Sunny Kumar,Aazad Samaj Party (Kanshi Ram),418,0.33
+Delhi,56,Kondli,2025,6,Asha Kamble,Republican Party of India (Athawale),188,0.15
+Delhi,56,Kondli,2025,7,Surender Singh,Swaraj Bhartiya Nyay Party,167,0.13
+Delhi,56,Kondli,2025,8,Nikhil Kumar Pipal,Right to Recall Party,122,0.10
+Delhi,56,Kondli,2025,9,Amarjeet Prasad,Communist Party of India (Marxist-Leninist) Liberation,100,0.08
+Delhi,56,Kondli,2025,,None of the above (NOTA),,776,
+Delhi,57,Patparganj,2025,1,Ravinder Singh Negi (Ravi Negi),Bharatiya Janata Party,74060,53.68
+Delhi,57,Patparganj,2025,2,Avadh Ojha,Aam Aadmi Party,45988,33.33
+Delhi,57,Patparganj,2025,3,Anil Kumar,Indian National Congress,16549,12.00
+Delhi,57,Patparganj,2025,4,Om Shankar Pandey,Bahujan Samaj Party,756,0.55
+Delhi,57,Patparganj,2025,5,Prakash Chandra Joshi,Bhartiya Rashtriya Jansatta,188,0.14
+Delhi,57,Patparganj,2025,6,Gopal Prasad,Delhi Janta Party,137,0.10
+Delhi,57,Patparganj,2025,7,Diblu Singh,Independent,117,0.08
+Delhi,57,Patparganj,2025,8,Jagdish Ojha,Independent,108,0.08
+Delhi,57,Patparganj,2025,9,Deepa Devi,Aihra National Party,57,0.04
+Delhi,57,Patparganj,2025,,None of the above (NOTA),,692,
+Delhi,58,Laxmi Nagar,2025,1,Abhay Verma,Bharatiya Janata Party,65858,52.39
+Delhi,58,Laxmi Nagar,2025,2,B B Tyagi,Aam Aadmi Party,54316,43.21
+Delhi,58,Laxmi Nagar,2025,3,Sumit Sharma,Indian National Congress,4316,3.43
+Delhi,58,Laxmi Nagar,2025,4,Mohd Waqar Choudhary,Bahujan Samaj Party,388,0.31
+Delhi,58,Laxmi Nagar,2025,5,Gandhi Gautam,Aazad Samaj Party (Kanshi Ram),173,0.14
+Delhi,58,Laxmi Nagar,2025,6,Vikas,APSSHP,135,0.11
+Delhi,58,Laxmi Nagar,2025,7,Deepak Pandey,MCI,107,0.09
+Delhi,58,Laxmi Nagar,2025,8,Jagdish Kumar Garg,Independent,74,0.06
+Delhi,58,Laxmi Nagar,2025,9,Vimal Kumar Saxena,Independent,69,0.05
+Delhi,58,Laxmi Nagar,2025,10,Namaha,Nationalist Congress Party,48,0.04
+Delhi,58,Laxmi Nagar,2025,11,Anurag Kumar,Independent,48,0.04
+Delhi,58,Laxmi Nagar,2025,12,Kusum Lata,Peoples Party of India (Democratic),46,0.04
+Delhi,58,Laxmi Nagar,2025,13,Anima Ojha,Right to Recall Party,45,0.04
+Delhi,58,Laxmi Nagar,2025,14,Danveer Vidyalankar,Rashtra Nirman Party,41,0.03
+Delhi,58,Laxmi Nagar,2025,15,Ismail,VOAP,32,0.03
+Delhi,58,Laxmi Nagar,2025,,None of the above (NOTA),,686,
+Delhi,59,Vishwas Nagar,2025,1,Om Prakash Sharma,Bharatiya Janata Party,72141,58.19
+Delhi,59,Vishwas Nagar,2025,2,Deepak Singhal,Aam Aadmi Party,47099,37.99
+Delhi,59,Vishwas Nagar,2025,3,Rajiv Chaudhary,Indian National Congress,3627,2.93
+Delhi,59,Vishwas Nagar,2025,4,Rajesh Kumar Yadav,Bahujan Samaj Party,443,0.36
+Delhi,59,Vishwas Nagar,2025,5,Bhawana Bothra,VJSP,217,0.18
+Delhi,59,Vishwas Nagar,2025,6,Gurmeet Singh,Jai Maha Bharath Party,161,0.13
+Delhi,59,Vishwas Nagar,2025,7,Parag Jain,Aam Aadmi Parivartan Party,142,0.11
+Delhi,59,Vishwas Nagar,2025,8,Deepak Kumar,BHRTAJAP,49,0.04
+Delhi,59,Vishwas Nagar,2025,9,Neelam Singh,Peoples Party of India (Democratic),49,0.04
+Delhi,59,Vishwas Nagar,2025,10,Anil Kumar,National Youth Party,47,0.04
+Delhi,59,Vishwas Nagar,2025,,None of the above (NOTA),,1047,
+Delhi,60,Krishna Nagar,2025,1,Dr Anil Goyal,Bharatiya Janata Party,75922,53.20
+Delhi,60,Krishna Nagar,2025,2,Vikas Bagga Ca,Aam Aadmi Party,56424,39.54
+Delhi,60,Krishna Nagar,2025,3,Gurcharan Singh (Raju),Indian National Congress,9393,6.58
+Delhi,60,Krishna Nagar,2025,4,Amar Singh,Bahujan Samaj Party,552,0.39
+Delhi,60,Krishna Nagar,2025,5,Vinod Kapoor,Independent,191,0.13
+Delhi,60,Krishna Nagar,2025,6,Poonam Maini,National Youth Party,131,0.09
+Delhi,60,Krishna Nagar,2025,7,Vidhayak Virendra Pradhan Gurjar,Samrat Mihir Bhoj Samaj Party,96,0.07
+Delhi,60,Krishna Nagar,2025,,None of the above (NOTA),,696,
+Delhi,61,Gandhi Nagar,2025,1,Arvinder Singh Lovely,Bharatiya Janata Party,56858,54.15
+Delhi,61,Gandhi Nagar,2025,2,Naveen Chaudhary (Deepu),Aam Aadmi Party,44110,42.01
+Delhi,61,Gandhi Nagar,2025,3,Kamal Arora (Dabbu),Indian National Congress,3453,3.29
+Delhi,61,Gandhi Nagar,2025,4,Tikraj Singh,Bahujan Samaj Party,235,0.22
+Delhi,61,Gandhi Nagar,2025,5,Pawan Choudhry,Jatiya Jana Sena Party,190,0.18
+Delhi,61,Gandhi Nagar,2025,6,Gulfam,Independent,156,0.15
+Delhi,61,Gandhi Nagar,2025,,None of the above (NOTA),,402,
+Delhi,62,Shahdara,2025,1,Sanjay Goyal,Bharatiya Janata Party,62788,49.85
+Delhi,62,Shahdara,2025,2,Jitender Singh Shunty,Aam Aadmi Party,57610,45.74
+Delhi,62,Shahdara,2025,3,Jagat Singh,Indian National Congress,3862,3.07
+Delhi,62,Shahdara,2025,4,Dharmindra Kumar Kaim,Bahujan Samaj Party,596,0.47
+Delhi,62,Shahdara,2025,5,Vinay Chaudhari,Independent,579,0.46
+Delhi,62,Shahdara,2025,6,Nitin Garg,Aam Aadmi Parivartan Party,182,0.14
+Delhi,62,Shahdara,2025,7,Kamal Kishore,National Youth Party,145,0.12
+Delhi,62,Shahdara,2025,8,Ashok Surana,Independent,87,0.07
+Delhi,62,Shahdara,2025,9,Rajendra Kumar Pal,Nationalist Congress Party,58,0.05
+Delhi,62,Shahdara,2025,10,Dilip Banerjee,Independent,52,0.04
+Delhi,62,Shahdara,2025,,None of the above (NOTA),,558,
+Delhi,63,Seemapuri,2025,1,Veer Singh Dhingan,Aam Aadmi Party,66353,48.61
+Delhi,63,Seemapuri,2025,2,Ku. Rinku,Bharatiya Janata Party,55985,41.01
+Delhi,63,Seemapuri,2025,3,Rajesh Lilothia,Indian National Congress,11823,8.66
+Delhi,63,Seemapuri,2025,4,Manoj,Bahujan Samaj Party,867,0.64
+Delhi,63,Seemapuri,2025,5,Anil Kumar,Aazad Samaj Party (Kanshi Ram),654,0.48
+Delhi,63,Seemapuri,2025,6,Ajay Kumar,Peoples Party of India (Democratic),277,0.20
+Delhi,63,Seemapuri,2025,7,Saroj Bala,Swatantra Jantaraj Party,163,0.12
+Delhi,63,Seemapuri,2025,8,Ashish Kumar,Independent,158,0.12
+Delhi,63,Seemapuri,2025,9,Rajesh Kumar Lohiya,Nationalist Congress Party,110,0.08
+Delhi,63,Seemapuri,2025,10,Charan Singh Maliyan,Right to Recall Party,58,0.04
+Delhi,63,Seemapuri,2025,11,Rajesh,Bharatiya Sarvodaya Kranti Party,51,0.04
+Delhi,63,Seemapuri,2025,,None of the above (NOTA),,458,
+Delhi,64,Rohtas Nagar,2025,1,Jitender Mahajan,Bharatiya Janata Party,82896,57.69
+Delhi,64,Rohtas Nagar,2025,2,Sarita Singh,Aam Aadmi Party,54994,38.27
+Delhi,64,Rohtas Nagar,2025,3,Sureshvati,Indian National Congress,3639,2.53
+Delhi,64,Rohtas Nagar,2025,4,Ashok Kumar,Bahujan Samaj Party,953,0.66
+Delhi,64,Rohtas Nagar,2025,5,Vikas Tyagi,Independent,550,0.38
+Delhi,64,Rohtas Nagar,2025,6,Surender Singh Vishwakarma,Aazad Samaj Party (Kanshi Ram),174,0.12
+Delhi,64,Rohtas Nagar,2025,7,Abhishek,Nationalist Congress Party,91,0.06
+Delhi,64,Rohtas Nagar,2025,8,Suresh Pal Jainth,Independent,72,0.05
+Delhi,64,Rohtas Nagar,2025,9,Naseem Usman,Bharatiya Liberal Party,63,0.04
+Delhi,64,Rohtas Nagar,2025,10,Pankaj Gupta,Sarvodaya Prabhat Party,54,0.04
+Delhi,64,Rohtas Nagar,2025,11,Akeshan Dut,Bhartiya Rashtriya Dal,48,0.03
+Delhi,64,Rohtas Nagar,2025,12,Nitin Mittal,Independent,45,0.03
+Delhi,64,Rohtas Nagar,2025,13,Amit Kumar Sharma,Sanjhi Virasat Party,43,0.03
+Delhi,64,Rohtas Nagar,2025,14,Sanjeev Kumar,JNSMHP,35,0.02
+Delhi,64,Rohtas Nagar,2025,15,Subhash Chand Gupta,Bhartiya Rashtrawadi Party,30,0.02
+Delhi,64,Rohtas Nagar,2025,,None of the above (NOTA),,630,
+Delhi,65,Seelam Pur,2025,1,Chaudhary Zubair Ahmad,Aam Aadmi Party,79009,59.37
+Delhi,65,Seelam Pur,2025,2,Anil Kumar Sharma (Gaur),Bharatiya Janata Party,36532,27.45
+Delhi,65,Seelam Pur,2025,3,Abdul Rehman,Indian National Congress,16551,12.44
+Delhi,65,Seelam Pur,2025,4,Deepak Kumar,Bahujan Samaj Party,422,0.32
+Delhi,65,Seelam Pur,2025,5,Shabana,Rashtriya Republican Party,177,0.13
+Delhi,65,Seelam Pur,2025,6,Mohd Nazir,Republican Party of India (Athawale),107,0.08
+Delhi,65,Seelam Pur,2025,7,Mohd Shafi,Independent,72,0.05
+Delhi,65,Seelam Pur,2025,8,Suman Sharma,Sanjhi Virasat Party,50,0.04
+Delhi,65,Seelam Pur,2025,9,Syed Muneeb,Independent,46,0.03
+Delhi,65,Seelam Pur,2025,10,Rahisuddin Ahmad,Independent,44,0.03
+Delhi,65,Seelam Pur,2025,11,Mohd Zubair Malik,Independent,29,0.02
+Delhi,65,Seelam Pur,2025,12,S. M. Aqif,Independent,24,0.02
+Delhi,65,Seelam Pur,2025,13,Islauddin,Independent,22,0.02
+Delhi,65,Seelam Pur,2025,,None of the above (NOTA),,355,
+Delhi,66,Ghonda,2025,1,Ajay Mahawar,Bharatiya Janata Party,79987,57.20
+Delhi,66,Ghonda,2025,2,Gaurav Sharma,Aam Aadmi Party,53929,38.57
+Delhi,66,Ghonda,2025,3,Bhisham Sharma,Indian National Congress,4883,3.49
+Delhi,66,Ghonda,2025,4,Sunder Lohiya,Bahujan Samaj Party,454,0.32
+Delhi,66,Ghonda,2025,5,Gaurav Sharma,Independent,279,0.20
+Delhi,66,Ghonda,2025,6,Babita,YBRP,114,0.08
+Delhi,66,Ghonda,2025,7,Shubham,Right to Recall Party,84,0.06
+Delhi,66,Ghonda,2025,8,Anil Singh,Sanjhi Virasat Party,56,0.04
+Delhi,66,Ghonda,2025,9,Advocate Mehak Dogra,Nationalist Congress Party,46,0.03
+Delhi,66,Ghonda,2025,,None of the above (NOTA),,588,
+Delhi,67,Babarpur,2025,1,Gopal Rai,Aam Aadmi Party,76192,53.37
+Delhi,67,Babarpur,2025,2,Anil Kumar Vashisht,Bharatiya Janata Party,57198,40.06
+Delhi,67,Babarpur,2025,3,Mohd Ishraq Khan,Indian National Congress,8797,6.16
+Delhi,67,Babarpur,2025,4,Md Nazir,Aman Samaj Party,201,0.14
+Delhi,67,Babarpur,2025,5,Mohammad Abdullah Ansari,Independent,124,0.09
+Delhi,67,Babarpur,2025,6,Bhupender Yadav,Janhit Dal,93,0.07
+Delhi,67,Babarpur,2025,7,Shiv Kumar (Kake),Sarvodaya Prabhat Party,89,0.06
+Delhi,67,Babarpur,2025,8,Manoj Kumar,Akhil Bharatiya Socialist Party,76,0.05
+Delhi,67,Babarpur,2025,,None of the above (NOTA),,474,
+Delhi,68,Gokalpur,2025,1,Surendra Kumar,Aam Aadmi Party,80504,48.66
+Delhi,68,Gokalpur,2025,2,Praveen Nimesh,Bharatiya Janata Party,72297,43.70
+Delhi,68,Gokalpur,2025,3,Ishwar Singh,Indian National Congress,5905,3.57
+Delhi,68,Gokalpur,2025,4,Arvind Kumar,Aazad Samaj Party (Kanshi Ram),3086,1.87
+Delhi,68,Gokalpur,2025,5,Lal Singh,Bahujan Samaj Party,2562,1.55
+Delhi,68,Gokalpur,2025,6,Atul Kumar,Swaraj Bhartiya Nyay Party,339,0.20
+Delhi,68,Gokalpur,2025,7,Dharamvir Singh,Peoples Party of India (Democratic),195,0.12
+Delhi,68,Gokalpur,2025,8,Bir Sain,Bharatiya Sarvodaya Kranti Party,145,0.09
+Delhi,68,Gokalpur,2025,9,Sureshpal Jainth,Independent,133,0.08
+Delhi,68,Gokalpur,2025,10,Manjeet Singh,JNSMHP,129,0.08
+Delhi,68,Gokalpur,2025,11,Charan Singh Maliyan,Right to Recall Party,91,0.06
+Delhi,68,Gokalpur,2025,12,Jagdish,Nationalist Congress Party,64,0.04
+Delhi,68,Gokalpur,2025,,None of the above (NOTA),,601,
+Delhi,69,Mustafabad,2025,1,Mohan Singh Bisht,Bharatiya Janata Party,85215,42.46
+Delhi,69,Mustafabad,2025,2,Adeel Ahmad Khan,Aam Aadmi Party,67637,33.70
+Delhi,69,Mustafabad,2025,3,Mohd. Tahir Hussain,All India Majlis-e-Ittehadul Muslimeen,33474,16.68
+Delhi,69,Mustafabad,2025,4,Ali Mehdi,Indian National Congress,11763,5.86
+Delhi,69,Mustafabad,2025,5,Ashok Kumar,Bahujan Samaj Party,1223,0.61
+Delhi,69,Mustafabad,2025,6,Dharam Pal,Bharatiya Sarvodaya Kranti Party,391,0.19
+Delhi,69,Mustafabad,2025,7,Asha Chaudhary,Bharatiya Sampuran Krantikari Party,236,0.12
+Delhi,69,Mustafabad,2025,8,Sagar Tanha,Peace Party,227,0.11
+Delhi,69,Mustafabad,2025,9,Vishal,Peoples Party of India (Democratic),192,0.10
+Delhi,69,Mustafabad,2025,10,Mohd Usman Bakhsh,Rashtriya Janmorcha,151,0.08
+Delhi,69,Mustafabad,2025,11,Jitender Kumar,Independent,122,0.06
+Delhi,69,Mustafabad,2025,12,Nasiruddin Gauri,Rashtriya Republican Party,75,0.04
+Delhi,69,Mustafabad,2025,,None of the above (NOTA),,455,
+Delhi,70,Karawal Nagar,2025,1,Kapil Mishra,Bharatiya Janata Party,107367,53.58
+Delhi,70,Karawal Nagar,2025,2,Manoj Kumar Tyagi,Aam Aadmi Party,84012,41.93
+Delhi,70,Karawal Nagar,2025,3,Dr. P.K. Mishra,Indian National Congress,3921,1.96
+Delhi,70,Karawal Nagar,2025,4,Devendra Bhaiya,Bahujan Samaj Party,1887,0.94
+Delhi,70,Karawal Nagar,2025,5,Ajay Singh Negi,Independent,1006,0.50
+Delhi,70,Karawal Nagar,2025,6,H.M. Hashim Malik,Social Democratic Party of India,491,0.25
+Delhi,70,Karawal Nagar,2025,7,Ashok Agarwal,Communist Party of India (Marxist),457,0.23
+Delhi,70,Karawal Nagar,2025,8,Prakash Chand,Bahujan Dravida Party,278,0.14
+Delhi,70,Karawal Nagar,2025,9,Yogesh Swamy,Independent,229,0.11
+Delhi,70,Karawal Nagar,2025,10,Vishal Sharma,Independent,173,0.09
+Delhi,70,Karawal Nagar,2025,11,Sanjay Mishra (Sitaram),Nationalist Congress Party,165,0.08
+Delhi,70,Karawal Nagar,2025,12,Seema,Peoples Party of India (Democratic),128,0.06
+Delhi,70,Karawal Nagar,2025,13,Neeraj,New India United Party,100,0.05
+Delhi,70,Karawal Nagar,2025,14,Yogender,Bharatiya Sampuran Krantikari Party,90,0.04
+Delhi,70,Karawal Nagar,2025,15,Sandhiya Tiwari,Akhil Bharatiya Socialist Party,71,0.04
+Delhi,70,Karawal Nagar,2025,,None of the above (NOTA),,709,

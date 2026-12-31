@@ -52,6 +52,11 @@ for r in sl_["rows"]:
 for s in slugs.values():  # the first year on today's boundaries must be explained when an older report is missing
     f = H / "data" / f"assembly_{s}.json"; y = json.loads(f.read_text()) if f.exists() else None
     if y and any("not in the database" in n and str(y["years"][-1]) > n.split(":")[0][-4:] for n in y["notes"]) and not mlas[next(k for k, v in slugs.items() if v == s)].get("start_note"): bad.append(f"{s}: an older election is missing but the pages do not say so")
+if len(list((H / "data").glob("candidates_*.json"))) != len(mlas) - 1: bad.append("candidate lists: a state is missing")
+for f in D.glob("*/assembly/candidates-*.csv"):
+    import csv
+    for r in csv.DictReader(open(f)):
+        if r["place"] and (len(r["candidate"]) < 3 or not r["party"]): bad.append(f"candidate without a name or party: {f.parent.parent.name} {r['seat']} {r['place']}")
 for f in (H / "data").glob("candidates_*.json"):
     sl = f.stem[11:]; c = json.loads(f.read_text()); a = J(f"assembly_{sl}.json")["seats"]
     if set(c["seats"]) != set(a): bad.append(f"candidates {sl}: seats missing")

@@ -24,6 +24,7 @@ MLAS, MAYORS, CITY = J("current_mlas.json"), J("mayors.json"), J("municipal.json
 MUNI, AEU, FINDU = BASE + "municipal-corporations/", BASE + "assembly-elections/", BASE + "seat-finder/"
 AEH, INDIAD = J("assembly_elections.json"), J("map_india_districts.json")
 OLDN = J("old_names.json")["groups"]
+MINOR = J("party_names_minor.json")["names"]
 SNAP = J("snapshot.json")["lgd_snapshot"]
 VER = max(v["verified"] for v in MPS.values() if isinstance(v, dict))  # set again for each state in build_state
 day = lambda d: (lambda x: f"{x.day} {x:%B %Y}")(datetime.date.fromisoformat(d))
@@ -51,7 +52,7 @@ def key(state, n):
     return RULES["aliases"].get(state, {}).get(n, n)
 def nice(n):
     """ECI prints most names in capitals; put them in normal case."""
-    n = html.unescape(n.replace("&QUOT;", "&quot;")); n = re.sub(r"\s*% ?VOTES.*|\s*,?\s+[SW]/O\b.*|['\"]{2,}.*|\s+'E'$|\s+F-late .*", "", n, flags=re.I); n = re.sub(r"^\d+\s+(?=\D)", "", n)  # bits of the table that got stuck to a name in ECI's files
+    n = html.unescape(n.replace("&QUOT;", "&quot;")); n = re.sub(r"^['\"]{2,}|(?<=\w)''$", "", n) if re.match(r"['\"]{2,}", n) else n; n = re.sub(r"\s*% ?VOTES.*|\s*,?\s+[SW]/O\b.*|['\"]{2,}.*|\s+'E'$|\s+F-late .*", "", n, flags=re.I); n = re.sub(r"^\d+\s+(?=\D)", "", n)  # bits of the table that got stuck to a name in ECI's files
     n = re.sub(r"\((W|M)\)", "", n).strip()
     if "," in n and n.count(",") == 1: a, b = n.split(","); n = b.strip() + " " + a.strip()
     n = re.sub(r"\s+", " ", re.sub(r"\.(?=[A-Za-z]{2})", ". ", n))
@@ -62,11 +63,12 @@ def nice(n):
     return tidy(n)
 def tidy(n):
     """Clean one person's name: stray capitals, missing spaces and marks left over from ECI's files."""
-    n = n.replace("||", ".").replace("‘", "'").replace("’", "'"); n = re.sub(r"^\((Dr|Retd)\.?\)\s*", lambda m: "Dr. " if m[1] == "Dr" else "", n)
-    n = re.sub(r"\bA/s\b|\s@\s|\bAlias\b", lambda m: " alias " if "@" in m[0] else "alias", n, flags=re.I); n = re.sub(r"\s'(\w+)$", r" '\1'", n); n = re.sub(r"(?<=[A-Za-z.])\(", " (", n); n = re.sub(r"\(\s+", "(", n); n = re.sub(r"\s*-\s*\d+\s*(?=\)|$)", "", n)
+    n = re.sub(r"[\u200b-\u200d`]", "", n).replace("[", "(").replace("]", ")").replace("Dr:", "Dr.").replace("Md:", "Md.").replace("||", ".").replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'"); n = re.sub(r"^\((Dr|Retd)\.?\)\s*", lambda m: "Dr. " if m[1] == "Dr" else "", n)
+    n = re.sub(r"\bA/s\b|\s*@\s*|\bAlias\b", lambda m: " alias " if "@" in m[0] else "alias", n, flags=re.I); n = re.sub(r"\s'(\w+)$", r" '\1'", n); n = re.sub(r"(?<=[A-Za-z.])\(", " (", n); n = re.sub(r"\(\s+", "(", n); n = re.sub(r"\s*-\s*\d+\s*(?=\)|$)", "", n)
     if n.count("(") > n.count(")"): n += ")"
     if re.search(r"\b[A-Z]{4,}\b", n): n = re.sub(r"\b[A-Z]{2,}\b", lambda m: m[0].capitalize(), n)
     n = re.sub(r"(['\"])([a-z])(?=[a-z]+\1)", lambda m: m[1] + m[2].upper(), n)
+    n = re.sub(r"(^|\s)(['\"])([a-z])", lambda m: m[1] + m[2] + m[3].upper(), n)
     return re.sub(r"\s+", " ", n).strip()
 def party(year, code):
     n = CODES.get(f"{year}|{code}", code); return RULES["party_names"].get(n, n)
@@ -650,7 +652,11 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
     f_ = DATA / f"candidates_{st['slug']}.json"; CA = json.loads(f_.read_text()) if f_.exists() else None; cancsv = []
     if CA: assert CA["year"] == Y; eci += [(f"ECI: {N} legislative assembly election {Y}, statistical report", CA["source"][0])]
     def fullname(c):
-        n = A["names"].get(f"{Y}|{c}"); return (lambda z: z.title().replace(" Of ", " of ") if z.upper() == z and " " in z else z)(ap(Y, c)) if n or c in RULES["by_party"] or any(f"{y}|{c}" in CODES for y in range(2024, 1950, -1)) else c
+        """Name of a candidate's party. Unknown small parties keep ECI's code: never guess."""
+        n = A["names"].get(f"{Y}|{c}"); n = MINOR[c] if c == "CPIM" else ap(Y, c) if (n and n != c) or c in RULES["by_party"] else MINOR.get(c, c)
+        if n == c and " " not in n: codeonly.add(c)
+        return n.title().replace(" Of ", " of ") if n.upper() == n and " " in n else n
+    codeonly = set()
     def everyone(s):
         """All candidates of the last general election, with votes. Name, party and votes only."""
         if not CA: return ""
@@ -662,7 +668,7 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
         hd = '<thead><tr><th class="n">Place</th><th>Candidate and party</th><th class="n">Votes</th></tr></thead>'; cut = 6 if len(tr) > 8 else len(tr)
         more = f'<details><summary>Show the other {len(tr) - cut} candidates</summary><div class="tw2"><table class="dt">{hd}<tbody>{"".join(tr[cut:])}</tbody></table></div></details>' if tr[cut:] else ""
         nt = f" Another {inr(q['nota'])} {'voter' if q['nota'] == 1 else 'voters'} chose \"none of the above\" (NOTA)." if q["nota"] else ""
-        return f'<section id="candidates"><h2>Everyone who stood in {Y}</h2><p>{plural(len(tr), "candidate")} stood for this seat in the {Y} general election.{nt}</p><div class="tw2"><table class="dt">{hd}<tbody>{"".join(tr[:cut])}</tbody></table></div>{more}<p class="sm">Percentages are shares of the votes given to candidates, without NOTA.{" This list is from the general election, not the later by-election." if s["ch"].get("mla") else ""}</p></section>'
+        return f'<section id="candidates"><h2>Everyone who stood in {Y}</h2><p>{plural(len(tr), "candidate")} stood for this seat in the {Y} general election.{nt}</p><div class="tw2"><table class="dt">{hd}<tbody>{"".join(tr[:cut])}</tbody></table></div>{more}<p class="sm">Percentages are shares of the votes given to candidates, without NOTA.{" A party shown only by a short code has no full name in the election report we used." if any(fullname(x[1]) in codeonly for x in q["c"]) else ""}{" This list is from the general election, not the later by-election." if s["ch"].get("mla") else ""}</p></section>'
     tag = lambda s: "Vacant" if s["vac"] else f"{ab(s['code'])} · {s['mla']}"
     for s in segs:
         no, nm = s["no"], s["name"]; h = A["seats"][str(no)]; d = D.get(s["district"]); p = P[s["pc"]]; top = h[0]; opp = top[6] and not top[5]; c = s["ch"]; first = h[-1][0]

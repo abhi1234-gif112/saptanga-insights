@@ -14,7 +14,7 @@ kamalkavin96/LocalGovDirectoryIndia was checked and not used: it holds no data f
 - `seat_finder.js` + `build_finder()` in build.py: the seat finder page. Its data file is written on every build from the same rows as the state pages, so there is nothing to update by hand. Keep it to facts: no ratings, forecasts or labels such as "safe" or "weak" seats.
 - `hub_search.js` + `build_search()`: the search box on the India page. `data/old_names.json` holds old and new place names, for search only.
 - `tidy()` cleans names; `namesakes()` adds the "Not the same person as" line wherever two sitting members share a name.
-- `prepare_candidates.py` -> `data/candidates_<slug>.json`: everyone who stood in the latest assembly election, with votes. Name, party and votes only: no age, sex, category or photos. A state without this file shows only winner and runner-up.
+- `prepare_candidates.py` -> `data/candidates_<slug>.json`: everyone who stood in the latest assembly election, with votes. Name, party and votes only: no age, sex, category or photos. `data/party_names_minor.json` names the small parties; unknown codes stay codes.
 - `data/current_mps.json`: sitting MPs. Put by-election winners, vacancies and party changes in `changes`, and update `verified`.
 - `data/byelections.json`: by-elections, which ECI general-election reports leave out.
 - `data/rules.json`: spelling aliases, corrections to source errors (each with its reason), ECI seat counts.

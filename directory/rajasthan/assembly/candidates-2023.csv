@@ -1,0 +1,2076 @@
+state,seat_no,seat,year,place,candidate,party,votes,share_pct
+Rajasthan,1,Sadulshahar,2023,1,Gurveer Singh,Bharatiya Janata Party,74433,37.80
+Rajasthan,1,Sadulshahar,2023,2,Om Bishnoi,Independent,58973,29.95
+Rajasthan,1,Sadulshahar,2023,3,Jagdish Chander,Indian National Congress,57999,29.45
+Rajasthan,1,Sadulshahar,2023,4,Gurvinder Kour,Aam Aadmi Party,1925,0.98
+Rajasthan,1,Sadulshahar,2023,5,Rajendra Kumar,Bahujan Samaj Party,824,0.42
+Rajasthan,1,Sadulshahar,2023,6,Divakar Walia,Independent,811,0.41
+Rajasthan,1,Sadulshahar,2023,7,Rai Sahab,Republican Party of India (Athawale),648,0.33
+Rajasthan,1,Sadulshahar,2023,8,Harbans Singh,Independent,463,0.24
+Rajasthan,1,Sadulshahar,2023,9,Jagdish,Independent,438,0.22
+Rajasthan,1,Sadulshahar,2023,10,Naresh Garg,Independent,409,0.21
+Rajasthan,1,Sadulshahar,2023,,None of the above (NOTA),,1162,
+Rajasthan,2,Ganganagar,2023,1,Jaydeep Bihani,Bharatiya Janata Party,81001,44.97
+Rajasthan,2,Ganganagar,2023,2,Karuna Ashok Chandak,Independent,51222,28.44
+Rajasthan,2,Ganganagar,2023,3,Ankur Maglani,Indian National Congress,39006,21.66
+Rajasthan,2,Ganganagar,2023,4,Harish Raheja,Aam Aadmi Party,1987,1.10
+Rajasthan,2,Ganganagar,2023,5,Aruna Chandak,Independent,1302,0.72
+Rajasthan,2,Ganganagar,2023,6,Krishan Kumar,Independent,823,0.46
+Rajasthan,2,Ganganagar,2023,7,Parmanand,Bahujan Samaj Party,766,0.43
+Rajasthan,2,Ganganagar,2023,8,Harish Chand Kapoor,Independent,733,0.41
+Rajasthan,2,Ganganagar,2023,9,Lalit Kumar,Independent,670,0.37
+Rajasthan,2,Ganganagar,2023,10,Vijay Kumar,Rashtriya Jatigat Aarakshan Virodhi Party,473,0.26
+Rajasthan,2,Ganganagar,2023,11,Ashok Kumar Grover,Independent,423,0.23
+Rajasthan,2,Ganganagar,2023,12,Rajnesh Goyal,Independent,417,0.23
+Rajasthan,2,Ganganagar,2023,13,Jagdish Thakur,Independent,404,0.22
+Rajasthan,2,Ganganagar,2023,14,Jaideep,Independent,353,0.20
+Rajasthan,2,Ganganagar,2023,15,Jitender Mohan Kamra,Independent,277,0.15
+Rajasthan,2,Ganganagar,2023,16,Radheshyam,Independent,252,0.14
+Rajasthan,2,Ganganagar,2023,,None of the above (NOTA),,1277,
+Rajasthan,3,Karanpur,2023,1,Rupinder Singh Kooner,Indian National Congress,94950,48.80
+Rajasthan,3,Karanpur,2023,2,Surenderpal Singh,Bharatiya Janata Party,83667,43.00
+Rajasthan,3,Karanpur,2023,3,Prithipal Singh,Aam Aadmi Party,11940,6.14
+Rajasthan,3,Karanpur,2023,4,Titar Singh,Independent,1223,0.63
+Rajasthan,3,Karanpur,2023,5,Sukhram,Independent,569,0.29
+Rajasthan,3,Karanpur,2023,6,Krishan Kumar,National Janmandal Party,518,0.27
+Rajasthan,3,Karanpur,2023,7,Ashok Kumar,Bahujan Samaj Party,514,0.26
+Rajasthan,3,Karanpur,2023,8,Chhinderpal Singh,Independent,309,0.16
+Rajasthan,3,Karanpur,2023,9,Surender Nagpal,Independent,302,0.16
+Rajasthan,3,Karanpur,2023,10,Chuki Devi,Independent,218,0.11
+Rajasthan,3,Karanpur,2023,11,Balkaran Singh,Shiromani Akali Dal (Amritsar) (Simranjit Singh Mann),213,0.11
+Rajasthan,3,Karanpur,2023,12,Kala Singh,Independent,129,0.07
+Rajasthan,3,Karanpur,2023,,None of the above (NOTA),,1034,
+Rajasthan,4,Suratgarh,2023,1,Dungarram Gedar,Indian National Congress,116841,56.33
+Rajasthan,4,Suratgarh,2023,2,Rampratap Kasania,Bharatiya Janata Party,66382,32.00
+Rajasthan,4,Suratgarh,2023,3,Rajender Singh Bhadu,Independent,9826,4.74
+Rajasthan,4,Suratgarh,2023,4,Prithviraj Meel,Jannayak Janta Party,6840,3.30
+Rajasthan,4,Suratgarh,2023,5,Mahinder Singh Bhadoo,Bahujan Samaj Party,2153,1.04
+Rajasthan,4,Suratgarh,2023,6,Liladhar,Aam Aadmi Party,1895,0.91
+Rajasthan,4,Suratgarh,2023,7,Pushpa Devi,Independent,683,0.33
+Rajasthan,4,Suratgarh,2023,8,Mahender Kumar,Independent,649,0.31
+Rajasthan,4,Suratgarh,2023,9,Ankush Gaba,Independent,569,0.27
+Rajasthan,4,Suratgarh,2023,10,Prem Kumar,Independent,373,0.18
+Rajasthan,4,Suratgarh,2023,11,Manphul Khan,Independent,294,0.14
+Rajasthan,4,Suratgarh,2023,12,Gurchhinder Singh,Independent,284,0.14
+Rajasthan,4,Suratgarh,2023,13,Mahavir Parsad Pareek Urf Tiwari,Independent,258,0.12
+Rajasthan,4,Suratgarh,2023,14,Uma Shankar,Independent,213,0.10
+Rajasthan,4,Suratgarh,2023,15,Sharvanram,Bheem Tribal Congress,166,0.08
+Rajasthan,4,Suratgarh,2023,,None of the above (NOTA),,1717,
+Rajasthan,5,Raisinghnagar,2023,1,Sohan Lal Nayak,Indian National Congress,79586,37.34
+Rajasthan,5,Raisinghnagar,2023,2,Balvir Singh Luthra,Bharatiya Janata Party,65561,30.76
+Rajasthan,5,Raisinghnagar,2023,3,Shyopat Ram,Communist Party of India (Marxist),61057,28.65
+Rajasthan,5,Raisinghnagar,2023,4,Jasaprit,Bahujan Samaj Party,984,0.46
+Rajasthan,5,Raisinghnagar,2023,5,Dhannaram,Aam Aadmi Party,977,0.46
+Rajasthan,5,Raisinghnagar,2023,6,Darshan Singh,Rashtriya Loktantrik Party,944,0.44
+Rajasthan,5,Raisinghnagar,2023,7,Nahar Singh,MKAD,890,0.42
+Rajasthan,5,Raisinghnagar,2023,8,Chetram,Independent,847,0.40
+Rajasthan,5,Raisinghnagar,2023,9,Goga Devi,Independent,670,0.31
+Rajasthan,5,Raisinghnagar,2023,10,Shamsher Singh,Jai Hind Congress Party,611,0.29
+Rajasthan,5,Raisinghnagar,2023,11,Rajender Singh,Independent,599,0.28
+Rajasthan,5,Raisinghnagar,2023,12,Vinod Kumar,Rashtravadi Bharat Party,407,0.19
+Rajasthan,5,Raisinghnagar,2023,,None of the above (NOTA),,1522,
+Rajasthan,6,Anupgarh,2023,1,Shimla Devi,Indian National Congress,102746,53.70
+Rajasthan,6,Anupgarh,2023,2,Santosh Bawri,Bharatiya Janata Party,64865,33.90
+Rajasthan,6,Anupgarh,2023,3,Shimla Bawri,Independent,10933,5.71
+Rajasthan,6,Anupgarh,2023,4,Shobha Singh,Communist Party of India (Marxist),8886,4.64
+Rajasthan,6,Anupgarh,2023,5,Krishan Lal Magwal,Bahujan Samaj Party,1637,0.86
+Rajasthan,6,Anupgarh,2023,6,Sunder Pal,Rashtriya Loktantrik Party,1609,0.84
+Rajasthan,6,Anupgarh,2023,7,Omprakash,MKAD,669,0.35
+Rajasthan,6,Anupgarh,2023,,None of the above (NOTA),,1847,
+Rajasthan,7,Sangaria,2023,1,Abhimanyu,Indian National Congress,98341,47.80
+Rajasthan,7,Sangaria,2023,2,Gurdeep Singh,Bharatiya Janata Party,56331,27.38
+Rajasthan,7,Sangaria,2023,3,Gulab Sinwar,Independent,40266,19.57
+Rajasthan,7,Sangaria,2023,4,Dr. Param Navdeep Singh,Aazad Samaj Party (Kanshi Ram),3036,1.48
+Rajasthan,7,Sangaria,2023,5,Jagjeet Singh,Independent,2232,1.09
+Rajasthan,7,Sangaria,2023,6,Vijay Kumar,Bahujan Samaj Party,1397,0.68
+Rajasthan,7,Sangaria,2023,7,Surendra Kumar,Independent,1190,0.58
+Rajasthan,7,Sangaria,2023,8,Shiv Kumar,Independent,628,0.31
+Rajasthan,7,Sangaria,2023,9,Anupreet Kaur,Indian Peoples Green Party,602,0.29
+Rajasthan,7,Sangaria,2023,10,Sandeep Singh,Aam Aadmi Party,589,0.29
+Rajasthan,7,Sangaria,2023,11,Mejar Singh,National Janmandal Party,583,0.28
+Rajasthan,7,Sangaria,2023,12,Dhrampal,Hindustan Janta Party,306,0.15
+Rajasthan,7,Sangaria,2023,13,Rajesh,Independent,212,0.10
+Rajasthan,7,Sangaria,2023,,None of the above (NOTA),,1765,
+Rajasthan,8,Hanumangarh,2023,1,Ganeshraj Bansal,Independent,89323,37.29
+Rajasthan,8,Hanumangarh,2023,2,Amit Sahu,Bharatiya Janata Party,79625,33.25
+Rajasthan,8,Hanumangarh,2023,3,Vinod Kumar,Indian National Congress,59366,24.79
+Rajasthan,8,Hanumangarh,2023,4,Raghuveer Singh,Communist Party of India (Marxist),2843,1.19
+Rajasthan,8,Hanumangarh,2023,5,Mohmmed Emamdeen,Independent,2174,0.91
+Rajasthan,8,Hanumangarh,2023,6,Kailash,Bahujan Samaj Party,1787,0.75
+Rajasthan,8,Hanumangarh,2023,7,Sachin,Aam Aadmi Party,890,0.37
+Rajasthan,8,Hanumangarh,2023,8,Mohammad Rafeek,Jai Hind Congress Party,741,0.31
+Rajasthan,8,Hanumangarh,2023,9,Rajesh Kumar Singla,Independent,673,0.28
+Rajasthan,8,Hanumangarh,2023,10,Kanaram,Independent,661,0.28
+Rajasthan,8,Hanumangarh,2023,11,Niranjan Singh,Independent,574,0.24
+Rajasthan,8,Hanumangarh,2023,12,Jagdev Singh,Indian Peoples Green Party,431,0.18
+Rajasthan,8,Hanumangarh,2023,13,Mohan Singh,Independent,420,0.18
+Rajasthan,8,Hanumangarh,2023,,None of the above (NOTA),,1715,
+Rajasthan,9,Pilibanga,2023,1,Vinod Kumar,Indian National Congress,143091,58.20
+Rajasthan,9,Pilibanga,2023,2,Dharmendra Kumar,Bharatiya Janata Party,87818,35.72
+Rajasthan,9,Pilibanga,2023,3,Sunil Kumar,Rashtriya Loktantrik Party,10525,4.28
+Rajasthan,9,Pilibanga,2023,4,Varinder Kumar,Aam Aadmi Party,1772,0.72
+Rajasthan,9,Pilibanga,2023,5,Kaluram,Bahujan Samaj Party,1586,0.65
+Rajasthan,9,Pilibanga,2023,6,Rattiram,Independent,1059,0.43
+Rajasthan,9,Pilibanga,2023,,None of the above (NOTA),,1553,
+Rajasthan,10,Nohar,2023,1,Amit Chachan,Indian National Congress,103623,43.53
+Rajasthan,10,Nohar,2023,2,Abhishek Matoria,Bharatiya Janata Party,102728,43.15
+Rajasthan,10,Nohar,2023,3,Mangej Choudhary,Communist Party of India (Marxist),26824,11.27
+Rajasthan,10,Nohar,2023,4,Niranaram Swami,Rashtriya Loktantrik Party,1396,0.59
+Rajasthan,10,Nohar,2023,5,Ram Parsad,Bahujan Samaj Party,1172,0.49
+Rajasthan,10,Nohar,2023,6,Vinod Nayak,Independent,987,0.41
+Rajasthan,10,Nohar,2023,7,Rakesh Kumar Swami,party code RSHTRJNTS in the ECI file,586,0.25
+Rajasthan,10,Nohar,2023,8,Ghanshyam,Independent,426,0.18
+Rajasthan,10,Nohar,2023,9,Asarail,ALP,326,0.14
+Rajasthan,10,Nohar,2023,,None of the above (NOTA),,1690,
+Rajasthan,11,Bhadra,2023,1,Sanjeev Kumar,Bharatiya Janata Party,102748,44.90
+Rajasthan,11,Bhadra,2023,2,Balwan Poonia,Communist Party of India (Marxist),101616,44.41
+Rajasthan,11,Bhadra,2023,3,Rajender Prasad Jalandhra,Independent,8257,3.61
+Rajasthan,11,Bhadra,2023,4,Bajrang Saharan,Independent,4882,2.13
+Rajasthan,11,Bhadra,2023,5,Ajeet Singh Beniwal,Indian National Congress,3771,1.65
+Rajasthan,11,Bhadra,2023,6,Roopnath,Aam Aadmi Party,2252,0.98
+Rajasthan,11,Bhadra,2023,7,Ramnath Sharma,Bahujan Samaj Party,1546,0.68
+Rajasthan,11,Bhadra,2023,8,Mukesh Kumar,Aazad Samaj Party (Kanshi Ram),1501,0.66
+Rajasthan,11,Bhadra,2023,9,Kartikey Dudi,Jannayak Janta Party,1231,0.54
+Rajasthan,11,Bhadra,2023,10,Balwan Singh,Independent,1035,0.45
+Rajasthan,11,Bhadra,2023,,None of the above (NOTA),,1130,
+Rajasthan,12,Khajuwala,2023,1,Dr Vishwanath Meghwal,Bharatiya Janata Party,91276,52.07
+Rajasthan,12,Khajuwala,2023,2,Govindram Meghwal,Indian National Congress,73902,42.16
+Rajasthan,12,Khajuwala,2023,3,Sitaram,Jannayak Janta Party,3953,2.26
+Rajasthan,12,Khajuwala,2023,4,Jaiprakash,Rashtriya Loktantrik Party,2421,1.38
+Rajasthan,12,Khajuwala,2023,5,Ghanshyam,Public Political Party,1269,0.72
+Rajasthan,12,Khajuwala,2023,6,Mayawati,Bahujan Samaj Party,1207,0.69
+Rajasthan,12,Khajuwala,2023,7,Mangilal,Asankhya Samaj Party,775,0.44
+Rajasthan,12,Khajuwala,2023,8,Papuram,Independent,486,0.28
+Rajasthan,12,Khajuwala,2023,,None of the above (NOTA),,2062,
+Rajasthan,13,Bikaner West,2023,1,Jethanand Vyas,Bharatiya Janata Party,98648,54.99
+Rajasthan,13,Bikaner West,2023,2,Bulaki Das Kalla,Indian National Congress,78454,43.73
+Rajasthan,13,Bikaner West,2023,3,Shabnam Bano alias Majdoor Neta,Independent,743,0.41
+Rajasthan,13,Bikaner West,2023,4,Manish Sharma,Aam Aadmi Party,622,0.35
+Rajasthan,13,Bikaner West,2023,5,Ravindra Kumar,Bahujan Samaj Party,245,0.14
+Rajasthan,13,Bikaner West,2023,6,Mohammad Hussain Dar,Independent,172,0.10
+Rajasthan,13,Bikaner West,2023,7,Dilip Kumar Joshi,Independent,157,0.09
+Rajasthan,13,Bikaner West,2023,8,Bajrang Lal Kumawat,Independent,123,0.07
+Rajasthan,13,Bikaner West,2023,9,Suresh Chandra Soni,Jan Sangharsh Virat Party,101,0.06
+Rajasthan,13,Bikaner West,2023,10,Jai Singh Yadav,Independent,68,0.04
+Rajasthan,13,Bikaner West,2023,11,Kishan,Independent,66,0.04
+Rajasthan,13,Bikaner West,2023,,None of the above (NOTA),,1584,
+Rajasthan,14,Bikaner East,2023,1,Siddhi Kumari,Bharatiya Janata Party,89917,53.62
+Rajasthan,14,Bikaner East,2023,2,Yashpal Gehlot,Indian National Congress,70614,42.11
+Rajasthan,14,Bikaner East,2023,3,Manoj Bishnoi,Rashtriya Loktantrik Party,3696,2.20
+Rajasthan,14,Bikaner East,2023,4,Gomati Meghwal,Bahujan Samaj Party,962,0.57
+Rajasthan,14,Bikaner East,2023,5,Mohar Singh Yadav,Independent,689,0.41
+Rajasthan,14,Bikaner East,2023,6,Bhagawan Singh,Public Political Party,579,0.35
+Rajasthan,14,Bikaner East,2023,7,Lalchand Meghwal,Independent,389,0.23
+Rajasthan,14,Bikaner East,2023,8,Meena,Independent,256,0.15
+Rajasthan,14,Bikaner East,2023,9,Nirmala Kelania,Independent,155,0.09
+Rajasthan,14,Bikaner East,2023,10,Hardwari Lal Mehra,Abhinav Rajasthan Party,140,0.08
+Rajasthan,14,Bikaner East,2023,11,Tolaram Upadhyay,Independent,114,0.07
+Rajasthan,14,Bikaner East,2023,12,Kedar Nath Khatri,Independent,94,0.06
+Rajasthan,14,Bikaner East,2023,13,Tirathram,Independent,92,0.05
+Rajasthan,14,Bikaner East,2023,,None of the above (NOTA),,1725,
+Rajasthan,15,Kolayat,2023,1,Anshuman Singh Bhati,Bharatiya Janata Party,101093,50.51
+Rajasthan,15,Kolayat,2023,2,Bhanwar Singh Bhati,Indian National Congress,68160,34.05
+Rajasthan,15,Kolayat,2023,3,Revat Ram Panwar,Rashtriya Loktantrik Party,27854,13.92
+Rajasthan,15,Kolayat,2023,4,Pratap Ram,Bahujan Samaj Party,1390,0.69
+Rajasthan,15,Kolayat,2023,5,Manfool Karvasara,Abhinav Rajasthan Party,1210,0.60
+Rajasthan,15,Kolayat,2023,6,Vimla,Independent,455,0.23
+Rajasthan,15,Kolayat,2023,,None of the above (NOTA),,1856,
+Rajasthan,16,Lunkaransar,2023,1,Sumit Godara,Bharatiya Janata Party,60452,30.23
+Rajasthan,16,Lunkaransar,2023,2,Dr. Rajendra Moond,Indian National Congress,51583,25.79
+Rajasthan,16,Lunkaransar,2023,3,Prabhudayal Sarswat,Independent,45379,22.69
+Rajasthan,16,Lunkaransar,2023,4,Virendra Beniwal,Independent,29895,14.95
+Rajasthan,16,Lunkaransar,2023,5,Shivdan Ram,Rashtriya Loktantrik Party,3170,1.59
+Rajasthan,16,Lunkaransar,2023,6,Phusaram,Asankhya Samaj Party,2494,1.25
+Rajasthan,16,Lunkaransar,2023,7,Shyam Sunder,Independent,2383,1.19
+Rajasthan,16,Lunkaransar,2023,8,Kheta Ram,Bahujan Samaj Party,1819,0.91
+Rajasthan,16,Lunkaransar,2023,9,Om Prakash,Independent,1459,0.73
+Rajasthan,16,Lunkaransar,2023,10,Bharatram Kaswan,Independent,1345,0.67
+Rajasthan,16,Lunkaransar,2023,,None of the above (NOTA),,1613,
+Rajasthan,17,Dungargarh,2023,1,Tarachand,Bharatiya Janata Party,65690,33.11
+Rajasthan,17,Dungargarh,2023,2,Manglaram Godara,Indian National Congress,57565,29.01
+Rajasthan,17,Dungargarh,2023,3,Girdhari Lal,Communist Party of India (Marxist),56498,28.48
+Rajasthan,17,Dungargarh,2023,4,Rajendra Meghwal Bapeu,Bahujan Samaj Party,6379,3.22
+Rajasthan,17,Dungargarh,2023,5,Dr. Vivek Machra,Rashtriya Loktantrik Party,3478,1.75
+Rajasthan,17,Dungargarh,2023,6,Preeti Sharma,Independent,3242,1.63
+Rajasthan,17,Dungargarh,2023,7,Sanwatsingh,Independent,1444,0.73
+Rajasthan,17,Dungargarh,2023,8,Manoj Kumar Sarswat,Independent,1415,0.71
+Rajasthan,17,Dungargarh,2023,9,Sharwansingh Pundalsar,Abhinav Rajasthan Party,1001,0.50
+Rajasthan,17,Dungargarh,2023,10,Bhikha Ram Nai,Independent,512,0.26
+Rajasthan,17,Dungargarh,2023,11,Narayan,Independent,422,0.21
+Rajasthan,17,Dungargarh,2023,12,Asaram,Asankhya Samaj Party,319,0.16
+Rajasthan,17,Dungargarh,2023,13,Aprajit Baida,Independent,220,0.11
+Rajasthan,17,Dungargarh,2023,14,Ishwar Chand,Independent,213,0.11
+Rajasthan,17,Dungargarh,2023,,None of the above (NOTA),,3439,
+Rajasthan,18,Nokha,2023,1,Sushila Rameshwar Dudi,Indian National Congress,83215,39.19
+Rajasthan,18,Nokha,2023,2,Bihari Lal,Bharatiya Janata Party,75066,35.35
+Rajasthan,18,Nokha,2023,3,Kanhaiyalal Jhanwar,VM,33781,15.91
+Rajasthan,18,Nokha,2023,4,Magna Ram,Independent,10333,4.87
+Rajasthan,18,Nokha,2023,5,Vasudev Badgujar,Independent,1927,0.91
+Rajasthan,18,Nokha,2023,6,Sushila,Independent,1863,0.88
+Rajasthan,18,Nokha,2023,7,Umardin,Indian Peoples Green Party,1363,0.64
+Rajasthan,18,Nokha,2023,8,Paramaram,Bahujan Samaj Party,1237,0.58
+Rajasthan,18,Nokha,2023,9,Kanhaiyalal,Independent,823,0.39
+Rajasthan,18,Nokha,2023,10,Motiram,Independent,763,0.36
+Rajasthan,18,Nokha,2023,11,Rampratap,Independent,680,0.32
+Rajasthan,18,Nokha,2023,12,Hans Raj Pannu,Bahujan Mukti Party,671,0.32
+Rajasthan,18,Nokha,2023,13,Narpat Singh,Independent,328,0.15
+Rajasthan,18,Nokha,2023,14,Kanhaiyalal,Independent,305,0.14
+Rajasthan,18,Nokha,2023,,None of the above (NOTA),,1753,
+Rajasthan,19,Sadulpur,2023,1,Manoj Kumar,Bahujan Samaj Party,64368,33.06
+Rajasthan,19,Sadulpur,2023,2,Krishna Poonia,Indian National Congress,61794,31.74
+Rajasthan,19,Sadulpur,2023,3,Sumitra Poonia,Bharatiya Janata Party,59429,30.53
+Rajasthan,19,Sadulpur,2023,4,Sunil Kumar,Communist Party of India (Marxist),5707,2.93
+Rajasthan,19,Sadulpur,2023,5,Satyavan Singh,Aazad Samaj Party (Kanshi Ram),1256,0.65
+Rajasthan,19,Sadulpur,2023,6,Dharmveer Singh,Bahujan Mukti Party,428,0.22
+Rajasthan,19,Sadulpur,2023,7,Sunil Kumar,Independent,392,0.20
+Rajasthan,19,Sadulpur,2023,8,Manoj Kumar,Independent,356,0.18
+Rajasthan,19,Sadulpur,2023,9,Santosh Kanwar,Independent,287,0.15
+Rajasthan,19,Sadulpur,2023,10,Raj Kumar Soni,Independent,273,0.14
+Rajasthan,19,Sadulpur,2023,11,Rajender Singh,Independent,243,0.12
+Rajasthan,19,Sadulpur,2023,12,Gajanand Soni,Independent,147,0.08
+Rajasthan,19,Sadulpur,2023,,None of the above (NOTA),,860,
+Rajasthan,20,Taranagar,2023,1,Narendra Budania,Indian National Congress,108236,49.71
+Rajasthan,20,Taranagar,2023,2,Rajendra Rathore,Bharatiya Janata Party,97891,44.96
+Rajasthan,20,Taranagar,2023,3,Co. Nirmal Kumar,Communist Party of India (Marxist),6815,3.13
+Rajasthan,20,Taranagar,2023,4,Chhotu Ram,Bahujan Samaj Party,1126,0.52
+Rajasthan,20,Taranagar,2023,5,Manju,Independent,1030,0.47
+Rajasthan,20,Taranagar,2023,6,Vinay Kumar,Jannayak Janta Party,966,0.44
+Rajasthan,20,Taranagar,2023,7,Sandeep Saharan Zaildar,Independent,786,0.36
+Rajasthan,20,Taranagar,2023,8,Mukesh Laata,Rashtriya Loktantrik Party,686,0.32
+Rajasthan,20,Taranagar,2023,9,Niranjan Singh Rathore,Independent,188,0.09
+Rajasthan,20,Taranagar,2023,,None of the above (NOTA),,867,
+Rajasthan,21,Sardarshahar,2023,1,Anil Kumar Sharma,Indian National Congress,99582,42.52
+Rajasthan,21,Sardarshahar,2023,2,Rajkaran Choudhary,Independent,77250,32.99
+Rajasthan,21,Sardarshahar,2023,3,Rajkumar Rinwa,Bharatiya Janata Party,52538,22.43
+Rajasthan,21,Sardarshahar,2023,4,Om Prakash,Bahujan Samaj Party,2135,0.91
+Rajasthan,21,Sardarshahar,2023,5,Chhagan Lal Choudhary,Communist Party of India (Marxist),1977,0.84
+Rajasthan,21,Sardarshahar,2023,6,Rajender Kumar Bhambhu,Independent,700,0.30
+Rajasthan,21,Sardarshahar,2023,,None of the above (NOTA),,1401,
+Rajasthan,22,Churu,2023,1,Harlal Saharan,Bharatiya Janata Party,99432,50.34
+Rajasthan,22,Churu,2023,2,Rafique Mandelia,Indian National Congress,92558,46.86
+Rajasthan,22,Churu,2023,3,Sanjay Khan,Aam Aadmi Party,1418,0.72
+Rajasthan,22,Churu,2023,4,Dinesh Kumar,Rashtriya Loktantrik Party,849,0.43
+Rajasthan,22,Churu,2023,5,Asharam,Bahujan Samaj Party,764,0.39
+Rajasthan,22,Churu,2023,6,Mohammed Husain,National Janmandal Party,760,0.38
+Rajasthan,22,Churu,2023,7,Ramsingh,Independent,651,0.33
+Rajasthan,22,Churu,2023,8,Ram Chandra,Abhinav Rajasthan Party,608,0.31
+Rajasthan,22,Churu,2023,9,Sampat Singh,Independent,253,0.13
+Rajasthan,22,Churu,2023,10,Atma Ram,Independent,237,0.12
+Rajasthan,22,Churu,2023,,None of the above (NOTA),,1151,
+Rajasthan,23,Ratangarh,2023,1,Poosaram Godara,Indian National Congress,109383,54.21
+Rajasthan,23,Ratangarh,2023,2,Abhinesh Maharshi,Bharatiya Janata Party,79720,39.51
+Rajasthan,23,Ratangarh,2023,3,Radheshyam Prajapat,Independent,5956,2.95
+Rajasthan,23,Ratangarh,2023,4,Dr. Sanju Bala,Aam Aadmi Party,1505,0.75
+Rajasthan,23,Ratangarh,2023,5,Niraj Ratangarh,Bahujan Samaj Party,1145,0.57
+Rajasthan,23,Ratangarh,2023,6,Shishpal Singh Rana,Independent,1034,0.51
+Rajasthan,23,Ratangarh,2023,7,Naresh Kumar Godara,Aazad Samaj Party (Kanshi Ram),992,0.49
+Rajasthan,23,Ratangarh,2023,8,Sanwarmal,Communist Party of India,801,0.40
+Rajasthan,23,Ratangarh,2023,9,Lala Ram Bhat,Independent,575,0.28
+Rajasthan,23,Ratangarh,2023,10,Sanjay Kumar Jangir,Independent,459,0.23
+Rajasthan,23,Ratangarh,2023,11,Devilal Meghwal,Independent,222,0.11
+Rajasthan,23,Ratangarh,2023,,None of the above (NOTA),,1943,
+Rajasthan,24,Sujangarh,2023,1,Manoj Kumar,Indian National Congress,86790,43.57
+Rajasthan,24,Sujangarh,2023,2,Santosh Meghwal,Bharatiya Janata Party,84337,42.34
+Rajasthan,24,Sujangarh,2023,3,Babulal Kuldeep,Rashtriya Loktantrik Party,19438,9.76
+Rajasthan,24,Sujangarh,2023,4,Rajendra Kumar Nayak,Independent,4303,2.16
+Rajasthan,24,Sujangarh,2023,5,Ram Kumar,Independent,1405,0.71
+Rajasthan,24,Sujangarh,2023,6,Santosh Meghwal,Independent,1292,0.65
+Rajasthan,24,Sujangarh,2023,7,Dharmachand Nayak,Independent,1029,0.52
+Rajasthan,24,Sujangarh,2023,8,Pratap Rana,Independent,607,0.30
+Rajasthan,24,Sujangarh,2023,,None of the above (NOTA),,1788,
+Rajasthan,25,Pilani,2023,1,Pitram Singh Kala,Indian National Congress,72835,42.44
+Rajasthan,25,Pilani,2023,2,Rajesh Kumar Dahia,Bharatiya Janata Party,57990,33.79
+Rajasthan,25,Pilani,2023,3,Kailash Chand Meghwal,Independent,35575,20.73
+Rajasthan,25,Pilani,2023,4,Ramswaroop Singh,Rashtriya Loktantrik Party,1951,1.14
+Rajasthan,25,Pilani,2023,5,Rajendra Prasad,Aam Aadmi Party,1143,0.67
+Rajasthan,25,Pilani,2023,6,Dharmpal,Bahujan Samaj Party,1093,0.64
+Rajasthan,25,Pilani,2023,7,Kailash Chandra,Independent,536,0.31
+Rajasthan,25,Pilani,2023,8,Ratan Singh,Independent,479,0.28
+Rajasthan,25,Pilani,2023,,None of the above (NOTA),,1145,
+Rajasthan,26,Surajgarh,2023,1,Sharwan Kumar,Indian National Congress,115684,58.04
+Rajasthan,26,Surajgarh,2023,2,Santosh Ahalawat,Bharatiya Janata Party,78270,39.27
+Rajasthan,26,Surajgarh,2023,3,Dara Singh,Bahujan Samaj Party,1170,0.59
+Rajasthan,26,Surajgarh,2023,4,Norang Dangi,Independent,1050,0.53
+Rajasthan,26,Surajgarh,2023,5,Omprakash Jharoda,Communist Party of India (Marxist-Leninist) Liberation,820,0.41
+Rajasthan,26,Surajgarh,2023,6,Shakun Jilowa,Aazad Samaj Party (Kanshi Ram),785,0.39
+Rajasthan,26,Surajgarh,2023,7,Sharwan Kumar,Independent,635,0.32
+Rajasthan,26,Surajgarh,2023,8,Shrawan,Independent,449,0.23
+Rajasthan,26,Surajgarh,2023,9,Ravindra Lamba,Abhinav Rajasthan Party,200,0.10
+Rajasthan,26,Surajgarh,2023,10,Nandlal Verma,Independent,141,0.07
+Rajasthan,26,Surajgarh,2023,11,Liyakat Ali,Independent,120,0.06
+Rajasthan,26,Surajgarh,2023,,None of the above (NOTA),,1024,
+Rajasthan,27,Jhunjhunu,2023,1,Brijendra Singh Ola,Indian National Congress,86798,44.80
+Rajasthan,27,Jhunjhunu,2023,2,Nisheet Kumar,Bharatiya Janata Party,57935,29.90
+Rajasthan,27,Jhunjhunu,2023,3,Rajendra Singh Bhamboo,Independent,42407,21.89
+Rajasthan,27,Jhunjhunu,2023,4,Pankaj Dhankhar,Aazad Samaj Party (Kanshi Ram),3095,1.60
+Rajasthan,27,Jhunjhunu,2023,5,Mahendra Singh,Bahujan Samaj Party,1193,0.62
+Rajasthan,27,Jhunjhunu,2023,6,Lokpal,Independent,1177,0.61
+Rajasthan,27,Jhunjhunu,2023,7,Abhimanyu Singh,Independent,457,0.24
+Rajasthan,27,Jhunjhunu,2023,8,Suman,Bahujan Mukti Party,405,0.21
+Rajasthan,27,Jhunjhunu,2023,9,Rashid Khan,Aam Aadmi Party,290,0.15
+Rajasthan,27,Jhunjhunu,2023,,None of the above (NOTA),,1385,
+Rajasthan,28,Mandawa,2023,1,Kumari Rita Chaudhary,Indian National Congress,98747,53.64
+Rajasthan,28,Mandawa,2023,2,Narendra Kumar,Bharatiya Janata Party,80030,43.47
+Rajasthan,28,Mandawa,2023,3,Mohammad Sadique,Bahujan Samaj Party,2114,1.15
+Rajasthan,28,Mandawa,2023,4,Dr. Ram Krishan Suman,Independent,780,0.42
+Rajasthan,28,Mandawa,2023,5,Advocate Rohit Prajapati,Abhinav Rajasthan Party,555,0.30
+Rajasthan,28,Mandawa,2023,6,Satish Kumar Arya,Independent,468,0.25
+Rajasthan,28,Mandawa,2023,7,Satyanarayan,Independent,434,0.24
+Rajasthan,28,Mandawa,2023,8,Narendra Singh,Independent,293,0.16
+Rajasthan,28,Mandawa,2023,9,Sunil Kumar,Independent,229,0.12
+Rajasthan,28,Mandawa,2023,10,Vinod Pujari,Independent,187,0.10
+Rajasthan,28,Mandawa,2023,11,Akhtar Hussain,Independent,146,0.08
+Rajasthan,28,Mandawa,2023,12,Daleep Singh,Independent,122,0.07
+Rajasthan,28,Mandawa,2023,,None of the above (NOTA),,1127,
+Rajasthan,29,Nawalgarh,2023,1,Vikram Singh Jakhal,Bharatiya Janata Party,112037,54.31
+Rajasthan,29,Nawalgarh,2023,2,Dr. Rajkumar Sharma,Indian National Congress,88857,43.08
+Rajasthan,29,Nawalgarh,2023,3,Vijendra Singh,Aam Aadmi Party,1260,0.61
+Rajasthan,29,Nawalgarh,2023,4,Gulam Nabi,Bahujan Samaj Party,1072,0.52
+Rajasthan,29,Nawalgarh,2023,5,Shivnath Singh,Independent,1014,0.49
+Rajasthan,29,Nawalgarh,2023,6,Sanjay,Independent,762,0.37
+Rajasthan,29,Nawalgarh,2023,7,Budhram,Aazad Samaj Party (Kanshi Ram),464,0.22
+Rajasthan,29,Nawalgarh,2023,8,Pramod Kumar,Independent,292,0.14
+Rajasthan,29,Nawalgarh,2023,9,Karmendu Shishir Pandey,Right to Recall Party,152,0.07
+Rajasthan,29,Nawalgarh,2023,10,Tej Kumar,Independent,118,0.06
+Rajasthan,29,Nawalgarh,2023,11,Subhash,Rashtriya Jankranti Party,90,0.04
+Rajasthan,29,Nawalgarh,2023,12,Ashok Kumar,Independent,80,0.04
+Rajasthan,29,Nawalgarh,2023,13,Aslam Khan,Independent,76,0.04
+Rajasthan,29,Nawalgarh,2023,,None of the above (NOTA),,1352,
+Rajasthan,30,Udaipurwati,2023,1,Bhagawana Ram Saini,Indian National Congress,68399,34.61
+Rajasthan,30,Udaipurwati,2023,2,Subhkaran Choudhary,Bharatiya Janata Party,67983,34.40
+Rajasthan,30,Udaipurwati,2023,3,Rajendra Singh Gudha,Shiv Sena,57823,29.26
+Rajasthan,30,Udaipurwati,2023,4,Vikas Gill,Rashtriya Loktantrik Party,914,0.46
+Rajasthan,30,Udaipurwati,2023,5,Ramsingh,Bahujan Mukti Party,812,0.41
+Rajasthan,30,Udaipurwati,2023,6,Sandeep Kumar Saini,Bahujan Samaj Party,729,0.37
+Rajasthan,30,Udaipurwati,2023,7,Meenu,Independent,444,0.22
+Rajasthan,30,Udaipurwati,2023,8,Rajendra Singh Gudha,Independent,328,0.17
+Rajasthan,30,Udaipurwati,2023,9,Nisha Kanwar,Independent,197,0.10
+Rajasthan,30,Udaipurwati,2023,,None of the above (NOTA),,1430,
+Rajasthan,31,Khetri,2023,1,Dharmpal,Bharatiya Janata Party,70597,42.07
+Rajasthan,31,Khetri,2023,2,Manoj Ghumaria,Bahujan Samaj Party,61483,36.64
+Rajasthan,31,Khetri,2023,3,Manisha,Indian National Congress,27981,16.67
+Rajasthan,31,Khetri,2023,4,Pooranmal Saini,Independent,4964,2.96
+Rajasthan,31,Khetri,2023,5,Kapil Jangir,Independent,1085,0.65
+Rajasthan,31,Khetri,2023,6,Rahul Ghumriya,Independent,792,0.47
+Rajasthan,31,Khetri,2023,7,Satyanarayan,Independent,351,0.21
+Rajasthan,31,Khetri,2023,8,Prakash,Independent,283,0.17
+Rajasthan,31,Khetri,2023,9,Dharmsingh,Independent,276,0.16
+Rajasthan,31,Khetri,2023,,None of the above (NOTA),,1013,
+Rajasthan,32,Fatehpur,2023,1,Hakam Ali Khan,Indian National Congress,84194,46.58
+Rajasthan,32,Fatehpur,2023,2,Sharawan Choudhary,Bharatiya Janata Party,58201,32.20
+Rajasthan,32,Fatehpur,2023,3,Nand Kishore Maharia,Jannayak Janta Party,23851,13.20
+Rajasthan,32,Fatehpur,2023,4,Madhu Sudan,Independent,8786,4.86
+Rajasthan,32,Fatehpur,2023,5,Sharwan Choudhary,Independent,2221,1.23
+Rajasthan,32,Fatehpur,2023,6,S. P. Singh,Independent,860,0.48
+Rajasthan,32,Fatehpur,2023,7,Rakesh Kumar,Bahujan Samaj Party,834,0.46
+Rajasthan,32,Fatehpur,2023,8,Arvind Choudhary,Bharat Adivasi Party,664,0.37
+Rajasthan,32,Fatehpur,2023,9,Javed Ali Khan,All India Majlis-e-Ittehadul Muslimeen,273,0.15
+Rajasthan,32,Fatehpur,2023,10,Harlal Singh,Abhinav Rajasthan Party,249,0.14
+Rajasthan,32,Fatehpur,2023,11,Gulab Albela Kumhar,Rajasthan Vikas Party,165,0.09
+Rajasthan,32,Fatehpur,2023,12,Abdul Rashid Khan,Independent,165,0.09
+Rajasthan,32,Fatehpur,2023,13,Balbir Singh,Independent,148,0.08
+Rajasthan,32,Fatehpur,2023,14,Chothmal,Independent,139,0.08
+Rajasthan,32,Fatehpur,2023,,None of the above (NOTA),,762,
+Rajasthan,33,Lachhmangarh,2023,1,Govind Singh Dotasra,Indian National Congress,113304,52.90
+Rajasthan,33,Lachhmangarh,2023,2,Subhash Maharia,Bharatiya Janata Party,94334,44.04
+Rajasthan,33,Lachhmangarh,2023,3,Comrade Vijendra Dhaka,Communist Party of India (Marxist),1875,0.88
+Rajasthan,33,Lachhmangarh,2023,4,Vijay Pal Singh,Rashtriya Loktantrik Party,1551,0.72
+Rajasthan,33,Lachhmangarh,2023,5,Govinda Ram Sheshma,Janata Congress,797,0.37
+Rajasthan,33,Lachhmangarh,2023,6,Navarang Choudhari,Bharatiya Yuva Jan Ekta Party,700,0.33
+Rajasthan,33,Lachhmangarh,2023,7,Advocate Mahesh Moond,Bahujan Samaj Party,695,0.32
+Rajasthan,33,Lachhmangarh,2023,8,Arif Khan,Independent,516,0.24
+Rajasthan,33,Lachhmangarh,2023,9,Subhash,Independent,285,0.13
+Rajasthan,33,Lachhmangarh,2023,10,Ajay Pal Dhaka,Independent,148,0.07
+Rajasthan,33,Lachhmangarh,2023,,None of the above (NOTA),,1552,
+Rajasthan,34,Dhod,2023,1,Gordhan,Bharatiya Janata Party,85543,42.59
+Rajasthan,34,Dhod,2023,2,Pema Ram,Communist Party of India (Marxist),72165,35.93
+Rajasthan,34,Dhod,2023,3,Jagdish Prasad Danodia,Indian National Congress,34487,17.17
+Rajasthan,34,Dhod,2023,4,Mahesh Mordia,Rashtriya Loktantrik Party,3350,1.67
+Rajasthan,34,Dhod,2023,5,Manoj,Independent,1642,0.82
+Rajasthan,34,Dhod,2023,6,Kalu Ram,Bahujan Samaj Party,1017,0.51
+Rajasthan,34,Dhod,2023,7,Gordhan,Independent,827,0.41
+Rajasthan,34,Dhod,2023,8,Bhagirath,Independent,790,0.39
+Rajasthan,34,Dhod,2023,9,Hanuman Prasad Raigar,Bahujan Mukti Party,445,0.22
+Rajasthan,34,Dhod,2023,10,Vijendra,Bharatiya Yuva Jan Ekta Party,313,0.16
+Rajasthan,34,Dhod,2023,11,Bimla,Parivartan Party of India,261,0.13
+Rajasthan,34,Dhod,2023,,None of the above (NOTA),,1383,
+Rajasthan,35,Sikar,2023,1,Rajendra Pareek,Indian National Congress,97161,45.65
+Rajasthan,35,Sikar,2023,2,Ratanlal Jaldhari,Bharatiya Janata Party,67123,31.54
+Rajasthan,35,Sikar,2023,3,Tarachand Dhayal,Independent,40782,19.16
+Rajasthan,35,Sikar,2023,4,Usman Gani,Communist Party of India (Marxist),1760,0.83
+Rajasthan,35,Sikar,2023,5,Anil Kumar,Independent,1363,0.64
+Rajasthan,35,Sikar,2023,6,Shakil Ahmed,Bahujan Samaj Party,981,0.46
+Rajasthan,35,Sikar,2023,7,Rajender Kumar,Independent,783,0.37
+Rajasthan,35,Sikar,2023,8,Vijendra,Bharatiya Yuva Jan Ekta Party,601,0.28
+Rajasthan,35,Sikar,2023,9,Jhabar Singh,Aam Aadmi Party,555,0.26
+Rajasthan,35,Sikar,2023,10,Narendra Kumar,Independent,543,0.26
+Rajasthan,35,Sikar,2023,11,Mohd. Kasim Khilji,Social Democratic Party of India,398,0.19
+Rajasthan,35,Sikar,2023,12,Sitaram,Rashtriya Loktantrik Party,219,0.10
+Rajasthan,35,Sikar,2023,13,Laxmi Kant,Bhartiya Janraj Party,185,0.09
+Rajasthan,35,Sikar,2023,14,Barkat Mohammad,Jannayak Janta Party,164,0.08
+Rajasthan,35,Sikar,2023,15,Mohammad Jamil,Janata Congress,118,0.06
+Rajasthan,35,Sikar,2023,16,Bhagavana,BJSTP,110,0.05
+Rajasthan,35,Sikar,2023,,None of the above (NOTA),,695,
+Rajasthan,36,Danta Ramgarh,2023,1,Virendra Singh,Indian National Congress,99413,45.32
+Rajasthan,36,Danta Ramgarh,2023,2,Gajanand Kumawat,Bharatiya Janata Party,91416,41.67
+Rajasthan,36,Danta Ramgarh,2023,3,Amraram,Communist Party of India (Marxist),20891,9.52
+Rajasthan,36,Danta Ramgarh,2023,4,Rita Singh Chaudhary,Jannayak Janta Party,1567,0.71
+Rajasthan,36,Danta Ramgarh,2023,5,Dhirendra Kumar,Ummeed Party of India,1542,0.70
+Rajasthan,36,Danta Ramgarh,2023,6,Budhram,Aam Aadmi Party,955,0.44
+Rajasthan,36,Danta Ramgarh,2023,7,Subhash Balai,Bahujan Samaj Party,856,0.39
+Rajasthan,36,Danta Ramgarh,2023,8,Santosh Kanwar,Independent,797,0.36
+Rajasthan,36,Danta Ramgarh,2023,9,Vikram Singh,Independent,704,0.32
+Rajasthan,36,Danta Ramgarh,2023,10,Banshi Lal Kataria,Independent,620,0.28
+Rajasthan,36,Danta Ramgarh,2023,11,Ashok Kumar Verma,Independent,334,0.15
+Rajasthan,36,Danta Ramgarh,2023,12,Kamal Kishor Rar,Independent,264,0.12
+Rajasthan,36,Danta Ramgarh,2023,,None of the above (NOTA),,1400,
+Rajasthan,37,Khandela,2023,1,Subhash Meel,Bharatiya Janata Party,114236,56.40
+Rajasthan,37,Khandela,2023,2,Mahadev Singh,Indian National Congress,71597,35.35
+Rajasthan,37,Khandela,2023,3,Banshidhar Khandela,Independent,11808,5.83
+Rajasthan,37,Khandela,2023,4,Meena Saini,Independent,1670,0.82
+Rajasthan,37,Khandela,2023,5,Sardar Singh Arya,Jannayak Janta Party,852,0.42
+Rajasthan,37,Khandela,2023,6,Bhanwar Singh Ghosalya,Independent,837,0.41
+Rajasthan,37,Khandela,2023,7,Rajesh,Aam Aadmi Party,620,0.31
+Rajasthan,37,Khandela,2023,8,Sanwarmal,Bahujan Samaj Party,525,0.26
+Rajasthan,37,Khandela,2023,9,Vikaram Singh,Independent,234,0.12
+Rajasthan,37,Khandela,2023,10,Phool Chand,Independent,179,0.09
+Rajasthan,37,Khandela,2023,,None of the above (NOTA),,1445,
+Rajasthan,38,Neem ka Thana,2023,1,Suresh Modi,Indian National Congress,105878,53.91
+Rajasthan,38,Neem ka Thana,2023,2,Prem Singh Bajor,Bharatiya Janata Party,72788,37.06
+Rajasthan,38,Neem ka Thana,2023,3,Rajesh Kumar,Rashtriya Loktantrik Party,5500,2.80
+Rajasthan,38,Neem ka Thana,2023,4,Raghuveer Singh Tanwar,Jannayak Janta Party,5202,2.65
+Rajasthan,38,Neem ka Thana,2023,5,Mahendra Mandia,Aam Aadmi Party,3123,1.59
+Rajasthan,38,Neem ka Thana,2023,6,Geeta Saini,Bahujan Samaj Party,1300,0.66
+Rajasthan,38,Neem ka Thana,2023,7,Dashrath Kumar Sain,Independent,700,0.36
+Rajasthan,38,Neem ka Thana,2023,8,Suresh Kumar Sharma,Independent,692,0.35
+Rajasthan,38,Neem ka Thana,2023,9,Ashvini Bhardwaj,Independent,450,0.23
+Rajasthan,38,Neem ka Thana,2023,10,Satish Insha,Independent,382,0.19
+Rajasthan,38,Neem ka Thana,2023,11,Nanda Ram Gujar,Independent,377,0.19
+Rajasthan,38,Neem ka Thana,2023,,None of the above (NOTA),,1283,
+Rajasthan,39,Srimadhopur,2023,1,Jhabar Singh Kharra,Bharatiya Janata Party,81080,41.85
+Rajasthan,39,Srimadhopur,2023,2,Deependra Singh,Indian National Congress,66621,34.38
+Rajasthan,39,Srimadhopur,2023,3,Balram,Independent,41588,21.46
+Rajasthan,39,Srimadhopur,2023,4,Ashok Kumar Sharma,Aam Aadmi Party,1209,0.62
+Rajasthan,39,Srimadhopur,2023,5,Sita Devi,Bahujan Samaj Party,887,0.46
+Rajasthan,39,Srimadhopur,2023,6,Phoolchand Agarwal,Independent,727,0.38
+Rajasthan,39,Srimadhopur,2023,7,Manoj Kumar Kuldeep,Lok Janshakti Party (Ram Vilas),722,0.37
+Rajasthan,39,Srimadhopur,2023,8,Jhabar Singh,Independent,632,0.33
+Rajasthan,39,Srimadhopur,2023,9,Nandu Kanwar,Independent,290,0.15
+Rajasthan,39,Srimadhopur,2023,,None of the above (NOTA),,2676,
+Rajasthan,40,Kotputli,2023,1,Hansraj Patel,Bharatiya Janata Party,67716,38.58
+Rajasthan,40,Kotputli,2023,2,Rajendra Singh Yadav,Indian National Congress,67395,38.39
+Rajasthan,40,Kotputli,2023,3,Mukesh Goyal,Independent,33850,19.28
+Rajasthan,40,Kotputli,2023,4,Satish Kumar Mandaiya,Rashtriya Loktantrik Party,2187,1.25
+Rajasthan,40,Kotputli,2023,5,Ramniwas Yadav,Jannayak Janta Party,1682,0.96
+Rajasthan,40,Kotputli,2023,6,Prakash Chand Saini,Bahujan Samaj Party,1088,0.62
+Rajasthan,40,Kotputli,2023,7,Laxmi,Independent,624,0.36
+Rajasthan,40,Kotputli,2023,8,Ashok Kumar Saini,Independent,596,0.34
+Rajasthan,40,Kotputli,2023,9,Ram Singh Kasana,Independent,398,0.23
+Rajasthan,40,Kotputli,2023,,None of the above (NOTA),,930,
+Rajasthan,41,Viratnagar,2023,1,Kuldeep,Bharatiya Janata Party,83262,47.24
+Rajasthan,41,Viratnagar,2023,2,Indraj Singh Gurjar,Indian National Congress,65673,37.26
+Rajasthan,41,Viratnagar,2023,3,Ramchandra Saradhana,Aazad Samaj Party (Kanshi Ram),18897,10.72
+Rajasthan,41,Viratnagar,2023,4,Chandra Prakash Saini,Independent,3258,1.85
+Rajasthan,41,Viratnagar,2023,5,Bheem Sahan Gurjar,Independent,2098,1.19
+Rajasthan,41,Viratnagar,2023,6,Col. Surajpal Singh Shekhawat,Independent,926,0.53
+Rajasthan,41,Viratnagar,2023,7,Jaisingh,Bahujan Samaj Party,860,0.49
+Rajasthan,41,Viratnagar,2023,8,Mahaveer Prasad Kumawat,Independent,452,0.26
+Rajasthan,41,Viratnagar,2023,9,Tina Yadav,Independent,372,0.21
+Rajasthan,41,Viratnagar,2023,10,Mahendra Kumar,Independent,308,0.17
+Rajasthan,41,Viratnagar,2023,11,Dhoonee Lal,Independent,146,0.08
+Rajasthan,41,Viratnagar,2023,,None of the above (NOTA),,1344,
+Rajasthan,42,Shahpura (Jaipur),2023,1,Manish Yadav,Indian National Congress,124072,62.66
+Rajasthan,42,Shahpura (Jaipur),2023,2,Alok Beniwal,Independent,59164,29.88
+Rajasthan,42,Shahpura (Jaipur),2023,3,Upen Yadav,Bharatiya Janata Party,11233,5.67
+Rajasthan,42,Shahpura (Jaipur),2023,4,Hari Prasad Baliwal,Rashtriya Loktantrik Party,1423,0.72
+Rajasthan,42,Shahpura (Jaipur),2023,5,Tulsidas Chintamani,Bahujan Samaj Party,1059,0.53
+Rajasthan,42,Shahpura (Jaipur),2023,6,Rameshwar Prasad,Aam Aadmi Party,1044,0.53
+Rajasthan,42,Shahpura (Jaipur),2023,,None of the above (NOTA),,1035,
+Rajasthan,43,Chomu,2023,1,Dr. Shikha Meel Barala,Indian National Congress,85746,40.34
+Rajasthan,43,Chomu,2023,2,Ram Lal Sharma,Bharatiya Janata Party,80051,37.66
+Rajasthan,43,Chomu,2023,3,Chhuttan Lal Yadav,Rashtriya Loktantrik Party,42369,19.93
+Rajasthan,43,Chomu,2023,4,Kailash Raj Saini,Bahujan Samaj Party,1399,0.66
+Rajasthan,43,Chomu,2023,5,Hemant Kumar Kumawat,Aam Aadmi Party,1051,0.49
+Rajasthan,43,Chomu,2023,6,Vinod Kumar Godavara,Independent,608,0.29
+Rajasthan,43,Chomu,2023,7,Sunil Kumar Yadav,Independent,603,0.28
+Rajasthan,43,Chomu,2023,8,Lala Ram Choudhary,Independent,485,0.23
+Rajasthan,43,Chomu,2023,9,Ashok Choudhary,Independent,264,0.12
+Rajasthan,43,Chomu,2023,,None of the above (NOTA),,987,
+Rajasthan,44,Phulera,2023,1,Vidhyadhar Singh,Indian National Congress,112244,54.81
+Rajasthan,44,Phulera,2023,2,Nirmal Kumawat,Bharatiya Janata Party,85346,41.68
+Rajasthan,44,Phulera,2023,3,Rakesh Joya,Aazad Samaj Party (Kanshi Ram),3075,1.50
+Rajasthan,44,Phulera,2023,4,Ikaramuddin,Bahujan Samaj Party,1307,0.64
+Rajasthan,44,Phulera,2023,5,Amit,party code RSHTRJNTS in the ECI file,850,0.42
+Rajasthan,44,Phulera,2023,6,Pokhar Mal Bhamania,Independent,783,0.38
+Rajasthan,44,Phulera,2023,7,Gopal Lal,Ambedkarite Party of India,606,0.30
+Rajasthan,44,Phulera,2023,8,Sanwarmal,Independent,573,0.28
+Rajasthan,44,Phulera,2023,,None of the above (NOTA),,1220,
+Rajasthan,45,Dudu,2023,1,Dr. Prem Chand Bairwa,Bharatiya Janata Party,116561,58.08
+Rajasthan,45,Dudu,2023,2,Babulal Nagar,Indian National Congress,80818,40.27
+Rajasthan,45,Dudu,2023,3,Hanuman Prasad Bairwa,Rashtriya Loktantrik Party,1742,0.87
+Rajasthan,45,Dudu,2023,4,Teekam Chand Bairwa,Bahujan Samaj Party,1571,0.78
+Rajasthan,45,Dudu,2023,,None of the above (NOTA),,1232,
+Rajasthan,46,Jhotwara,2023,1,Col. Rajyavardhan Rathore,Bharatiya Janata Party,147913,47.92
+Rajasthan,46,Jhotwara,2023,2,Abhishek Choudhary,Indian National Congress,97746,31.67
+Rajasthan,46,Jhotwara,2023,3,Ashu Singh Surpura,Independent,55159,17.87
+Rajasthan,46,Jhotwara,2023,4,Jeewanram Jat,Rashtriya Loktantrik Party,1256,0.41
+Rajasthan,46,Jhotwara,2023,5,Rajesh Kumar Yadav,Independent,1206,0.39
+Rajasthan,46,Jhotwara,2023,6,Surgyan Singh Ghoslya,Independent,841,0.27
+Rajasthan,46,Jhotwara,2023,7,Dr Ashok Kumar Sharma,Bahujan Samaj Party,740,0.24
+Rajasthan,46,Jhotwara,2023,8,Aditya Prakash Sharma,Right to Recall Party,668,0.22
+Rajasthan,46,Jhotwara,2023,9,Anand Kumar Saini,Independent,656,0.21
+Rajasthan,46,Jhotwara,2023,10,Prasanna Maheshwari,Independent,490,0.16
+Rajasthan,46,Jhotwara,2023,11,Praveen Kumar Sharma,Independent,477,0.15
+Rajasthan,46,Jhotwara,2023,12,Yogi Jeetendra Nath,Indian Peoples Green Party,477,0.15
+Rajasthan,46,Jhotwara,2023,13,C.A. Bhuvnesh Kumar Goyal,Independent,259,0.08
+Rajasthan,46,Jhotwara,2023,14,Arjun Lal Kumawat,Independent,245,0.08
+Rajasthan,46,Jhotwara,2023,15,Hari Kishan Tiwari,Independent,161,0.05
+Rajasthan,46,Jhotwara,2023,16,Deen Dayal Jakhar,Jannayak Janta Party,158,0.05
+Rajasthan,46,Jhotwara,2023,17,Beni Prasad Kaushik,Rashtriya Sawarn Dal,124,0.04
+Rajasthan,46,Jhotwara,2023,18,Naveen Kumar Sharma,party code RSHTRJNTS in the ECI file,105,0.03
+Rajasthan,46,Jhotwara,2023,,None of the above (NOTA),,1111,
+Rajasthan,47,Amber,2023,1,Prashant Sharma,Indian National Congress,108914,48.27
+Rajasthan,47,Amber,2023,2,Satish Poonia,Bharatiya Janata Party,99822,44.24
+Rajasthan,47,Amber,2023,3,Vinod Jat,Rashtriya Loktantrik Party,4326,1.92
+Rajasthan,47,Amber,2023,4,Raj Kumar Sharma,Independent,2585,1.15
+Rajasthan,47,Amber,2023,5,Om Prakash Saini,Independent,2202,0.98
+Rajasthan,47,Amber,2023,6,P. S. Tomar,Aam Aadmi Party,1412,0.63
+Rajasthan,47,Amber,2023,7,Ravinder Kumar Yadav,Independent,1343,0.60
+Rajasthan,47,Amber,2023,8,Hem Chand Saini,Independent,1010,0.45
+Rajasthan,47,Amber,2023,9,Mukesh Kumar Sharma,Bahujan Samaj Party,879,0.39
+Rajasthan,47,Amber,2023,10,Kalu Ram Bhawariya,Independent,795,0.35
+Rajasthan,47,Amber,2023,11,Mohd Shafique,Independent,772,0.34
+Rajasthan,47,Amber,2023,12,Ayyub Kureshi,Aam Aadmi Parivartan Party,689,0.31
+Rajasthan,47,Amber,2023,13,Kishan Lal Jangid,Independent,326,0.14
+Rajasthan,47,Amber,2023,14,Murari Lal Meena,Independent,309,0.14
+Rajasthan,47,Amber,2023,15,Prakash Kumar Sharma,Independent,234,0.10
+Rajasthan,47,Amber,2023,,None of the above (NOTA),,1106,
+Rajasthan,48,Jamwa Ramgarh,2023,1,Mahendra Pal Meena,Bharatiya Janata Party,100041,56.12
+Rajasthan,48,Jamwa Ramgarh,2023,2,Gopal Lal Meena,Indian National Congress,61614,34.56
+Rajasthan,48,Jamwa Ramgarh,2023,3,Suman Meena,Independent,13284,7.45
+Rajasthan,48,Jamwa Ramgarh,2023,4,Ramesh Solanki,Rashtriya Loktantrik Party,1201,0.67
+Rajasthan,48,Jamwa Ramgarh,2023,5,Advocate Man Singh Meena,Independent,1135,0.64
+Rajasthan,48,Jamwa Ramgarh,2023,6,Kalu Ram Meena,Independent,412,0.23
+Rajasthan,48,Jamwa Ramgarh,2023,7,Meera Devi,Independent,386,0.22
+Rajasthan,48,Jamwa Ramgarh,2023,8,Girraj Prasad Meena,Independent,198,0.11
+Rajasthan,48,Jamwa Ramgarh,2023,,None of the above (NOTA),,1438,
+Rajasthan,49,Hawa Mahal,2023,1,Balmukundachary,Bharatiya Janata Party,95989,49.55
+Rajasthan,49,Hawa Mahal,2023,2,R.R. Tiwari,Indian National Congress,95015,49.05
+Rajasthan,49,Hawa Mahal,2023,3,Jameel Ahmed Khan,All India Majlis-e-Ittehadul Muslimeen,588,0.30
+Rajasthan,49,Hawa Mahal,2023,4,Pappu Qureshi,Aam Aadmi Party,573,0.30
+Rajasthan,49,Hawa Mahal,2023,5,Surendra Singh,Republican Party of India (Athawale),417,0.22
+Rajasthan,49,Hawa Mahal,2023,6,Anoop,Aam Aadmi Parivartan Party,409,0.21
+Rajasthan,49,Hawa Mahal,2023,7,Yaqub Khan,Independent,247,0.13
+Rajasthan,49,Hawa Mahal,2023,8,Firozuddin,Welfare Party of India,190,0.10
+Rajasthan,49,Hawa Mahal,2023,9,Sunil Saini,party code RSHTRJNTS in the ECI file,142,0.07
+Rajasthan,49,Hawa Mahal,2023,10,Sunita Devi Choudhary,Lok Janshakti Party (Ram Vilas),140,0.07
+Rajasthan,49,Hawa Mahal,2023,,None of the above (NOTA),,1463,
+Rajasthan,50,Vidhyadhar Nagar,2023,1,Diya Kumari,Bharatiya Janata Party,158516,63.70
+Rajasthan,50,Vidhyadhar Nagar,2023,2,Sitaram Agarwal,Indian National Congress,87148,35.02
+Rajasthan,50,Vidhyadhar Nagar,2023,3,Dr Sanjay Biyani,Aam Aadmi Party,780,0.31
+Rajasthan,50,Vidhyadhar Nagar,2023,4,Akshay Saini,Republican Party of India (Athawale),548,0.22
+Rajasthan,50,Vidhyadhar Nagar,2023,5,Monika Chandel,Rashtriya Loktantrik Party,444,0.18
+Rajasthan,50,Vidhyadhar Nagar,2023,6,Dheeraj Kumar Mishra,Independent,355,0.14
+Rajasthan,50,Vidhyadhar Nagar,2023,7,Mohammad Saifullah,Ambedkarite Party of India,250,0.10
+Rajasthan,50,Vidhyadhar Nagar,2023,8,Rupak Singh Dahima,Independent,229,0.09
+Rajasthan,50,Vidhyadhar Nagar,2023,9,Pawan Kumar,Independent,204,0.08
+Rajasthan,50,Vidhyadhar Nagar,2023,10,Jitendra Saini,Independent,118,0.05
+Rajasthan,50,Vidhyadhar Nagar,2023,11,Rajpal Singh Shekhawat,Parivartan Party of India,90,0.04
+Rajasthan,50,Vidhyadhar Nagar,2023,12,Er. Rajiv Garg,Loktantrik Janshakti Party,81,0.03
+Rajasthan,50,Vidhyadhar Nagar,2023,13,Sushila Jangid,National Janmandal Party,78,0.03
+Rajasthan,50,Vidhyadhar Nagar,2023,,None of the above (NOTA),,1568,
+Rajasthan,51,Civil Lines,2023,1,Gopal Sharma,Bharatiya Janata Party,98661,57.28
+Rajasthan,51,Civil Lines,2023,2,Pratap Singh Khachariyavas,Indian National Congress,70332,40.83
+Rajasthan,51,Civil Lines,2023,3,Archit Gupta,Aam Aadmi Party,1385,0.80
+Rajasthan,51,Civil Lines,2023,4,Gajendra Singh,RDF,598,0.35
+Rajasthan,51,Civil Lines,2023,5,Narayan Singh,Rashtriya Loktantrik Party,389,0.23
+Rajasthan,51,Civil Lines,2023,6,Kailash Palawat,Independent,255,0.15
+Rajasthan,51,Civil Lines,2023,7,Safik Mohammad,Independent,209,0.12
+Rajasthan,51,Civil Lines,2023,8,Kirti Rathore,Independent,173,0.10
+Rajasthan,51,Civil Lines,2023,9,Najamin Begam,Indian Peoples Green Party,127,0.07
+Rajasthan,51,Civil Lines,2023,10,Lakshmi Kanwar Shekhawat,Independent,106,0.06
+Rajasthan,51,Civil Lines,2023,,None of the above (NOTA),,1216,
+Rajasthan,52,Kishan Pole,2023,1,Amin Kagzi,Indian National Congress,76611,51.82
+Rajasthan,52,Kishan Pole,2023,2,Chandra Manohar Batwara Advocate,Bharatiya Janata Party,69555,47.05
+Rajasthan,52,Kishan Pole,2023,3,Kamal Bhargav,Aam Aadmi Party,619,0.42
+Rajasthan,52,Kishan Pole,2023,4,Rafiq Khan Khandelvi,All India Majlis-e-Ittehadul Muslimeen,415,0.28
+Rajasthan,52,Kishan Pole,2023,5,Harinarayan Jadiya,Bahujan Samaj Party,313,0.21
+Rajasthan,52,Kishan Pole,2023,6,Vinod Kumar Tinkar,Independent,156,0.11
+Rajasthan,52,Kishan Pole,2023,7,Sunil Kumar Sharma,Independent,107,0.07
+Rajasthan,52,Kishan Pole,2023,8,Azam Ali Khan,Independent,67,0.05
+Rajasthan,52,Kishan Pole,2023,,None of the above (NOTA),,1026,
+Rajasthan,53,Adarsh Nagar,2023,1,Rafeek Khan,Indian National Congress,103421,52.54
+Rajasthan,53,Adarsh Nagar,2023,2,Ravi Kumar Nayyar,Bharatiya Janata Party,89348,45.39
+Rajasthan,53,Adarsh Nagar,2023,3,Umaradaraj,Aam Aadmi Party,1122,0.57
+Rajasthan,53,Adarsh Nagar,2023,4,Saurabh Chhajer,Independent,797,0.40
+Rajasthan,53,Adarsh Nagar,2023,5,Sanjay Kumar Balmiky,Aazad Samaj Party (Kanshi Ram),633,0.32
+Rajasthan,53,Adarsh Nagar,2023,6,Love Inderjeet Arora,Independent,460,0.23
+Rajasthan,53,Adarsh Nagar,2023,7,Chagan Lal,Parivartan Party of India,287,0.15
+Rajasthan,53,Adarsh Nagar,2023,8,Japhar Akhtar,All India Majlis-e-Ittehadul Muslimeen,210,0.11
+Rajasthan,53,Adarsh Nagar,2023,9,Rumana Qureshi,Independent,131,0.07
+Rajasthan,53,Adarsh Nagar,2023,10,Rakesh Kumar Meena,Independent,120,0.06
+Rajasthan,53,Adarsh Nagar,2023,11,Dilip Singh Gour,Independent,105,0.05
+Rajasthan,53,Adarsh Nagar,2023,12,Gautam Sharma,Independent,90,0.05
+Rajasthan,53,Adarsh Nagar,2023,13,Kailash Chandra Mishra,Independent,64,0.03
+Rajasthan,53,Adarsh Nagar,2023,14,Pukhraj Gupta,party code RSHTRJNTS in the ECI file,52,0.03
+Rajasthan,53,Adarsh Nagar,2023,,None of the above (NOTA),,1377,
+Rajasthan,54,Malviya Nagar,2023,1,Kalicharan Saraf,Bharatiya Janata Party,92506,61.26
+Rajasthan,54,Malviya Nagar,2023,2,Archana Sharma,Indian National Congress,57012,37.75
+Rajasthan,54,Malviya Nagar,2023,3,Mahendra Kumar,Bahujan Samaj Party,661,0.44
+Rajasthan,54,Malviya Nagar,2023,4,Lavesh Kumar Goyal,Independent,153,0.10
+Rajasthan,54,Malviya Nagar,2023,5,Harish,Independent,150,0.10
+Rajasthan,54,Malviya Nagar,2023,6,Vineet Sankhla,Aazad Samaj Party (Kanshi Ram),142,0.09
+Rajasthan,54,Malviya Nagar,2023,7,Sharad Kumar Godha,Independent,139,0.09
+Rajasthan,54,Malviya Nagar,2023,8,Ashish Kumar Goyal,NHP,88,0.06
+Rajasthan,54,Malviya Nagar,2023,9,Ramswaroop Mourya,Independent,83,0.05
+Rajasthan,54,Malviya Nagar,2023,10,Kishor Kumar,Rashtriya Vyapari Party,74,0.05
+Rajasthan,54,Malviya Nagar,2023,,None of the above (NOTA),,1598,
+Rajasthan,55,Sanganer,2023,1,Bhajan Lal Sharma,Bharatiya Janata Party,145162,58.74
+Rajasthan,55,Sanganer,2023,2,Pushpendra Bhardwaj,Indian National Congress,97081,39.29
+Rajasthan,55,Sanganer,2023,3,Amit Dadhich,Aam Aadmi Party,1426,0.58
+Rajasthan,55,Sanganer,2023,4,Mahesh Saini,Rashtriya Loktantrik Party,650,0.26
+Rajasthan,55,Sanganer,2023,5,Hari Narayan Meena,Independent,598,0.24
+Rajasthan,55,Sanganer,2023,6,Bhai Vijay Sharma,Independent,475,0.19
+Rajasthan,55,Sanganer,2023,7,Ranjeet Singh Gahlot,Independent,367,0.15
+Rajasthan,55,Sanganer,2023,8,Nishant Mathur,Independent,258,0.10
+Rajasthan,55,Sanganer,2023,9,Babita Wadhwani,Independent,239,0.10
+Rajasthan,55,Sanganer,2023,10,Dr. Buddhi Prakash Bairwa,ALP,235,0.10
+Rajasthan,55,Sanganer,2023,11,Mohasin,Independent,176,0.07
+Rajasthan,55,Sanganer,2023,12,Dr. Vishnu Kumar Gupta,Rashtra Bhakt Dal,153,0.06
+Rajasthan,55,Sanganer,2023,13,Shashank Arya,Right to Recall Party,94,0.04
+Rajasthan,55,Sanganer,2023,14,Kavita Sharma,Independent,81,0.03
+Rajasthan,55,Sanganer,2023,15,Rajesh Kumar Yadav,NHP,69,0.03
+Rajasthan,55,Sanganer,2023,16,Rohitas Yadav,party code RSHTRJNTS in the ECI file,52,0.02
+Rajasthan,55,Sanganer,2023,,None of the above (NOTA),,1296,
+Rajasthan,56,Bagru,2023,1,Kailash Chand Verma,Bharatiya Janata Party,145170,57.08
+Rajasthan,56,Bagru,2023,2,Ganga Devi,Indian National Congress,99920,39.29
+Rajasthan,56,Bagru,2023,3,Tarachand Raigar,Rashtriya Loktantrik Party,3732,1.47
+Rajasthan,56,Bagru,2023,4,Ritu Sanwariya,Aam Aadmi Party,2194,0.86
+Rajasthan,56,Bagru,2023,5,Sohan Lal Bairwa,Independent,944,0.37
+Rajasthan,56,Bagru,2023,6,Ramesh Kumar,Independent,925,0.36
+Rajasthan,56,Bagru,2023,7,Dr. Bhawani Shanker Pipliwal,Bahujan Samaj Party,470,0.18
+Rajasthan,56,Bagru,2023,8,Madhulata Devi,Independent,325,0.13
+Rajasthan,56,Bagru,2023,9,Harish Dabi,Jannayak Janta Party,180,0.07
+Rajasthan,56,Bagru,2023,10,Ravi Vedwal,Peoples Party of India (Democratic),172,0.07
+Rajasthan,56,Bagru,2023,11,Amit Kumar,party code RSHTRJNTS in the ECI file,158,0.06
+Rajasthan,56,Bagru,2023,12,Meghlal Koli,Lok Janshakti Party (Ram Vilas),151,0.06
+Rajasthan,56,Bagru,2023,,None of the above (NOTA),,2407,
+Rajasthan,57,Bassi,2023,1,Laxman,Indian National Congress,88043,47.73
+Rajasthan,57,Bassi,2023,2,Chandramohan Meena,Bharatiya Janata Party,81729,44.31
+Rajasthan,57,Bassi,2023,3,Jitendra Meena,Independent,9564,5.18
+Rajasthan,57,Bassi,2023,4,Anju Devi Dhanka,Independent,1094,0.59
+Rajasthan,57,Bassi,2023,5,Suresh Kumar,Rashtriya Loktantrik Party,834,0.45
+Rajasthan,57,Bassi,2023,6,Magan Chand Meena,Bahujan Samaj Party,670,0.36
+Rajasthan,57,Bassi,2023,7,Rameshwar,Aam Aadmi Party,644,0.35
+Rajasthan,57,Bassi,2023,8,Ramesh Chand Dhanka,Independent,503,0.27
+Rajasthan,57,Bassi,2023,9,Sonu Kumar Dhanka,Independent,383,0.21
+Rajasthan,57,Bassi,2023,10,Ram Chandar Meena,Independent,293,0.16
+Rajasthan,57,Bassi,2023,11,Mohan Lal,Independent,276,0.15
+Rajasthan,57,Bassi,2023,12,Maliram Nayak,Independent,222,0.12
+Rajasthan,57,Bassi,2023,13,Dhansingh Meena,Independent,206,0.11
+Rajasthan,57,Bassi,2023,,None of the above (NOTA),,1411,
+Rajasthan,58,Chaksu,2023,1,Ramavtar Bairwa,Bharatiya Janata Party,104064,59.33
+Rajasthan,58,Chaksu,2023,2,Ved Prakash Solanki,Indian National Congress,54684,31.17
+Rajasthan,58,Chaksu,2023,3,Vikesh Kholia,Rashtriya Loktantrik Party,14068,8.02
+Rajasthan,58,Chaksu,2023,4,Anuj Kumar,Bahujan Samaj Party,1350,0.77
+Rajasthan,58,Chaksu,2023,5,Ram Avatar Bairwa,Independent,1244,0.71
+Rajasthan,58,Chaksu,2023,,None of the above (NOTA),,1147,
+Rajasthan,59,Tijara,2023,1,Mahant Balak Nath,Bharatiya Janata Party,110209,49.20
+Rajasthan,59,Tijara,2023,2,Imran Khan,Indian National Congress,104036,46.44
+Rajasthan,59,Tijara,2023,3,Udami Ram,Aazad Samaj Party (Kanshi Ram),8054,3.60
+Rajasthan,59,Tijara,2023,4,Hemkaran,Bahujan Samaj Party,567,0.25
+Rajasthan,59,Tijara,2023,5,Sultan Singh Paliwal,Independent,421,0.19
+Rajasthan,59,Tijara,2023,6,Nirmal Singh,Aam Aadmi Parivartan Party,172,0.08
+Rajasthan,59,Tijara,2023,7,Manish Kumar,Independent,138,0.06
+Rajasthan,59,Tijara,2023,8,Stayendra Kumar,Independent,123,0.05
+Rajasthan,59,Tijara,2023,9,Rashid Khan,Independent,116,0.05
+Rajasthan,59,Tijara,2023,10,Devender,Independent,70,0.03
+Rajasthan,59,Tijara,2023,11,Raju Dayma,Independent,70,0.03
+Rajasthan,59,Tijara,2023,12,Pritam Singh,Independent,41,0.02
+Rajasthan,59,Tijara,2023,,None of the above (NOTA),,778,
+Rajasthan,60,Kishangarh Bas,2023,1,Deepchand Khairiya,Indian National Congress,91916,45.72
+Rajasthan,60,Kishangarh Bas,2023,2,Ramhet Singh Yadav,Bharatiya Janata Party,81420,40.50
+Rajasthan,60,Kishangarh Bas,2023,3,Simrat Sandhu,Bahujan Samaj Party,23371,11.62
+Rajasthan,60,Kishangarh Bas,2023,4,Charan Singh Yadav,Aam Aadmi Party,1500,0.75
+Rajasthan,60,Kishangarh Bas,2023,5,Deepak Kumar,Independent,1057,0.53
+Rajasthan,60,Kishangarh Bas,2023,6,Harinarayan,Peoples Party of India (Democratic),564,0.28
+Rajasthan,60,Kishangarh Bas,2023,7,Rekha Choudhary,Independent,497,0.25
+Rajasthan,60,Kishangarh Bas,2023,8,Jagdish Chandra Yadav,Abhinav Rajasthan Party,433,0.22
+Rajasthan,60,Kishangarh Bas,2023,9,Javed Khan,All India Majlis-e-Ittehadul Muslimeen,294,0.15
+Rajasthan,60,Kishangarh Bas,2023,,None of the above (NOTA),,1037,
+Rajasthan,61,Mundawar,2023,1,Lalit Yadav,Indian National Congress,105735,58.07
+Rajasthan,61,Mundawar,2023,2,Manjeet Dharampal Choudhary,Bharatiya Janata Party,70111,38.50
+Rajasthan,61,Mundawar,2023,3,Anjali Yadav,Aazad Samaj Party (Kanshi Ram),2986,1.64
+Rajasthan,61,Mundawar,2023,4,Anita Choudhary,Aam Aadmi Party,1031,0.57
+Rajasthan,61,Mundawar,2023,5,Prathvi Raj,Bahujan Samaj Party,805,0.44
+Rajasthan,61,Mundawar,2023,6,Rajender Choudhary,Independent,460,0.25
+Rajasthan,61,Mundawar,2023,7,Ved Prakash Yadav,Independent,421,0.23
+Rajasthan,61,Mundawar,2023,8,Harisingh Sharma,Independent,217,0.12
+Rajasthan,61,Mundawar,2023,9,Raju Ram,Independent,168,0.09
+Rajasthan,61,Mundawar,2023,10,Pradeep Kumar,Independent,160,0.09
+Rajasthan,61,Mundawar,2023,,None of the above (NOTA),,744,
+Rajasthan,62,Behror,2023,1,Dr. Jaswant Singh Yadav,Bharatiya Janata Party,70400,40.28
+Rajasthan,62,Behror,2023,2,Baljeet Yadav,party code RSHTRJNTS in the ECI file,53177,30.43
+Rajasthan,62,Behror,2023,3,Sanjay Yadav,Indian National Congress,46668,26.70
+Rajasthan,62,Behror,2023,4,Hardan Singh Gurjar,Aam Aadmi Party,2612,1.49
+Rajasthan,62,Behror,2023,5,Hemant Sharma Advocate,Indian Peoples Green Party,692,0.40
+Rajasthan,62,Behror,2023,6,Natthuram,Bahujan Mukti Party,685,0.39
+Rajasthan,62,Behror,2023,7,Mahender Kumar,Independent,541,0.31
+Rajasthan,62,Behror,2023,,None of the above (NOTA),,1091,
+Rajasthan,63,Bansur,2023,1,Devi Singh Shekhawat,Bharatiya Janata Party,61605,34.15
+Rajasthan,63,Bansur,2023,2,Rohitash Kumar,Aazad Samaj Party (Kanshi Ram),54185,30.04
+Rajasthan,63,Bansur,2023,3,Shakuntala Rawat,Indian National Congress,45639,25.30
+Rajasthan,63,Bansur,2023,4,Mukesh,Bahujan Samaj Party,12580,6.97
+Rajasthan,63,Bansur,2023,5,Neeta Bai,Independent,6394,3.54
+Rajasthan,63,Bansur,2023,,None of the above (NOTA),,1623,
+Rajasthan,64,Thanagazi,2023,1,Kanti Prasad,Indian National Congress,67350,40.16
+Rajasthan,64,Thanagazi,2023,2,Hemsingh,Bharatiya Janata Party,65411,39.00
+Rajasthan,64,Thanagazi,2023,3,Kailash,Aam Aadmi Party,19876,11.85
+Rajasthan,64,Thanagazi,2023,4,Bhupesh Singh Rajawat,Independent,5696,3.40
+Rajasthan,64,Thanagazi,2023,5,Rohitash Ghanghal,Aazad Samaj Party (Kanshi Ram),4971,2.96
+Rajasthan,64,Thanagazi,2023,6,Ramcharan Koli,Independent,903,0.54
+Rajasthan,64,Thanagazi,2023,7,Bodan Lal Balai,Independent,750,0.45
+Rajasthan,64,Thanagazi,2023,8,Chandraprakash,Ambedkarite Party of India,746,0.44
+Rajasthan,64,Thanagazi,2023,9,Banwari Lal Sharma,Bahujan Samaj Party,696,0.41
+Rajasthan,64,Thanagazi,2023,10,Dhanna Lal,Independent,357,0.21
+Rajasthan,64,Thanagazi,2023,11,Naresh Kumar,Independent,355,0.21
+Rajasthan,64,Thanagazi,2023,12,Alkesh Meena,Independent,250,0.15
+Rajasthan,64,Thanagazi,2023,13,Shweta,Samajwadi Party,181,0.11
+Rajasthan,64,Thanagazi,2023,14,Kuldeep Sharma,Independent,169,0.10
+Rajasthan,64,Thanagazi,2023,,None of the above (NOTA),,1096,
+Rajasthan,65,Alwar Rural,2023,1,Tikaram Jully,Indian National Congress,108584,55.56
+Rajasthan,65,Alwar Rural,2023,2,Jairam Jatav,Bharatiya Janata Party,81251,41.58
+Rajasthan,65,Alwar Rural,2023,3,Jagdish Prasad,Bahujan Samaj Party,1617,0.83
+Rajasthan,65,Alwar Rural,2023,4,Mahavir Prasad Rajoria,Aam Aadmi Party,1604,0.82
+Rajasthan,65,Alwar Rural,2023,5,Mukesh Kumar,Rashtriya Loktantrik Party,979,0.50
+Rajasthan,65,Alwar Rural,2023,6,Nisha Devi,Independent,794,0.41
+Rajasthan,65,Alwar Rural,2023,7,Meena Kumari,Independent,599,0.31
+Rajasthan,65,Alwar Rural,2023,,None of the above (NOTA),,1252,
+Rajasthan,66,Alwar Urban,2023,1,Sanjay Sharma,Bharatiya Janata Party,90504,51.84
+Rajasthan,66,Alwar Urban,2023,2,Ajay Agarwal,Indian National Congress,81417,46.64
+Rajasthan,66,Alwar Urban,2023,3,Neha Sharma,Bahujan Samaj Party,1076,0.62
+Rajasthan,66,Alwar Urban,2023,4,Bharat Bhushan,Independent,634,0.36
+Rajasthan,66,Alwar Urban,2023,5,Dr. Mahesh Verma,Independent,449,0.26
+Rajasthan,66,Alwar Urban,2023,6,Panna Lal,Independent,325,0.19
+Rajasthan,66,Alwar Urban,2023,7,Sunil Kumar Agarwal,Independent,164,0.09
+Rajasthan,66,Alwar Urban,2023,,None of the above (NOTA),,1294,
+Rajasthan,67,Ramgarh,2023,1,Zubair Khan,Indian National Congress,93765,44.55
+Rajasthan,67,Ramgarh,2023,2,Sukhavant Singh,Aazad Samaj Party (Kanshi Ram),74069,35.19
+Rajasthan,67,Ramgarh,2023,3,Jai Aahuja,Bharatiya Janata Party,34882,16.57
+Rajasthan,67,Ramgarh,2023,4,Diwan Chand,Bahujan Samaj Party,1219,0.58
+Rajasthan,67,Ramgarh,2023,5,Vishvender Singh,Aam Aadmi Party,1178,0.56
+Rajasthan,67,Ramgarh,2023,6,Mukhtyar Singh,Independent,1169,0.56
+Rajasthan,67,Ramgarh,2023,7,Anup Kumar,Independent,864,0.41
+Rajasthan,67,Ramgarh,2023,8,Bhajan Lal Saini,Independent,674,0.32
+Rajasthan,67,Ramgarh,2023,9,Izahar,Jannayak Janta Party,600,0.29
+Rajasthan,67,Ramgarh,2023,10,Jai Singh,Independent,546,0.26
+Rajasthan,67,Ramgarh,2023,11,Nitesh Kumar,Independent,321,0.15
+Rajasthan,67,Ramgarh,2023,12,Umardeen Khan,Independent,300,0.14
+Rajasthan,67,Ramgarh,2023,13,Gurvinder Singh,Independent,283,0.13
+Rajasthan,67,Ramgarh,2023,14,Dinesh,Independent,210,0.10
+Rajasthan,67,Ramgarh,2023,15,Iqbal Singh,Independent,193,0.09
+Rajasthan,67,Ramgarh,2023,16,Naval Singh,Independent,191,0.09
+Rajasthan,67,Ramgarh,2023,,None of the above (NOTA),,695,
+Rajasthan,68,Rajgarh-Laxmangarh,2023,1,Mangelal Meena,Indian National Congress,93459,50.36
+Rajasthan,68,Rajgarh-Laxmangarh,2023,2,Banna Ram Meena,Bharatiya Janata Party,70892,38.20
+Rajasthan,68,Rajgarh-Laxmangarh,2023,3,Rahul,Independent,8291,4.47
+Rajasthan,68,Rajgarh-Laxmangarh,2023,4,Joharilal,Independent,3007,1.62
+Rajasthan,68,Rajgarh-Laxmangarh,2023,5,Vijay Samarthlal,Independent,2853,1.54
+Rajasthan,68,Rajgarh-Laxmangarh,2023,6,Sheela Meena,Independent,1222,0.66
+Rajasthan,68,Rajgarh-Laxmangarh,2023,7,Suraj Bhan Dhanka,Samajwadi Party,1042,0.56
+Rajasthan,68,Rajgarh-Laxmangarh,2023,8,Nand Lal,Aam Aadmi Party,878,0.47
+Rajasthan,68,Rajgarh-Laxmangarh,2023,9,Dharmsingh Dhanka,Bahujan Samaj Party,868,0.47
+Rajasthan,68,Rajgarh-Laxmangarh,2023,10,Om Prakash Meena,Independent,595,0.32
+Rajasthan,68,Rajgarh-Laxmangarh,2023,11,Ramotar Meena,Independent,569,0.31
+Rajasthan,68,Rajgarh-Laxmangarh,2023,12,Mahender Kumar Meena,Independent,495,0.27
+Rajasthan,68,Rajgarh-Laxmangarh,2023,13,Jasram Meena,Independent,437,0.24
+Rajasthan,68,Rajgarh-Laxmangarh,2023,14,Amar Chand Meena,Independent,368,0.20
+Rajasthan,68,Rajgarh-Laxmangarh,2023,15,Kapil,Independent,239,0.13
+Rajasthan,68,Rajgarh-Laxmangarh,2023,16,Lala Ram Meena,Independent,210,0.11
+Rajasthan,68,Rajgarh-Laxmangarh,2023,17,Jagdish,Independent,147,0.08
+Rajasthan,68,Rajgarh-Laxmangarh,2023,,None of the above (NOTA),,426,
+Rajasthan,69,Kathumar,2023,1,Ramesh Khinchi,Bharatiya Janata Party,79756,48.74
+Rajasthan,69,Kathumar,2023,2,Sanjna,Indian National Congress,79347,48.49
+Rajasthan,69,Kathumar,2023,3,Mangalram,Independent,1432,0.88
+Rajasthan,69,Kathumar,2023,4,Dinesh,Bahujan Samaj Party,828,0.51
+Rajasthan,69,Kathumar,2023,5,Sunil Bairwa,Aam Aadmi Party,688,0.42
+Rajasthan,69,Kathumar,2023,6,Jal Singh,Independent,622,0.38
+Rajasthan,69,Kathumar,2023,7,Moti Lal,Independent,389,0.24
+Rajasthan,69,Kathumar,2023,8,Thakur Singh Panwar,Independent,362,0.22
+Rajasthan,69,Kathumar,2023,9,Karan Chand,Independent,227,0.14
+Rajasthan,69,Kathumar,2023,,None of the above (NOTA),,738,
+Rajasthan,70,Kaman,2023,1,Nauksham,Bharatiya Janata Party,78646,38.01
+Rajasthan,70,Kaman,2023,2,Mukhtyar Ahmad,Independent,64740,31.29
+Rajasthan,70,Kaman,2023,3,Zahida Khan,Indian National Congress,58130,28.09
+Rajasthan,70,Kaman,2023,4,Mohd Shakeel Khan,Bahujan Samaj Party,1847,0.89
+Rajasthan,70,Kaman,2023,5,Hapij,Independent,1260,0.61
+Rajasthan,70,Kaman,2023,6,Bhagvanta Singh,Independent,1006,0.49
+Rajasthan,70,Kaman,2023,7,Balram,Aazad Samaj Party (Kanshi Ram),287,0.14
+Rajasthan,70,Kaman,2023,8,Saddiq,Lok Janshakti Party (Ram Vilas),277,0.13
+Rajasthan,70,Kaman,2023,9,Junaid,Independent,222,0.11
+Rajasthan,70,Kaman,2023,10,Samsul Hasan,Jannayak Janta Party,212,0.10
+Rajasthan,70,Kaman,2023,11,Imran,All India Majlis-e-Ittehadul Muslimeen,174,0.08
+Rajasthan,70,Kaman,2023,12,Pradeep Singh,Indian Peoples Green Party,105,0.05
+Rajasthan,70,Kaman,2023,,None of the above (NOTA),,1076,
+Rajasthan,71,Nagar,2023,1,Jawaharsingh Bedham,Bharatiya Janata Party,75579,37.63
+Rajasthan,71,Nagar,2023,2,Wajib Ali,Indian National Congress,74048,36.86
+Rajasthan,71,Nagar,2023,3,Nem Singh,Aazad Samaj Party (Kanshi Ram),46314,23.06
+Rajasthan,71,Nagar,2023,4,Dr. Govind Sharma,Samajwadi Party,2215,1.10
+Rajasthan,71,Nagar,2023,5,Khushird Ahmad,Bahujan Samaj Party,1327,0.66
+Rajasthan,71,Nagar,2023,6,Mohan Lal Narang,Independent,522,0.26
+Rajasthan,71,Nagar,2023,7,Rajendra Kumar Sharma,Independent,458,0.23
+Rajasthan,71,Nagar,2023,8,Balveer Kasana,Independent,405,0.20
+Rajasthan,71,Nagar,2023,,None of the above (NOTA),,571,
+Rajasthan,72,Deeg-Kumher,2023,1,Dr. Shailesh Singh,Bharatiya Janata Party,89063,50.29
+Rajasthan,72,Deeg-Kumher,2023,2,Vishvendra Singh,Indian National Congress,81168,45.84
+Rajasthan,72,Deeg-Kumher,2023,3,Hariom Sharma,Bahujan Samaj Party,4487,2.53
+Rajasthan,72,Deeg-Kumher,2023,4,Manudev,Rashtriya Loktantrik Party,1015,0.57
+Rajasthan,72,Deeg-Kumher,2023,5,Harishankar,Independent,476,0.27
+Rajasthan,72,Deeg-Kumher,2023,6,Surendra Singh Sinsinwar,Independent,464,0.26
+Rajasthan,72,Deeg-Kumher,2023,7,Poonam,Independent,214,0.12
+Rajasthan,72,Deeg-Kumher,2023,8,Raj Kumar,Independent,197,0.11
+Rajasthan,72,Deeg-Kumher,2023,,None of the above (NOTA),,734,
+Rajasthan,73,Bharatpur,2023,1,Dr. Subhash Garg,Rashtriya Lok Dal,81878,43.60
+Rajasthan,73,Bharatpur,2023,2,Vijay Bansal (Pappu Banda),Bharatiya Janata Party,76491,40.73
+Rajasthan,73,Bharatpur,2023,3,Girish Chaudhary,Bahujan Samaj Party,25231,13.43
+Rajasthan,73,Bharatpur,2023,4,Dr. Mohan Singh Chaudhary,Jannayak Janta Party,742,0.40
+Rajasthan,73,Bharatpur,2023,5,Sohansingh,Lok Janshakti Party (Ram Vilas),690,0.37
+Rajasthan,73,Bharatpur,2023,6,Vishnu Kumar Saini,Independent,552,0.29
+Rajasthan,73,Bharatpur,2023,7,Tapan Sharma,Independent,539,0.29
+Rajasthan,73,Bharatpur,2023,8,Sanjay Kashmiriya (Jain),ALP,499,0.27
+Rajasthan,73,Bharatpur,2023,9,Ramvir Jatoliya,Independent,471,0.25
+Rajasthan,73,Bharatpur,2023,10,Dushyant Singh,Independent,437,0.23
+Rajasthan,73,Bharatpur,2023,11,Pooransingh Sinsinwar (Awar),Independent,275,0.15
+Rajasthan,73,Bharatpur,2023,,None of the above (NOTA),,1472,
+Rajasthan,74,Nadbai,2023,1,Jagat Singh,Bharatiya Janata Party,103795,50.29
+Rajasthan,74,Nadbai,2023,2,Joginder Singh Awana,Indian National Congress,88028,42.65
+Rajasthan,74,Nadbai,2023,3,Khaimkaran Singh Tauli,Bahujan Samaj Party,10301,4.99
+Rajasthan,74,Nadbai,2023,4,Rohit (Rohitash Chaturvedi),Aam Aadmi Party,877,0.42
+Rajasthan,74,Nadbai,2023,5,Vijay Choudhary Lakhanpur,Aazad Samaj Party (Kanshi Ram),726,0.35
+Rajasthan,74,Nadbai,2023,6,Shivram Patel,Independent,714,0.35
+Rajasthan,74,Nadbai,2023,7,Surjeet Singh,Independent,389,0.19
+Rajasthan,74,Nadbai,2023,8,Satyendra Singh,Independent,372,0.18
+Rajasthan,74,Nadbai,2023,9,Chatar Singh Saini,Right to Recall Party,250,0.12
+Rajasthan,74,Nadbai,2023,10,Jagat Pal Singh,Independent,192,0.09
+Rajasthan,74,Nadbai,2023,11,Tahal Singh,Independent,187,0.09
+Rajasthan,74,Nadbai,2023,12,Jogendra Singh Awana,Independent,151,0.07
+Rajasthan,74,Nadbai,2023,13,Samay Singh,Samajwadi Party,125,0.06
+Rajasthan,74,Nadbai,2023,14,Pushpa,Indian Peoples Green Party,122,0.06
+Rajasthan,74,Nadbai,2023,15,Satendrasingh,Lok Janshakti Party (Ram Vilas),88,0.04
+Rajasthan,74,Nadbai,2023,16,Ashok Kumar,Independent,68,0.03
+Rajasthan,74,Nadbai,2023,,None of the above (NOTA),,570,
+Rajasthan,75,Weir,2023,1,Bahadur Singh,Bharatiya Janata Party,94056,50.04
+Rajasthan,75,Weir,2023,2,Bhajanlal Jatav,Indian National Congress,87084,46.33
+Rajasthan,75,Weir,2023,3,Sunil Kumar,Rashtriya Loktantrik Party,3255,1.73
+Rajasthan,75,Weir,2023,4,Komal Mahawar,Independent,1176,0.63
+Rajasthan,75,Weir,2023,5,Charan Das,Aam Aadmi Party,1045,0.56
+Rajasthan,75,Weir,2023,6,Chirmoli,Bahujan Samaj Party,925,0.49
+Rajasthan,75,Weir,2023,7,Jeetu Koli,Independent,422,0.22
+Rajasthan,75,Weir,2023,,None of the above (NOTA),,990,
+Rajasthan,76,Bayana,2023,1,Dr. Ritu Banawat,Independent,105749,55.22
+Rajasthan,76,Bayana,2023,2,Amar Singh,Indian National Congress,65107,34.00
+Rajasthan,76,Bayana,2023,3,Bachchusingh Banshiwal,Bharatiya Janata Party,14398,7.52
+Rajasthan,76,Bayana,2023,4,Madan Mohan,Bahujan Samaj Party,1620,0.85
+Rajasthan,76,Bayana,2023,5,Sudesh Kumari,Independent,1167,0.61
+Rajasthan,76,Bayana,2023,6,Purushottam Baba,Independent,689,0.36
+Rajasthan,76,Bayana,2023,7,Mukesh Tiger,Aam Aadmi Party,642,0.34
+Rajasthan,76,Bayana,2023,8,Ajay Singh,Independent,634,0.33
+Rajasthan,76,Bayana,2023,9,Vijay Singh,Independent,528,0.28
+Rajasthan,76,Bayana,2023,10,Nitu Sejwal,Rashtriya Loktantrik Party,527,0.28
+Rajasthan,76,Bayana,2023,11,Munniram,Bharatiya Yuva Jan Ekta Party,431,0.23
+Rajasthan,76,Bayana,2023,,None of the above (NOTA),,1003,
+Rajasthan,77,Baseri,2023,1,Sanjay Kumar,Indian National Congress,86145,57.31
+Rajasthan,77,Baseri,2023,2,Sukhram,Bharatiya Janata Party,59035,39.28
+Rajasthan,77,Baseri,2023,3,Khiladi Lal Bairwa,Independent,1366,0.91
+Rajasthan,77,Baseri,2023,4,Daulat Ram,Bahujan Samaj Party,1133,0.75
+Rajasthan,77,Baseri,2023,5,Dwarika Prasad,Independent,830,0.55
+Rajasthan,77,Baseri,2023,6,Sultan Singh,Rajasthan Vikas Party,747,0.50
+Rajasthan,77,Baseri,2023,7,Panjab Singh,Independent,676,0.45
+Rajasthan,77,Baseri,2023,8,Guddi Maurya,Independent,379,0.25
+Rajasthan,77,Baseri,2023,,None of the above (NOTA),,1045,
+Rajasthan,78,Bari,2023,1,Jaswant Singh Gurjar,Bahujan Samaj Party,106060,52.86
+Rajasthan,78,Bari,2023,2,"Girraj Singh ""Malinga""",Bharatiya Janata Party,78636,39.20
+Rajasthan,78,Bari,2023,3,Prashant Singh Parmar,Indian National Congress,11601,5.78
+Rajasthan,78,Bari,2023,4,Dr. Amar Singh Kushwah,Aam Aadmi Party,1148,0.57
+Rajasthan,78,Bari,2023,5,Satish,Independent,952,0.47
+Rajasthan,78,Bari,2023,6,Jasvant Singh,Independent,686,0.34
+Rajasthan,78,Bari,2023,7,Dr. Sakshi Singh,Independent,576,0.29
+Rajasthan,78,Bari,2023,8,Rambo Kumari,Rashtriya Loktantrik Party,429,0.21
+Rajasthan,78,Bari,2023,9,Lalla Babu,Independent,310,0.15
+Rajasthan,78,Bari,2023,10,Rajkumar Pachouri,Independent,228,0.11
+Rajasthan,78,Bari,2023,,None of the above (NOTA),,941,
+Rajasthan,79,Dholpur,2023,1,Shobharani Kushwah,Indian National Congress,69724,40.30
+Rajasthan,79,Dholpur,2023,2,Ritesh Sharma,Bahujan Samaj Party,52935,30.59
+Rajasthan,79,Dholpur,2023,3,Dr. Shivcharan Singh Kushwaha,Bharatiya Janata Party,45637,26.38
+Rajasthan,79,Dholpur,2023,4,Nasiruddin Khan,Aazad Samaj Party (Kanshi Ram),1822,1.05
+Rajasthan,79,Dholpur,2023,5,Shashi Singh,Independent,1130,0.65
+Rajasthan,79,Dholpur,2023,6,Sagir Khan,Independent,444,0.26
+Rajasthan,79,Dholpur,2023,7,Sweta,Samajwadi Party,389,0.22
+Rajasthan,79,Dholpur,2023,8,Rajkumar,Independent,297,0.17
+Rajasthan,79,Dholpur,2023,9,Pramod Kumar,Independent,226,0.13
+Rajasthan,79,Dholpur,2023,10,Abdulsiraj,Independent,149,0.09
+Rajasthan,79,Dholpur,2023,11,Gaffaruddin,Independent,144,0.08
+Rajasthan,79,Dholpur,2023,12,Asharam,Independent,131,0.08
+Rajasthan,79,Dholpur,2023,,None of the above (NOTA),,1430,
+Rajasthan,80,Rajakhera,2023,1,Rohit Bohra,Indian National Congress,89120,53.75
+Rajasthan,80,Rajakhera,2023,2,Neerja Sharma,Bharatiya Janata Party,73563,44.37
+Rajasthan,80,Rajakhera,2023,3,Vinay Sikarvar,Indian Peoples Green Party,1118,0.67
+Rajasthan,80,Rajakhera,2023,4,Rohit Dagur,Independent,1083,0.65
+Rajasthan,80,Rajakhera,2023,5,Rajkumar Parihar,Independent,434,0.26
+Rajasthan,80,Rajakhera,2023,6,Bhanvarpal,Independent,249,0.15
+Rajasthan,80,Rajakhera,2023,7,Mahaveer Tyagi,Independent,235,0.14
+Rajasthan,80,Rajakhera,2023,,None of the above (NOTA),,1513,
+Rajasthan,81,Todabhim,2023,1,Ghanshyam,Indian National Congress,97389,54.42
+Rajasthan,81,Todabhim,2023,2,Ramniwas Meena,Bharatiya Janata Party,68528,38.29
+Rajasthan,81,Todabhim,2023,3,Raghav Ram Meena,Independent,5311,2.97
+Rajasthan,81,Todabhim,2023,4,Rajnish Mehar,Aazad Samaj Party (Kanshi Ram),3436,1.92
+Rajasthan,81,Todabhim,2023,5,Kalpana,Bahujan Samaj Party,2529,1.41
+Rajasthan,81,Todabhim,2023,6,Asha Ram,Aam Aadmi Party,1072,0.60
+Rajasthan,81,Todabhim,2023,7,Rajaram Meena,Independent,689,0.39
+Rajasthan,81,Todabhim,2023,,None of the above (NOTA),,1125,
+Rajasthan,82,Hindaun,2023,1,Anita Jatav,Indian National Congress,91627,49.33
+Rajasthan,82,Hindaun,2023,2,Rajkumari Jatav,Bharatiya Janata Party,53351,28.72
+Rajasthan,82,Hindaun,2023,3,Brajesh Kumar Jatav,Bahujan Samaj Party,29777,16.03
+Rajasthan,82,Hindaun,2023,4,Gayatri Koli,Jannayak Janta Party,6372,3.43
+Rajasthan,82,Hindaun,2023,5,Kusum Lata,Bahujan Shoshit Samaj Sangharsh Samta Party,1782,0.96
+Rajasthan,82,Hindaun,2023,6,Dharmendra Kumar Jatav,Rashtriya Loktantrik Party,1138,0.61
+Rajasthan,82,Hindaun,2023,7,Rajeev Kalsadiya,Parivartan Party of India,719,0.39
+Rajasthan,82,Hindaun,2023,8,Mahesh Chand Joshi,Hindustan Janta Party,494,0.27
+Rajasthan,82,Hindaun,2023,9,Roop Singh Jatav,Independent,472,0.25
+Rajasthan,82,Hindaun,2023,,None of the above (NOTA),,1686,
+Rajasthan,83,Karauli,2023,1,Darshan Singh,Bharatiya Janata Party,89666,46.28
+Rajasthan,83,Karauli,2023,2,Lakhan Singh,Indian National Congress,87483,45.15
+Rajasthan,83,Karauli,2023,3,Ravindra,Bahujan Samaj Party,13182,6.80
+Rajasthan,83,Karauli,2023,4,Madanlal,Independent,724,0.37
+Rajasthan,83,Karauli,2023,5,Heena,Aam Aadmi Party,691,0.36
+Rajasthan,83,Karauli,2023,6,Pappu,Aazad Samaj Party (Kanshi Ram),595,0.31
+Rajasthan,83,Karauli,2023,7,Mukesh,Independent,391,0.20
+Rajasthan,83,Karauli,2023,8,Bhoopsingh,Independent,377,0.19
+Rajasthan,83,Karauli,2023,9,Nandlal Mali,Independent,315,0.16
+Rajasthan,83,Karauli,2023,10,Dhan Singh,Independent,184,0.09
+Rajasthan,83,Karauli,2023,11,Ramesh,Bahujan Mukti Party,151,0.08
+Rajasthan,83,Karauli,2023,,None of the above (NOTA),,1135,
+Rajasthan,84,Sapotra,2023,1,Hansraj Meena,Bharatiya Janata Party,111385,56.71
+Rajasthan,84,Sapotra,2023,2,Ramesh Chand Meena,Indian National Congress,67551,34.39
+Rajasthan,84,Sapotra,2023,3,Vijay Kumar Urf Kallu,Bahujan Samaj Party,11304,5.76
+Rajasthan,84,Sapotra,2023,4,Prem Singh,Aam Aadmi Party,1492,0.76
+Rajasthan,84,Sapotra,2023,5,Amit Kumar,Independent,1232,0.63
+Rajasthan,84,Sapotra,2023,6,Kedar,Independent,1138,0.58
+Rajasthan,84,Sapotra,2023,7,Seema Meena,Independent,920,0.47
+Rajasthan,84,Sapotra,2023,8,Uday Singh,Independent,802,0.41
+Rajasthan,84,Sapotra,2023,9,Imrat Lal,Independent,584,0.30
+Rajasthan,84,Sapotra,2023,,None of the above (NOTA),,1634,
+Rajasthan,85,Bandikui,2023,1,Bhagchand Tankda,Bharatiya Janata Party,92067,51.55
+Rajasthan,85,Bandikui,2023,2,Gajraj Khatana,Indian National Congress,79687,44.62
+Rajasthan,85,Bandikui,2023,3,Bhawani Singh Mall,Bahujan Samaj Party,3308,1.85
+Rajasthan,85,Bandikui,2023,4,Pankaj Muhi,Rashtriya Loktantrik Party,1547,0.87
+Rajasthan,85,Bandikui,2023,5,Akash Gupta,Independent,620,0.35
+Rajasthan,85,Bandikui,2023,6,Bhorilal,Independent,387,0.22
+Rajasthan,85,Bandikui,2023,7,Hamir Singh (Guruji ),Independent,277,0.16
+Rajasthan,85,Bandikui,2023,8,Jamaluddin,Independent,266,0.15
+Rajasthan,85,Bandikui,2023,9,Kavita Sharma,Independent,235,0.13
+Rajasthan,85,Bandikui,2023,10,Rajesh Kumar Meena,Independent,192,0.11
+Rajasthan,85,Bandikui,2023,,None of the above (NOTA),,980,
+Rajasthan,86,Mahuwa,2023,1,Rajendra,Bharatiya Janata Party,66376,41.83
+Rajasthan,86,Mahuwa,2023,2,Omprakash Hudla,Indian National Congress,58459,36.84
+Rajasthan,86,Mahuwa,2023,3,Mukul Bhadana,Aazad Samaj Party (Kanshi Ram),14861,9.37
+Rajasthan,86,Mahuwa,2023,4,Ramniwas Goyal,Independent,11008,6.94
+Rajasthan,86,Mahuwa,2023,5,Kamla,Independent,3125,1.97
+Rajasthan,86,Mahuwa,2023,6,Banwari Lal Santha,Bahujan Samaj Party,2737,1.73
+Rajasthan,86,Mahuwa,2023,7,Ashutosh Jhalani,Jannayak Janta Party,612,0.39
+Rajasthan,86,Mahuwa,2023,8,Savita Bairwa,Janata Congress,353,0.22
+Rajasthan,86,Mahuwa,2023,9,Hari Singh,Rajasthan Vikas Party,343,0.22
+Rajasthan,86,Mahuwa,2023,10,Ghanshyam Sharma,Lok Janshakti Party (Ram Vilas),299,0.19
+Rajasthan,86,Mahuwa,2023,11,Vimla,Bahujan Shoshit Samaj Sangharsh Samta Party,282,0.18
+Rajasthan,86,Mahuwa,2023,12,Har Sahai Meena,Peoples Party of India (Democratic),210,0.13
+Rajasthan,86,Mahuwa,2023,,None of the above (NOTA),,1133,
+Rajasthan,87,Sikrai,2023,1,Vikram Bansiwal,Bharatiya Janata Party,91996,50.41
+Rajasthan,87,Sikrai,2023,2,Mamta Bhupesh,Indian National Congress,82568,45.24
+Rajasthan,87,Sikrai,2023,3,Manisha Devi,Aazad Samaj Party (Kanshi Ram),2869,1.57
+Rajasthan,87,Sikrai,2023,4,Leela Ram,Independent,1810,0.99
+Rajasthan,87,Sikrai,2023,5,Ashok,Bahujan Samaj Party,1198,0.66
+Rajasthan,87,Sikrai,2023,6,Vishram Babu,Independent,753,0.41
+Rajasthan,87,Sikrai,2023,7,Renu Kumari Mahawar,Bahujan Shoshit Samaj Sangharsh Samta Party,529,0.29
+Rajasthan,87,Sikrai,2023,8,Ramotar Bairwa,Independent,506,0.28
+Rajasthan,87,Sikrai,2023,9,Radheshyam Bairwa,Independent,269,0.15
+Rajasthan,87,Sikrai,2023,,None of the above (NOTA),,1210,
+Rajasthan,88,Dausa,2023,1,Murari Lal Meena,Indian National Congress,98238,54.22
+Rajasthan,88,Dausa,2023,2,Shankar Lal Sharma,Bharatiya Janata Party,67034,36.99
+Rajasthan,88,Dausa,2023,3,Radhe Shyam Meena,Aazad Samaj Party (Kanshi Ram),11751,6.49
+Rajasthan,88,Dausa,2023,4,Rameshwar Prasad Gurjar,Bahujan Samaj Party,1742,0.96
+Rajasthan,88,Dausa,2023,5,Mohan Lal Bhankri,Independent,656,0.36
+Rajasthan,88,Dausa,2023,6,Ashok Kumar,party code RSHTRJNTS in the ECI file,609,0.34
+Rajasthan,88,Dausa,2023,7,Rukmani,ALP,531,0.29
+Rajasthan,88,Dausa,2023,8,Bharat Lal Meena,Bhartiya Janta Dal,363,0.20
+Rajasthan,88,Dausa,2023,9,Deshraj Bairwa,RDF,276,0.15
+Rajasthan,88,Dausa,2023,,None of the above (NOTA),,1350,
+Rajasthan,89,Lalsot,2023,1,Rambilas,Bharatiya Janata Party,120962,61.51
+Rajasthan,89,Lalsot,2023,2,Parsadilal,Indian National Congress,73894,37.58
+Rajasthan,89,Lalsot,2023,3,Dwarka Prasad Meena,Bahujan Samaj Party,1787,0.91
+Rajasthan,89,Lalsot,2023,,None of the above (NOTA),,2419,
+Rajasthan,90,Gangapur,2023,1,Ramkesh,Indian National Congress,83457,41.97
+Rajasthan,90,Gangapur,2023,2,Mansingh Gurjar,Bharatiya Janata Party,64189,32.28
+Rajasthan,90,Gangapur,2023,3,Chhote Lal Saini,Independent,29679,14.93
+Rajasthan,90,Gangapur,2023,4,Mukesh Kumar Bairwa,Aazad Samaj Party (Kanshi Ram),13467,6.77
+Rajasthan,90,Gangapur,2023,5,Raghuveer Prasad Meena,Independent,1675,0.84
+Rajasthan,90,Gangapur,2023,6,Ranglal Meena,Bahujan Samaj Party,1648,0.83
+Rajasthan,90,Gangapur,2023,7,Hari Mohan,Independent,940,0.47
+Rajasthan,90,Gangapur,2023,8,Ghanshyam,Aam Aadmi Party,862,0.43
+Rajasthan,90,Gangapur,2023,9,Om Prakash,Jannayak Janta Party,600,0.30
+Rajasthan,90,Gangapur,2023,10,Chhote Lal Meena,Independent,595,0.30
+Rajasthan,90,Gangapur,2023,11,Dhramraj Bairwa,Independent,380,0.19
+Rajasthan,90,Gangapur,2023,12,Vijendra,Bharat Adivasi Party,374,0.19
+Rajasthan,90,Gangapur,2023,13,Gopal Bhai Gupta,Independent,363,0.18
+Rajasthan,90,Gangapur,2023,14,Pankhilal,All India Majlis-e-Ittehadul Muslimeen,254,0.13
+Rajasthan,90,Gangapur,2023,15,Prakash,Independent,230,0.12
+Rajasthan,90,Gangapur,2023,16,Krishnakant,Independent,135,0.07
+Rajasthan,90,Gangapur,2023,,None of the above (NOTA),,507,
+Rajasthan,91,Bamanwas,2023,1,Indra,Indian National Congress,80378,51.15
+Rajasthan,91,Bamanwas,2023,2,Rajendra,Bharatiya Janata Party,72513,46.14
+Rajasthan,91,Bamanwas,2023,3,Manoj Kumar,Bahujan Samaj Party,1881,1.20
+Rajasthan,91,Bamanwas,2023,4,Vikas,Independent,1750,1.11
+Rajasthan,91,Bamanwas,2023,5,Shyam Lal Meena,Independent,632,0.40
+Rajasthan,91,Bamanwas,2023,,None of the above (NOTA),,1556,
+Rajasthan,92,Sawai Madhopur,2023,1,Kirodi Lal,Bharatiya Janata Party,81087,44.39
+Rajasthan,92,Sawai Madhopur,2023,2,Danish Abrar,Indian National Congress,58577,32.07
+Rajasthan,92,Sawai Madhopur,2023,3,Asha Meena Badolas,Independent,36251,19.85
+Rajasthan,92,Sawai Madhopur,2023,4,Mukesh Bhupremi,Aam Aadmi Party,1169,0.64
+Rajasthan,92,Sawai Madhopur,2023,5,Dr. Azizuddin Azad,Independent,1072,0.59
+Rajasthan,92,Sawai Madhopur,2023,6,Shajadee Bano,Independent,915,0.50
+Rajasthan,92,Sawai Madhopur,2023,7,Asha,Independent,906,0.50
+Rajasthan,92,Sawai Madhopur,2023,8,Bhrat Lal,Communist Party of India,761,0.42
+Rajasthan,92,Sawai Madhopur,2023,9,Banai Singh Vijoriya,Bahujan Samaj Party,698,0.38
+Rajasthan,92,Sawai Madhopur,2023,10,Zafar Ahamed,All India Majlis-e-Ittehadul Muslimeen,465,0.25
+Rajasthan,92,Sawai Madhopur,2023,11,Manoj Kumar Raigar,Independent,447,0.24
+Rajasthan,92,Sawai Madhopur,2023,12,Uttam Krishan,Indian Peoples Green Party,195,0.11
+Rajasthan,92,Sawai Madhopur,2023,13,Deepak Kumar Meena,Samrat Mihir Bhoj Samaj Party,115,0.06
+Rajasthan,92,Sawai Madhopur,2023,,None of the above (NOTA),,1470,
+Rajasthan,93,Khandar,2023,1,Jitendra Kumar Gothwal,Bharatiya Janata Party,92059,51.66
+Rajasthan,93,Khandar,2023,2,Ashok,Indian National Congress,78044,43.80
+Rajasthan,93,Khandar,2023,3,Ankita Verma,Rashtriya Loktantrik Party,2394,1.34
+Rajasthan,93,Khandar,2023,4,Manphool Bairwa,Aam Aadmi Party,1992,1.12
+Rajasthan,93,Khandar,2023,5,Mohan,Bahujan Samaj Party,1165,0.65
+Rajasthan,93,Khandar,2023,6,Molaram Bairwa,Independent,1003,0.56
+Rajasthan,93,Khandar,2023,7,Virendra Singh,Independent,945,0.53
+Rajasthan,93,Khandar,2023,8,Ashok Kumar Bairwa,Independent,595,0.33
+Rajasthan,93,Khandar,2023,,None of the above (NOTA),,2056,
+Rajasthan,94,Malpura,2023,1,Kanhaiyalal,Bharatiya Janata Party,85915,41.58
+Rajasthan,94,Malpura,2023,2,Ghasi Lal Choudhary,Indian National Congress,69726,33.75
+Rajasthan,94,Malpura,2023,3,Gopal Gurjar,Independent,48184,23.32
+Rajasthan,94,Malpura,2023,4,Jitendra Kumar,Bahujan Samaj Party,1927,0.93
+Rajasthan,94,Malpura,2023,5,Naveen Kumar Jain,Right to Recall Party,863,0.42
+Rajasthan,94,Malpura,2023,,None of the above (NOTA),,1816,
+Rajasthan,95,Niwai,2023,1,Ram Sahay Varma (Regar),Bharatiya Janata Party,92775,47.00
+Rajasthan,95,Niwai,2023,2,Prashant Bairwa,Indian National Congress,79834,40.44
+Rajasthan,95,Niwai,2023,3,Prahlad Narayan Bairwa,Rashtriya Loktantrik Party,20362,10.31
+Rajasthan,95,Niwai,2023,4,Kajod,Asankhya Samaj Party,996,0.50
+Rajasthan,95,Niwai,2023,5,Mahesh Kumar Bairwa (Parana),Aam Aadmi Party,872,0.44
+Rajasthan,95,Niwai,2023,6,Lal Chand,Independent,798,0.40
+Rajasthan,95,Niwai,2023,7,Babulal,Bahujan Samaj Party,666,0.34
+Rajasthan,95,Niwai,2023,8,Uma Bharti Bairwa,Independent,394,0.20
+Rajasthan,95,Niwai,2023,9,Rajesh Paliwal,Independent,390,0.20
+Rajasthan,95,Niwai,2023,10,Durga Shankar Bareth,Independent,326,0.17
+Rajasthan,95,Niwai,2023,,None of the above (NOTA),,1972,
+Rajasthan,96,Tonk,2023,1,Sachin Pilot,Indian National Congress,105812,56.56
+Rajasthan,96,Tonk,2023,2,Ajit Singh Mehta,Bharatiya Janata Party,76337,40.81
+Rajasthan,96,Tonk,2023,3,Abdul Latif,Social Democratic Party of India,1737,0.93
+Rajasthan,96,Tonk,2023,4,Mohammad Shoeb Khan,Aazad Samaj Party (Kanshi Ram),1050,0.56
+Rajasthan,96,Tonk,2023,5,Ashok Bairwa,Bahujan Samaj Party,927,0.50
+Rajasthan,96,Tonk,2023,6,Jagdish Prasad Sharma,Independent,645,0.34
+Rajasthan,96,Tonk,2023,7,Sitaram,Independent,307,0.16
+Rajasthan,96,Tonk,2023,8,Ganesh,Indian Peoples Green Party,255,0.14
+Rajasthan,96,Tonk,2023,,None of the above (NOTA),,1487,
+Rajasthan,97,Deoli-Uniara,2023,1,Harish Chandra Meena,Indian National Congress,105001,47.81
+Rajasthan,97,Deoli-Uniara,2023,2,Vijay Singh Bainsla,Bharatiya Janata Party,85826,39.08
+Rajasthan,97,Deoli-Uniara,2023,3,Vikram Singh,Rashtriya Loktantrik Party,19773,9.00
+Rajasthan,97,Deoli-Uniara,2023,4,Om Prakash Bairwa,Bahujan Samaj Party,1554,0.71
+Rajasthan,97,Deoli-Uniara,2023,5,Dr. Rajendra Singh Meena,Aam Aadmi Party,1495,0.68
+Rajasthan,97,Deoli-Uniara,2023,6,Ram Singh Meena,Independent,1058,0.48
+Rajasthan,97,Deoli-Uniara,2023,7,Manoj Kumar Pareek,Independent,1049,0.48
+Rajasthan,97,Deoli-Uniara,2023,8,Ashish Kumar Nagar,ALP,1007,0.46
+Rajasthan,97,Deoli-Uniara,2023,9,Dev Karan,Independent,933,0.42
+Rajasthan,97,Deoli-Uniara,2023,10,Jasram Meena,Independent,614,0.28
+Rajasthan,97,Deoli-Uniara,2023,11,Raju Raigar,Right to Recall Party,364,0.17
+Rajasthan,97,Deoli-Uniara,2023,12,Kanhaiya Lal Laxkar,Rashtravadi Bharat Party,328,0.15
+Rajasthan,97,Deoli-Uniara,2023,13,Govind Singh,Independent,328,0.15
+Rajasthan,97,Deoli-Uniara,2023,14,Kamlesh Kumar Mali,Abhinav Rajasthan Party,304,0.14
+Rajasthan,97,Deoli-Uniara,2023,,None of the above (NOTA),,1475,
+Rajasthan,98,Kishangarh,2023,1,Vikash Choudhary,Indian National Congress,83645,39.22
+Rajasthan,98,Kishangarh,2023,2,Suresh Tak,Independent,80025,37.52
+Rajasthan,98,Kishangarh,2023,3,Bhagirath Choudhary,Bharatiya Janata Party,37534,17.60
+Rajasthan,98,Kishangarh,2023,4,Satyanarayan Sen,Independent,2737,1.28
+Rajasthan,98,Kishangarh,2023,5,Babu Lal Bagariya,Independent,2217,1.04
+Rajasthan,98,Kishangarh,2023,6,Ramniwas,Bahujan Samaj Party,1456,0.68
+Rajasthan,98,Kishangarh,2023,7,Rajkumar Sharma,Independent,1413,0.66
+Rajasthan,98,Kishangarh,2023,8,Pukhraj Prajapati,Independent,1081,0.51
+Rajasthan,98,Kishangarh,2023,9,Deepak Tak,Right to Recall Party,889,0.42
+Rajasthan,98,Kishangarh,2023,10,Mahaveer Prasad Jain,BPLP,888,0.42
+Rajasthan,98,Kishangarh,2023,11,Nandkishor Meghavanshi,Aazad Samaj Party (Kanshi Ram),871,0.41
+Rajasthan,98,Kishangarh,2023,12,Nafis,"Aam Janmat Party,",517,0.24
+Rajasthan,98,Kishangarh,2023,,None of the above (NOTA),,3467,
+Rajasthan,99,Pushkar,2023,1,Suresh Singh Rawat,Bharatiya Janata Party,84619,44.83
+Rajasthan,99,Pushkar,2023,2,Naseem Akhtar,Indian National Congress,70750,37.49
+Rajasthan,99,Pushkar,2023,3,Ashok Singh Rawat,Rashtriya Loktantrik Party,16052,8.50
+Rajasthan,99,Pushkar,2023,4,Dr. Shrigopal Baheti,Independent,8457,4.48
+Rajasthan,99,Pushkar,2023,5,Mahaveer Singh,Independent,1410,0.75
+Rajasthan,99,Pushkar,2023,6,Akshay Raj Singh,Aam Aadmi Party,1166,0.62
+Rajasthan,99,Pushkar,2023,7,Lalchand Ubana,Independent,1140,0.60
+Rajasthan,99,Pushkar,2023,8,Sumer Singh Chandel,Independent,1088,0.58
+Rajasthan,99,Pushkar,2023,9,Advocate Shahabuddhin,Bahujan Samaj Party,973,0.52
+Rajasthan,99,Pushkar,2023,10,Sajjan Singh Rajpurohit Ujoli,Independent,941,0.50
+Rajasthan,99,Pushkar,2023,11,Ankit Tak,Right to Recall Party,604,0.32
+Rajasthan,99,Pushkar,2023,12,Rais Ahmad Chauhan,Independent,452,0.24
+Rajasthan,99,Pushkar,2023,13,Ashok Singh Rawat,Independent,252,0.13
+Rajasthan,99,Pushkar,2023,14,Prem Lal Bhil,Bheem Tribal Congress,250,0.13
+Rajasthan,99,Pushkar,2023,15,Alauddeen Khan,Independent,244,0.13
+Rajasthan,99,Pushkar,2023,16,Advocate Ranjeeta Rawat,Akhil Bhartiya Aamjan Party,172,0.09
+Rajasthan,99,Pushkar,2023,17,Ranjeet Singh,Jan Sangh Party,170,0.09
+Rajasthan,99,Pushkar,2023,,None of the above (NOTA),,882,
+Rajasthan,100,Ajmer North,2023,1,Vasudev Devnani,Bharatiya Janata Party,57895,40.79
+Rajasthan,100,Ajmer North,2023,2,Mahendra Singh Ralawata,Indian National Congress,53251,37.52
+Rajasthan,100,Ajmer North,2023,3,Gyanchand Saraswat,Independent,26352,18.57
+Rajasthan,100,Ajmer North,2023,4,Kundan Vaishnav,Independent,1971,1.39
+Rajasthan,100,Ajmer North,2023,5,Ramesh Kumar Tehlani,Aam Aadmi Party,688,0.48
+Rajasthan,100,Ajmer North,2023,6,Devendra,Right to Recall Party,417,0.29
+Rajasthan,100,Ajmer North,2023,7,Sushila,Bahujan Samaj Party,301,0.21
+Rajasthan,100,Ajmer North,2023,8,Balveer Singh Shekhawat,Independent,282,0.20
+Rajasthan,100,Ajmer North,2023,9,Hariram,Rashtriya Loktantrik Party,216,0.15
+Rajasthan,100,Ajmer North,2023,10,Lal Singh,Independent,200,0.14
+Rajasthan,100,Ajmer North,2023,11,Mewalal,Ambedkarite Party of India,183,0.13
+Rajasthan,100,Ajmer North,2023,12,Daya Mohan Garg,Independent,182,0.13
+Rajasthan,100,Ajmer North,2023,,None of the above (NOTA),,1231,
+Rajasthan,101,Ajmer South,2023,1,Anita Bhadel,Bharatiya Janata Party,71319,50.82
+Rajasthan,101,Ajmer South,2023,2,Dr. Dropdi Koli,Indian National Congress,66873,47.65
+Rajasthan,101,Ajmer South,2023,3,Vinod Kumar,Independent,456,0.32
+Rajasthan,101,Ajmer South,2023,4,Parmeshwar Lal Katariya,Rashtriya Loktantrik Party,440,0.31
+Rajasthan,101,Ajmer South,2023,5,Ravindra (Ravi Balotiya),Aam Aadmi Party,362,0.26
+Rajasthan,101,Ajmer South,2023,6,Hemant Kumar Solanki,Bahujan Samaj Party,297,0.21
+Rajasthan,101,Ajmer South,2023,7,Hitesh Shakya,Right to Recall Party,220,0.16
+Rajasthan,101,Ajmer South,2023,8,Vijay Kheraliya,National Future Party,208,0.15
+Rajasthan,101,Ajmer South,2023,9,Pinky Khorwal,Republican Party of India,155,0.11
+Rajasthan,101,Ajmer South,2023,,None of the above (NOTA),,1674,
+Rajasthan,102,Nasirabad,2023,1,Ramswaroop Lamba,Bharatiya Janata Party,79364,44.11
+Rajasthan,102,Nasirabad,2023,2,Shivprakash Gurjar,Indian National Congress,78229,43.48
+Rajasthan,102,Nasirabad,2023,3,Shivraj Singh,RSTJNSRYP,15975,8.88
+Rajasthan,102,Nasirabad,2023,4,Rajuddin,Independent,1602,0.89
+Rajasthan,102,Nasirabad,2023,5,Mukesh Kumar Meghvanshi,Bahujan Samaj Party,1263,0.70
+Rajasthan,102,Nasirabad,2023,6,Jivraj,Jannayak Janta Party,1061,0.59
+Rajasthan,102,Nasirabad,2023,7,Shabudin,Independent,998,0.55
+Rajasthan,102,Nasirabad,2023,8,Noor Mohammad,Independent,574,0.32
+Rajasthan,102,Nasirabad,2023,9,Mehendra,Republican Party of India (Athawale),516,0.29
+Rajasthan,102,Nasirabad,2023,10,Monika Tank,Right to Recall Party,356,0.20
+Rajasthan,102,Nasirabad,2023,,None of the above (NOTA),,1392,
+Rajasthan,103,Beawar,2023,1,Shankersingh Rawat,Bharatiya Janata Party,67623,37.58
+Rajasthan,103,Beawar,2023,2,Parasmal Jain (Panch),Indian National Congress,58745,32.64
+Rajasthan,103,Beawar,2023,3,Inder Singh Bagawas,Independent,28343,15.75
+Rajasthan,103,Beawar,2023,4,Mahendra Singh Rawat,Independent,11599,6.45
+Rajasthan,103,Beawar,2023,5,Manoj Chouhan,Independent,7940,4.41
+Rajasthan,103,Beawar,2023,6,Satyanarayan Paldiya,Rashtriya Vyapari Party,2708,1.50
+Rajasthan,103,Beawar,2023,7,Shivani Meghwal,Bahujan Samaj Party,893,0.50
+Rajasthan,103,Beawar,2023,8,Purushotam Bhati,Independent,648,0.36
+Rajasthan,103,Beawar,2023,9,Suraj Kumar Suyal,Independent,620,0.34
+Rajasthan,103,Beawar,2023,10,Rajendra Prasad,Independent,528,0.29
+Rajasthan,103,Beawar,2023,11,Rasul Kathat,Indian Peoples Green Party,312,0.17
+Rajasthan,103,Beawar,2023,,None of the above (NOTA),,1771,
+Rajasthan,104,Masuda,2023,1,Virendra Singh,Bharatiya Janata Party,74266,37.43
+Rajasthan,104,Masuda,2023,2,Rakesh,Indian National Congress,47550,23.97
+Rajasthan,104,Masuda,2023,3,Vajid,Bahujan Samaj Party,29508,14.87
+Rajasthan,104,Masuda,2023,4,Jasveer Singh,Independent,21375,10.77
+Rajasthan,104,Masuda,2023,5,Sachin Jain,Rashtriya Loktantrik Party,18554,9.35
+Rajasthan,104,Masuda,2023,6,Sunil Kumar Jain,Independent,3679,1.85
+Rajasthan,104,Masuda,2023,7,Ramdev,Independent,1406,0.71
+Rajasthan,104,Masuda,2023,8,Nitin,Right to Recall Party,1255,0.63
+Rajasthan,104,Masuda,2023,9,Tejulal,Independent,803,0.40
+Rajasthan,104,Masuda,2023,,None of the above (NOTA),,1640,
+Rajasthan,105,Kekri,2023,1,Shatrughan Gautam,Bharatiya Janata Party,99671,50.13
+Rajasthan,105,Kekri,2023,2,Dr. Raghu Sharma,Indian National Congress,92129,46.34
+Rajasthan,105,Kekri,2023,3,Jitendra Boyat,Aazad Samaj Party (Kanshi Ram),2098,1.06
+Rajasthan,105,Kekri,2023,4,Tulsi Devi,Bahujan Samaj Party,1549,0.78
+Rajasthan,105,Kekri,2023,5,Surendra Singh,Independent,1403,0.71
+Rajasthan,105,Kekri,2023,6,Hemraj Gurjar,Independent,1094,0.55
+Rajasthan,105,Kekri,2023,7,Badrilal,Independent,539,0.27
+Rajasthan,105,Kekri,2023,8,Jagdish Jat,Independent,325,0.16
+Rajasthan,105,Kekri,2023,,None of the above (NOTA),,1547,
+Rajasthan,106,Ladnun,2023,1,Mukesh Bhakar,Indian National Congress,97229,50.84
+Rajasthan,106,Ladnun,2023,2,Karni Singh,Bharatiya Janata Party,81275,42.50
+Rajasthan,106,Ladnun,2023,3,Niyaj Mohammad Khan,Bahujan Samaj Party,7225,3.78
+Rajasthan,106,Ladnun,2023,4,Bhagirath Mal,Communist Party of India (Marxist),5512,2.88
+Rajasthan,106,Ladnun,2023,,None of the above (NOTA),,2499,
+Rajasthan,107,Deedwana,2023,1,Yoonus Khan,Independent,70952,36.54
+Rajasthan,107,Deedwana,2023,2,Chetan Singh Chaudhary,Indian National Congress,68560,35.31
+Rajasthan,107,Deedwana,2023,3,Jitendra Singh,Bharatiya Janata Party,48814,25.14
+Rajasthan,107,Deedwana,2023,4,Ramniwas Royal,Aam Aadmi Party,2516,1.30
+Rajasthan,107,Deedwana,2023,5,Virendar Jadam,Independent,1087,0.56
+Rajasthan,107,Deedwana,2023,6,Rameshvar,Bahujan Samaj Party,771,0.40
+Rajasthan,107,Deedwana,2023,7,Sahdew Siwal,Abhinav Rajasthan Party,742,0.38
+Rajasthan,107,Deedwana,2023,8,Ramdayal,Independent,713,0.37
+Rajasthan,107,Deedwana,2023,,None of the above (NOTA),,1778,
+Rajasthan,108,Jayal,2023,1,Dr. Manju Baghmar,Bharatiya Janata Party,70468,39.68
+Rajasthan,108,Jayal,2023,2,Dr. Manju Devi,Indian National Congress,68903,38.80
+Rajasthan,108,Jayal,2023,3,Bhanwarlal Bhati,Rashtriya Loktantrik Party,32799,18.47
+Rajasthan,108,Jayal,2023,4,Ramudi Devi,Bahujan Samaj Party,1466,0.83
+Rajasthan,108,Jayal,2023,5,Sohan,Independent,1243,0.70
+Rajasthan,108,Jayal,2023,6,Likhamaram Gunsaiwal,Independent,982,0.55
+Rajasthan,108,Jayal,2023,7,Sanjay Nayak,Abhinav Rajasthan Party,887,0.50
+Rajasthan,108,Jayal,2023,8,Premraj,Independent,501,0.28
+Rajasthan,108,Jayal,2023,9,Jaikaran Meghwal,Independent,334,0.19
+Rajasthan,108,Jayal,2023,,None of the above (NOTA),,2200,
+Rajasthan,109,Nagaur,2023,1,Harendra Mirdha,Indian National Congress,87110,46.83
+Rajasthan,109,Nagaur,2023,2,Jyoti Mirdha,Bharatiya Janata Party,72490,38.97
+Rajasthan,109,Nagaur,2023,3,Habiburrehman Ashrafi Lamba,Independent,20578,11.06
+Rajasthan,109,Nagaur,2023,4,Surendra Dotar,Independent,1801,0.97
+Rajasthan,109,Nagaur,2023,5,Bhanwarai,Bahujan Samaj Party,1502,0.81
+Rajasthan,109,Nagaur,2023,6,Meharam,Abhinav Rajasthan Party,915,0.49
+Rajasthan,109,Nagaur,2023,7,Suresh Kumar,Independent,902,0.48
+Rajasthan,109,Nagaur,2023,8,Ashish Kumar,Independent,271,0.15
+Rajasthan,109,Nagaur,2023,9,Rashtraputra Hindu,Independent,248,0.13
+Rajasthan,109,Nagaur,2023,10,Bajarang Ram,Independent,210,0.11
+Rajasthan,109,Nagaur,2023,,None of the above (NOTA),,2159,
+Rajasthan,110,Khinwsar,2023,1,Hanuman Beniwal,Rashtriya Loktantrik Party,79492,38.36
+Rajasthan,110,Khinwsar,2023,2,Rewant Ram Danga,Bharatiya Janata Party,77433,37.37
+Rajasthan,110,Khinwsar,2023,3,Tejpal Mirdha,Indian National Congress,27763,13.40
+Rajasthan,110,Khinwsar,2023,4,Durg Singh,Independent,15872,7.66
+Rajasthan,110,Khinwsar,2023,5,Dr. Ashok Choudhary,Abhinav Rajasthan Party,4357,2.10
+Rajasthan,110,Khinwsar,2023,6,Nimba Ram,Bharatiya Mulnivasi Aazad Party,1159,0.56
+Rajasthan,110,Khinwsar,2023,7,Nema Ram,Bahujan Samaj Party,1155,0.56
+Rajasthan,110,Khinwsar,2023,,None of the above (NOTA),,2130,
+Rajasthan,111,Merta,2023,1,Laxman Ram,Bharatiya Janata Party,77493,38.73
+Rajasthan,111,Merta,2023,2,Shivratan (Chiman Valmiki),Indian National Congress,59978,29.98
+Rajasthan,111,Merta,2023,3,Indira Devi,Rashtriya Loktantrik Party,56761,28.37
+Rajasthan,111,Merta,2023,4,Madan Lal Balotiya,Abhinav Rajasthan Party,3540,1.77
+Rajasthan,111,Merta,2023,5,Chandanmal,Bahujan Samaj Party,1454,0.73
+Rajasthan,111,Merta,2023,6,Ramavtar,"Aam Janmat Party,",865,0.43
+Rajasthan,111,Merta,2023,,None of the above (NOTA),,1939,
+Rajasthan,112,Degana,2023,1,Ajay Singh,Bharatiya Janata Party,88752,46.84
+Rajasthan,112,Degana,2023,2,Vijaypal Mirdha,Indian National Congress,80997,42.75
+Rajasthan,112,Degana,2023,3,Laxmansingh Muwal,Rashtriya Loktantrik Party,12065,6.37
+Rajasthan,112,Degana,2023,4,Rameshwarlal Prajapati,Independent,1354,0.71
+Rajasthan,112,Degana,2023,5,Lunaram Meghwal (Jaroda),Independent,1278,0.67
+Rajasthan,112,Degana,2023,6,Vakil Ganesh Ram,Aam Aadmi Party,1138,0.60
+Rajasthan,112,Degana,2023,7,Sonu,Bahujan Samaj Party,955,0.50
+Rajasthan,112,Degana,2023,8,Surendra Meghwal,Independent,862,0.45
+Rajasthan,112,Degana,2023,9,Ghanshyam Singh (Banwada),"Aam Janmat Party,",814,0.43
+Rajasthan,112,Degana,2023,10,Chhoturam,Independent,541,0.29
+Rajasthan,112,Degana,2023,11,Ramkaran Devasi,Rashtravadi Bharat Party,307,0.16
+Rajasthan,112,Degana,2023,12,Ganga Ram,Independent,227,0.12
+Rajasthan,112,Degana,2023,13,Omprakash Dadhich,Independent,195,0.10
+Rajasthan,112,Degana,2023,,None of the above (NOTA),,2500,
+Rajasthan,113,Makrana,2023,1,Jakir Hussain Gesawat,Indian National Congress,96544,47.29
+Rajasthan,113,Makrana,2023,2,Sumita Bhinchar,Bharatiya Janata Party,67230,32.93
+Rajasthan,113,Makrana,2023,3,Amar Singh,Rashtriya Loktantrik Party,19932,9.76
+Rajasthan,113,Makrana,2023,4,Jaipal Meghawal,Independent,8998,4.41
+Rajasthan,113,Makrana,2023,5,Himmatsingh,Independent,7274,3.56
+Rajasthan,113,Makrana,2023,6,Sirajuddin,All India Majlis-e-Ittehadul Muslimeen,1162,0.57
+Rajasthan,113,Makrana,2023,7,Mohammd Sadiq,Independent,906,0.44
+Rajasthan,113,Makrana,2023,8,Suresh Choudhary,Independent,791,0.39
+Rajasthan,113,Makrana,2023,9,Khemaram,Bahujan Samaj Party,674,0.33
+Rajasthan,113,Makrana,2023,10,Diparam,Independent,634,0.31
+Rajasthan,113,Makrana,2023,,None of the above (NOTA),,1673,
+Rajasthan,114,Parbatsar,2023,1,Ramniwas Gawriya,Indian National Congress,91530,46.84
+Rajasthan,114,Parbatsar,2023,2,Mansingh Kinsariya,Bharatiya Janata Party,81214,41.56
+Rajasthan,114,Parbatsar,2023,3,Lachchharam Badarda,Rashtriya Loktantrik Party,20195,10.33
+Rajasthan,114,Parbatsar,2023,4,Jitender Singh Dhundhiya,Bahujan Samaj Party,1404,0.72
+Rajasthan,114,Parbatsar,2023,5,Chenaram Ranwa,Independent,1086,0.56
+Rajasthan,114,Parbatsar,2023,,None of the above (NOTA),,1342,
+Rajasthan,115,Nawan,2023,1,Vijay Singh,Bharatiya Janata Party,106159,52.88
+Rajasthan,115,Nawan,2023,2,Mahendra Choudhary,Indian National Congress,82211,40.95
+Rajasthan,115,Nawan,2023,3,Ravi Meghwal Lunwa,Independent,3738,1.86
+Rajasthan,115,Nawan,2023,4,Govind Ram,Aazad Samaj Party (Kanshi Ram),3041,1.51
+Rajasthan,115,Nawan,2023,5,Govind Kumawat,National Janmandal Party,1607,0.80
+Rajasthan,115,Nawan,2023,6,Navin Kumar Jain,Rashtriya Loktantrik Party,1504,0.75
+Rajasthan,115,Nawan,2023,7,Kanaram,Communist Party of India (Marxist),1095,0.55
+Rajasthan,115,Nawan,2023,8,Gajendra Singh Kukanwali,Aam Aadmi Party,909,0.45
+Rajasthan,115,Nawan,2023,9,Amar Singh Bhagwanpura,Independent,473,0.24
+Rajasthan,115,Nawan,2023,,None of the above (NOTA),,1364,
+Rajasthan,116,Jaitaran,2023,1,Avinash Gehlot,Bharatiya Janata Party,66277,31.50
+Rajasthan,116,Jaitaran,2023,2,Surendra Goyal,Indian National Congress,52751,25.07
+Rajasthan,116,Jaitaran,2023,3,Yogi Laxman Nath,Independent,40539,19.27
+Rajasthan,116,Jaitaran,2023,4,Dilip Choudhary,Aazad Samaj Party (Kanshi Ram),28067,13.34
+Rajasthan,116,Jaitaran,2023,5,Mukut Singh,Independent,19108,9.08
+Rajasthan,116,Jaitaran,2023,6,Saroj Meghwal,Bahujan Samaj Party,1357,0.64
+Rajasthan,116,Jaitaran,2023,7,Gopalsingh,Abhinav Rajasthan Party,998,0.47
+Rajasthan,116,Jaitaran,2023,8,Nathusingh Naruka,ALP,716,0.34
+Rajasthan,116,Jaitaran,2023,9,Bhagwansingh,Bharat Lok Sewak Party,594,0.28
+Rajasthan,116,Jaitaran,2023,,None of the above (NOTA),,3060,
+Rajasthan,117,Sojat,2023,1,Shobha Chauhan,Bharatiya Janata Party,94852,56.43
+Rajasthan,117,Sojat,2023,2,Niranjan Arya,Indian National Congress,63080,37.53
+Rajasthan,117,Sojat,2023,3,Ramchandre,Aazad Samaj Party (Kanshi Ram),2266,1.35
+Rajasthan,117,Sojat,2023,4,Om Prakash,Aam Aadmi Party,1993,1.19
+Rajasthan,117,Sojat,2023,5,Rekha Avinash Panwar,Independent,1474,0.88
+Rajasthan,117,Sojat,2023,6,Manju Jalwaniya,Independent,1166,0.69
+Rajasthan,117,Sojat,2023,7,Surajmal,Bahujan Samaj Party,1067,0.63
+Rajasthan,117,Sojat,2023,8,Pradeep Meghwal,Independent,860,0.51
+Rajasthan,117,Sojat,2023,9,Govind Ram Khatak,Independent,707,0.42
+Rajasthan,117,Sojat,2023,10,Gunesh Rawal,Independent,333,0.20
+Rajasthan,117,Sojat,2023,11,Ashok Kumar Khandpa,Independent,146,0.09
+Rajasthan,117,Sojat,2023,12,Kailash Chand,Independent,137,0.08
+Rajasthan,117,Sojat,2023,,None of the above (NOTA),,2024,
+Rajasthan,118,Pali,2023,1,Bheem Raj Bhati,Indian National Congress,95092,50.72
+Rajasthan,118,Pali,2023,2,Gyanchand Parakh,Bharatiya Janata Party,87204,46.51
+Rajasthan,118,Pali,2023,3,Dungar Ram,Rashtriya Loktantrik Party,2738,1.46
+Rajasthan,118,Pali,2023,4,Sandesh Panwar,Bahujan Samaj Party,955,0.51
+Rajasthan,118,Pali,2023,5,Dr. Ramlal Mohbarsha,IICR,755,0.40
+Rajasthan,118,Pali,2023,6,Shravan Ram Dewasi,Abhinav Rajasthan Party,385,0.21
+Rajasthan,118,Pali,2023,7,Basti Ram,Indian Peoples Green Party,367,0.20
+Rajasthan,118,Pali,2023,,None of the above (NOTA),,1760,
+Rajasthan,119,Marwar Junction,2023,1,Kesaram Choudhary,Bharatiya Janata Party,99604,55.43
+Rajasthan,119,Marwar Junction,2023,2,Khushveer Singh,Indian National Congress,66583,37.05
+Rajasthan,119,Marwar Junction,2023,3,Indra Singh,Independent,7084,3.94
+Rajasthan,119,Marwar Junction,2023,4,Vajaram Parihar,Aazad Samaj Party (Kanshi Ram),2808,1.56
+Rajasthan,119,Marwar Junction,2023,5,Dhanna Ram,Independent,1256,0.70
+Rajasthan,119,Marwar Junction,2023,6,Gajraj Kanwar,Bahujan Samaj Party,1126,0.63
+Rajasthan,119,Marwar Junction,2023,7,Kanaram,Independent,551,0.31
+Rajasthan,119,Marwar Junction,2023,8,Narpat Singh,Aam Aadmi Party,447,0.25
+Rajasthan,119,Marwar Junction,2023,9,Manohar Das,Jai Maha Bharath Party,237,0.13
+Rajasthan,119,Marwar Junction,2023,,None of the above (NOTA),,2597,
+Rajasthan,120,Bali,2023,1,Pushpendra Singh,Bharatiya Janata Party,107938,49.31
+Rajasthan,120,Bali,2023,2,Badriram Jakhar,Indian National Congress,97445,44.52
+Rajasthan,120,Bali,2023,3,Lal Singh Dewasi,Aam Aadmi Party,5823,2.66
+Rajasthan,120,Bali,2023,4,Shailesh Kumar Mousalpuriya,Aazad Samaj Party (Kanshi Ram),2735,1.25
+Rajasthan,120,Bali,2023,5,Mohit Suthar,Independent,1828,0.84
+Rajasthan,120,Bali,2023,6,Nenaram,Bharat Adivasi Party,1259,0.58
+Rajasthan,120,Bali,2023,7,Munglaram,Bharatiya Tribal Party,805,0.37
+Rajasthan,120,Bali,2023,8,Hemant Kumar,Bahujan Samaj Party,589,0.27
+Rajasthan,120,Bali,2023,9,Babulal,Bharatiya Nav Kranti Party,454,0.21
+Rajasthan,120,Bali,2023,,None of the above (NOTA),,3144,
+Rajasthan,121,Sumerpur,2023,1,Joraram Kumawat,Bharatiya Janata Party,104044,54.70
+Rajasthan,121,Sumerpur,2023,2,Harishankar,Indian National Congress,76662,40.31
+Rajasthan,121,Sumerpur,2023,3,Jeevaram Rana,Bahujan Samaj Party,3003,1.58
+Rajasthan,121,Sumerpur,2023,4,Hariram Ghanchi,Rashtriya Loktantrik Party,1812,0.95
+Rajasthan,121,Sumerpur,2023,5,Shanker Lal Narban,Independent,1696,0.89
+Rajasthan,121,Sumerpur,2023,6,Jetaram Dewasi,Independent,1628,0.86
+Rajasthan,121,Sumerpur,2023,7,Arif Khan,Independent,1351,0.71
+Rajasthan,121,Sumerpur,2023,,None of the above (NOTA),,2290,
+Rajasthan,122,Phalodi,2023,1,Pabba Ram Bishnoi,Bharatiya Janata Party,80243,45.42
+Rajasthan,122,Phalodi,2023,2,Prakash Chandra Chhangani,Indian National Congress,69459,39.32
+Rajasthan,122,Phalodi,2023,3,Dr. Nirnjan Mehra,Independent,12549,7.10
+Rajasthan,122,Phalodi,2023,4,Abdul Mehboob Urf Pappu Khiljee,Rashtriya Loktantrik Party,8666,4.91
+Rajasthan,122,Phalodi,2023,5,Subodh Urf S.L. Vyas,Independent,1356,0.77
+Rajasthan,122,Phalodi,2023,6,Colonel R S Rajpurohit,Independent,1270,0.72
+Rajasthan,122,Phalodi,2023,7,Hariram,Bahujan Samaj Party,1189,0.67
+Rajasthan,122,Phalodi,2023,8,Teeku Ram Bheel,Bheem Tribal Congress,967,0.55
+Rajasthan,122,Phalodi,2023,9,Bhupat Singh,Independent,585,0.33
+Rajasthan,122,Phalodi,2023,10,Gopalram Meghwal,Independent,384,0.22
+Rajasthan,122,Phalodi,2023,,None of the above (NOTA),,1860,
+Rajasthan,123,Lohawat,2023,1,Gajendra Singh,Bharatiya Janata Party,81415,39.41
+Rajasthan,123,Lohawat,2023,2,Kishna Ram Vishnoi,Indian National Congress,70866,34.31
+Rajasthan,123,Lohawat,2023,3,Satya Narayan Bishnoi,Rashtriya Loktantrik Party,49859,24.14
+Rajasthan,123,Lohawat,2023,4,Bhanwarlal,Bahujan Samaj Party,1703,0.82
+Rajasthan,123,Lohawat,2023,5,Jagdish,Bheem Tribal Congress,1314,0.64
+Rajasthan,123,Lohawat,2023,6,Shravan Kumar Vishnoi,Independent,986,0.48
+Rajasthan,123,Lohawat,2023,7,Vishek Vishnoi,Independent,432,0.21
+Rajasthan,123,Lohawat,2023,,None of the above (NOTA),,1913,
+Rajasthan,124,Shergarh,2023,1,Babu Singh Rathor,Bharatiya Janata Party,102868,50.04
+Rajasthan,124,Shergarh,2023,2,Meena Kanwar,Indian National Congress,77824,37.86
+Rajasthan,124,Shergarh,2023,3,Jora Ram,Rashtriya Loktantrik Party,16952,8.25
+Rajasthan,124,Shergarh,2023,4,Junjaram,Bahujan Samaj Party,2206,1.07
+Rajasthan,124,Shergarh,2023,5,Kheman Singh,Indian Peoples Green Party,1762,0.86
+Rajasthan,124,Shergarh,2023,6,Tagaram,Bharatiya Tribal Party,1628,0.79
+Rajasthan,124,Shergarh,2023,7,Jetharam Bheel,Bheem Tribal Congress,1257,0.61
+Rajasthan,124,Shergarh,2023,8,Babu Singh,Independent,1077,0.52
+Rajasthan,124,Shergarh,2023,,None of the above (NOTA),,1553,
+Rajasthan,125,Osian,2023,1,Bhera Ram Choudhary (Siyol),Bharatiya Janata Party,103746,49.91
+Rajasthan,125,Osian,2023,2,Divya Maderna,Indian National Congress,100939,48.56
+Rajasthan,125,Osian,2023,3,Sohan Ram,Independent,1277,0.61
+Rajasthan,125,Osian,2023,4,Shyam Naveen,Bahujan Samaj Party,1259,0.61
+Rajasthan,125,Osian,2023,5,Vishal Singh Rathore,Independent,320,0.15
+Rajasthan,125,Osian,2023,6,Bhomaram,Abhinav Rajasthan Party,308,0.15
+Rajasthan,125,Osian,2023,,None of the above (NOTA),,1913,
+Rajasthan,126,Bhopalgarh,2023,1,Geeta Barwar,Indian National Congress,86224,42.92
+Rajasthan,126,Bhopalgarh,2023,2,Pukhraj Garg,Rashtriya Loktantrik Party,61926,30.83
+Rajasthan,126,Bhopalgarh,2023,3,Kamsa Meghwal,Bharatiya Janata Party,49540,24.66
+Rajasthan,126,Bhopalgarh,2023,4,Ramparsad Bawari Ratkuria,Abhinav Rajasthan Party,1211,0.60
+Rajasthan,126,Bhopalgarh,2023,5,Ranjeet Chouhan,Bahujan Samaj Party,1090,0.54
+Rajasthan,126,Bhopalgarh,2023,6,Subhash,Indian Peoples Green Party,890,0.44
+Rajasthan,126,Bhopalgarh,2023,,None of the above (NOTA),,1848,
+Rajasthan,127,Sardarpura,2023,1,Ashok Gehlot,Indian National Congress,96859,57.08
+Rajasthan,127,Sardarpura,2023,2,Professor Dr. Mahendra Rathore,Bharatiya Janata Party,70463,41.53
+Rajasthan,127,Sardarpura,2023,3,Shaitan Singh,Aazad Samaj Party (Kanshi Ram),813,0.48
+Rajasthan,127,Sardarpura,2023,4,Dalpat Chouhan,Bahujan Samaj Party,773,0.46
+Rajasthan,127,Sardarpura,2023,5,Harlal Singh Rajpurohit,Independent,185,0.11
+Rajasthan,127,Sardarpura,2023,6,Labu Ram Bishnoi,Independent,179,0.11
+Rajasthan,127,Sardarpura,2023,7,Akash,Independent,152,0.09
+Rajasthan,127,Sardarpura,2023,8,Balveer Singh Gehlot,Independent,102,0.06
+Rajasthan,127,Sardarpura,2023,9,Asaraph Khan,Independent,83,0.05
+Rajasthan,127,Sardarpura,2023,10,Suraiya Begam,Indian Peoples Green Party,79,0.05
+Rajasthan,127,Sardarpura,2023,,None of the above (NOTA),,1222,
+Rajasthan,128,Jodhpur,2023,1,Atul Bhansali,Bharatiya Janata Party,71192,54.28
+Rajasthan,128,Jodhpur,2023,2,Manisha Panwar,Indian National Congress,57667,43.96
+Rajasthan,128,Jodhpur,2023,3,Dr. Ajay Trivedi,Rashtriya Loktantrik Party,911,0.69
+Rajasthan,128,Jodhpur,2023,4,Rohit Kumar Joshi,Aam Aadmi Party,490,0.37
+Rajasthan,128,Jodhpur,2023,5,Rita Patwa,Communist Party of India,323,0.25
+Rajasthan,128,Jodhpur,2023,6,Aniruddh Singh,Independent,213,0.16
+Rajasthan,128,Jodhpur,2023,7,Mohammad Ateek Belim,Welfare Party of India,140,0.11
+Rajasthan,128,Jodhpur,2023,8,Sunita Choudhary,Bahujan Samaj Party,90,0.07
+Rajasthan,128,Jodhpur,2023,9,Mahabub,Independent,71,0.05
+Rajasthan,128,Jodhpur,2023,10,Varsha,PLBP,69,0.05
+Rajasthan,128,Jodhpur,2023,,None of the above (NOTA),,844,
+Rajasthan,129,Soorsagar,2023,1,Devendra Joshi,Bharatiya Janata Party,117065,58.77
+Rajasthan,129,Soorsagar,2023,2,Er. Shahzad Aiyub Khan,Indian National Congress,78306,39.32
+Rajasthan,129,Soorsagar,2023,3,Rajendra Singh Chundawat,Bahujan Samaj Party,820,0.41
+Rajasthan,129,Soorsagar,2023,4,Sabir Bhai Silawat,Independent,723,0.36
+Rajasthan,129,Soorsagar,2023,5,Dwarkesh Vyas,Communist Party of India,632,0.32
+Rajasthan,129,Soorsagar,2023,6,Imtiyaz Ahmmed,Jannayak Janta Party,443,0.22
+Rajasthan,129,Soorsagar,2023,7,Sunil Bhandari,Independent,343,0.17
+Rajasthan,129,Soorsagar,2023,8,Prabhakar Vyas Theloji,Independent,176,0.09
+Rajasthan,129,Soorsagar,2023,9,Shyamlal Deora,Independent,144,0.07
+Rajasthan,129,Soorsagar,2023,10,Gajendra Singh Panwar,Independent,134,0.07
+Rajasthan,129,Soorsagar,2023,11,Kamal Shyamwani,Independent,125,0.06
+Rajasthan,129,Soorsagar,2023,12,Vikas,Independent,98,0.05
+Rajasthan,129,Soorsagar,2023,13,Satyendra Vyas,Aam Aadmi Parivartan Party,92,0.05
+Rajasthan,129,Soorsagar,2023,14,Varsha,PLBP,74,0.04
+Rajasthan,129,Soorsagar,2023,,None of the above (NOTA),,1734,
+Rajasthan,130,Luni,2023,1,Jogaram Patel,Bharatiya Janata Party,123498,50.98
+Rajasthan,130,Luni,2023,2,Mahendra Bishnoi,Indian National Congress,98820,40.79
+Rajasthan,130,Luni,2023,3,Badrilal,Rashtriya Loktantrik Party,16529,6.82
+Rajasthan,130,Luni,2023,4,Rajuram,Bahujan Samaj Party,2079,0.86
+Rajasthan,130,Luni,2023,5,Ugmaram Bheel,Bheem Tribal Congress,1312,0.54
+Rajasthan,130,Luni,2023,,None of the above (NOTA),,1875,
+Rajasthan,131,Bilara,2023,1,Arjun Lal,Bharatiya Janata Party,90766,46.69
+Rajasthan,131,Bilara,2023,2,Mohanlal Katariya,Indian National Congress,80342,41.33
+Rajasthan,131,Bilara,2023,3,Jagdish Kadela,Rashtriya Loktantrik Party,20478,10.53
+Rajasthan,131,Bilara,2023,4,Shyam Lal,Bahujan Samaj Party,1271,0.65
+Rajasthan,131,Bilara,2023,5,Pukharaj Sonel,Independent,878,0.45
+Rajasthan,131,Bilara,2023,6,Santosh Jaipal,Independent,669,0.34
+Rajasthan,131,Bilara,2023,,None of the above (NOTA),,1844,
+Rajasthan,132,Jaisalmer,2023,1,Chhotusingh,Bharatiya Janata Party,104636,53.05
+Rajasthan,132,Jaisalmer,2023,2,Ruparam,Indian National Congress,85949,43.58
+Rajasthan,132,Jaisalmer,2023,3,Raghuveer Singh,Rashtriya Loktantrik Party,2262,1.15
+Rajasthan,132,Jaisalmer,2023,4,Shahbaz Ali,Independent,1623,0.82
+Rajasthan,132,Jaisalmer,2023,5,Beenjaram,Bheem Tribal Congress,1240,0.63
+Rajasthan,132,Jaisalmer,2023,6,Yudishthir,Independent,466,0.24
+Rajasthan,132,Jaisalmer,2023,7,Sikander Khan,Independent,437,0.22
+Rajasthan,132,Jaisalmer,2023,8,Poonam Singh,Independent,423,0.21
+Rajasthan,132,Jaisalmer,2023,9,Manohar Lal Hingda,Independent,201,0.10
+Rajasthan,132,Jaisalmer,2023,,None of the above (NOTA),,1602,
+Rajasthan,133,Pokaran,2023,1,Pratap Puri,Bharatiya Janata Party,112989,57.06
+Rajasthan,133,Pokaran,2023,2,Shale Mohmmad,Indian National Congress,77508,39.14
+Rajasthan,133,Pokaran,2023,3,Devi Lal,Rashtriya Loktantrik Party,4696,2.37
+Rajasthan,133,Pokaran,2023,4,Punam Giri,Bheem Tribal Congress,1113,0.56
+Rajasthan,133,Pokaran,2023,5,Pemi Devi,Independent,937,0.47
+Rajasthan,133,Pokaran,2023,6,Sikander Khan,Independent,778,0.39
+Rajasthan,133,Pokaran,2023,,None of the above (NOTA),,773,
+Rajasthan,134,Sheo,2023,1,Ravindra Singh Bhati,Independent,79495,31.83
+Rajasthan,134,Sheo,2023,2,Fateh Khan,Independent,75545,30.25
+Rajasthan,134,Sheo,2023,3,Ameen Khan,Indian National Congress,55264,22.13
+Rajasthan,134,Sheo,2023,4,Swaroop Singh Khara,Bharatiya Janata Party,22820,9.14
+Rajasthan,134,Sheo,2023,5,Jalam Singh,Rashtriya Loktantrik Party,7345,2.94
+Rajasthan,134,Sheo,2023,6,Sita,Bharatiya Tribal Party,2736,1.10
+Rajasthan,134,Sheo,2023,7,Bhoora Ram,Independent,2460,0.98
+Rajasthan,134,Sheo,2023,8,Jay Ram,Bahujan Samaj Party,2064,0.83
+Rajasthan,134,Sheo,2023,9,Sawai Ram Punar,Bahujan Mukti Party,2033,0.81
+Rajasthan,134,Sheo,2023,,None of the above (NOTA),,3120,
+Rajasthan,135,Barmer,2023,1,Dr. Priyanka Chowdhary,Independent,106948,49.66
+Rajasthan,135,Barmer,2023,2,Mewaram Jain,Indian National Congress,93611,43.47
+Rajasthan,135,Barmer,2023,3,Deepak Karwasara,Bharatiya Janata Party,5355,2.49
+Rajasthan,135,Barmer,2023,4,Bhagwan Singh,Aam Aadmi Party,2282,1.06
+Rajasthan,135,Barmer,2023,5,Harkha Ram Meghwal,Bahujan Samaj Party,2053,0.95
+Rajasthan,135,Barmer,2023,6,Joga Ram Dudi,Rashtriya Loktantrik Party,1682,0.78
+Rajasthan,135,Barmer,2023,7,Suresh Kumar Meghwal,Bahujan Mukti Party,1404,0.65
+Rajasthan,135,Barmer,2023,8,Babu Lal,Independent,1247,0.58
+Rajasthan,135,Barmer,2023,9,Harkha Ram,Independent,775,0.36
+Rajasthan,135,Barmer,2023,,None of the above (NOTA),,1559,
+Rajasthan,136,Baytoo,2023,1,Harish Chaudhary,Indian National Congress,76821,36.37
+Rajasthan,136,Baytoo,2023,2,Ummeda Ram Beniwal,Rashtriya Loktantrik Party,75911,35.94
+Rajasthan,136,Baytoo,2023,3,Balaram Moondh,Bharatiya Janata Party,51720,24.49
+Rajasthan,136,Baytoo,2023,4,Hanif,Independent,2277,1.08
+Rajasthan,136,Baytoo,2023,5,Harish Choudhary,Independent,1389,0.66
+Rajasthan,136,Baytoo,2023,6,Nathu Ram Prajapat,Bharatiya Samta Samaj Party,1388,0.66
+Rajasthan,136,Baytoo,2023,7,Shiva Ram,Independent,861,0.41
+Rajasthan,136,Baytoo,2023,8,Mohammad Khan,All India Majlis-e-Ittehadul Muslimeen,507,0.24
+Rajasthan,136,Baytoo,2023,9,Joga Ram,Independent,323,0.15
+Rajasthan,136,Baytoo,2023,,None of the above (NOTA),,2173,
+Rajasthan,137,Pachpadra,2023,1,Arun Choudhary,Bharatiya Janata Party,77997,42.30
+Rajasthan,137,Pachpadra,2023,2,Madan Prajapat,Indian National Congress,75468,40.92
+Rajasthan,137,Pachpadra,2023,3,Than Singh Doli,Rashtriya Loktantrik Party,22581,12.24
+Rajasthan,137,Pachpadra,2023,4,Uttama Ram,Bharatiya Tribal Party,3030,1.64
+Rajasthan,137,Pachpadra,2023,5,Rajendra Singh,Independent,1770,0.96
+Rajasthan,137,Pachpadra,2023,6,Mukhtiyar,Bahujan Samaj Party,1427,0.77
+Rajasthan,137,Pachpadra,2023,7,Vikash Kumar,Independent,1001,0.54
+Rajasthan,137,Pachpadra,2023,8,Devilal,Independent,465,0.25
+Rajasthan,137,Pachpadra,2023,9,Pukha Ram,Independent,422,0.23
+Rajasthan,137,Pachpadra,2023,10,Khima Ram,Gana Suraksha Party,250,0.14
+Rajasthan,137,Pachpadra,2023,,None of the above (NOTA),,2209,
+Rajasthan,138,Siwana,2023,1,Hameer Singh Bhayal,Bharatiya Janata Party,62875,35.63
+Rajasthan,138,Siwana,2023,2,Sunil Parihar,Independent,51068,28.94
+Rajasthan,138,Siwana,2023,3,Manvendra Singh,Indian National Congress,44115,25.00
+Rajasthan,138,Siwana,2023,4,Mahendra Kumar,Rashtriya Loktantrik Party,7486,4.24
+Rajasthan,138,Siwana,2023,5,Mangusingh,Independent,3248,1.84
+Rajasthan,138,Siwana,2023,6,Sujaram,Bahujan Samaj Party,2133,1.21
+Rajasthan,138,Siwana,2023,7,Hanjari Mal,Independent,2130,1.21
+Rajasthan,138,Siwana,2023,8,Shaitana Singh,Indian Peoples Green Party,1380,0.78
+Rajasthan,138,Siwana,2023,9,Popat Lal,Independent,912,0.52
+Rajasthan,138,Siwana,2023,10,Khet Singh Rajpurohit,Independent,587,0.33
+Rajasthan,138,Siwana,2023,11,Jaswant Singh,Independent,509,0.29
+Rajasthan,138,Siwana,2023,,None of the above (NOTA),,2260,
+Rajasthan,139,Gudha Malani,2023,1,Krishan Kumar K.K. Vishnoi,Bharatiya Janata Party,107632,49.38
+Rajasthan,139,Gudha Malani,2023,2,Col. Sonaram Choudhary,Indian National Congress,92415,42.40
+Rajasthan,139,Gudha Malani,2023,3,Prabhuram,Aazad Samaj Party (Kanshi Ram),9924,4.55
+Rajasthan,139,Gudha Malani,2023,4,Achalaram Choudhary,Abhinav Rajasthan Party,2315,1.06
+Rajasthan,139,Gudha Malani,2023,5,Mahendra Kumar,Bahujan Samaj Party,2198,1.01
+Rajasthan,139,Gudha Malani,2023,6,Nagendrasingh Solanki,Independent,1858,0.85
+Rajasthan,139,Gudha Malani,2023,7,Ladhu,Independent,621,0.28
+Rajasthan,139,Gudha Malani,2023,8,Gomati Devi,National Janmandal Party,591,0.27
+Rajasthan,139,Gudha Malani,2023,9,Gajendra Meghwal,Bahujan Mukti Party,404,0.19
+Rajasthan,139,Gudha Malani,2023,,None of the above (NOTA),,2358,
+Rajasthan,140,Chohtan,2023,1,Adu Ram Meghwal,Bharatiya Janata Party,103205,44.19
+Rajasthan,140,Chohtan,2023,2,Padmaram,Indian National Congress,101777,43.58
+Rajasthan,140,Chohtan,2023,3,Tarun Rai Kaga,Rashtriya Loktantrik Party,22149,9.48
+Rajasthan,140,Chohtan,2023,4,Bhartharam,Bahujan Samaj Party,4572,1.96
+Rajasthan,140,Chohtan,2023,5,Shravan Kumar,Independent,1847,0.79
+Rajasthan,140,Chohtan,2023,,None of the above (NOTA),,3901,
+Rajasthan,141,Ahore,2023,1,Chhagan Singh Rajpurohit,Bharatiya Janata Party,83259,50.53
+Rajasthan,141,Ahore,2023,2,Saroj Choudhary,Indian National Congress,72044,43.72
+Rajasthan,141,Ahore,2023,3,Suraj Rathore,Independent,1472,0.89
+Rajasthan,141,Ahore,2023,4,Masara Ram,Bahujan Samaj Party,1370,0.83
+Rajasthan,141,Ahore,2023,5,Karan Raika,Independent,1250,0.76
+Rajasthan,141,Ahore,2023,6,Hanuman Singh,Independent,1087,0.66
+Rajasthan,141,Ahore,2023,7,Ashok Kumar,Abhinav Rajasthan Party,1045,0.63
+Rajasthan,141,Ahore,2023,8,Karan Singh Thanwla,Independent,946,0.57
+Rajasthan,141,Ahore,2023,9,Gopal Parmar,Aazad Samaj Party (Kanshi Ram),849,0.52
+Rajasthan,141,Ahore,2023,10,Ram Dev Dewasi,Independent,521,0.32
+Rajasthan,141,Ahore,2023,11,Bhudar Mal,Independent,264,0.16
+Rajasthan,141,Ahore,2023,12,Bhera Ram,Independent,263,0.16
+Rajasthan,141,Ahore,2023,13,Chandan Singh,Independent,212,0.13
+Rajasthan,141,Ahore,2023,14,Chhagna Ram,Gana Suraksha Party,188,0.11
+Rajasthan,141,Ahore,2023,,None of the above (NOTA),,2999,
+Rajasthan,142,Jalore,2023,1,Jogeshwar Garg,Bharatiya Janata Party,84519,47.24
+Rajasthan,142,Jalore,2023,2,Ramila Meghwal,Indian National Congress,64983,36.32
+Rajasthan,142,Jalore,2023,3,Pavani Devi,Independent,19957,11.15
+Rajasthan,142,Jalore,2023,4,Ramlal Meghwal,Independent,4154,2.32
+Rajasthan,142,Jalore,2023,5,Om Prakash Chouhan,Bahujan Samaj Party,3459,1.93
+Rajasthan,142,Jalore,2023,6,Bhagwanaram,Independent,1847,1.03
+Rajasthan,142,Jalore,2023,,None of the above (NOTA),,3177,
+Rajasthan,143,Bhinmal,2023,1,Samarjit Singh,Indian National Congress,97157,48.76
+Rajasthan,143,Bhinmal,2023,2,Poora Ram,Bharatiya Janata Party,96130,48.25
+Rajasthan,143,Bhinmal,2023,3,Ramesh Kumar Bhandari,Independent,2234,1.12
+Rajasthan,143,Bhinmal,2023,4,Krishna Kumar Rajpurohit,Abhinav Rajasthan Party,2100,1.05
+Rajasthan,143,Bhinmal,2023,5,Tikma Ram Bhati,Independent,856,0.43
+Rajasthan,143,Bhinmal,2023,6,Ramesh Kumar,Independent,759,0.38
+Rajasthan,143,Bhinmal,2023,,None of the above (NOTA),,4084,
+Rajasthan,144,Sanchore,2023,1,Jiva Ram Choudhary,Independent,95518,37.31
+Rajasthan,144,Sanchore,2023,2,Sukhram Vishnoi,Indian National Congress,90847,35.48
+Rajasthan,144,Sanchore,2023,3,Devji Patel,Bharatiya Janata Party,30535,11.93
+Rajasthan,144,Sanchore,2023,4,Dr Shamsher Ali Sayyed,Bahujan Samaj Party,26108,10.20
+Rajasthan,144,Sanchore,2023,5,Dr Suresh Sagar,Rashtriya Loktantrik Party,4612,1.80
+Rajasthan,144,Sanchore,2023,6,Ram Lal Bishnoi,Aam Aadmi Party,4292,1.68
+Rajasthan,144,Sanchore,2023,7,Gordhan Ram,Independent,1738,0.68
+Rajasthan,144,Sanchore,2023,8,Dinesh Singh,Independent,1660,0.65
+Rajasthan,144,Sanchore,2023,9,Shankar Lal Darji,Independent,727,0.28
+Rajasthan,144,Sanchore,2023,,None of the above (NOTA),,1940,
+Rajasthan,145,Raniwara,2023,1,Ratan Devasi,Indian National Congress,112681,53.43
+Rajasthan,145,Raniwara,2023,2,Narayan Singh Dewal,Bharatiya Janata Party,90319,42.83
+Rajasthan,145,Raniwara,2023,3,Bharat Kumar,Aazad Samaj Party (Kanshi Ram),1989,0.94
+Rajasthan,145,Raniwara,2023,4,Lakharam,Bahujan Samaj Party,1947,0.92
+Rajasthan,145,Raniwara,2023,5,Masruram,Independent,1865,0.88
+Rajasthan,145,Raniwara,2023,6,Ramesh Kumar Garg,Swatantrata Abhivyakti Party,682,0.32
+Rajasthan,145,Raniwara,2023,7,Parasa Ram,Independent,661,0.31
+Rajasthan,145,Raniwara,2023,8,Amritlal Rajpurohit,Independent,396,0.19
+Rajasthan,145,Raniwara,2023,9,Narapat Singh,Bahujan Mukti Party,360,0.17
+Rajasthan,145,Raniwara,2023,,None of the above (NOTA),,2685,
+Rajasthan,146,Sirohi,2023,1,Ota Ram Dewasi,Bharatiya Janata Party,114729,57.30
+Rajasthan,146,Sirohi,2023,2,Sanyam Lodha,Indian National Congress,78924,39.42
+Rajasthan,146,Sirohi,2023,3,Motilal,Aazad Samaj Party (Kanshi Ram),2298,1.15
+Rajasthan,146,Sirohi,2023,4,Hemant Purohit,Independent,2269,1.13
+Rajasthan,146,Sirohi,2023,5,Kaluram,Rashtriya Rashtrawadi Party,774,0.39
+Rajasthan,146,Sirohi,2023,6,Meetha Ram,Independent,410,0.20
+Rajasthan,146,Sirohi,2023,7,Bhanwar Lal,Gana Suraksha Party,319,0.16
+Rajasthan,146,Sirohi,2023,8,Bheraram Barar (Meghwal),Independent,263,0.13
+Rajasthan,146,Sirohi,2023,9,Natwar Lal,Independent,247,0.12
+Rajasthan,146,Sirohi,2023,,None of the above (NOTA),,2339,
+Rajasthan,147,Pindwara abu,2023,1,Samaram,Bharatiya Janata Party,70647,44.84
+Rajasthan,147,Pindwara abu,2023,2,Leelaram Grasiya,Indian National Congress,57553,36.53
+Rajasthan,147,Pindwara abu,2023,3,Megharam Garasiya,Bharat Adivasi Party,23894,15.17
+Rajasthan,147,Pindwara abu,2023,4,Amarsingh Kalundha,Bheem Tribal Congress,2053,1.30
+Rajasthan,147,Pindwara abu,2023,5,Kapura Ram Meena,Independent,1798,1.14
+Rajasthan,147,Pindwara abu,2023,6,Surendra Kumar,Bahujan Samaj Party,1613,1.02
+Rajasthan,147,Pindwara abu,2023,,None of the above (NOTA),,3666,
+Rajasthan,148,Reodar,2023,1,Motiram,Indian National Congress,93120,48.20
+Rajasthan,148,Reodar,2023,2,Jagsi Ram,Bharatiya Janata Party,89556,46.35
+Rajasthan,148,Reodar,2023,3,Veena Ram,Bahujan Samaj Party,3797,1.97
+Rajasthan,148,Reodar,2023,4,Gopal Dana,Independent,3179,1.65
+Rajasthan,148,Reodar,2023,5,Ganpat Lal,Bharat Adivasi Party,2319,1.20
+Rajasthan,148,Reodar,2023,6,Sangeeta Ralhan,Bheem Tribal Congress,1236,0.64
+Rajasthan,148,Reodar,2023,,None of the above (NOTA),,5178,
+Rajasthan,149,Gogunda,2023,1,Pratap Lal Bheel,Bharatiya Janata Party,87827,45.40
+Rajasthan,149,Gogunda,2023,2,Dr. Mangi Lal Garasiya,Indian National Congress,84162,43.50
+Rajasthan,149,Gogunda,2023,3,Udai Lal Bhil,Bharat Adivasi Party,8094,4.18
+Rajasthan,149,Gogunda,2023,4,Dalapat Ram Garasiya,Bahujan Samaj Party,3400,1.76
+Rajasthan,149,Gogunda,2023,5,Lahara,Communist Party of India,2773,1.43
+Rajasthan,149,Gogunda,2023,6,Prem Chand Gameti,Independent,2617,1.35
+Rajasthan,149,Gogunda,2023,7,Hema Ram,Aam Aadmi Party,2483,1.28
+Rajasthan,149,Gogunda,2023,8,Batti Lal Meena,Independent,2114,1.09
+Rajasthan,149,Gogunda,2023,,None of the above (NOTA),,3527,
+Rajasthan,150,Jhadol,2023,1,Babulal Kharadi,Bharatiya Janata Party,76537,36.06
+Rajasthan,150,Jhadol,2023,2,Heeralal Darangi,Indian National Congress,70049,33.00
+Rajasthan,150,Jhadol,2023,3,Dinesh Pandor,Bharat Adivasi Party,44503,20.97
+Rajasthan,150,Jhadol,2023,4,Prem Chand Pargi,Communist Party of India (Marxist),4539,2.14
+Rajasthan,150,Jhadol,2023,5,Dr. Dev Vijay,Bharatiya Tribal Party,4204,1.98
+Rajasthan,150,Jhadol,2023,6,Nima Lal,Bahujan Samaj Party,4126,1.94
+Rajasthan,150,Jhadol,2023,7,Shanti Lal,Independent,3758,1.77
+Rajasthan,150,Jhadol,2023,8,Laduram,Independent,2425,1.14
+Rajasthan,150,Jhadol,2023,9,Prachi Meena,Independent,2117,1.00
+Rajasthan,150,Jhadol,2023,,None of the above (NOTA),,6488,
+Rajasthan,151,Kherwara,2023,1,Dr. Dayaram Parmar,Indian National Congress,77342,35.82
+Rajasthan,151,Kherwara,2023,2,Nana Lal Ahari,Bharatiya Janata Party,60098,27.83
+Rajasthan,151,Kherwara,2023,3,Praveen Kumar Parmar,Bharatiya Tribal Party,53290,24.68
+Rajasthan,151,Kherwara,2023,4,Vinod Kumar Meena,Bharat Adivasi Party,16189,7.50
+Rajasthan,151,Kherwara,2023,5,Gautam Parmar,Aam Aadmi Party,2816,1.30
+Rajasthan,151,Kherwara,2023,6,Rajendra Kumar Meena,Indian Peoples Green Party,1838,0.85
+Rajasthan,151,Kherwara,2023,7,Dr. Savita,Independent,1748,0.81
+Rajasthan,151,Kherwara,2023,8,Nimalal Bhil,Bahujan Samaj Party,1466,0.68
+Rajasthan,151,Kherwara,2023,9,Durgesh Kumar Meena,Ummeed Party of India,1126,0.52
+Rajasthan,151,Kherwara,2023,,None of the above (NOTA),,3265,
+Rajasthan,152,Udaipur Rural,2023,1,Phool Singh Meena,Bharatiya Janata Party,103039,48.64
+Rajasthan,152,Udaipur Rural,2023,2,Dr. Vivek Katara,Indian National Congress,75694,35.73
+Rajasthan,152,Udaipur Rural,2023,3,Amit Kumar Kharadi,Bharat Adivasi Party,25172,11.88
+Rajasthan,152,Udaipur Rural,2023,4,Khemaraj Katara,Bahujan Samaj Party,2173,1.03
+Rajasthan,152,Udaipur Rural,2023,5,Gebi Lal Damor,Communist Party of India,1963,0.93
+Rajasthan,152,Udaipur Rural,2023,6,Heera Lal Pargi,Aam Aadmi Party,1741,0.82
+Rajasthan,152,Udaipur Rural,2023,7,Phula alias Phool Chand Meena,Independent,1112,0.52
+Rajasthan,152,Udaipur Rural,2023,8,Shobha Lal Gameti,Independent,948,0.45
+Rajasthan,152,Udaipur Rural,2023,,None of the above (NOTA),,2703,
+Rajasthan,153,Udaipur,2023,1,Tarachand Jain,Bharatiya Janata Party,97466,59.30
+Rajasthan,153,Udaipur,2023,2,Prof. Gourav Vallabh,Indian National Congress,64695,39.36
+Rajasthan,153,Udaipur,2023,3,Tulsi Ram Gameti,Bharat Adivasi Party,589,0.36
+Rajasthan,153,Udaipur,2023,4,Manoj Labana,Aam Aadmi Party,348,0.21
+Rajasthan,153,Udaipur,2023,5,Pramod Kumar Verma,Independent,271,0.16
+Rajasthan,153,Udaipur,2023,6,Dr. Rajkumar Yadav,Bahujan Samaj Party,225,0.14
+Rajasthan,153,Udaipur,2023,7,Ashu Agarwal,Independent,199,0.12
+Rajasthan,153,Udaipur,2023,8,Arjun Upadhyay,Independent,190,0.12
+Rajasthan,153,Udaipur,2023,9,Dr Deepak Rawal,Independent,149,0.09
+Rajasthan,153,Udaipur,2023,10,Bhuri Singh,Indian Peoples Green Party,125,0.08
+Rajasthan,153,Udaipur,2023,11,Narbada Bhati,Bahujan Mukti Party,113,0.07
+Rajasthan,153,Udaipur,2023,,None of the above (NOTA),,1579,
+Rajasthan,154,Mavli,2023,1,Pushkar Lal Dangi,Indian National Congress,77696,38.65
+Rajasthan,154,Mavli,2023,2,Krishnagopal Paliwal,Bharatiya Janata Party,76129,37.87
+Rajasthan,154,Mavli,2023,3,Kuldeep Singh Chundawat,Rashtriya Loktantrik Party,32521,16.18
+Rajasthan,154,Mavli,2023,4,Angur Lal Bheel,Bharat Adivasi Party,7873,3.92
+Rajasthan,154,Mavli,2023,5,Raju Puri,Independent,2126,1.06
+Rajasthan,154,Mavli,2023,6,Jeev Raj Sharma,Communist Party of India,1352,0.67
+Rajasthan,154,Mavli,2023,7,Dr. Raj Kumar Yadav,Bahujan Samaj Party,1231,0.61
+Rajasthan,154,Mavli,2023,8,Ram Lal Gurjar,Independent,1069,0.53
+Rajasthan,154,Mavli,2023,9,Praveen Singh Asoliya,Independent,623,0.31
+Rajasthan,154,Mavli,2023,10,Dinesh Purohit,Independent,399,0.20
+Rajasthan,154,Mavli,2023,,None of the above (NOTA),,2441,
+Rajasthan,155,Vallabhnagar,2023,1,Udailal Dangi,Bharatiya Janata Party,83227,41.26
+Rajasthan,155,Vallabhnagar,2023,2,Preeti Gajendra Singh Shaktawat,Indian National Congress,63167,31.32
+Rajasthan,155,Vallabhnagar,2023,3,Ra. Deependra Kunwar Bhindar,JSR,47032,23.32
+Rajasthan,155,Vallabhnagar,2023,4,Sukhsampat Bagdi Meena,Bharat Adivasi Party,3387,1.68
+Rajasthan,155,Vallabhnagar,2023,5,Suresh Kumar Meghwal,Bahujan Samaj Party,1849,0.92
+Rajasthan,155,Vallabhnagar,2023,6,Puja Urf Puran Singh Rawat,Independent,1115,0.55
+Rajasthan,155,Vallabhnagar,2023,7,Roop Lal Menaria,Independent,1014,0.50
+Rajasthan,155,Vallabhnagar,2023,8,Mohan Singh Rawat,Independent,903,0.45
+Rajasthan,155,Vallabhnagar,2023,,None of the above (NOTA),,2209,
+Rajasthan,156,Salumber,2023,1,Amritlal Meena,Bharatiya Janata Party,80086,38.21
+Rajasthan,156,Salumber,2023,2,Raghuvir Singh Meena,Indian National Congress,65395,31.20
+Rajasthan,156,Salumber,2023,3,Jitesh Kumar Meena,Bharat Adivasi Party,51691,24.66
+Rajasthan,156,Salumber,2023,4,Govind Kalasuya,Independent,3838,1.83
+Rajasthan,156,Salumber,2023,5,Kalu Ram Meena,Communist Party of India,2224,1.06
+Rajasthan,156,Salumber,2023,6,Kanheya Lal Meena,Bahujan Samaj Party,1733,0.83
+Rajasthan,156,Salumber,2023,7,Sewaram,Independent,1517,0.72
+Rajasthan,156,Salumber,2023,8,Harjilal,Independent,1293,0.62
+Rajasthan,156,Salumber,2023,9,Prakash Meena,Bharatiya Tribal Party,1105,0.53
+Rajasthan,156,Salumber,2023,10,Durga Prasad Meena,Independent,735,0.35
+Rajasthan,156,Salumber,2023,,None of the above (NOTA),,3702,
+Rajasthan,157,Dhariawad,2023,1,Thavar Chand,Bharat Adivasi Party,83655,38.24
+Rajasthan,157,Dhariawad,2023,2,Kanhiya Lal,Bharatiya Janata Party,76964,35.18
+Rajasthan,157,Dhariawad,2023,3,Nagraj,Indian National Congress,46449,21.23
+Rajasthan,157,Dhariawad,2023,4,Vishesh Kumar Meena,Independent,3377,1.54
+Rajasthan,157,Dhariawad,2023,5,Kaluram,Aam Aadmi Party,2465,1.13
+Rajasthan,157,Dhariawad,2023,6,Kanhaiyalal,Bahujan Samaj Party,2394,1.09
+Rajasthan,157,Dhariawad,2023,7,Rajkumar,Independent,1856,0.85
+Rajasthan,157,Dhariawad,2023,8,Puran Mal Meena,Communist Party of India (Marxist-Leninist) Liberation,1627,0.74
+Rajasthan,157,Dhariawad,2023,,None of the above (NOTA),,3294,
+Rajasthan,158,Dungarpur,2023,1,Ganesh Ghogra,Indian National Congress,69338,36.59
+Rajasthan,158,Dungarpur,2023,2,Kantilal Roat,Bharat Adivasi Party,50285,26.54
+Rajasthan,158,Dungarpur,2023,3,Banshilal Katara,Bharatiya Janata Party,45602,24.07
+Rajasthan,158,Dungarpur,2023,4,Devram Roat,Independent,16165,8.53
+Rajasthan,158,Dungarpur,2023,5,Devendra Katara,Aam Aadmi Party,2348,1.24
+Rajasthan,158,Dungarpur,2023,6,Gotamlal,Communist Party of India (Marxist),2318,1.22
+Rajasthan,158,Dungarpur,2023,7,Dr. Deepak Ghogra,Bharatiya Tribal Party,1519,0.80
+Rajasthan,158,Dungarpur,2023,8,Vijaya,ALP,1354,0.71
+Rajasthan,158,Dungarpur,2023,9,Jeevan Lal,Bahujan Samaj Party,561,0.30
+Rajasthan,158,Dungarpur,2023,,None of the above (NOTA),,4266,
+Rajasthan,159,Aspur,2023,1,Umesh Meena,Bharat Adivasi Party,93742,47.43
+Rajasthan,159,Aspur,2023,2,Gopichand,Bharatiya Janata Party,64802,32.79
+Rajasthan,159,Aspur,2023,3,Rakesh Roat,Indian National Congress,31630,16.00
+Rajasthan,159,Aspur,2023,4,Mukesh Kumar Ahari,Aam Aadmi Party,3043,1.54
+Rajasthan,159,Aspur,2023,5,Mukesh,Independent,3011,1.52
+Rajasthan,159,Aspur,2023,6,Dileep Kumar,Bahujan Samaj Party,1401,0.71
+Rajasthan,159,Aspur,2023,,None of the above (NOTA),,3086,
+Rajasthan,160,Sagwara,2023,1,Shankarlal Decha,Bharatiya Janata Party,75175,37.07
+Rajasthan,160,Sagwara,2023,2,Mohanlal Roat,Bharat Adivasi Party,63176,31.16
+Rajasthan,160,Sagwara,2023,3,Kailash Kumar Roat,Indian National Congress,46742,23.05
+Rajasthan,160,Sagwara,2023,4,Devilal Ahari,Independent,5497,2.71
+Rajasthan,160,Sagwara,2023,5,Mohanlal Dendor,Bharatiya Tribal Party,3242,1.60
+Rajasthan,160,Sagwara,2023,6,Pannalal Dodiyar,Independent,2175,1.07
+Rajasthan,160,Sagwara,2023,7,Shivlal,Aam Aadmi Party,1692,0.83
+Rajasthan,160,Sagwara,2023,8,Govardhan Nanoma,Independent,1675,0.83
+Rajasthan,160,Sagwara,2023,9,Mansingh Roat,Independent,1440,0.71
+Rajasthan,160,Sagwara,2023,10,Dalji Dendor (Meena),Bahujan Samaj Party,1423,0.70
+Rajasthan,160,Sagwara,2023,11,Amritlal Ahari,Bahujan Mukti Party,541,0.27
+Rajasthan,160,Sagwara,2023,,None of the above (NOTA),,3339,
+Rajasthan,161,Chorasi,2023,1,Rajkumar Roat,Bharat Adivasi Party,111150,54.93
+Rajasthan,161,Chorasi,2023,2,Sushil Katara,Bharatiya Janata Party,41984,20.75
+Rajasthan,161,Chorasi,2023,3,Tarachand Bhagora,Indian National Congress,28120,13.90
+Rajasthan,161,Chorasi,2023,4,Mahendra Barjod,Independent,11314,5.59
+Rajasthan,161,Chorasi,2023,5,Ranchhodlal Tabiyad,Bharatiya Tribal Party,3318,1.64
+Rajasthan,161,Chorasi,2023,6,Shankarlal Bamaniya,Indian Peoples Green Party,1969,0.97
+Rajasthan,161,Chorasi,2023,7,Shankarlal,Aam Aadmi Party,1914,0.95
+Rajasthan,161,Chorasi,2023,8,Vijaypal,Bahujan Samaj Party,1362,0.67
+Rajasthan,161,Chorasi,2023,9,Uday Kumar,Independent,1214,0.60
+Rajasthan,161,Chorasi,2023,,None of the above (NOTA),,3795,
+Rajasthan,162,Ghatol,2023,1,Nanalal Ninama,Indian National Congress,88335,37.20
+Rajasthan,162,Ghatol,2023,2,Ashok Kumar,Bharat Adivasi Party,84644,35.64
+Rajasthan,162,Ghatol,2023,3,Manshankar Ninama,Bharatiya Janata Party,55537,23.39
+Rajasthan,162,Ghatol,2023,4,Narayan Lal,Aam Aadmi Party,3935,1.66
+Rajasthan,162,Ghatol,2023,5,Dhirajmal Ninama,Bharatiya Tribal Party,1867,0.79
+Rajasthan,162,Ghatol,2023,6,Kantilal Ninama,Independent,1586,0.67
+Rajasthan,162,Ghatol,2023,7,Bapulal Ganava,Bahujan Samaj Party,1585,0.67
+Rajasthan,162,Ghatol,2023,,None of the above (NOTA),,4087,
+Rajasthan,163,Garhi,2023,1,Kailash Chandra Meena,Bharatiya Janata Party,87607,39.51
+Rajasthan,163,Garhi,2023,2,Shankarlal Charpota,Indian National Congress,72439,32.67
+Rajasthan,163,Garhi,2023,3,Mani Lal Garasiya,Bharat Adivasi Party,43548,19.64
+Rajasthan,163,Garhi,2023,4,Pankaj Charpota,Independent,3947,1.78
+Rajasthan,163,Garhi,2023,5,Shalendra Roat,Independent,3422,1.54
+Rajasthan,163,Garhi,2023,6,Laxman Lal,Independent,2296,1.04
+Rajasthan,163,Garhi,2023,7,Premila Kharadi,Independent,1913,0.86
+Rajasthan,163,Garhi,2023,8,Suryalal Khant,Bahujan Samaj Party,1878,0.85
+Rajasthan,163,Garhi,2023,9,Vijay Pal,Bharatiya Tribal Party,1609,0.73
+Rajasthan,163,Garhi,2023,10,Nipesh Damor,Independent,1141,0.51
+Rajasthan,163,Garhi,2023,11,Vinod Kumar Adivasi,Bahujan Mukti Party,1074,0.48
+Rajasthan,163,Garhi,2023,12,Kugalal Ahada (Hada),Independent,856,0.39
+Rajasthan,163,Garhi,2023,,None of the above (NOTA),,5199,
+Rajasthan,164,Banswara,2023,1,Arjun Singh Bamaniya,Indian National Congress,93017,41.17
+Rajasthan,164,Banswara,2023,2,Dhan Singh Rawat,Bharatiya Janata Party,91617,40.55
+Rajasthan,164,Banswara,2023,3,Hemant Rana,Bharat Adivasi Party,34666,15.34
+Rajasthan,164,Banswara,2023,4,Dhan Singh Bhil,Independent,3327,1.47
+Rajasthan,164,Banswara,2023,5,Prakash,Bahujan Samaj Party,1910,0.85
+Rajasthan,164,Banswara,2023,6,Bhagwati Lal Dindor,Bharatiya Tribal Party,1387,0.61
+Rajasthan,164,Banswara,2023,,None of the above (NOTA),,3528,
+Rajasthan,165,Bagidora,2023,1,Mahendra Jeet Singh Malviya,Indian National Congress,101742,46.55
+Rajasthan,165,Bagidora,2023,2,Jaikrishn Patel,Bharat Adivasi Party,60387,27.63
+Rajasthan,165,Bagidora,2023,3,Krishna Katara,Bharatiya Janata Party,45140,20.65
+Rajasthan,165,Bagidora,2023,4,Basant Lal Garasiya,Bharatiya Tribal Party,8517,3.90
+Rajasthan,165,Bagidora,2023,5,Pravin,Bahujan Samaj Party,2759,1.26
+Rajasthan,165,Bagidora,2023,,None of the above (NOTA),,4335,
+Rajasthan,166,Kushalgarh,2023,1,Ramila Khadiya,Indian National Congress,97480,42.28
+Rajasthan,166,Kushalgarh,2023,2,Bheema Bhai,Bharatiya Janata Party,87676,38.03
+Rajasthan,166,Kushalgarh,2023,3,Rajendra,Bharat Adivasi Party,33758,14.64
+Rajasthan,166,Kushalgarh,2023,4,Dr. Someshwar Garasiya,Independent,4327,1.88
+Rajasthan,166,Kushalgarh,2023,5,Vijaysingh Maida,Aam Aadmi Party,2480,1.08
+Rajasthan,166,Kushalgarh,2023,6,Ashok Bhai,Independent,1353,0.59
+Rajasthan,166,Kushalgarh,2023,7,Onkarsingh Damar,Independent,1041,0.45
+Rajasthan,166,Kushalgarh,2023,8,Devchand Mavi,Bharatiya Tribal Party,981,0.43
+Rajasthan,166,Kushalgarh,2023,9,Dinesh,Bahujan Mukti Party,754,0.33
+Rajasthan,166,Kushalgarh,2023,10,Harendra,Bahujan Samaj Party,719,0.31
+Rajasthan,166,Kushalgarh,2023,,None of the above (NOTA),,4410,
+Rajasthan,167,Kapasan,2023,1,Arjun Lal Jingar,Bharatiya Janata Party,84778,42.62
+Rajasthan,167,Kapasan,2023,2,Shankar Lal Berwa,Indian National Congress,63434,31.89
+Rajasthan,167,Kapasan,2023,3,Anandi Ram,Rashtriya Loktantrik Party,29425,14.79
+Rajasthan,167,Kapasan,2023,4,Dinesh Chandra Bunkar,Independent,15527,7.81
+Rajasthan,167,Kapasan,2023,5,Banshilal Meghwal,Independent,1486,0.75
+Rajasthan,167,Kapasan,2023,6,Anand Kumar Bairwa,Independent,1358,0.68
+Rajasthan,167,Kapasan,2023,7,Jitendra Kumar Banjara,Right to Recall Party,1267,0.64
+Rajasthan,167,Kapasan,2023,8,Balu Nayak Mokhampura,Bahujan Samaj Party,1110,0.56
+Rajasthan,167,Kapasan,2023,9,Mangi Lal Solanki,Bahujan Mukti Party,528,0.27
+Rajasthan,167,Kapasan,2023,,None of the above (NOTA),,2845,
+Rajasthan,168,Begun,2023,1,Dr. Suresh Dhakar,Bharatiya Janata Party,136714,58.53
+Rajasthan,168,Begun,2023,2,Gurjar Rajender Singh Bidhuri,Indian National Congress,86053,36.84
+Rajasthan,168,Begun,2023,3,Naresh Kumar Gurjar,Rashtriya Loktantrik Party,4299,1.84
+Rajasthan,168,Begun,2023,4,Onkar,Bahujan Samaj Party,2297,0.98
+Rajasthan,168,Begun,2023,5,Sureshkumar Dhaker,Independent,1498,0.64
+Rajasthan,168,Begun,2023,6,Ishwar Choudhary,Right to Recall Party,1133,0.49
+Rajasthan,168,Begun,2023,7,Ramesh Raghav,Aam Aadmi Party,998,0.43
+Rajasthan,168,Begun,2023,8,Jai Prakash Ameta,Independent,596,0.26
+Rajasthan,168,Begun,2023,,None of the above (NOTA),,2103,
+Rajasthan,169,Chittorgarh,2023,1,Chandrabhan Singh Chouhan,Independent,98446,45.67
+Rajasthan,169,Chittorgarh,2023,2,Surendra Singh Jadawat,Indian National Congress,91623,42.51
+Rajasthan,169,Chittorgarh,2023,3,Narpat Singh Rajvi,Bharatiya Janata Party,19913,9.24
+Rajasthan,169,Chittorgarh,2023,4,Jogendra Singh Hoda,ALP,1537,0.71
+Rajasthan,169,Chittorgarh,2023,5,Mohammad Wahid Khan,Pehchan People’s Party,1426,0.66
+Rajasthan,169,Chittorgarh,2023,6,Dilkhush,Independent,1068,0.50
+Rajasthan,169,Chittorgarh,2023,7,Rameshwar Lal Bairwa,Bahujan Samaj Party,987,0.46
+Rajasthan,169,Chittorgarh,2023,8,Narayan Lal,Independent,552,0.26
+Rajasthan,169,Chittorgarh,2023,,None of the above (NOTA),,1527,
+Rajasthan,170,Nimbahera,2023,1,Shrichand Kriplani,Bharatiya Janata Party,116640,49.62
+Rajasthan,170,Nimbahera,2023,2,Anjana Udayalal,Indian National Congress,112795,47.98
+Rajasthan,170,Nimbahera,2023,3,Radheshyam Meghwal,Bahujan Samaj Party,1544,0.66
+Rajasthan,170,Nimbahera,2023,4,Gopal Dhakad,Right to Recall Party,1076,0.46
+Rajasthan,170,Nimbahera,2023,5,Prakash Chandra Meghwal,Akhil Bharatiya Congress Dal (Ambedkar),1060,0.45
+Rajasthan,170,Nimbahera,2023,6,Shakir Miya,Aam Aadmi Party,633,0.27
+Rajasthan,170,Nimbahera,2023,7,Shambhu Lal,Rashtriya Loktantrik Party,445,0.19
+Rajasthan,170,Nimbahera,2023,8,Ramesh Chandra Kumawat,Independent,438,0.19
+Rajasthan,170,Nimbahera,2023,9,Gulabchand,Independent,221,0.09
+Rajasthan,170,Nimbahera,2023,10,Labh Chandra Kumhar,Bahujan Mukti Party,213,0.09
+Rajasthan,170,Nimbahera,2023,,None of the above (NOTA),,2485,
+Rajasthan,171,Bari Sadri,2023,1,Gautam Kumar,Bharatiya Janata Party,103940,48.33
+Rajasthan,171,Bari Sadri,2023,2,Badri Lal Jat,Indian National Congress,92108,42.83
+Rajasthan,171,Bari Sadri,2023,3,Phoji Lal,Bharat Adivasi Party,11833,5.50
+Rajasthan,171,Bari Sadri,2023,4,Shyam Lal Meghwal,Independent,1802,0.84
+Rajasthan,171,Bari Sadri,2023,5,Shyamlal,Independent,1397,0.65
+Rajasthan,171,Bari Sadri,2023,6,Bhagwati Lal Regar,Bahujan Samaj Party,1393,0.65
+Rajasthan,171,Bari Sadri,2023,7,Shankar Lal Meghwal,Aazad Samaj Party (Kanshi Ram),1014,0.47
+Rajasthan,171,Bari Sadri,2023,8,Bheru Lal Meena,Independent,476,0.22
+Rajasthan,171,Bari Sadri,2023,9,Ghanshyam Lal Janwa,Independent,311,0.14
+Rajasthan,171,Bari Sadri,2023,10,Bhupal Singh Rathore,Independent,305,0.14
+Rajasthan,171,Bari Sadri,2023,11,Gulab Chand Sahlot,Independent,260,0.12
+Rajasthan,171,Bari Sadri,2023,12,Bansi Lal Kumawat,Independent,225,0.10
+Rajasthan,171,Bari Sadri,2023,,None of the above (NOTA),,3580,
+Rajasthan,172,Pratapgarh,2023,1,Hemant Meena,Bharatiya Janata Party,87644,40.43
+Rajasthan,172,Pratapgarh,2023,2,Ramlal Meena,Indian National Congress,62535,28.85
+Rajasthan,172,Pratapgarh,2023,3,Mangi Lal Meena,Bharat Adivasi Party,62023,28.61
+Rajasthan,172,Pratapgarh,2023,4,Kamal Meena,Bahujan Samaj Party,2000,0.92
+Rajasthan,172,Pratapgarh,2023,5,Rang Lal Meena,Communist Party of India (Marxist-Leninist) Liberation,1618,0.75
+Rajasthan,172,Pratapgarh,2023,6,Ramsingh Damor,Bahujan Mukti Party,974,0.45
+Rajasthan,172,Pratapgarh,2023,,None of the above (NOTA),,2128,
+Rajasthan,173,Bhim,2023,1,Harisingh Rawat,Bharatiya Janata Party,93905,58.01
+Rajasthan,173,Bhim,2023,2,Sudarshan Singh Rawat,Indian National Congress,62137,38.38
+Rajasthan,173,Bhim,2023,3,Hukmaram Salvi,Bahujan Samaj Party,1334,0.82
+Rajasthan,173,Bhim,2023,4,Manohar Singh Rawat,Aam Aadmi Party,1288,0.80
+Rajasthan,173,Bhim,2023,5,Hari Singh Rawat,Independent,984,0.61
+Rajasthan,173,Bhim,2023,6,Hari Singh Rawat,Independent,928,0.57
+Rajasthan,173,Bhim,2023,7,Sudarshan Singh Rawat,Independent,458,0.28
+Rajasthan,173,Bhim,2023,8,Rawat Dilip Singh Sisodiya,Independent,364,0.22
+Rajasthan,173,Bhim,2023,9,Govindsingh,Lok Janshakti Party (Ram Vilas),242,0.15
+Rajasthan,173,Bhim,2023,10,Ghanshyam Singh,Independent,240,0.15
+Rajasthan,173,Bhim,2023,,None of the above (NOTA),,1548,
+Rajasthan,174,Kumbhalgarh,2023,1,Surendra Singh Rathore,Bharatiya Janata Party,78133,50.74
+Rajasthan,174,Kumbhalgarh,2023,2,Yogendra Singh Parmar,Indian National Congress,56073,36.41
+Rajasthan,174,Kumbhalgarh,2023,3,Dr. Ram Meena,Bharat Adivasi Party,8813,5.72
+Rajasthan,174,Kumbhalgarh,2023,4,Neeraj Singh Ranawat,Independent,4237,2.75
+Rajasthan,174,Kumbhalgarh,2023,5,Chaman Dana,Bharatiya Tribal Party,1843,1.20
+Rajasthan,174,Kumbhalgarh,2023,6,Narayan Lal Balai,Bahujan Samaj Party,1623,1.05
+Rajasthan,174,Kumbhalgarh,2023,7,Prakash Chandra Vaishnav,Independent,1411,0.92
+Rajasthan,174,Kumbhalgarh,2023,8,Anop Singh,Independent,1223,0.79
+Rajasthan,174,Kumbhalgarh,2023,9,Tejraj Kalal,Independent,645,0.42
+Rajasthan,174,Kumbhalgarh,2023,,None of the above (NOTA),,1915,
+Rajasthan,175,Rajsamand,2023,1,Deepti Kiran Maheshwari,Bharatiya Janata Party,94043,53.88
+Rajasthan,175,Rajsamand,2023,2,Narayan Singh Bhati,Indian National Congress,62081,35.57
+Rajasthan,175,Rajsamand,2023,3,Dinesh Badala,Independent,13599,7.79
+Rajasthan,175,Rajsamand,2023,4,Dr. Ghanashyam Murdia,Aam Aadmi Party,1772,1.02
+Rajasthan,175,Rajsamand,2023,5,Manoj Kumawat,Independent,1231,0.71
+Rajasthan,175,Rajsamand,2023,6,Vinod Sonwal,Bahujan Samaj Party,886,0.51
+Rajasthan,175,Rajsamand,2023,7,Jitendra Kumar Khatik,Independent,548,0.31
+Rajasthan,175,Rajsamand,2023,8,Manish Pandey,Right to Recall Party,396,0.23
+Rajasthan,175,Rajsamand,2023,,None of the above (NOTA),,1238,
+Rajasthan,176,Nathdwara,2023,1,Vishvaraj Singh Mewar,Bharatiya Janata Party,94950,50.82
+Rajasthan,176,Nathdwara,2023,2,C. P. Joshi,Indian National Congress,87446,46.80
+Rajasthan,176,Nathdwara,2023,3,Jitendra Kumar Khatik,Independent,2001,1.07
+Rajasthan,176,Nathdwara,2023,4,Babulal Salvi,Bahujan Samaj Party,1762,0.94
+Rajasthan,176,Nathdwara,2023,5,Moti Singh Chadana,Independent,681,0.36
+Rajasthan,176,Nathdwara,2023,,None of the above (NOTA),,2163,
+Rajasthan,177,Asind,2023,1,Jabbar Singh Sankhala,Bharatiya Janata Party,74586,33.91
+Rajasthan,177,Asind,2023,2,Hagamilal Mewara,Indian National Congress,73060,33.21
+Rajasthan,177,Asind,2023,3,Dhanraj Gurjar,Rashtriya Loktantrik Party,56904,25.87
+Rajasthan,177,Asind,2023,4,Naru Lal Bhil,Independent,7676,3.49
+Rajasthan,177,Asind,2023,5,Rana Khan,Aam Aadmi Party,1784,0.81
+Rajasthan,177,Asind,2023,6,Sampat Lohar,Independent,1578,0.72
+Rajasthan,177,Asind,2023,7,Paras Sahu,Indian Peoples Green Party,1142,0.52
+Rajasthan,177,Asind,2023,8,Dinesh Meghwanshi,Independent,754,0.34
+Rajasthan,177,Asind,2023,9,Radheshyam Vaishnav,Ambedkarite Party of India,719,0.33
+Rajasthan,177,Asind,2023,10,Gopal Lal Khatik,Independent,716,0.33
+Rajasthan,177,Asind,2023,11,Ram Dayal Regar,Bahujan Samaj Party,704,0.32
+Rajasthan,177,Asind,2023,12,Shivaraj,Right to Recall Party,362,0.16
+Rajasthan,177,Asind,2023,,None of the above (NOTA),,2029,
+Rajasthan,178,Mandal,2023,1,Udai Lal Bhadana,Bharatiya Janata Party,126291,57.41
+Rajasthan,178,Mandal,2023,2,Ram Lal Jat,Indian National Congress,90413,41.10
+Rajasthan,178,Mandal,2023,3,Rameshwar Lal Jat,Bahujan Samaj Party,1597,0.73
+Rajasthan,178,Mandal,2023,4,Mahavir Singh,Independent,1042,0.47
+Rajasthan,178,Mandal,2023,5,Anurag Tak,Right to Recall Party,631,0.29
+Rajasthan,178,Mandal,2023,,None of the above (NOTA),,2248,
+Rajasthan,179,Sahara,2023,1,Ladu Lal Pitliya,Bharatiya Janata Party,117203,62.28
+Rajasthan,179,Sahara,2023,2,Rajendra Trivedi,Indian National Congress,54684,29.06
+Rajasthan,179,Sahara,2023,3,Badrilal Jat,Rashtriya Loktantrik Party,8971,4.77
+Rajasthan,179,Sahara,2023,4,Kailash Gehlot,Communist Party of India,4125,2.19
+Rajasthan,179,Sahara,2023,5,Kalu Khan,Bahujan Samaj Party,1402,0.75
+Rajasthan,179,Sahara,2023,6,Bhairu Lal Kumawat,Right to Recall Party,1156,0.61
+Rajasthan,179,Sahara,2023,7,Ratan Lal Suthar,Independent,639,0.34
+Rajasthan,179,Sahara,2023,,None of the above (NOTA),,1591,
+Rajasthan,180,Bhilwara,2023,1,Ashok Kumar Kothari,Independent,70095,36.93
+Rajasthan,180,Bhilwara,2023,2,Om Prakash Naraniwal,Indian National Congress,59317,31.25
+Rajasthan,180,Bhilwara,2023,3,Vitthal Shankar Awasthi,Bharatiya Janata Party,55625,29.30
+Rajasthan,180,Bhilwara,2023,4,Abdul Rajjak Ansari,Social Democratic Party of India,2309,1.22
+Rajasthan,180,Bhilwara,2023,5,Kalpana Renu Channal,Bahujan Samaj Party,558,0.29
+Rajasthan,180,Bhilwara,2023,6,Kamlesh Mandowara,Independent,412,0.22
+Rajasthan,180,Bhilwara,2023,7,Anurag Arot,Independent,381,0.20
+Rajasthan,180,Bhilwara,2023,8,Dev Kumar Pal,Independent,293,0.15
+Rajasthan,180,Bhilwara,2023,9,Dinesh Kumar Lohar,Independent,261,0.14
+Rajasthan,180,Bhilwara,2023,10,Vivek Sukhwal,Independent,215,0.11
+Rajasthan,180,Bhilwara,2023,11,Pavana Kumar,Right to Recall Party,193,0.10
+Rajasthan,180,Bhilwara,2023,12,Jamna Nath,Independent,171,0.09
+Rajasthan,180,Bhilwara,2023,,None of the above (NOTA),,1257,
+Rajasthan,181,Shahpura (Bhilwara),2023,1,Lalaram Bairwa,Bharatiya Janata Party,100135,54.97
+Rajasthan,181,Shahpura (Bhilwara),2023,2,Narendra Kumar Regar,Indian National Congress,40837,22.42
+Rajasthan,181,Shahpura (Bhilwara),2023,3,Kailash Chandra Meghwal,Independent,34783,19.10
+Rajasthan,181,Shahpura (Bhilwara),2023,4,Mahaveer Regar,Right to Recall Party,2014,1.11
+Rajasthan,181,Shahpura (Bhilwara),2023,5,Ramesh Meghwanshi,Bahujan Samaj Party,1437,0.79
+Rajasthan,181,Shahpura (Bhilwara),2023,6,Pooran Mal Khateek,Aam Aadmi Party,1205,0.66
+Rajasthan,181,Shahpura (Bhilwara),2023,7,Ram Dayal Balai,Independent,981,0.54
+Rajasthan,181,Shahpura (Bhilwara),2023,8,Gopal Keshawat,Independent,763,0.42
+Rajasthan,181,Shahpura (Bhilwara),2023,,None of the above (NOTA),,2326,
+Rajasthan,182,Jahazpur,2023,1,Gopichand Meena,Bharatiya Janata Party,96933,48.97
+Rajasthan,182,Jahazpur,2023,2,Dhiraj Gurjar,Indian National Congress,96353,48.68
+Rajasthan,182,Jahazpur,2023,3,Bharati Thakur,Bahujan Samaj Party,1567,0.79
+Rajasthan,182,Jahazpur,2023,4,Dinesh Kumar Prajapati,Independent,1426,0.72
+Rajasthan,182,Jahazpur,2023,5,Bheru Lal Regar,Aazad Samaj Party (Kanshi Ram),678,0.34
+Rajasthan,182,Jahazpur,2023,6,Gordhan,Independent,532,0.27
+Rajasthan,182,Jahazpur,2023,7,Mahaveer Prasad Kumawat,Right to Recall Party,454,0.23
+Rajasthan,182,Jahazpur,2023,,None of the above (NOTA),,2542,
+Rajasthan,183,Mandalgarh,2023,1,Gopal Lal Sharma,Bharatiya Janata Party,93119,47.38
+Rajasthan,183,Mandalgarh,2023,2,Vivek Dhakar,Indian National Congress,84925,43.21
+Rajasthan,183,Mandalgarh,2023,3,Bheru Lal Gurjar,Rashtriya Loktantrik Party,10514,5.35
+Rajasthan,183,Mandalgarh,2023,4,Bhawana Gurjar,Bharat Adivasi Party,2281,1.16
+Rajasthan,183,Mandalgarh,2023,5,Bakhtawar Khatik,Bahujan Samaj Party,1763,0.90
+Rajasthan,183,Mandalgarh,2023,6,Vivek Vishnoi,Janata Congress,919,0.47
+Rajasthan,183,Mandalgarh,2023,7,Bhanwar Lal Dhaker,Independent,893,0.45
+Rajasthan,183,Mandalgarh,2023,8,Bhagwan Bhil,Independent,861,0.44
+Rajasthan,183,Mandalgarh,2023,9,Rameshwar Lal,Right to Recall Party,682,0.35
+Rajasthan,183,Mandalgarh,2023,10,Ramnarayan Meena,Lok Janshakti Party (Ram Vilas),572,0.29
+Rajasthan,183,Mandalgarh,2023,,None of the above (NOTA),,3000,
+Rajasthan,184,Hindoli,2023,1,Ashok,Indian National Congress,127354,57.33
+Rajasthan,184,Hindoli,2023,2,Prabhu Lal Saini,Bharatiya Janata Party,82350,37.07
+Rajasthan,184,Hindoli,2023,3,Ramalakhan,Aazad Samaj Party (Kanshi Ram),9312,4.19
+Rajasthan,184,Hindoli,2023,4,Satynarayan Regar,Bahujan Samaj Party,1227,0.55
+Rajasthan,184,Hindoli,2023,5,Ramprashad,Independent,1168,0.53
+Rajasthan,184,Hindoli,2023,6,Uday Lal Gurjar,Independent,719,0.32
+Rajasthan,184,Hindoli,2023,,None of the above (NOTA),,2861,
+Rajasthan,185,Keshoraipatan,2023,1,Chunnilal C.L. Premi Bairwa,Indian National Congress,101541,50.00
+Rajasthan,185,Keshoraipatan,2023,2,Chandrakanta Meghwal,Bharatiya Janata Party,84454,41.59
+Rajasthan,185,Keshoraipatan,2023,3,Rakesh Boyat,Independent,11733,5.78
+Rajasthan,185,Keshoraipatan,2023,4,Soraj Shing,Independent,1479,0.73
+Rajasthan,185,Keshoraipatan,2023,5,Ramswaroop,Bahujan Samaj Party,1443,0.71
+Rajasthan,185,Keshoraipatan,2023,6,Kelash Verma,Aazad Samaj Party (Kanshi Ram),1185,0.58
+Rajasthan,185,Keshoraipatan,2023,7,Rajesh Kumar,Independent,724,0.36
+Rajasthan,185,Keshoraipatan,2023,8,Manmohan Bairwa,Independent,519,0.26
+Rajasthan,185,Keshoraipatan,2023,,None of the above (NOTA),,2947,
+Rajasthan,186,Bundi,2023,1,Harimohan Sharma,Indian National Congress,100107,42.49
+Rajasthan,186,Bundi,2023,2,Ashok Dogra,Bharatiya Janata Party,81293,34.50
+Rajasthan,186,Bundi,2023,3,Rupesh Sharma,Independent,39805,16.89
+Rajasthan,186,Bundi,2023,4,Prakash Chand Banjara,Independent,3917,1.66
+Rajasthan,186,Bundi,2023,5,Laxman Lal,Aazad Samaj Party (Kanshi Ram),2272,0.96
+Rajasthan,186,Bundi,2023,6,Kishan Lal,Aam Aadmi Party,1924,0.82
+Rajasthan,186,Bundi,2023,7,Sita Meena,Bahujan Samaj Party,1344,0.57
+Rajasthan,186,Bundi,2023,8,Rakesh Goswami,ALP,1336,0.57
+Rajasthan,186,Bundi,2023,9,Sonal Moraliya,Independent,1233,0.52
+Rajasthan,186,Bundi,2023,10,Radheshyam,Independent,995,0.42
+Rajasthan,186,Bundi,2023,11,Rahimuddin,Independent,766,0.33
+Rajasthan,186,Bundi,2023,12,Girraj Sharma,Independent,634,0.27
+Rajasthan,186,Bundi,2023,,None of the above (NOTA),,3428,
+Rajasthan,187,Pipalda,2023,1,Chetan Patel Kolana,Indian National Congress,89281,55.27
+Rajasthan,187,Pipalda,2023,2,Premchand Gochar,Bharatiya Janata Party,68276,42.27
+Rajasthan,187,Pipalda,2023,3,Shyam Lal,Bahujan Samaj Party,1387,0.86
+Rajasthan,187,Pipalda,2023,4,Dilip Kumar,Aam Aadmi Party,1348,0.83
+Rajasthan,187,Pipalda,2023,5,Prem Shankar Nagar,Independent,689,0.43
+Rajasthan,187,Pipalda,2023,6,Mahaveer Sharma,ALP,557,0.34
+Rajasthan,187,Pipalda,2023,,None of the above (NOTA),,1624,
+Rajasthan,188,Sangod,2023,1,Heeralal Nagar,Bharatiya Janata Party,93435,56.22
+Rajasthan,188,Sangod,2023,2,Bhanu Pratap Singh,Indian National Congress,67849,40.83
+Rajasthan,188,Sangod,2023,3,Prabhulal,Bahujan Samaj Party,1622,0.98
+Rajasthan,188,Sangod,2023,4,Ramavtar Verma,Aazad Samaj Party (Kanshi Ram),1531,0.92
+Rajasthan,188,Sangod,2023,5,Rakeshakumar,Right to Recall Party,1065,0.64
+Rajasthan,188,Sangod,2023,6,Deepak Meghwal,Independent,683,0.41
+Rajasthan,188,Sangod,2023,,None of the above (NOTA),,1320,
+Rajasthan,189,Kota North,2023,1,Shanti Dhariwal,Indian National Congress,94899,49.92
+Rajasthan,189,Kota North,2023,2,Prahlad Gunjal,Bharatiya Janata Party,92413,48.61
+Rajasthan,189,Kota North,2023,3,Saifullah,Welfare Party of India,860,0.45
+Rajasthan,189,Kota North,2023,4,Bhim Singh Kuntal,Bahujan Samaj Party,811,0.43
+Rajasthan,189,Kota North,2023,5,Tarun,Right to Recall Party,463,0.24
+Rajasthan,189,Kota North,2023,6,Yogesh Kumar Sharma,Independent,420,0.22
+Rajasthan,189,Kota North,2023,7,Sohan Lal,Independent,244,0.13
+Rajasthan,189,Kota North,2023,,None of the above (NOTA),,1594,
+Rajasthan,190,Kota South,2023,1,Sandeep Sharma,Bharatiya Janata Party,95393,52.57
+Rajasthan,190,Kota South,2023,2,Rakhi Gautam,Indian National Congress,83431,45.97
+Rajasthan,190,Kota South,2023,3,Dr. Krishnanand Sharma,Bahujan Samaj Party,1085,0.60
+Rajasthan,190,Kota South,2023,4,Irshad Ahamad,Independent,381,0.21
+Rajasthan,190,Kota South,2023,5,Habibulla,Independent,357,0.20
+Rajasthan,190,Kota South,2023,6,Hanuman Mina,Independent,342,0.19
+Rajasthan,190,Kota South,2023,7,Mohammad Farid,Independent,178,0.10
+Rajasthan,190,Kota South,2023,8,Pintu Bajrangi,Independent,165,0.09
+Rajasthan,190,Kota South,2023,9,Om Prakash Shakywal,Independent,140,0.08
+Rajasthan,190,Kota South,2023,,None of the above (NOTA),,1727,
+Rajasthan,191,Ladpura,2023,1,Kalpana Devi,Bharatiya Janata Party,121248,54.87
+Rajasthan,191,Ladpura,2023,2,Naimuddin Guddu,Indian National Congress,95726,43.32
+Rajasthan,191,Ladpura,2023,3,Uchchhab Lal,Aazad Samaj Party (Kanshi Ram),976,0.44
+Rajasthan,191,Ladpura,2023,4,Harish Kumar Lahri,Bahujan Samaj Party,917,0.41
+Rajasthan,191,Ladpura,2023,5,Mohammad Rafik,Independent,847,0.38
+Rajasthan,191,Ladpura,2023,6,Bhawani Singh Rajawat,Independent,721,0.33
+Rajasthan,191,Ladpura,2023,7,Ghanshyam Joshi,Marxist Communist Party of India (United),290,0.13
+Rajasthan,191,Ladpura,2023,8,Dinesh Kumar Sharma,Right to Recall Party,240,0.11
+Rajasthan,191,Ladpura,2023,,None of the above (NOTA),,2440,
+Rajasthan,192,Ramganj Mandi,2023,1,Madan Dilawar,Bharatiya Janata Party,103504,53.54
+Rajasthan,192,Ramganj Mandi,2023,2,Mahendra Rajoriya,Indian National Congress,85082,44.01
+Rajasthan,192,Ramganj Mandi,2023,3,Dr. Bharat Kumar Marmath (Bairwa),Bahujan Samaj Party,2387,1.23
+Rajasthan,192,Ramganj Mandi,2023,4,Deshraj Ragontha,Independent,1388,0.72
+Rajasthan,192,Ramganj Mandi,2023,5,Mukesh,Independent,951,0.49
+Rajasthan,192,Ramganj Mandi,2023,,None of the above (NOTA),,2019,
+Rajasthan,193,Anta,2023,1,Kanwarlal,Bharatiya Janata Party,87390,50.00
+Rajasthan,193,Anta,2023,2,Pramod Jain,Indian National Congress,81529,46.64
+Rajasthan,193,Anta,2023,3,Om Prakash Gochar,Aam Aadmi Party,1334,0.76
+Rajasthan,193,Anta,2023,4,Dhanraj,Independent,1159,0.66
+Rajasthan,193,Anta,2023,5,Karamat,Rashtriya Loktantrik Party,934,0.53
+Rajasthan,193,Anta,2023,6,Yogendra Bairwa,Independent,568,0.32
+Rajasthan,193,Anta,2023,7,Dinesh,Bahujan Samaj Party,530,0.30
+Rajasthan,193,Anta,2023,8,Purushottam Suman,Independent,393,0.22
+Rajasthan,193,Anta,2023,9,Bhuvnesh Kumar,Independent,368,0.21
+Rajasthan,193,Anta,2023,10,Naushad,Independent,313,0.18
+Rajasthan,193,Anta,2023,11,Banwari,Independent,275,0.16
+Rajasthan,193,Anta,2023,,None of the above (NOTA),,1271,
+Rajasthan,194,Kishanganj,2023,1,Lalit Meena,Bharatiya Janata Party,101857,54.09
+Rajasthan,194,Kishanganj,2023,2,Nirmala,Indian National Congress,79576,42.26
+Rajasthan,194,Kishanganj,2023,3,Ramdayal Meena,Bahujan Samaj Party,1488,0.79
+Rajasthan,194,Kishanganj,2023,4,Kanya Bai,Independent,1125,0.60
+Rajasthan,194,Kishanganj,2023,5,Radhakishan,Independent,1065,0.57
+Rajasthan,194,Kishanganj,2023,6,Ram Prasad,Independent,969,0.51
+Rajasthan,194,Kishanganj,2023,7,Savitri,Independent,879,0.47
+Rajasthan,194,Kishanganj,2023,8,Bhanwar Lal,Independent,370,0.20
+Rajasthan,194,Kishanganj,2023,9,Mohanlal,Independent,357,0.19
+Rajasthan,194,Kishanganj,2023,10,Prakash,Independent,331,0.18
+Rajasthan,194,Kishanganj,2023,11,Kalli Bai,Independent,297,0.16
+Rajasthan,194,Kishanganj,2023,,None of the above (NOTA),,2322,
+Rajasthan,195,Baran Atru,2023,1,Radheyshyam Bairwa,Bharatiya Janata Party,101538,54.44
+Rajasthan,195,Baran Atru,2023,2,Panachand Meghwal,Indian National Congress,81784,43.85
+Rajasthan,195,Baran Atru,2023,3,Suresh Kumar Manav,Bahujan Samaj Party,978,0.52
+Rajasthan,195,Baran Atru,2023,4,Roop Singh Jatav,Aazad Samaj Party (Kanshi Ram),972,0.52
+Rajasthan,195,Baran Atru,2023,5,Seema Verma,Independent,765,0.41
+Rajasthan,195,Baran Atru,2023,6,Vimal Kumar Meghwal,Peoples Party of India (Democratic),469,0.25
+Rajasthan,195,Baran Atru,2023,,None of the above (NOTA),,2091,
+Rajasthan,196,Chhabra,2023,1,Pratap Singh Singhvi,Bharatiya Janata Party,65000,33.25
+Rajasthan,196,Chhabra,2023,2,Karansingh,Indian National Congress,59892,30.64
+Rajasthan,196,Chhabra,2023,3,Naresh Kumar Meena,Independent,43921,22.47
+Rajasthan,196,Chhabra,2023,4,Upendra Kumar,Independent,13386,6.85
+Rajasthan,196,Chhabra,2023,5,Gopal Bajara,Independent,4167,2.13
+Rajasthan,196,Chhabra,2023,6,Girraj Prasad Meena,Aam Aadmi Party,2918,1.49
+Rajasthan,196,Chhabra,2023,7,Jaynrayan,Independent,2115,1.08
+Rajasthan,196,Chhabra,2023,8,Rupkanvar,ALP,1674,0.86
+Rajasthan,196,Chhabra,2023,9,Chhitarlal,Bahujan Samaj Party,1327,0.68
+Rajasthan,196,Chhabra,2023,10,Chintu Lal Ahir,Parivartan Party of India,1082,0.55
+Rajasthan,196,Chhabra,2023,,None of the above (NOTA),,3101,
+Rajasthan,197,Dag,2023,1,Kaluram,Bharatiya Janata Party,99251,47.28
+Rajasthan,197,Dag,2023,2,Chetraj,Indian National Congress,76990,36.67
+Rajasthan,197,Dag,2023,3,Ramchandra Sunariwal,Independent,23701,11.29
+Rajasthan,197,Dag,2023,4,Badrilal,Aazad Samaj Party (Kanshi Ram),4241,2.02
+Rajasthan,197,Dag,2023,5,Anil,Aam Aadmi Party,3539,1.69
+Rajasthan,197,Dag,2023,6,Daluram,Bahujan Samaj Party,2219,1.06
+Rajasthan,197,Dag,2023,,None of the above (NOTA),,3225,
+Rajasthan,198,Jhalrapatan,2023,1,Vasundhara Raje,Bharatiya Janata Party,138831,60.34
+Rajasthan,198,Jhalrapatan,2023,2,Ramlal,Indian National Congress,85638,37.22
+Rajasthan,198,Jhalrapatan,2023,3,Makasud,Bahujan Samaj Party,3431,1.49
+Rajasthan,198,Jhalrapatan,2023,4,Pawan Kumar Mehar,Indian Peoples Green Party,2177,0.95
+Rajasthan,198,Jhalrapatan,2023,,None of the above (NOTA),,3194,
+Rajasthan,199,Khanpur,2023,1,Suresh Gurjar,Indian National Congress,101045,50.28
+Rajasthan,199,Khanpur,2023,2,Narendra Nagar,Bharatiya Janata Party,92620,46.09
+Rajasthan,199,Khanpur,2023,3,Deepesh Kumar,Aam Aadmi Party,2634,1.31
+Rajasthan,199,Khanpur,2023,4,Sanju,Bahujan Samaj Party,1778,0.88
+Rajasthan,199,Khanpur,2023,5,Ajay Kumar,Independent,1665,0.83
+Rajasthan,199,Khanpur,2023,6,Kanhaiyalal,Independent,1216,0.61
+Rajasthan,199,Khanpur,2023,,None of the above (NOTA),,2106,
+Rajasthan,200,Manohar Thana,2023,1,Govind Prasad,Bharatiya Janata Party,85304,38.37
+Rajasthan,200,Manohar Thana,2023,2,Kailash Chand,Independent,60439,27.18
+Rajasthan,200,Manohar Thana,2023,3,Nemichand Meena,Indian National Congress,38429,17.29
+Rajasthan,200,Manohar Thana,2023,4,Roshan Singh,Independent,27766,12.49
+Rajasthan,200,Manohar Thana,2023,5,Rajkumar,Bharatiya Tribal Party,6345,2.85
+Rajasthan,200,Manohar Thana,2023,6,Chander Singh,Bahujan Samaj Party,2275,1.02
+Rajasthan,200,Manohar Thana,2023,7,Onkar Lal Meena,Independent,1767,0.79
+Rajasthan,200,Manohar Thana,2023,,None of the above (NOTA),,3199,

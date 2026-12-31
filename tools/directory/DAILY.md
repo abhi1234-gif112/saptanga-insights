@@ -2,7 +2,7 @@
 
 **Since 30 Dec 2026 every state and union territory is live** (543 Lok Sabha seats, all districts, 4,123 assembly seats). There is no next state to add. The daily job is the section just below. Parts 1 to 4 stay here for rebuilding a state, for example after a new delimitation.
 
-Order of scripts when a state is rebuilt: `prepare_data.py` (one or two states at a time: it needs about 2 GB each) -> `prepare_names.py` -> `prepare_assembly.py` -> `prepare_municipal.py` -> `build.py` -> `covers.py` -> `build.py` -> `verify.py`.
+Order of scripts when a state is rebuilt: `prepare_data.py` (one or two states at a time: it needs about 2 GB each) -> `prepare_names.py` -> `prepare_assembly.py` -> `prepare_candidates.py` -> `prepare_municipal.py` -> `build.py` -> `covers.py` -> `build.py` -> `verify.py`.
 
 ## The daily job (since 31 Dec 2026)
 
