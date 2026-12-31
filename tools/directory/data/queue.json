@@ -306,5 +306,15 @@
   ],
   "full_check": {},
   "notes": {}
+ },
+ "candidate_lists": {
+  "note": "States whose seat pages list every candidate of the last assembly election (prepare_candidates.py).",
+  "live": {
+   "punjab": "2026-12-31",
+   "uttar-pradesh": "2026-12-31",
+   "goa": "2026-12-31",
+   "uttarakhand": "2026-12-31",
+   "manipur": "2026-12-31"
+  }
  }
 }

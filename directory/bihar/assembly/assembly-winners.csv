@@ -1,5 +1,5 @@
 state,seat_no,seat,year,winner,party,votes,margin,runner_up
-Bihar,1,Valmiki Nagar,2025,Surendra Prasad,Indian National Congress,107730,1675,Dhirendra Pratap Singh Alias Rinku Singh
+Bihar,1,Valmiki Nagar,2025,Surendra Prasad,Indian National Congress,107730,1675,Dhirendra Pratap Singh alias Rinku Singh
 Bihar,1,Valmiki Nagar,2020,Dhirendra Pratap Singh alias Rinku Singh,Janata Dal (United),74906,21585,Rajesh Singh
 Bihar,1,Valmiki Nagar,2015,Dhirendra Pratap Singh alias Rinku Singh,Independent,66860,33580,Irshad Hussain
 Bihar,1,Valmiki Nagar,2010,Rajesh Singh,Janata Dal (United),42289,14671,Mukesh Kumar Kushwaha
@@ -39,7 +39,7 @@ Bihar,10,Raxaul,2025,Pramod Kumar Sinha,Bharatiya Janata Party,106765,17878,Shya
 Bihar,10,Raxaul,2020,Pramod Kumar Sinha,Bharatiya Janata Party,80979,36923,Rambabu Prashad Yadav
 Bihar,10,Raxaul,2015,Ajay Kumar Singh,Bharatiya Janata Party,64731,3169,Suresh Kumar
 Bihar,10,Raxaul,2010,Dr. Ajay Kumar Singh,Bharatiya Janata Party,48686,10117,Raj Nandan Rai
-Bihar,11,Sugauli,2025,Rajesh Kumar Alias Bablu Gupta,Lok Janshakti Party (Ram Vilas),98875,58191,Shyam Kishor Chaudhary
+Bihar,11,Sugauli,2025,Rajesh Kumar alias Bablu Gupta,Lok Janshakti Party (Ram Vilas),98875,58191,Shyam Kishor Chaudhary
 Bihar,11,Sugauli,2020,Er. Shashi Bhushan Singh,Rashtriya Janata Dal,65267,3447,Ramchandra Sahni
 Bihar,11,Sugauli,2015,Ramchandra Sahni,Bharatiya Janata Party,62384,7756,Om Prakash Choudhary
 Bihar,11,Sugauli,2010,Ramchandra Sahani,Bharatiya Janata Party,39021,12379,Vijay Prasad Gupta
@@ -51,7 +51,7 @@ Bihar,13,Harsidhi,2025,Krishnanandan Paswan,Bharatiya Janata Party,96864,7095,Ra
 Bihar,13,Harsidhi,2020,Krishnanandan Paswan,Bharatiya Janata Party,84615,15685,Kumar Nagendra Bihari
 Bihar,13,Harsidhi,2015,Rajendra Kumar,Rashtriya Janata Dal,75203,10267,Krishnandan Paswan
 Bihar,13,Harsidhi,2010,Krishana Nandan Paswan,Bharatiya Janata Party,48130,18064,Surendra Kumar Chandra alias Satish Paswan
-Bihar,14,Govindganj,2025,Raju Tiwari,Lok Janshakti Party (Ram Vilas),96034,32683,Shashi Bhushan Rai Alias Gappu Rai
+Bihar,14,Govindganj,2025,Raju Tiwari,Lok Janshakti Party (Ram Vilas),96034,32683,Shashi Bhushan Rai alias Gappu Rai
 Bihar,14,Govindganj,2020,Sunil Mani Tiwari,Bharatiya Janata Party,65716,27780,Brajesh Kumar
 Bihar,14,Govindganj,2015,Raju Tiwari,Lok Jan Shakti Party,74685,27920,Brajesh Kumar
 Bihar,14,Govindganj,2010,Meena Dwivedi,Janata Dal (United),33859,8405,Raju Tiwari
@@ -123,7 +123,7 @@ Bihar,31,Harlakhi,2025,Sudhanshu Shekhar,Janata Dal (United),85486,36236,Rakesh 
 Bihar,31,Harlakhi,2020,Sudhanshu Shekhar,Janata Dal (United),60393,17593,Ram Naresh Pandey
 Bihar,31,Harlakhi,2015,Basant Kumar,Rashtriya Lok Samta Party,40468,3892,Mohammad Shabbir
 Bihar,31,Harlakhi,2010,Shaligram Yadav,Janata Dal (United),30281,6659,Ram Naresh Pandey
-Bihar,32,Benipatti,2025,Vinod Narayan Jha,Bharatiya Janata Party,87153,23932,Nalini Ranjan Jha Alias Rupan Jha
+Bihar,32,Benipatti,2025,Vinod Narayan Jha,Bharatiya Janata Party,87153,23932,Nalini Ranjan Jha alias Rupan Jha
 Bihar,32,Benipatti,2020,Vinod Narayan Jha,Bharatiya Janata Party,78862,32652,Bhawana Jha
 Bihar,32,Benipatti,2015,Bhawana Jha,Indian National Congress,55978,4734,Vinod Narain Jha
 Bihar,32,Benipatti,2010,Vinod Narain Jha,Bharatiya Janata Party,31198,12642,Mahesh Chandra Singh
@@ -271,7 +271,7 @@ Bihar,68,Barari,2025,Bijay Singh,Janata Dal (United),107842,10984,Tauquir Alam
 Bihar,68,Barari,2020,Bijay Singh,Janata Dal (United),81752,10438,Neeraj Kumar
 Bihar,68,Barari,2015,Neeraj Kumar,Rashtriya Janata Dal,71175,14336,Bibhash Chandra Choudhary
 Bihar,68,Barari,2010,Bibhasha Chandra Choudhary,Bharatiya Janata Party,58104,27168,Mohammed Shakoor
-Bihar,69,Korha,2025,Kavita Devi,Bharatiya Janata Party,123495,22257,Punam Kumari @ Punam Paswan
+Bihar,69,Korha,2025,Kavita Devi,Bharatiya Janata Party,123495,22257,Punam Kumari alias Punam Paswan
 Bihar,69,Korha,2020,Kavita Devi,Bharatiya Janata Party,104625,28943,Punam Kumari alias Punam Paswan
 Bihar,69,Korha,2015,Punam Kumari alias Punam Paswan,Indian National Congress,78409,5426,Mahesh Paswan
 Bihar,69,Korha,2010,Mahesh Paswan,Bharatiya Janata Party,71020,52444,Sunita Devi
@@ -400,7 +400,7 @@ Bihar,100,Barauli,2020,Rampravesh Rai,Bharatiya Janata Party,81956,14155,Reyazul
 Bihar,100,Barauli,2015,Md Nematullah,Rashtriya Janata Dal,61690,504,Rampravesh Rai
 Bihar,100,Barauli,2010,Ram Pravesh Rai,Bharatiya Janata Party,45234,10414,M. Nematullah
 Bihar,101,Gopalganj,2025,Subhash Singh,Bharatiya Janata Party,96892,28972,Om Prakash Garg
-Bihar,101,Gopalganj,2020,Subash Singh,Bharatiya Janata Party,77791,36752,Anirudh Prasad Alias Sadhu Yadav
+Bihar,101,Gopalganj,2020,Subash Singh,Bharatiya Janata Party,77791,36752,Anirudh Prasad alias Sadhu Yadav
 Bihar,101,Gopalganj,2015,Subash Singh,Bharatiya Janata Party,78491,5074,"Reyajul Haque alias "" Raju"""
 Bihar,101,Gopalganj,2010,Subas Singh,Bharatiya Janata Party,58010,15893,"Reyazul Haque alias ""Raju"""
 Bihar,102,Kuchaikote,2025,Amrendra Kumar Pandey,Janata Dal (United),101425,24491,Harinarayan Singh
@@ -431,7 +431,7 @@ Bihar,108,Raghunathpur,2025,Osama Shahab,Rashtriya Janata Dal,88278,9248,Vikash 
 Bihar,108,Raghunathpur,2020,Harishankar Yadav,Rashtriya Janata Dal,67757,17965,Manoj Kumar Singh
 Bihar,108,Raghunathpur,2015,Harishankar Yadav,Rashtriya Janata Dal,61042,10622,Manoj Kumar Singh
 Bihar,108,Raghunathpur,2010,Vikram Kunwar,Bharatiya Janata Party,33474,15112,Amar Nath Yadav
-Bihar,109,Daraunda,2025,Karnjeet Singh Alias Vyas Singh,Bharatiya Janata Party,87047,18367,Amarnath Yadav
+Bihar,109,Daraunda,2025,Karnjeet Singh alias Vyas Singh,Bharatiya Janata Party,87047,18367,Amarnath Yadav
 Bihar,109,Daraunda,2020,Karnjeet Singh alias Vyas Singh,Bharatiya Janata Party,71934,11320,Amarnath Yadav
 Bihar,109,Daraunda,2015,Kavita Singh,Janata Dal (United),66255,13222,Jitendra Swami
 Bihar,109,Daraunda,2010,Jagmato Devi,Janata Dal (United),49115,31135,Binod Kumar Singh
@@ -571,11 +571,11 @@ Bihar,143,Teghra,2025,Rajnish Kumar,Bharatiya Janata Party,112770,35364,Ram Rata
 Bihar,143,Teghra,2020,Ram Ratan Singh,Communist Party of India,85229,47979,Birendra Kumar
 Bihar,143,Teghra,2015,Birendra Kumar,Rashtriya Janata Dal,68975,15611,Ram Lakhan Singh
 Bihar,143,Teghra,2010,Lalan Ku.,Bharatiya Janata Party,38694,5846,Ram Ratan Singh
-Bihar,144,Matihani,2025,Narendra Kumar Singh Alias Bogo Singh,Rashtriya Janata Dal,117789,5290,Raj Kumar Singh
-Bihar,144,Matihani,2020,Raj Kumar Singh,Lok Jan Shakti Party,61364,333,Narendra Kumar Singh @ Bogo Singh
+Bihar,144,Matihani,2025,Narendra Kumar Singh alias Bogo Singh,Rashtriya Janata Dal,117789,5290,Raj Kumar Singh
+Bihar,144,Matihani,2020,Raj Kumar Singh,Lok Jan Shakti Party,61364,333,Narendra Kumar Singh alias Bogo Singh
 Bihar,144,Matihani,2015,Narendra Kumar Singh alias Bogo Singh,Janata Dal (United),89297,22688,Sarvesh Kumar
 Bihar,144,Matihani,2010,Narendra Kumar Singh urf Bogo Singh,Janata Dal (United),60530,23828,Abhay Kumar Sarjan
-Bihar,145,Sahebpur Kamal,2025,Sattanand Sambuddha Alias Lalan Jee,Rashtriya Janata Dal,76798,15721,Surendra Kumar Alias Surendra Vivek
+Bihar,145,Sahebpur Kamal,2025,Sattanand Sambuddha alias Lalan Jee,Rashtriya Janata Dal,76798,15721,Surendra Kumar alias Surendra Vivek
 Bihar,145,Sahebpur Kamal,2020,Satanand Sambuddha @Lalan,Rashtriya Janata Dal,64888,14225,Shashikant Kumar Shashi alias Amar Kumar Singh
 Bihar,145,Sahebpur Kamal,2015,Shreenarayan Yadav,Rashtriya Janata Dal,78225,45474,M.D. Aslam
 Bihar,145,Sahebpur Kamal,2010,Parveen Amanullah,Janata Dal (United),46391,11111,Shreenarayan Yadav
@@ -591,12 +591,12 @@ Bihar,148,Alauli,2025,Ram Chandra Sada,Janata Dal (United),93208,35732,Rambriksh
 Bihar,148,Alauli,2020,Ramvriksh Sada,Rashtriya Janata Dal,47183,2773,Sadhna Devi
 Bihar,148,Alauli,2015,Chandan Kumar,Rashtriya Janata Dal,70519,24470,Pashupati Kumar Paras
 Bihar,148,Alauli,2010,Ram Chandra Sada,Janata Dal (United),53775,17523,Pashupati Kumar Paras
-Bihar,149,Khagaria,2025,Bablu Kumar,Janata Dal (United),93988,23415,Chandan Kumar Alias Dr. Chandan Yadav
+Bihar,149,Khagaria,2025,Bablu Kumar,Janata Dal (United),93988,23415,Chandan Kumar alias Dr. Chandan Yadav
 Bihar,149,Khagaria,2020,Chhatrapati Yadav,Indian National Congress,46980,3000,Poonam Devi Yadav
 Bihar,149,Khagaria,2015,Poonam Devi Yadav,Janata Dal (United),64767,25565,Rajesh Kumar urf Rohit Kumar
 Bihar,149,Khagaria,2010,Poonam Devi Yadav,Janata Dal (United),48841,26853,Sushila Devi
 Bihar,150,Beldaur,2025,Panna Lal Singh Patel,Janata Dal (United),106262,35175,Mithilesh Kumar Nishad
-Bihar,150,Beldaur,2020,Panna Lal Singh Patel,Janata Dal (United),56541,5108,Chandan Kumar Alias Dr. Chandan Yadav
+Bihar,150,Beldaur,2020,Panna Lal Singh Patel,Janata Dal (United),56541,5108,Chandan Kumar alias Dr. Chandan Yadav
 Bihar,150,Beldaur,2015,Panna Lal Singh Patel,Janata Dal (United),63216,13525,Mithilesh Kumar Nishad
 Bihar,150,Beldaur,2010,"Pannalal Singh ""Patel""",Janata Dal (United),45990,15738,Sunita Sharma
 Bihar,151,Parbatta,2025,Babulal Shorya,Lok Janshakti Party (Ram Vilas),118677,34039,Doctor Sanjeev Kumar
@@ -606,8 +606,8 @@ Bihar,151,Parbatta,2010,Samrat Choudhary alias Rakesh Kumar,Rashtriya Janata Dal
 Bihar,152,Bihpur,2025,Kumar Shailendra,Bharatiya Janata Party,91458,30025,Arpana Kumari
 Bihar,152,Bihpur,2020,Kumar Shailendra,Bharatiya Janata Party,72938,6129,Shailesh Kumar
 Bihar,152,Bihpur,2015,Varsha Rani,Rashtriya Janata Dal,68963,12716,Kumar Shailendra
-Bihar,152,Bihpur,2010,Kumar Shailendra,Bharatiya Janata Party,48027,465,Shailesh Kumar @ Bulo Mandal
-Bihar,153,Gopalpur,2025,Shailesh Kumar Alias Bulo Mandal,Janata Dal (United),108630,58135,Prem Sagar Alias Dablu Yadav
+Bihar,152,Bihpur,2010,Kumar Shailendra,Bharatiya Janata Party,48027,465,Shailesh Kumar alias Bulo Mandal
+Bihar,153,Gopalpur,2025,Shailesh Kumar alias Bulo Mandal,Janata Dal (United),108630,58135,Prem Sagar alias Dablu Yadav
 Bihar,153,Gopalpur,2020,Narendra Kumar Niraj,Janata Dal (United),75533,24461,Shailesh Kumar
 Bihar,153,Gopalpur,2015,Narendra Kumar Niraj,Janata Dal (United),57403,5169,Anil Kumar Yadav
 Bihar,153,Gopalpur,2010,Narendra Kumar Niraj,Janata Dal (United),53876,25060,Amit Rana
@@ -623,7 +623,7 @@ Bihar,156,Bhagalpur,2025,Rohit Pandey,Bharatiya Janata Party,100770,13474,Ajeet 
 Bihar,156,Bhagalpur,2020,Ajit Sharma,Indian National Congress,65502,1113,Rohit Pandey
 Bihar,156,Bhagalpur,2015,Ajeet Sharma,Indian National Congress,70514,10658,Arjit Shashwat Choubey
 Bihar,156,Bhagalpur,2010,Ashwini Kumar Choubey,Bharatiya Janata Party,49164,11060,Ajeet Sharma
-Bihar,157,Sultanganj,2025,Lalit Narayan Mandal,Janata Dal (United),108712,31136,Chandan Kumar Alias Chandan Kumar Sinha
+Bihar,157,Sultanganj,2025,Lalit Narayan Mandal,Janata Dal (United),108712,31136,Chandan Kumar alias Chandan Kumar Sinha
 Bihar,157,Sultanganj,2020,Lalit Narayan Mandal,Janata Dal (United),72823,11565,Lalan Kumar
 Bihar,157,Sultanganj,2015,Subodh Roy,Janata Dal (United),63345,14033,Himanshu Prasad
 Bihar,157,Sultanganj,2010,Subodh Rai,Janata Dal (United),34652,4845,Ramavatar Mandal
@@ -757,7 +757,7 @@ Bihar,189,Masaurhi,2020,Rekha Devi,Rashtriya Janata Dal,98696,32227,Nutan Paswan
 Bihar,189,Masaurhi,2015,Rekha Devi (Vill- Pabheda),Rashtriya Janata Dal,89657,39186,Nutan Paswan
 Bihar,189,Masaurhi,2010,Arun Manjhi,Janata Dal (United),56977,5032,Anil Kumar
 Bihar,190,Paliganj,2025,Sandeep Saurav,Communist Party of India (Marxist-Leninist) Liberation,81105,6655,Sunil Kumar
-Bihar,190,Paliganj,2020,Sandeep Saurav,Communist Party of India (Marxist-Leninist) Liberation,67917,30915,Jay Vardhan Yadav @ Bachcha Yadav
+Bihar,190,Paliganj,2020,Sandeep Saurav,Communist Party of India (Marxist-Leninist) Liberation,67917,30915,Jay Vardhan Yadav alias Bachcha Yadav
 Bihar,190,Paliganj,2015,Jay Vardhan Yadav alias Bachcha Yadav,Rashtriya Janata Dal,65932,24453,Ram Janm Sharma
 Bihar,190,Paliganj,2010,Dr. Usha Vidyarthi,Bharatiya Janata Party,43692,10242,Jai Vardhan Yadav
 Bihar,191,Bikram,2025,Siddharth Saurav,Bharatiya Janata Party,101189,5601,Anil Kumar
@@ -780,7 +780,7 @@ Bihar,195,Agiaon,2025,Mahesh Paswan,Bharatiya Janata Party,69412,95,Shiv Prakash
 Bihar,195,Agiaon,2020,Manoj Manzil,Communist Party of India (Marxist-Leninist) Liberation,86327,48550,Prabhunath Prasad
 Bihar,195,Agiaon,2010,Shivesh Kumar,Bharatiya Janata Party,29257,5249,Suresh Paswan
 Bihar,196,Tarari,2025,Vishal Prashant,Bharatiya Janata Party,96887,11464,Madan Singh
-Bihar,196,Tarari,2020,Sudama Prasad,Communist Party of India (Marxist-Leninist) Liberation,73945,11015,Narendra Kumar Pandey @ Sunil Pandey
+Bihar,196,Tarari,2020,Sudama Prasad,Communist Party of India (Marxist-Leninist) Liberation,73945,11015,Narendra Kumar Pandey alias Sunil Pandey
 Bihar,196,Tarari,2015,Sudama Prasad (L),Communist Party of India (Marxist-Leninist),44050,272,Gita Pandey
 Bihar,196,Tarari,2010,Narendra Kumar Pandey alias Sunil Pandey,Janata Dal (United),48413,14320,Adib Rizvi
 Bihar,197,Jagdishpur,2025,Sribhagwan Singh Kushwaha,Janata Dal (United),92974,18193,Kishore Kunal
@@ -796,7 +796,7 @@ Bihar,199,Brahampur,2020,Shambhu Nath Yadav,Rashtriya Janata Dal,90176,51141,Hul
 Bihar,199,Brahampur,2015,Shambhu Nath Yadav,Rashtriya Janata Dal,94079,30776,Vivek Thakur
 Bihar,199,Brahampur,2010,Dilmarni Devi,Bharatiya Janata Party,46196,20342,Ajit Chaudhary
 Bihar,200,Buxar,2025,Anand Mishra,Bharatiya Janata Party,84901,28353,Sanjay Kumar Tiwari Urf Munna Tiwari
-Bihar,200,Buxar,2020,Sanjay Kr. Tiwari @ Munna Tiwari,Indian National Congress,59417,3892,Parshuram Chaubey
+Bihar,200,Buxar,2020,Sanjay Kr. Tiwari alias Munna Tiwari,Indian National Congress,59417,3892,Parshuram Chaubey
 Bihar,200,Buxar,2015,Sanjay Kumar Tiwari alias Munna Tiwari,Indian National Congress,66527,10181,Pradeep Dubey
 Bihar,200,Buxar,2010,Prof. Sukhada Pande,Bharatiya Janata Party,48062,20183,Shyam Lal Singh Kushwaha
 Bihar,201,Dumraon,2025,Rahul Kumar Singh,Janata Dal (United),79411,2105,Dr. Ajit Kumar Singh
@@ -835,16 +835,16 @@ Bihar,209,Kargahar,2025,Bashisth Singh,Janata Dal (United),92485,35676,Uday Prat
 Bihar,209,Kargahar,2020,Santosh Kumar Mishra,Indian National Congress,59763,4083,Bashisth Singh
 Bihar,209,Kargahar,2015,Bashisht Singh,Janata Dal (United),57018,12907,Birendra Kumar Singh
 Bihar,209,Kargahar,2010,Ram Dhani Singh,Janata Dal (United),54190,13197,Shiv Shankar Singh
-Bihar,210,Dinara,2025,Alok Kumar Singh,Rashtriya Lok Morcha,78338,10834,Shashi Shankar Kumar Alias Rajesh Yadav
+Bihar,210,Dinara,2025,Alok Kumar Singh,Rashtriya Lok Morcha,78338,10834,Shashi Shankar Kumar alias Rajesh Yadav
 Bihar,210,Dinara,2020,Vijay Kumar Mandal,Rashtriya Janata Dal,59541,8228,Rajendra Prasad Singh
 Bihar,210,Dinara,2010,Jay Kumar Singh,Janata Dal (United),47176,16610,Sita Sundari Devi
 Bihar,211,Nokha,2025,Nagendra Chandravanshi,Janata Dal (United),93193,24054,Anita Devi
 Bihar,211,Nokha,2020,Anita Devi,Rashtriya Janata Dal,65690,17672,Nagendra Chandrawansi
 Bihar,211,Nokha,2015,Anita Devi,Rashtriya Janata Dal,72780,22998,Rameshwar Prasad
 Bihar,211,Nokha,2010,Rameshwar Prasad,Bharatiya Janata Party,39020,11723,Kanti Singh
-Bihar,212,Dehri,2025,Rajeev Ranjan Singh Alias Sonu Singh,Lok Janshakti Party (Ram Vilas),104022,35968,Guddu Kumar Chandrawansi
+Bihar,212,Dehri,2025,Rajeev Ranjan Singh alias Sonu Singh,Lok Janshakti Party (Ram Vilas),104022,35968,Guddu Kumar Chandrawansi
 Bihar,212,Dehri,2020,Phate Bahadur Singh,Rashtriya Janata Dal,64567,464,Satyanarayan Singh
-Bihar,212,Dehri,2015,Mohammad Iliyas Hussain,Rashtriya Janata Dal,49402,3898,Jitendra Kumar @ Rinku Soni
+Bihar,212,Dehri,2015,Mohammad Iliyas Hussain,Rashtriya Janata Dal,49402,3898,Jitendra Kumar alias Rinku Soni
 Bihar,212,Dehri,2010,Jyoti Rashmi,Independent,43634,9815,Mohammad Iliyas Husain
 Bihar,213,Karakat,2025,Arun Singh (Vill-Ajnap Tola),Communist Party of India (Marxist-Leninist) Liberation,74157,2836,Mahabali Singh
 Bihar,213,Karakat,2020,Arun Singh,Communist Party of India (Marxist-Leninist) Liberation,82700,18189,Rajeshwar Raj
@@ -954,7 +954,7 @@ Bihar,239,Warsaliganj,2020,Aruna Devi,Bharatiya Janata Party,62451,9030,Satish K
 Bihar,239,Warsaliganj,2015,Aruna Devi,Bharatiya Janata Party,85912,19527,Pradip Kumar
 Bihar,239,Warsaliganj,2010,Pradip Kumar,Janata Dal (United),42381,5428,Aruna Devi
 Bihar,240,Sikandra,2025,Praphull Kumar Manjhi,Hindustani Awam Morcha (Secular),91603,23907,Uday Narain Choudhary
-Bihar,240,Sikandra,2020,Prafull Kumar Manjhi,Hindustani Awam Morcha (Secular),47061,5505,Sudhir Kumar @ Banty Choudhry
+Bihar,240,Sikandra,2020,Prafull Kumar Manjhi,Hindustani Awam Morcha (Secular),47061,5505,Sudhir Kumar alias Banty Choudhry
 Bihar,240,Sikandra,2015,Sudhir Kumar alias Banty Choudhary,Indian National Congress,59092,7990,Subhash Chandra Bosh
 Bihar,240,Sikandra,2010,Rameshwar Paswan,Janata Dal (United),39829,12361,Subhash Chandra Bosh
 Bihar,241,Jamui,2025,Shreyasi Singh,Bharatiya Janata Party,123868,54498,Mohammad Shamsad Alam

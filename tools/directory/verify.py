@@ -52,6 +52,13 @@ for r in sl_["rows"]:
 for s in slugs.values():  # the first year on today's boundaries must be explained when an older report is missing
     f = H / "data" / f"assembly_{s}.json"; y = json.loads(f.read_text()) if f.exists() else None
     if y and any("not in the database" in n and str(y["years"][-1]) > n.split(":")[0][-4:] for n in y["notes"]) and not mlas[next(k for k, v in slugs.items() if v == s)].get("start_note"): bad.append(f"{s}: an older election is missing but the pages do not say so")
+for f in (H / "data").glob("candidates_*.json"):
+    sl = f.stem[11:]; c = json.loads(f.read_text()); a = J(f"assembly_{sl}.json")["seats"]
+    if set(c["seats"]) != set(a): bad.append(f"candidates {sl}: seats missing")
+    for n, q in c["seats"].items():
+        if any(len(x) != 3 for x in q["c"]): bad.append(f"candidates {sl} {n}: more than name, party and votes")
+        if (q["c"][0][1], q["c"][0][2]) != (a[n][0][2], a[n][0][3]) or [x[2] for x in q["c"]] != sorted((x[2] for x in q["c"]), reverse=True): bad.append(f"candidates {sl} {n}: order or winner is wrong")
+    if sum('id="candidates"' in p.read_text() for p in (D / sl / "assembly").glob("*/index.html")) != len(a): bad.append(f"candidates {sl}: pages without the list")
 pages = {p: p.read_text() for p in D.rglob("index.html")}
 titles, descs = Counter(), Counter()
 ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}

@@ -63,7 +63,7 @@ def nice(n):
 def tidy(n):
     """Clean one person's name: stray capitals, missing spaces and marks left over from ECI's files."""
     n = n.replace("||", ".").replace("‘", "'").replace("’", "'"); n = re.sub(r"^\((Dr|Retd)\.?\)\s*", lambda m: "Dr. " if m[1] == "Dr" else "", n)
-    n = re.sub(r"\bA/s\b", "alias", n, flags=re.I); n = re.sub(r"(?<=[A-Za-z.])\(", " (", n); n = re.sub(r"\(\s+", "(", n); n = re.sub(r"\s*-\s*\d+\s*(?=\)|$)", "", n)
+    n = re.sub(r"\bA/s\b|\s@\s|\bAlias\b", lambda m: " alias " if "@" in m[0] else "alias", n, flags=re.I); n = re.sub(r"\s'(\w+)$", r" '\1'", n); n = re.sub(r"(?<=[A-Za-z.])\(", " (", n); n = re.sub(r"\(\s+", "(", n); n = re.sub(r"\s*-\s*\d+\s*(?=\)|$)", "", n)
     if n.count("(") > n.count(")"): n += ")"
     if re.search(r"\b[A-Z]{4,}\b", n): n = re.sub(r"\b[A-Z]{2,}\b", lambda m: m[0].capitalize(), n)
     n = re.sub(r"(['\"])([a-z])(?=[a-z]+\1)", lambda m: m[1] + m[2].upper(), n)
@@ -647,6 +647,22 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
                      y, s["won"], fcode(y, w), v if opp else 0, sh if opp else 0, v - ru[2] if opp else None, nice(ru[0]) if opp else "", fcode(y, ru[1]) if opp else "", tu or None, el or None, [[x[0], fcode(x[0], x[2])] for x in h if x[0] >= 2007][:4]])
         for x in h[:4]: FNAME.setdefault(fcode(x[0], x[2]), ap(x[0], x[2]))
         for z in [s["code"]] + ([ru[1]] if opp else []): FNAME.setdefault(fcode(y, z), ap(Y, z))
+    f_ = DATA / f"candidates_{st['slug']}.json"; CA = json.loads(f_.read_text()) if f_.exists() else None; cancsv = []
+    if CA: assert CA["year"] == Y; eci += [(f"ECI: {N} legislative assembly election {Y}, statistical report", CA["source"][0])]
+    def fullname(c):
+        n = A["names"].get(f"{Y}|{c}"); return (lambda z: z.title().replace(" Of ", " of ") if z.upper() == z and " " in z else z)(ap(Y, c)) if n or c in RULES["by_party"] or any(f"{y}|{c}" in CODES for y in range(2024, 1950, -1)) else c
+    def everyone(s):
+        """All candidates of the last general election, with votes. Name, party and votes only."""
+        if not CA: return ""
+        q = CA["seats"][str(s["no"])]; tot = sum(x[2] for x in q["c"]); tr = []
+        for i, (w, c, v) in enumerate(q["c"]):
+            who = s["won"] if i == 0 else nice(w); tr.append(f'<tr><td class="n">{i + 1}</td><td><b>{E(who)}</b><small>{E(fullname(c))}</small></td><td class="n">{inr(v)}<small>{v / tot * 100:.1f}%</small></td></tr>' if tot else f'<tr><td class="n">1</td><td><b>{E(who)}</b><small>{E(fullname(c))}</small></td><td class="n">Unopposed</td></tr>')
+            cancsv.append([N, s["no"], s["name"], Y, i + 1, who, fullname(c), v, f"{v / tot * 100:.2f}" if tot else ""])
+        if q["nota"] is not None: cancsv.append([N, s["no"], s["name"], Y, "", "None of the above (NOTA)", "", q["nota"], ""])
+        hd = '<thead><tr><th class="n">Place</th><th>Candidate and party</th><th class="n">Votes</th></tr></thead>'; cut = 6 if len(tr) > 8 else len(tr)
+        more = f'<details><summary>Show the other {len(tr) - cut} candidates</summary><div class="tw2"><table class="dt">{hd}<tbody>{"".join(tr[cut:])}</tbody></table></div></details>' if tr[cut:] else ""
+        nt = f" Another {inr(q['nota'])} {'voter' if q['nota'] == 1 else 'voters'} chose \"none of the above\" (NOTA)." if q["nota"] else ""
+        return f'<section id="candidates"><h2>Everyone who stood in {Y}</h2><p>{plural(len(tr), "candidate")} stood for this seat in the {Y} general election.{nt}</p><div class="tw2"><table class="dt">{hd}<tbody>{"".join(tr[:cut])}</tbody></table></div>{more}<p class="sm">Percentages are shares of the votes given to candidates, without NOTA.{" This list is from the general election, not the later by-election." if s["ch"].get("mla") else ""}</p></section>'
     tag = lambda s: "Vacant" if s["vac"] else f"{ab(s['code'])} · {s['mla']}"
     for s in segs:
         no, nm = s["no"], s["name"]; h = A["seats"][str(no)]; d = D.get(s["district"]); p = P[s["pc"]]; top = h[0]; opp = top[6] and not top[5]; c = s["ch"]; first = h[-1][0]
@@ -677,6 +693,7 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
 <p>{E(nm)} is assembly seat number {no} of the {len(segs)} in <a href="{AU}">{E(N)}</a>. It is {L[s['res']]}. {wonby} won it in {top[0]} {f"with {inr(top[3])} votes, ahead of {E(nice(top[6][0]))} ({E(ap(Y, top[6][1]))})" if opp else "without a contest, because no other candidate was left in the race"}.{f" The seat had {inr(top[7])} registered voters." if top[7] else ""} It {f"""is in <a href="{d['url']}">{E(d['name'])} district</a> and""" if d else E(A.get("no_district", "")) + " It"} is part of the <a href="{p['url']}">{E(p['name'])}</a> Lok Sabha seat, whose MP is {E(p['mp'])}{"" if p["vacant"] else f" ({E(ab(p['party']))})"}.</p></section>
 <div class="two"><section><h2>Every winner since {first}</h2><p>{plural(len(h), "general election")}.{most}</p><div class="tw2"><table class="dt"><thead><tr><th>Year</th><th>Winner</th><th>Margin over runner-up</th></tr></thead><tbody>{tr}</tbody></table></div><p class="sm">{E(A["bye_note"])} {E(A["start_note"]) if A.get("start_note") else f"The list starts in {first} because that was the first assembly election on today's seat boundaries."} Older names are spelled the way the Election Commission printed them.{f" The Election Commission's report has no detailed result for this seat in {listing(gone)}." if gone else ""}</p></section>
 {f"""<section><h2>{mhead}</h2><div class="mapbox"><svg {vb} role="group" aria-label="Map of {E(nm) if ma else E(d['name']) + ' district'}">{inner}</svg><div class="read" aria-live="polite">{"Tap a neighbouring seat to see its MLA" if ma else "Tap a district to open its page"}</div></div>{f'<p class="sm">{mnote}</p>' if mnote else ""}</section>""" if hasmap else ""}</div>
+{everyone(s)}
 <section><h2>{"Other assembly seats in " + E(d['name']) + " district" if d and len(d["segs"]) > 1 else "Other assembly seats in " + E(p["name"])}</h2><ul class="links">{"".join(link(q, tag(q)) for q in sib)}</ul></section>
 {sources(asrc + eci)}"""
         ld = {"@context": "https://schema.org", "@type": "AdministrativeArea", "name": f"{nm} assembly constituency", "url": SITE + s["url"], "identifier": f"{N} assembly {no}", "containedInPlace": [{"@type": "AdministrativeArea", "name": f"{p['name']} Lok Sabha constituency", "url": SITE + p["url"]}, {"@type": "State", "name": N, "url": SITE + U}]}
@@ -693,7 +710,7 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
         amap = f'<section><h2>Assembly map of {E(N)}</h2><div class="mapbox">{sv_}<div class="read" aria-live="polite">Tap a seat to see its MLA</div><div class="key">{key_}</div></div><p class="sm">Colours show the party of the sitting MLA as of {day(VER)}. Dark lines mark Lok Sabha seats.{E(acgap(S))}</p></section>'
     p_party = f"""<section><h2>Seats by party</h2><div class="tw2"><table class="dt"><thead><tr><th>Party</th><th class="n">Won in {Y}</th><th class="n">Now</th></tr></thead><tbody>{tally}</tbody></table></div><p class="sm">"Now" is as of {day(VER)}. A change of party counts only when it is confirmed by the assembly or by both our sources. Each seat's page has the details.</p></section>"""
     p_seats = f"""<section id="seats"><h2>All {len(segs)} seats and MLAs</h2><label class="fld" style="max-width:420px"><span class="body-6 muted">Find a seat, MLA or district</span><input class="in" id="q" type="search" placeholder="Type a name" autocomplete="off"></label><div class="tw2"><table class="dt"><thead><tr><th class="n hide-s">No.</th><th>Seat and district</th><th>MLA and party</th><th class="n hide-s">{Y} margin</th></tr></thead><tbody>{rows}</tbody></table></div></section>"""
-    p_data = f"""<section><h2>Get the data</h2><p><a href="{FINDU}#s={st["slug"]}">Open {E(N)} in the seat finder</a> to filter by party, margin or district and compare seats.</p><p><a href="{AU}assembly-winners.csv" download>Download every winner since {A['years'][-1]} as a spreadsheet file (CSV)</a>. Please credit the Election Commission of India and SAPTANGA Labs.</p></section>"""
+    p_data = f"""<section><h2>Get the data</h2><p><a href="{FINDU}#s={st["slug"]}">Open {E(N)} in the seat finder</a> to filter by party, margin or district and compare seats.</p><p><a href="{AU}assembly-winners.csv" download>Download every winner since {A['years'][-1]} as a spreadsheet file (CSV)</a>. Please credit the Election Commission of India and SAPTANGA Labs.</p>{f'<p><a href="{AU}candidates-{Y}.csv" download>Download every candidate of {Y} with votes (CSV)</a>: {inr(sum(len(q["c"]) for q in CA["seats"].values()))} people in {len(segs)} seats.</p>' if CA else ""}</section>"""
     p_hist = f'<section><h2>Every assembly election in {E(N)}</h2>{aetable(K)}<p class="sm">{aenote(K)}</p></section>'
     body = f"""<section><p>The {E(A['assembly'])} has {len(segs)} seats. {("Of these, " + listing([f"{'one is' if r[z] == 1 else f'{r[z]} are'} reserved for Scheduled {w}" for z, w in (("SC", "Castes"), ("ST", "Tribes")) if r[z]]) + ".") if r['SC'] or r['ST'] else "None of them is reserved."}{" " + E(A["extra"]) if A.get("extra") else ""} The last general election was in {Y}.{f" {len(vac)} seats are vacant today: " + listing(f'<a href="{s["url"]}">{E(s["name"])}</a>' for s in vac) + "." if len(vac) > 1 else ""}</p></section>
 {amap}
@@ -703,6 +720,9 @@ def build_assembly(st, S, A, P, D, U, AU, K, N, zoom, pn):
     page(AU, f"{N} Assembly Seats: All {len(segs)} MLAs and Past Winners", f"{N} Legislative Assembly: all {len(segs)} seats with the current MLA, party, {Y} margin, district and every winner since {A['years'][-1]}.", f"Assembly · {N}", f"{N} assembly seats", f"All {len(segs)} seats, their MLAs and past winners.", body, [(N, U), ("Assembly", AU)], [il], f"{st['slug']}/cover.jpg", True)
     with open(OUT / st["slug"] / "assembly/assembly-winners.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["state", "seat_no", "seat", "year", "winner", "party", "votes", "margin", "runner_up"]); w.writerows(csvrows)
+    if CA:
+        with open(OUT / st["slug"] / f"assembly/candidates-{Y}.csv", "w", newline="") as f:
+            w = csv.writer(f); w.writerow(["state", "seat_no", "seat", "year", "place", "candidate", "party", "votes", "share_pct"]); w.writerows(cancsv)
     print(N, "assembly:", dict(now)); VER = keep
 
 # ---------------------------------------------------------------- municipal corporations

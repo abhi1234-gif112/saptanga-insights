@@ -1,6 +1,6 @@
 state,seat_no,seat,year,winner,party,votes,margin,runner_up
 Puducherry,1,Mannadipet,2026,A. Namassivayam,Bharatiya Janata Party,15918,6110,T.P.R. Selvame
-Puducherry,1,Mannadipet,2021,A. Namassivayam,Bharatiya Janata Party,14939,2750,A. Krishnan @ A.K. Kumar
+Puducherry,1,Mannadipet,2021,A. Namassivayam,Bharatiya Janata Party,14939,2750,A. Krishnan alias A.K. Kumar
 Puducherry,1,Mannadipet,2016,T.P.R. Selvame,All India N.R. Congress,7679,419,A. Krishnan
 Puducherry,1,Mannadipet,2011,T.P.R. Selvam,All India N.R. Congress,12412,4716,K.P.K. Arul Murugan
 Puducherry,2,Thirubhuvanai,2026,Ak. Sai J Saravanan Kumar,Tamilaga Vettri Kazhagam,9740,701,B. Kobiga
@@ -19,22 +19,22 @@ Puducherry,5,Villianur,2026,B. Ravicoumar,All India N.R. Congress,16970,1970,R. 
 Puducherry,5,Villianur,2021,R. Siva,Dravida Munnetra Kazhagam,19653,6950,S.V. Sugumaran
 Puducherry,5,Villianur,2016,A. Namassivayam,Indian National Congress,18009,8281,Jayakumar
 Puducherry,5,Villianur,2011,A. Namassivayam,Indian National Congress,13105,1541,Nadarajan .K
-Puducherry,6,Ozhukarai,2026,K. Narayanasamy Alias Nithyanandam,All India N.R. Congress,12635,4234,Sasibalan
+Puducherry,6,Ozhukarai,2026,K. Narayanasamy alias Nithyanandam,All India N.R. Congress,12635,4234,Sasibalan
 Puducherry,6,Ozhukarai,2021,M. Sivasankar,Independent,11940,819,N.G. Pannir Selvam
 Puducherry,6,Ozhukarai,2016,Mnr. Balan,Indian National Congress,14703,7107,N.G. Pannirselvam
 Puducherry,6,Ozhukarai,2011,N.G. Pannir Selvam,All India N.R. Congress,9071,1566,A.N. Balane
-Puducherry,7,Kadirgamam,2026,Azhagu @ Azhaganantham,Independent,14633,7004,K.S.P @ S. Ramesh
-Puducherry,7,Kadirgamam,2021,K.S.P @ S. Ramesh,All India N.R. Congress,17775,12246,P. Selvanadane
-Puducherry,7,Kadirgamam,2016,N.S.J. Jayabal @ Ayyanar,All India N.R. Congress,11690,3802,S. Ramesh
+Puducherry,7,Kadirgamam,2026,Azhagu alias Azhaganantham,Independent,14633,7004,K.S.P alias S. Ramesh
+Puducherry,7,Kadirgamam,2021,K.S.P alias S. Ramesh,All India N.R. Congress,17775,12246,P. Selvanadane
+Puducherry,7,Kadirgamam,2016,N.S.J. Jayabal alias Ayyanar,All India N.R. Congress,11690,3802,S. Ramesh
 Puducherry,7,Kadirgamam,2011,N. Rangasamy,All India N.R. Congress,16323,9757,V. Pethaperumal
-Puducherry,8,Indira Nagar,2026,P.V. Aroumougame @ Akd,All India N.R. Congress,12640,584,S. Mourougane
-Puducherry,8,Indira Nagar,2021,V. Aroumougame @ Akd,All India N.R. Congress,21841,18531,M. Kannan
+Puducherry,8,Indira Nagar,2026,P.V. Aroumougame alias Akd,All India N.R. Congress,12640,584,S. Mourougane
+Puducherry,8,Indira Nagar,2021,V. Aroumougame alias Akd,All India N.R. Congress,21841,18531,M. Kannan
 Puducherry,8,Indira Nagar,2016,N. Rangasamy,All India N.R. Congress,15463,3404,V. Aroumougam A.K.D.
 Puducherry,8,Indira Nagar,2011,N. Rangasamy,All India N.R. Congress,20685,16677,V. Aroumougam
 Puducherry,9,Thattanchavady,2026,Ashok Anand,All India N.R. Congress (by-election),,,
 Puducherry,9,Thattanchavady,2026,N. Rangasamy,All India N.R. Congress,10024,4441,E. Vinayagam
-Puducherry,9,Thattanchavady,2021,N. Rangasamy,All India N.R. Congress,12978,5456,K. Sethu @ Sethu Selvam
-Puducherry,9,Thattanchavady,2016,Ashok Anand,All India N.R. Congress,12754,7458,K. Sethu @ Sethuselvam
+Puducherry,9,Thattanchavady,2021,N. Rangasamy,All India N.R. Congress,12978,5456,K. Sethu alias Sethu Selvam
+Puducherry,9,Thattanchavady,2016,Ashok Anand,All India N.R. Congress,12754,7458,K. Sethu alias Sethuselvam
 Puducherry,9,Thattanchavady,2011,Ashok Anand,All India N.R. Congress,14597,10506,N. Arjunan
 Puducherry,10,Kamaraj Nagar,2026,Jose Charles Martin,Latchiya Jananayaka Katchi,16592,10205,P.K. Devadoss
 Puducherry,10,Kamaraj Nagar,2021,A. Johnkumar,Bharatiya Janata Party,16687,7229,M.O.H.F. Shajahan
@@ -44,8 +44,8 @@ Puducherry,11,Lawspet,2026,V.P. Sivakolundhu,All India N.R. Congress,10578,1417,
 Puducherry,11,Lawspet,2021,M. Vaithianathan,Indian National Congress,14592,5701,V. Saminathan
 Puducherry,11,Lawspet,2016,V.P. Sivakolundhu,Indian National Congress,12144,6449,M. Vaithianathan
 Puducherry,11,Lawspet,2011,M. Vaithianathan,All India N.R. Congress,10189,5432,V.P. Sivakolunthu
-Puducherry,12,Kalapet,2026,Senthil @ Ramesh,Dravida Munnetra Kazhagam,12069,447,P.M.L. Kalyanasundaram
-Puducherry,12,Kalapet,2021,P.M.L. Kalyanasundaram,Bharatiya Janata Party,13277,3508,A. Senthil @ Ramesh
+Puducherry,12,Kalapet,2026,Senthil alias Ramesh,Dravida Munnetra Kazhagam,12069,447,P.M.L. Kalyanasundaram
+Puducherry,12,Kalapet,2021,P.M.L. Kalyanasundaram,Bharatiya Janata Party,13277,3508,A. Senthil alias Ramesh
 Puducherry,12,Kalapet,2016,M.O.H.F. Shahjahan,Indian National Congress,9839,634,P.M.L. Kalyanasundaram
 Puducherry,12,Kalapet,2011,P.M.L. Kalyana Sundaram,All India N.R. Congress,14132,6366,M.O.H.F Shahjahan
 Puducherry,13,Muthialpet,2026,Vaiyapuri Manikandan,All India N.R. Congress,8382,952,Eeram G. Rajendran
@@ -60,10 +60,10 @@ Puducherry,15,Oupalam,2026,A Anbalagan,All India Anna Dravida Munnetra Kazhagam,
 Puducherry,15,Oupalam,2021,Annibal Kennedy,Dravida Munnetra Kazhagam,13433,4780,A. Anbalagan
 Puducherry,15,Oupalam,2016,A. Anbalagan,All India Anna Dravida Munnetra Kazhagam,9411,908,Annibal Kennedy
 Puducherry,15,Oupalam,2011,A. Anbalagan,All India Anna Dravida Munnetra Kazhagam,9536,3204,N. Anand
-Puducherry,16,Orleampeth,2026,G. Nehru Alias Couppoussamy,Neyam Makkal Kazhagam,9960,1201,S. Gopal
-Puducherry,16,Orleampeth,2021,G. Nehru @ Kuppusamy,Independent,9580,2093,S. Gopal
-Puducherry,16,Orleampeth,2016,R. Siva,Dravida Munnetra Kazhagam,11110,2980,G. Nehru @ Kuppusamy
-Puducherry,16,Orleampeth,2011,G. Nehru @ Kuppusamy,All India N.R. Congress,10986,2618,R. Siva
+Puducherry,16,Orleampeth,2026,G. Nehru alias Couppoussamy,Neyam Makkal Kazhagam,9960,1201,S. Gopal
+Puducherry,16,Orleampeth,2021,G. Nehru alias Kuppusamy,Independent,9580,2093,S. Gopal
+Puducherry,16,Orleampeth,2016,R. Siva,Dravida Munnetra Kazhagam,11110,2980,G. Nehru alias Kuppusamy
+Puducherry,16,Orleampeth,2011,G. Nehru alias Kuppusamy,All India N.R. Congress,10986,2618,R. Siva
 Puducherry,17,Nellithope,2026,V. Cartigueyane,Dravida Munnetra Kazhagam,8226,850,Omsakthisekar
 Puducherry,17,Nellithope,2021,Richards Johnkumar,Bharatiya Janata Party,11757,496,V. Cartigueyane
 Puducherry,17,Nellithope,2016,A. Johnkumar,Indian National Congress,18506,12141,Omsakthi Sekar
@@ -72,12 +72,12 @@ Puducherry,18,Mudaliarpet,2026,A. Johnkumar,Bharatiya Janata Party,12945,2371,L.
 Puducherry,18,Mudaliarpet,2021,L. Sambath,Dravida Munnetra Kazhagam,15151,4179,A. Baskar
 Puducherry,18,Mudaliarpet,2016,A. Baskar,All India Anna Dravida Munnetra Kazhagam,14321,5387,V. Balan
 Puducherry,18,Mudaliarpet,2011,A. Baskar,All India Anna Dravida Munnetra Kazhagam,17016,9727,Dr. M.A.S. Subramanian
-Puducherry,19,Ariankuppam,2026,C. Aiyappan @ Mouttayappan,All India N.R. Congress,14210,603,Vizayalakshmy Djeamourthy
-Puducherry,19,Ariankuppam,2021,R. Baskar @ Datchanamourtty,All India N.R. Congress,17858,6418,T. Djeamourthy
+Puducherry,19,Ariankuppam,2026,C. Aiyappan alias Mouttayappan,All India N.R. Congress,14210,603,Vizayalakshmy Djeamourthy
+Puducherry,19,Ariankuppam,2021,R. Baskar alias Datchanamourtty,All India N.R. Congress,17858,6418,T. Djeamourthy
 Puducherry,19,Ariankuppam,2016,T. Djeamourthy,Indian National Congress,14029,6571,Dr. M.A.S. Subramanian
-Puducherry,19,Ariankuppam,2011,V. Sabapathy @ Kothandaraman,All India N.R. Congress,13381,2631,T. Djeamourthy
-Puducherry,20,Manavely,2026,B. Ramu,Tamilaga Vettri Kazhagam,13822,3093,Embalam Selvam @ Selvam. R
-Puducherry,20,Manavely,2021,Embalam Selvam @ R. Selvam,Bharatiya Janata Party,17225,8132,R. K. R. Anantharaman
+Puducherry,19,Ariankuppam,2011,V. Sabapathy alias Kothandaraman,All India N.R. Congress,13381,2631,T. Djeamourthy
+Puducherry,20,Manavely,2026,B. Ramu,Tamilaga Vettri Kazhagam,13822,3093,Embalam Selvam alias Selvam. R
+Puducherry,20,Manavely,2021,Embalam Selvam alias R. Selvam,Bharatiya Janata Party,17225,8132,R. K. R. Anantharaman
 Puducherry,20,Manavely,2016,R.K.R. Anantharaman,Indian National Congress,9326,2715,G. Suresh
 Puducherry,20,Manavely,2011,P. Purushothaman,All India Anna Dravida Munnetra Kazhagam,13979,4333,R.K.R. Anantharaman
 Puducherry,21,Embalam,2026,E. Mohandoss,All India N.R. Congress,16017,4061,M. Candassamy
@@ -98,7 +98,7 @@ Puducherry,24,Nedungadu,2016,Chandirapriyanga,All India N.R. Congress,8789,1094,
 Puducherry,24,Nedungadu,2011,M. Chandhrakasu,All India N.R. Congress,12474,7490,A. Marimuthu
 Puducherry,25,Thirunallar,2026,G.N.S. Rajasekaran,Bharatiya Janata Party,16829,9526,R. Kamalakannan
 Puducherry,25,Thirunallar,2021,Pr. Siva,Independent,9796,1380,S. Rajasekaran
-Puducherry,25,Thirunallar,2016,R. Kamalakkannan,Indian National Congress,13138,2875,P. R. Siva @ Sivasakthi
+Puducherry,25,Thirunallar,2016,R. Kamalakkannan,Indian National Congress,13138,2875,P. R. Siva alias Sivasakthi
 Puducherry,25,Thirunallar,2011,P.R. Siva,All India N.R. Congress,11702,840,R. Kamalakannan
 Puducherry,26,Karaikal North,2026,P.R.N. Thirumurugan,All India N.R. Congress,12731,2653,A.M. Ranjith
 Puducherry,26,Karaikal North,2021,P.R.N. Thirumurugan,All India N.R. Congress,12704,135,A.V. Subramanian

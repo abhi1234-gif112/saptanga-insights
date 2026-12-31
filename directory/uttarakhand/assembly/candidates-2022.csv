@@ -1,0 +1,703 @@
+state,seat_no,seat,year,place,candidate,party,votes,share_pct
+Uttarakhand,1,Purola,2022,1,Durgeshwar Lal,Bharatiya Janata Party,27856,54.30
+Uttarakhand,1,Purola,2022,2,Malchand,Indian National Congress,21560,42.03
+Uttarakhand,1,Purola,2022,3,Prakash,Aam Aadmi Party,538,1.05
+Uttarakhand,1,Purola,2022,4,Ram Prasad,Rashtriya Lokneeti Party,495,0.96
+Uttarakhand,1,Purola,2022,5,Chain Singh,Samajwadi Party,464,0.90
+Uttarakhand,1,Purola,2022,6,Ujali Devi,Bahujan Samaj Party,389,0.76
+Uttarakhand,1,Purola,2022,,None of the above (NOTA),,330,
+Uttarakhand,2,Yamunotri,2022,1,Sanjay Dobhal,Independent,22952,44.49
+Uttarakhand,2,Yamunotri,2022,2,Deepak Bijalwan,Indian National Congress,16313,31.62
+Uttarakhand,2,Yamunotri,2022,3,Kedar Singh Rawat,Bharatiya Janata Party,10620,20.59
+Uttarakhand,2,Yamunotri,2022,4,Manoj Kohli Shyam,Aam Aadmi Party,583,1.13
+Uttarakhand,2,Yamunotri,2022,5,Jagaveer Singh,Bahujan Samaj Party,343,0.66
+Uttarakhand,2,Yamunotri,2022,6,Vishal Singh,Rashtriya Uttarakhand Party,295,0.57
+Uttarakhand,2,Yamunotri,2022,7,Ramesh Chand Ramola,Uttarakhand Kranti Dal,264,0.51
+Uttarakhand,2,Yamunotri,2022,8,Vipin,Satya Bahumat Party,218,0.42
+Uttarakhand,2,Yamunotri,2022,,None of the above (NOTA),,565,
+Uttarakhand,3,Gangotri,2022,1,Suresh Singh Chauhan,Bharatiya Janata Party,29619,49.86
+Uttarakhand,3,Gangotri,2022,2,Vijaypal Singh Sajwan,Indian National Congress,21590,36.34
+Uttarakhand,3,Gangotri,2022,3,"Ajay Kothyal (Colonel Retd) Kc,Sc,Vsm",Aam Aadmi Party,6161,10.37
+Uttarakhand,3,Gangotri,2022,4,Navneet Uniyal,Independent,476,0.80
+Uttarakhand,3,Gangotri,2022,5,Budhi Lal,Bahujan Samaj Party,394,0.66
+Uttarakhand,3,Gangotri,2022,6,Mahavir Prasad,Communist Party of India,372,0.63
+Uttarakhand,3,Gangotri,2022,7,Jasveer Singh,Uttarakhand Kranti Dal,351,0.59
+Uttarakhand,3,Gangotri,2022,8,Babu Lal Ghoghiyal,Jai Maha Bharath Party,271,0.46
+Uttarakhand,3,Gangotri,2022,9,Vijay Bahuguna,Samajwadi Party,174,0.29
+Uttarakhand,3,Gangotri,2022,,None of the above (NOTA),,241,
+Uttarakhand,4,Badrinath,2022,1,Rajendra Singh Bhandari,Indian National Congress,32661,48.49
+Uttarakhand,4,Badrinath,2022,2,Mahendra Bhatt,Bharatiya Janata Party,30595,45.42
+Uttarakhand,4,Badrinath,2022,3,Bhagwati Prasad Mandoli,Aam Aadmi Party,871,1.29
+Uttarakhand,4,Badrinath,2022,4,Vinod Joshi,Communist Party of India,798,1.18
+Uttarakhand,4,Badrinath,2022,5,Mukesh Lal Koshwal,Bahujan Samaj Party,552,0.82
+Uttarakhand,4,Badrinath,2022,6,Shailendra Prakash Singh,Independent,481,0.71
+Uttarakhand,4,Badrinath,2022,7,Pushkar Lal Baichhwal,Peoples Party of India (Democratic),397,0.59
+Uttarakhand,4,Badrinath,2022,8,Beeru Sajwan,Uttarakhand Kranti Dal,343,0.51
+Uttarakhand,4,Badrinath,2022,9,Dheerendra Pal Singh,Independent,280,0.42
+Uttarakhand,4,Badrinath,2022,10,Mukund Singh,Independent,210,0.31
+Uttarakhand,4,Badrinath,2022,11,Sunil Che,Independent,170,0.25
+Uttarakhand,4,Badrinath,2022,,None of the above (NOTA),,853,
+Uttarakhand,5,Tharali,2022,1,Bhupal Ram Tamta,Bharatiya Janata Party,32852,52.20
+Uttarakhand,5,Tharali,2022,2,Dr. Jeet Ram,Indian National Congress,24550,39.01
+Uttarakhand,5,Tharali,2022,3,Guddu Lal,Aam Aadmi Party,1866,2.97
+Uttarakhand,5,Tharali,2022,4,Naini Ram,Uttarakhand Janekta Party,970,1.54
+Uttarakhand,5,Tharali,2022,5,Kunwar Ram,Communist Party of India (Marxist),834,1.33
+Uttarakhand,5,Tharali,2022,6,Laxman Ram,Bahujan Samaj Party,725,1.15
+Uttarakhand,5,Tharali,2022,7,Ganesh Kumar,Independent,527,0.84
+Uttarakhand,5,Tharali,2022,8,Kasbi Lal Shah,Uttarakhand Kranti Dal,388,0.62
+Uttarakhand,5,Tharali,2022,9,Kishore Kumar,Samajwadi Party,217,0.34
+Uttarakhand,5,Tharali,2022,,None of the above (NOTA),,663,
+Uttarakhand,6,Karnprayag,2022,1,Anil Nautiyal,Bharatiya Janata Party,28911,49.80
+Uttarakhand,6,Karnprayag,2022,2,Mukesh Negi,Indian National Congress,22196,38.23
+Uttarakhand,6,Karnprayag,2022,3,Teeka Prasad Maikhuri,Independent,2961,5.10
+Uttarakhand,6,Karnprayag,2022,4,Balwant Singh Negi,Independent,1063,1.83
+Uttarakhand,6,Karnprayag,2022,5,Madan Mohan Singh Bhandari,Independent,897,1.55
+Uttarakhand,6,Karnprayag,2022,6,Indresh Maikhuri,Communist Party of India (Marxist-Leninist) Liberation,590,1.02
+Uttarakhand,6,Karnprayag,2022,7,Dayal Singh Bisht,Aam Aadmi Party,486,0.84
+Uttarakhand,6,Karnprayag,2022,8,Umesh Khanduri,Uttarakhand Kranti Dal,464,0.80
+Uttarakhand,6,Karnprayag,2022,9,Ranjna Rawat,Nyaydharmsabha,240,0.41
+Uttarakhand,6,Karnprayag,2022,10,Sureshi Devi,Peoples Party of India (Democratic),173,0.30
+Uttarakhand,6,Karnprayag,2022,11,Dr Mukesh Pant,Uttarakhand Janekta Party,71,0.12
+Uttarakhand,6,Karnprayag,2022,,None of the above (NOTA),,936,
+Uttarakhand,7,Kedarnath,2022,1,Shaila Rani Rawat,Bharatiya Janata Party,21886,36.49
+Uttarakhand,7,Kedarnath,2022,2,Kuldeep Singh Rawat,Independent,13423,22.38
+Uttarakhand,7,Kedarnath,2022,3,Manoj Rawat,Indian National Congress,12557,20.94
+Uttarakhand,7,Kedarnath,2022,4,Sumant,Aam Aadmi Party,4647,7.75
+Uttarakhand,7,Kedarnath,2022,5,Devesh Nautiyal,Independent,3068,5.12
+Uttarakhand,7,Kedarnath,2022,6,Kuldeep Singh,Independent,795,1.33
+Uttarakhand,7,Kedarnath,2022,7,Gajpal Singh Rawat,Uttarakhand Kranti Dal,746,1.24
+Uttarakhand,7,Kedarnath,2022,8,Rekha Devi,Independent,697,1.16
+Uttarakhand,7,Kedarnath,2022,9,Rajaram,Communist Party of India (Marxist),689,1.15
+Uttarakhand,7,Kedarnath,2022,10,Shyam Lal Chandrawal,Bahujan Samaj Party,584,0.97
+Uttarakhand,7,Kedarnath,2022,11,Suraj Singh,Independent,360,0.60
+Uttarakhand,7,Kedarnath,2022,12,Manoj Kumar Tinsola,Peoples Party of India (Democratic),280,0.47
+Uttarakhand,7,Kedarnath,2022,13,Badrish,Samajwadi Party,240,0.40
+Uttarakhand,7,Kedarnath,2022,,None of the above (NOTA),,751,
+Uttarakhand,8,Rudraprayag,2022,1,Bharat Singh Chaudhary,Bharatiya Janata Party,29660,47.44
+Uttarakhand,8,Rudraprayag,2022,2,Pradeep Prasad Thapliyal,Indian National Congress,19858,31.76
+Uttarakhand,8,Rudraprayag,2022,3,Matbar Singh Kandari,Independent,4838,7.74
+Uttarakhand,8,Rudraprayag,2022,4,Mohit Dimri,Uttarakhand Kranti Dal,4623,7.39
+Uttarakhand,8,Rudraprayag,2022,5,Sudhir Negi,Independent,1219,1.95
+Uttarakhand,8,Rudraprayag,2022,6,Sudhir Rauthan,Communist Party of India,694,1.11
+Uttarakhand,8,Rudraprayag,2022,7,Pyar Singh Negi,Aam Aadmi Party,413,0.66
+Uttarakhand,8,Rudraprayag,2022,8,Mahabir Singh Jagwan,Independent,412,0.66
+Uttarakhand,8,Rudraprayag,2022,9,Birendra Pratap Singh,Bahujan Mukti Party,323,0.52
+Uttarakhand,8,Rudraprayag,2022,10,Laxman Singh,Nyaydharmsabha,193,0.31
+Uttarakhand,8,Rudraprayag,2022,11,Mohit,Samajwadi Party,181,0.29
+Uttarakhand,8,Rudraprayag,2022,12,Bhagwati Prasad,Independent,112,0.18
+Uttarakhand,8,Rudraprayag,2022,,None of the above (NOTA),,871,
+Uttarakhand,9,Ghanshali,2022,1,Shakti Lal Shah,Bharatiya Janata Party,20949,42.73
+Uttarakhand,9,Ghanshali,2022,2,Dhani Lal Shah,Indian National Congress,10664,21.75
+Uttarakhand,9,Ghanshali,2022,3,Bheem Lal Arya,Independent,9204,18.77
+Uttarakhand,9,Ghanshali,2022,4,Darshan Lal Das,Independent,4739,9.67
+Uttarakhand,9,Ghanshali,2022,5,Kamal Das,Uttarakhand Kranti Dal,1653,3.37
+Uttarakhand,9,Ghanshali,2022,6,Shoorveer Lal,Independent,1363,2.78
+Uttarakhand,9,Ghanshali,2022,7,Vijay Prakash,Aam Aadmi Party,454,0.93
+Uttarakhand,9,Ghanshali,2022,,None of the above (NOTA),,742,
+Uttarakhand,10,Deoprayag,2022,1,Vinod Kandari,Bharatiya Janata Party,17330,36.48
+Uttarakhand,10,Deoprayag,2022,2,Diwakar Bhatt,Uttarakhand Kranti Dal,14742,31.03
+Uttarakhand,10,Deoprayag,2022,3,Mantri Prasad Naithani,Indian National Congress,13585,28.60
+Uttarakhand,10,Deoprayag,2022,4,Uttam Singh,Aam Aadmi Party,1092,2.30
+Uttarakhand,10,Deoprayag,2022,5,Bijendra Lal,Bahujan Mukti Party,759,1.60
+Uttarakhand,10,Deoprayag,2022,,None of the above (NOTA),,487,
+Uttarakhand,11,Narendranagar,2022,1,Subodh Uniyal,Bharatiya Janata Party,27430,48.33
+Uttarakhand,11,Narendranagar,2022,2,Om Gopal,Indian National Congress,25632,45.16
+Uttarakhand,11,Narendranagar,2022,3,Sardar Singh Pundir,Uttarakhand Kranti Dal,2187,3.85
+Uttarakhand,11,Narendranagar,2022,4,Pushpa Rawat,Aam Aadmi Party,698,1.23
+Uttarakhand,11,Narendranagar,2022,5,Jagdish Kuliyal,Communist Party of India,461,0.81
+Uttarakhand,11,Narendranagar,2022,6,Ranbeer Singh Aswal,Uttarakhand Janata Party,350,0.62
+Uttarakhand,11,Narendranagar,2022,,None of the above (NOTA),,589,
+Uttarakhand,12,Pratapnagar,2022,1,Vikram Singh Negi,Indian National Congress,19131,45.41
+Uttarakhand,12,Pratapnagar,2022,2,Vijay Singh Panwar,Bharatiya Janata Party,16790,39.85
+Uttarakhand,12,Pratapnagar,2022,3,Pankaj Vyas,Independent,4842,11.49
+Uttarakhand,12,Pratapnagar,2022,4,Sagar Singh Bhandari,Aam Aadmi Party,895,2.12
+Uttarakhand,12,Pratapnagar,2022,5,Jaipal Singh Rana,Independent,262,0.62
+Uttarakhand,12,Pratapnagar,2022,6,Narayan Singh,Independent,212,0.50
+Uttarakhand,12,Pratapnagar,2022,,None of the above (NOTA),,691,
+Uttarakhand,13,Tehri,2022,1,Kishore Upadhyay,Bharatiya Janata Party,19802,42.69
+Uttarakhand,13,Tehri,2022,2,Dinesh Dhanai,Uttarakhand Janekta Party,18851,40.64
+Uttarakhand,13,Tehri,2022,3,Dhan Singh Negi,Indian National Congress,6385,13.76
+Uttarakhand,13,Tehri,2022,4,Trilok Singh Negi,Aam Aadmi Party,742,1.60
+Uttarakhand,13,Tehri,2022,5,Urmila,Uttarakhand Kranti Dal,252,0.54
+Uttarakhand,13,Tehri,2022,6,Vijay Semwal,Independent,193,0.42
+Uttarakhand,13,Tehri,2022,7,Prem Dutt,Right to Recall Party,161,0.35
+Uttarakhand,13,Tehri,2022,,None of the above (NOTA),,415,
+Uttarakhand,14,Dhanolti,2022,1,Pritam Singh Panwar,Bharatiya Janata Party,22827,40.68
+Uttarakhand,14,Dhanolti,2022,2,Jot Singh Bisht,Indian National Congress,18143,32.33
+Uttarakhand,14,Dhanolti,2022,3,Mahaveer Singh Rangarh,Independent,12644,22.53
+Uttarakhand,14,Dhanolti,2022,4,Amendra Bisht,Aam Aadmi Party,1735,3.09
+Uttarakhand,14,Dhanolti,2022,5,Gaurav Tiwari,Independent,391,0.70
+Uttarakhand,14,Dhanolti,2022,6,Jay Narayan,Uttarakhand Janekta Party,210,0.37
+Uttarakhand,14,Dhanolti,2022,7,Usha Panwar,Uttarakhand Kranti Dal,163,0.29
+Uttarakhand,14,Dhanolti,2022,,None of the above (NOTA),,641,
+Uttarakhand,15,Chakrata,2022,1,Pritam Singh,Indian National Congress,36853,51.62
+Uttarakhand,15,Chakrata,2022,2,Ram Sharan Nautiyal,Bharatiya Janata Party,27417,38.40
+Uttarakhand,15,Chakrata,2022,3,Kamlesh Bhatt,Independent,3624,5.08
+Uttarakhand,15,Chakrata,2022,4,Gajendra Dutt,Independent,963,1.35
+Uttarakhand,15,Chakrata,2022,5,Daulat Kunvar,Independent,946,1.33
+Uttarakhand,15,Chakrata,2022,6,Darshan Dobhal,Aam Aadmi Party,485,0.68
+Uttarakhand,15,Chakrata,2022,7,Bheem Dutt,Bahujan Samaj Party,388,0.54
+Uttarakhand,15,Chakrata,2022,8,Kuldeep Singh Chauhan,Independent,364,0.51
+Uttarakhand,15,Chakrata,2022,9,Manbir Singh Chauhan,Independent,219,0.31
+Uttarakhand,15,Chakrata,2022,10,Ramanand Singh,Uttarakhand Kranti Dal,135,0.19
+Uttarakhand,15,Chakrata,2022,,None of the above (NOTA),,1380,
+Uttarakhand,16,Vikasnagar,2022,1,Munna Singh Chauhan,Bharatiya Janata Party,40819,50.27
+Uttarakhand,16,Vikasnagar,2022,2,Nav Prabhat,Indian National Congress,35626,43.88
+Uttarakhand,16,Vikasnagar,2022,3,Praveen Bansal,Aam Aadmi Party,1883,2.32
+Uttarakhand,16,Vikasnagar,2022,4,Gurumel Singh Rathod,Independent,1336,1.65
+Uttarakhand,16,Vikasnagar,2022,5,Deshraj,Bahujan Samaj Party,468,0.58
+Uttarakhand,16,Vikasnagar,2022,6,Sandeep Duby,Independent,376,0.46
+Uttarakhand,16,Vikasnagar,2022,7,Swaraj Singh,Independent,297,0.37
+Uttarakhand,16,Vikasnagar,2022,8,Priti Thapliyal,Uttarakhand Kranti Dal,148,0.18
+Uttarakhand,16,Vikasnagar,2022,9,Bhupendra Kumar Tomar,Independent,135,0.17
+Uttarakhand,16,Vikasnagar,2022,10,Raghuveer Singh Mehta,Samajwadi Party,104,0.13
+Uttarakhand,16,Vikasnagar,2022,,None of the above (NOTA),,388,
+Uttarakhand,17,Sahaspur,2022,1,Sahdev Singh Pundir,Bharatiya Janata Party,64008,51.31
+Uttarakhand,17,Sahaspur,2022,2,Aryendra Sharma,Indian National Congress,55653,44.61
+Uttarakhand,17,Sahaspur,2022,3,Bharat Singh,Aam Aadmi Party,2235,1.79
+Uttarakhand,17,Sahaspur,2022,4,Kamrudeen,Communist Party of India (Marxist),638,0.51
+Uttarakhand,17,Sahaspur,2022,5,Amit Yadav,Samajwadi Party,503,0.40
+Uttarakhand,17,Sahaspur,2022,6,Yograj Singh,Bahujan Samaj Party,435,0.35
+Uttarakhand,17,Sahaspur,2022,7,Ganesh Prasad Kala,Uttarakhand Kranti Dal,345,0.28
+Uttarakhand,17,Sahaspur,2022,8,Ram Bachan Ram,Jai Maha Bharath Party,276,0.22
+Uttarakhand,17,Sahaspur,2022,9,Dr. Deveshwar K Bhatt,Independent,255,0.20
+Uttarakhand,17,Sahaspur,2022,10,Kalpana Bisht,Independent,212,0.17
+Uttarakhand,17,Sahaspur,2022,11,(Lt Col) Girish Chandra Khankriyal (Retired),Sainik Samaj Party,191,0.15
+Uttarakhand,17,Sahaspur,2022,,None of the above (NOTA),,1099,
+Uttarakhand,18,Dharampur,2022,1,Vinod Chamoli,Bharatiya Janata Party,58538,49.47
+Uttarakhand,18,Dharampur,2022,2,Dinesh Agarwal,Indian National Congress,48448,40.95
+Uttarakhand,18,Dharampur,2022,3,Beer Singh Panwar,Independent,5206,4.40
+Uttarakhand,18,Dharampur,2022,4,Yogendra Chauhan,Aam Aadmi Party,3162,2.67
+Uttarakhand,18,Dharampur,2022,5,Lalit Thapa,Bahujan Samaj Party,706,0.60
+Uttarakhand,18,Dharampur,2022,6,Kiran Rawat Kashyap,Uttarakhand Kranti Dal,452,0.38
+Uttarakhand,18,Dharampur,2022,7,Javed Khan,Independent,451,0.38
+Uttarakhand,18,Dharampur,2022,8,Naresh Chandra Bounthiyal,Independent,404,0.34
+Uttarakhand,18,Dharampur,2022,9,Sardar Harkishan Singh Bawa,Independent,167,0.14
+Uttarakhand,18,Dharampur,2022,10,Mohd Naseer,Samajwadi Party,133,0.11
+Uttarakhand,18,Dharampur,2022,11,Gulbahar,Independent,107,0.09
+Uttarakhand,18,Dharampur,2022,12,Sundarlal Thapliyal,Uttarakhand Raksha Morcha,99,0.08
+Uttarakhand,18,Dharampur,2022,13,Deepak,Peoples Party of India (Democratic),85,0.07
+Uttarakhand,18,Dharampur,2022,14,Mohar Singh Kataria,Rashtriya Adarsh Party,78,0.07
+Uttarakhand,18,Dharampur,2022,15,Rajendra Prasad Gairola,Independent,76,0.06
+Uttarakhand,18,Dharampur,2022,16,Balbir Kumar Talwar,Bharatiya Jan Jagriti Party,65,0.05
+Uttarakhand,18,Dharampur,2022,17,Sardar Khan Pappu,Rashtriya Lok Dal,50,0.04
+Uttarakhand,18,Dharampur,2022,18,Rajendra Singh Negi,Sainik Samaj Party,49,0.04
+Uttarakhand,18,Dharampur,2022,19,Advocate Brij Bhushan Karanwal,Rashtriya Samaj Dal (R),45,0.04
+Uttarakhand,18,Dharampur,2022,,None of the above (NOTA),,528,
+Uttarakhand,19,Raipur,2022,1,Umesh Sharma Kau,Bharatiya Janata Party,65756,60.68
+Uttarakhand,19,Raipur,2022,2,Hira Singh Bisht,Indian National Congress,35704,32.95
+Uttarakhand,19,Raipur,2022,3,Navin Pirshali,Aam Aadmi Party,3992,3.68
+Uttarakhand,19,Raipur,2022,4,Anil Dobhal,Uttarakhand Kranti Dal,994,0.92
+Uttarakhand,19,Raipur,2022,5,Sarmista Praliyan,Bahujan Samaj Party,893,0.82
+Uttarakhand,19,Raipur,2022,6,Ram Pal Singh,Peoples Party of India (Democratic),162,0.15
+Uttarakhand,19,Raipur,2022,7,Narendra Singh Varma,Samajwadi Party,141,0.13
+Uttarakhand,19,Raipur,2022,8,Priti Dimri,Nyaydharmsabha,129,0.12
+Uttarakhand,19,Raipur,2022,9,Shahid Raza,Independent,117,0.11
+Uttarakhand,19,Raipur,2022,10,Mohd. Ehasan,Independent,115,0.11
+Uttarakhand,19,Raipur,2022,11,Ganga Prasad,Aazad Samaj Party (Kanshi Ram),109,0.10
+Uttarakhand,19,Raipur,2022,12,Suman Karanwal,Rashtriya Samaj Dal (R),71,0.07
+Uttarakhand,19,Raipur,2022,13,Jitendra Srivastava,Rashtravadi Vikas Party,65,0.06
+Uttarakhand,19,Raipur,2022,14,Sundar Singh Rawat (Aazad),Rashtrawadi Janlok Party (Satya),61,0.06
+Uttarakhand,19,Raipur,2022,15,Rakesh Barthwal,Right to Recall Party,51,0.05
+Uttarakhand,19,Raipur,2022,,None of the above (NOTA),,956,
+Uttarakhand,20,Rajpur Road,2022,1,Khajan Dass,Bharatiya Janata Party,37027,54.10
+Uttarakhand,20,Rajpur Road,2022,2,Rajkumar,Indian National Congress,25864,37.79
+Uttarakhand,20,Rajpur Road,2022,3,Dimpal,Aam Aadmi Party,4127,6.03
+Uttarakhand,20,Rajpur Road,2022,4,Dhansingh,Bahujan Samaj Party,404,0.59
+Uttarakhand,20,Rajpur Road,2022,5,Amar Singh Swedia,Independent,396,0.58
+Uttarakhand,20,Rajpur Road,2022,6,Ramu Rajoria,Aazad Samaj Party (Kanshi Ram),213,0.31
+Uttarakhand,20,Rajpur Road,2022,7,Kamlesh Mathur,Samajwadi Party,178,0.26
+Uttarakhand,20,Rajpur Road,2022,8,Vijay Kumar,Rashtriya Uttarakhand Party,122,0.18
+Uttarakhand,20,Rajpur Road,2022,9,Billu,Uttarakhand Kranti Dal,108,0.16
+Uttarakhand,20,Rajpur Road,2022,,None of the above (NOTA),,617,
+Uttarakhand,21,Dehradun Cantt,2022,1,Savita Kapoor,Bharatiya Janata Party,45492,59.64
+Uttarakhand,21,Dehradun Cantt,2022,2,Suryakant Dhasmana,Indian National Congress,24554,32.19
+Uttarakhand,21,Dehradun Cantt,2022,3,Ravinder Singh Anand,Aam Aadmi Party,3265,4.28
+Uttarakhand,21,Dehradun Cantt,2022,4,Dinesh Rawat,Independent,1056,1.38
+Uttarakhand,21,Dehradun Cantt,2022,5,Anirudh Kala,Uttarakhand Kranti Dal,813,1.07
+Uttarakhand,21,Dehradun Cantt,2022,6,Jaspal Singh,Bahujan Samaj Party,426,0.56
+Uttarakhand,21,Dehradun Cantt,2022,7,Mohd. Salim,Peace Party,181,0.24
+Uttarakhand,21,Dehradun Cantt,2022,8,Dr. R K Pathak,Samajwadi Party,134,0.18
+Uttarakhand,21,Dehradun Cantt,2022,9,Nanda Kishor Semwal,Independent,109,0.14
+Uttarakhand,21,Dehradun Cantt,2022,10,Sachin Chhetri,Independent,99,0.13
+Uttarakhand,21,Dehradun Cantt,2022,11,Geeta Chandola,Independent,76,0.10
+Uttarakhand,21,Dehradun Cantt,2022,12,Vinod Aswal,Rashtriya Uttarakhand Party,73,0.10
+Uttarakhand,21,Dehradun Cantt,2022,,None of the above (NOTA),,614,
+Uttarakhand,22,Mussoorie,2022,1,Ganesh Joshi,Bharatiya Janata Party,44847,57.00
+Uttarakhand,22,Mussoorie,2022,2,Godavari Thapli,Indian National Congress,29522,37.52
+Uttarakhand,22,Mussoorie,2022,3,Prem Kishan,Aam Aadmi Party,2759,3.51
+Uttarakhand,22,Mussoorie,2022,4,Manish Gauniyal,Independent,688,0.87
+Uttarakhand,22,Mussoorie,2022,5,Ashok Panwar,Bahujan Samaj Party,466,0.59
+Uttarakhand,22,Mussoorie,2022,6,Sanjay Mall,Samajwadi Party,206,0.26
+Uttarakhand,22,Mussoorie,2022,7,Sakuntla Rawat,Uttarakhand Kranti Dal,197,0.25
+Uttarakhand,22,Mussoorie,2022,,None of the above (NOTA),,701,
+Uttarakhand,23,Doiwala,2022,1,Brij Bhushan Gairola,Bharatiya Janata Party,64946,57.73
+Uttarakhand,23,Doiwala,2022,2,Gaurav (Ginni),Indian National Congress,35925,31.93
+Uttarakhand,23,Doiwala,2022,3,Jitendra Singh Negi,Independent,4785,4.25
+Uttarakhand,23,Doiwala,2022,4,Raju Maurya 'Ketan',Aam Aadmi Party,3387,3.01
+Uttarakhand,23,Doiwala,2022,5,Shiv Prasad Semwal,Uttarakhand Kranti Dal,1873,1.66
+Uttarakhand,23,Doiwala,2022,6,Vinod Kumar,Bahujan Samaj Party,601,0.53
+Uttarakhand,23,Doiwala,2022,7,Santosh Dixit,Independent,286,0.25
+Uttarakhand,23,Doiwala,2022,8,Tribirendra Singh Rawat (Trivendra),Independent,172,0.15
+Uttarakhand,23,Doiwala,2022,9,Prateek Bahuguna,Uttarakhand Parivartan Party,170,0.15
+Uttarakhand,23,Doiwala,2022,10,Anurag Kukreti,Samajwadi Party,142,0.13
+Uttarakhand,23,Doiwala,2022,11,Ajay Kumar Kaushik,Right to Recall Party,111,0.10
+Uttarakhand,23,Doiwala,2022,12,Rajkishore Singh Rawat,Uttarakhand Kranti Dal (Democratic),110,0.10
+Uttarakhand,23,Doiwala,2022,,None of the above (NOTA),,992,
+Uttarakhand,24,Rishikesh,2022,1,Prem Chand Aggarwal,Bharatiya Janata Party,52460,50.43
+Uttarakhand,24,Rishikesh,2022,2,Jayendra Chand Ramola,Indian National Congress,33403,32.11
+Uttarakhand,24,Rishikesh,2022,3,Kanak Dhanai,Uttarakhand Janekta Party,13080,12.57
+Uttarakhand,24,Rishikesh,2022,4,Raje Singh Negi,Aam Aadmi Party,2781,2.67
+Uttarakhand,24,Rishikesh,2022,5,Shri Mohan Singh Aswal,Uttarakhand Kranti Dal,761,0.73
+Uttarakhand,24,Rishikesh,2022,6,Er. Sandeep Basnet,Independent,414,0.40
+Uttarakhand,24,Rishikesh,2022,7,Anoop Singh Rana,Uttarakhand Janata Party,297,0.29
+Uttarakhand,24,Rishikesh,2022,8,Jagjeet Singh,Shiromani Akali Dal (Amritsar)(Simranjit Singh Mann),231,0.22
+Uttarakhand,24,Rishikesh,2022,9,Sanjay Srivastava,Nyaydharmsabha,174,0.17
+Uttarakhand,24,Rishikesh,2022,10,Kadam Singh Baliyan,Samajwadi Party,173,0.17
+Uttarakhand,24,Rishikesh,2022,11,Usha Rawat,Independent,165,0.16
+Uttarakhand,24,Rishikesh,2022,12,Babli Devi,Uttarakhand Raksha Morcha,80,0.08
+Uttarakhand,24,Rishikesh,2022,,None of the above (NOTA),,819,
+Uttarakhand,25,Hardwar,2022,1,Madan Kaushik,Bharatiya Janata Party,53147,55.77
+Uttarakhand,25,Hardwar,2022,2,Satpal Brahamchari,Indian National Congress,37910,39.78
+Uttarakhand,25,Hardwar,2022,3,Sanjay Saini,Aam Aadmi Party,2142,2.25
+Uttarakhand,25,Hardwar,2022,4,Charan Singh,Bahujan Samaj Party,1248,1.31
+Uttarakhand,25,Hardwar,2022,5,Sarita Agarwal,Samajwadi Party,239,0.25
+Uttarakhand,25,Hardwar,2022,6,Ajay Kumar Gupta,Rashtravadi Vikas Party,217,0.23
+Uttarakhand,25,Hardwar,2022,7,Adesh Kumar Marwari,Uttarakhand Kranti Dal,157,0.16
+Uttarakhand,25,Hardwar,2022,8,Mohd Aazam,Independent,125,0.13
+Uttarakhand,25,Hardwar,2022,9,Anurag Sharma,Nyaydharmsabha,107,0.11
+Uttarakhand,25,Hardwar,2022,,None of the above (NOTA),,548,
+Uttarakhand,26,BHEL Ranipur,2022,1,Adesh Chauhan,Bharatiya Janata Party,57544,50.89
+Uttarakhand,26,BHEL Ranipur,2022,2,Rajbir Singh Chauhan,Indian National Congress,43682,38.63
+Uttarakhand,26,BHEL Ranipur,2022,3,Ompal Singh,Bahujan Samaj Party,5880,5.20
+Uttarakhand,26,BHEL Ranipur,2022,4,Prashant Rai,Aam Aadmi Party,3355,2.97
+Uttarakhand,26,BHEL Ranipur,2022,5,Praveen Surya,Aazad Samaj Party (Kanshi Ram),1480,1.31
+Uttarakhand,26,BHEL Ranipur,2022,6,Ramesh Chand Dhiman,Communist Party of India (Marxist),217,0.19
+Uttarakhand,26,BHEL Ranipur,2022,7,Ishant Kumar,Samajwadi Party,214,0.19
+Uttarakhand,26,BHEL Ranipur,2022,8,Irfan Ali,Bharatiya Jan Jagriti Party,187,0.17
+Uttarakhand,26,BHEL Ranipur,2022,9,Ajay,Independent,164,0.15
+Uttarakhand,26,BHEL Ranipur,2022,10,Sandesh Sharma,Nyaydharmsabha,146,0.13
+Uttarakhand,26,BHEL Ranipur,2022,11,Moh Mursleen Qureshi,Independent,104,0.09
+Uttarakhand,26,BHEL Ranipur,2022,12,Pankaj Kumar,Independent,100,0.09
+Uttarakhand,26,BHEL Ranipur,2022,,None of the above (NOTA),,629,
+Uttarakhand,27,Jwalapur,2022,1,Er. Ravi Bahadur,Indian National Congress,42372,45.93
+Uttarakhand,27,Jwalapur,2022,2,Suresh Rathore,Bharatiya Janata Party,29029,31.46
+Uttarakhand,27,Jwalapur,2022,3,Shishpal Singh,Bahujan Samaj Party,14760,16.00
+Uttarakhand,27,Jwalapur,2022,4,S.P. Singh Engineer,Aazad Samaj Party (Kanshi Ram),4208,4.56
+Uttarakhand,27,Jwalapur,2022,5,Mamta Singh,Aam Aadmi Party,929,1.01
+Uttarakhand,27,Jwalapur,2022,6,Sanatan Sonker,Samajwadi Party,601,0.65
+Uttarakhand,27,Jwalapur,2022,7,Goutam,Loktantrik Janshakti Party,206,0.22
+Uttarakhand,27,Jwalapur,2022,8,Ravindra Kumar,Nyaydharmsabha,158,0.17
+Uttarakhand,27,Jwalapur,2022,,None of the above (NOTA),,494,
+Uttarakhand,28,Bhagwanpur,2022,1,Mamta Rakesh,Indian National Congress,44808,45.52
+Uttarakhand,28,Bhagwanpur,2022,2,Subodh Rakesh,Bahujan Samaj Party,39997,40.63
+Uttarakhand,28,Bhagwanpur,2022,3,Satyapal Singh,Bharatiya Janata Party,12067,12.26
+Uttarakhand,28,Bhagwanpur,2022,4,Amrish Kumar,Aazad Samaj Party (Kanshi Ram),762,0.77
+Uttarakhand,28,Bhagwanpur,2022,5,Prem Singh,Aam Aadmi Party,678,0.69
+Uttarakhand,28,Bhagwanpur,2022,6,Sher Singh,Independent,118,0.12
+Uttarakhand,28,Bhagwanpur,2022,,None of the above (NOTA),,353,
+Uttarakhand,29,Jhabrera,2022,1,Virendra Kumar,Indian National Congress,39652,41.72
+Uttarakhand,29,Jhabrera,2022,2,Rajpal Singh,Bharatiya Janata Party,31436,33.07
+Uttarakhand,29,Jhabrera,2022,3,Aditya Brajwal,Bahujan Samaj Party,17804,18.73
+Uttarakhand,29,Jhabrera,2022,4,Jitendra Kumar,Aazad Samaj Party (Kanshi Ram),4654,4.90
+Uttarakhand,29,Jhabrera,2022,5,Rajoo Singh,Aam Aadmi Party,403,0.42
+Uttarakhand,29,Jhabrera,2022,6,Komal,Samajwadi Party,310,0.33
+Uttarakhand,29,Jhabrera,2022,7,Sunil Kumar,Independent,246,0.26
+Uttarakhand,29,Jhabrera,2022,8,Mampal,Independent,205,0.22
+Uttarakhand,29,Jhabrera,2022,9,Sulochana,Independent,130,0.14
+Uttarakhand,29,Jhabrera,2022,10,Shalabh Kumar,Rashtriya Lok Dal,111,0.12
+Uttarakhand,29,Jhabrera,2022,11,Pratibha,Independent,97,0.10
+Uttarakhand,29,Jhabrera,2022,,None of the above (NOTA),,385,
+Uttarakhand,30,Pirankaliyar,2022,1,Furkan Ahmad,Indian National Congress,43539,44.37
+Uttarakhand,30,Pirankaliyar,2022,2,Munish Kumar Saini,Bharatiya Janata Party,27796,28.33
+Uttarakhand,30,Pirankaliyar,2022,3,Surendra Singh,Bahujan Samaj Party,11716,11.94
+Uttarakhand,30,Pirankaliyar,2022,4,Abdul Wahid,Aazad Samaj Party (Kanshi Ram),11441,11.66
+Uttarakhand,30,Pirankaliyar,2022,5,Sadab Alam,Aam Aadmi Party,2423,2.47
+Uttarakhand,30,Pirankaliyar,2022,6,Md Shahjad,Independent,520,0.53
+Uttarakhand,30,Pirankaliyar,2022,7,Ajay Kumar,Peoples Party of India (Democratic),193,0.20
+Uttarakhand,30,Pirankaliyar,2022,8,Shahban,Samajwadi Party,188,0.19
+Uttarakhand,30,Pirankaliyar,2022,9,Shahjahan,Independent,159,0.16
+Uttarakhand,30,Pirankaliyar,2022,10,Sheela Rai,Nyaydharmsabha,149,0.15
+Uttarakhand,30,Pirankaliyar,2022,,None of the above (NOTA),,470,
+Uttarakhand,31,Roorkee,2022,1,Pradeep Batra,Bharatiya Janata Party,36986,48.40
+Uttarakhand,31,Roorkee,2022,2,Yashpal Rana,Indian National Congress,34709,45.42
+Uttarakhand,31,Roorkee,2022,3,Gulbahar,Aazad Samaj Party (Kanshi Ram),1961,2.57
+Uttarakhand,31,Roorkee,2022,4,Tanveer Ahamad,Bahujan Samaj Party,958,1.25
+Uttarakhand,31,Roorkee,2022,5,Naresh Kumar (Prince),Aam Aadmi Party,753,0.99
+Uttarakhand,31,Roorkee,2022,6,Nitin Sharma,Independent,742,0.97
+Uttarakhand,31,Roorkee,2022,7,Rohit Tyagi,Samajwadi Party,178,0.23
+Uttarakhand,31,Roorkee,2022,8,Shreshthata,Independent,64,0.08
+Uttarakhand,31,Roorkee,2022,9,Vaidya Tek Vallabh,Independent,61,0.08
+Uttarakhand,31,Roorkee,2022,,None of the above (NOTA),,302,
+Uttarakhand,32,Khanpur,2022,1,Umesh Kumar Patrkar,Independent,38767,34.34
+Uttarakhand,32,Khanpur,2022,2,Ravindra Singh Paniyala,Bahujan Samaj Party,31915,28.27
+Uttarakhand,32,Khanpur,2022,3,Rani Devyani,Bharatiya Janata Party,30834,27.31
+Uttarakhand,32,Khanpur,2022,4,Subhash Singh Choudhary,Indian National Congress,6289,5.57
+Uttarakhand,32,Khanpur,2022,5,Shameem Ahmed Sabri,Aazad Samaj Party (Kanshi Ram),2082,1.84
+Uttarakhand,32,Khanpur,2022,6,Munesh Kumar,Rashtrawadi Janlok Party (Satya),1056,0.94
+Uttarakhand,32,Khanpur,2022,7,Manorma Tyagi,Aam Aadmi Party,805,0.71
+Uttarakhand,32,Khanpur,2022,8,Neelu Choudhary,Independent,618,0.55
+Uttarakhand,32,Khanpur,2022,9,Rajesh Walia,Independent,266,0.24
+Uttarakhand,32,Khanpur,2022,10,Didar Singh,Samajwadi Party,259,0.23
+Uttarakhand,32,Khanpur,2022,,None of the above (NOTA),,544,
+Uttarakhand,33,Manglaur,2022,1,Sarwat Kareem Ansari,Bahujan Samaj Party,32660,37.29
+Uttarakhand,33,Manglaur,2022,2,Qazi Mohammad Nizamuddin,Indian National Congress,32062,36.61
+Uttarakhand,33,Manglaur,2022,3,Dinesh Singh Pawar,Bharatiya Janata Party,18763,21.42
+Uttarakhand,33,Manglaur,2022,4,Navneet Kumar (Guddu Bhaiya),Aam Aadmi Party,2554,2.92
+Uttarakhand,33,Manglaur,2022,5,Qazi Mohd Monis,Aazad Samaj Party (Kanshi Ram),782,0.89
+Uttarakhand,33,Manglaur,2022,6,Vijendra Singh,Rashtriya Lok Dal,221,0.25
+Uttarakhand,33,Manglaur,2022,7,Rajveer Singh,Independent,158,0.18
+Uttarakhand,33,Manglaur,2022,8,Satish Kumar,Independent,155,0.18
+Uttarakhand,33,Manglaur,2022,9,Sharad Pandey,Samajwadi Party,79,0.09
+Uttarakhand,33,Manglaur,2022,10,Ubedur Rehaman,Independent,79,0.09
+Uttarakhand,33,Manglaur,2022,11,Anik Ahmed,Independent,67,0.08
+Uttarakhand,33,Manglaur,2022,,None of the above (NOTA),,265,
+Uttarakhand,34,Laksar,2022,1,Shahzad,Bahujan Samaj Party,34899,42.93
+Uttarakhand,34,Laksar,2022,2,Sanjay Gupta,Bharatiya Janata Party,24459,30.09
+Uttarakhand,34,Laksar,2022,3,Antriksh Saini,Indian National Congress,11584,14.25
+Uttarakhand,34,Laksar,2022,4,Haji Tasleem Ahmad,Aazad Samaj Party (Kanshi Ram),4161,5.12
+Uttarakhand,34,Laksar,2022,5,Ajay,Rashtrawadi Janlok Party (Satya),4126,5.08
+Uttarakhand,34,Laksar,2022,6,Mohd Yusuf,Aam Aadmi Party,815,1.00
+Uttarakhand,34,Laksar,2022,7,Reenu Kashyap,Independent,402,0.49
+Uttarakhand,34,Laksar,2022,8,Mehar Singh,Independent,400,0.49
+Uttarakhand,34,Laksar,2022,9,Dhramraj,Independent,184,0.23
+Uttarakhand,34,Laksar,2022,10,Dr. Bhagwan Dass Rathor,Samajwadi Party,168,0.21
+Uttarakhand,34,Laksar,2022,11,Mursleen,Independent,95,0.12
+Uttarakhand,34,Laksar,2022,,None of the above (NOTA),,298,
+Uttarakhand,35,Hardwar Rural,2022,1,Anupama Rawat,Indian National Congress,50028,46.93
+Uttarakhand,35,Hardwar Rural,2022,2,Yatishwaranand,Bharatiya Janata Party,45556,42.73
+Uttarakhand,35,Hardwar Rural,2022,3,Muhammad Yunus,Bahujan Samaj Party,4547,4.27
+Uttarakhand,35,Hardwar Rural,2022,4,Naresh Sharma,Aam Aadmi Party,2906,2.73
+Uttarakhand,35,Hardwar Rural,2022,5,Pankaj Kumar Saini,Aazad Samaj Party (Kanshi Ram),1539,1.44
+Uttarakhand,35,Hardwar Rural,2022,6,Balram,Independent,532,0.50
+Uttarakhand,35,Hardwar Rural,2022,7,Aslam,Naki Bharatiya Ekta Party,318,0.30
+Uttarakhand,35,Hardwar Rural,2022,8,Rekha Devi,Rashtrawadi Janlok Party (Satya),225,0.21
+Uttarakhand,35,Hardwar Rural,2022,9,Zulfikar Ansari,All India Majlis-e-Ittehadul Muslimeen,223,0.21
+Uttarakhand,35,Hardwar Rural,2022,10,Upender Singh Malik,Uttarakhand Kranti Dal,216,0.20
+Uttarakhand,35,Hardwar Rural,2022,11,Mubarak,Independent,177,0.17
+Uttarakhand,35,Hardwar Rural,2022,12,Rupesh Kumar,Nyaydharmsabha,169,0.16
+Uttarakhand,35,Hardwar Rural,2022,13,Sajid Ali,Samajwadi Party,167,0.16
+Uttarakhand,35,Hardwar Rural,2022,,None of the above (NOTA),,778,
+Uttarakhand,36,Yamkeshwar,2022,1,Renu Bisht,Bharatiya Janata Party,28390,59.63
+Uttarakhand,36,Yamkeshwar,2022,2,Shailendra Singh Rawat,Indian National Congress,17980,37.76
+Uttarakhand,36,Yamkeshwar,2022,3,Shanti Prasad Bhatt,Uttarakhand Kranti Dal,613,1.29
+Uttarakhand,36,Yamkeshwar,2022,4,Aviral,Aam Aadmi Party,454,0.95
+Uttarakhand,36,Yamkeshwar,2022,5,Veerendra Prasad,Samajwadi Party,175,0.37
+Uttarakhand,36,Yamkeshwar,2022,,None of the above (NOTA),,526,
+Uttarakhand,37,Pauri,2022,1,Rajkumar Pori,Bharatiya Janata Party,25865,53.33
+Uttarakhand,37,Pauri,2022,2,Naval Kishor,Indian National Congress,20127,41.50
+Uttarakhand,37,Pauri,2022,3,Manohar Lal,Aam Aadmi Party,736,1.52
+Uttarakhand,37,Pauri,2022,4,Rajendra Prasad,Samajwadi Party,458,0.94
+Uttarakhand,37,Pauri,2022,5,Ramesh Chandar,Bahujan Samaj Party,423,0.87
+Uttarakhand,37,Pauri,2022,6,Poonam Singh,Uttarakhand Kranti Dal,358,0.74
+Uttarakhand,37,Pauri,2022,7,Onkar Singh,Uttarakhand Janekta Party,343,0.71
+Uttarakhand,37,Pauri,2022,8,Hari Kumar,Akhand Bharat Vikas Party,189,0.39
+Uttarakhand,37,Pauri,2022,,None of the above (NOTA),,675,
+Uttarakhand,38,Srinagar,2022,1,Dr. Dhan Singh Rawat,Bharatiya Janata Party,29618,46.00
+Uttarakhand,38,Srinagar,2022,2,Ganesh Godiyal,Indian National Congress,29031,45.09
+Uttarakhand,38,Srinagar,2022,3,Mohan Kala,Uttarakhand Kranti Dal,4271,6.63
+Uttarakhand,38,Srinagar,2022,4,Gajender Singh Chauhan,Aam Aadmi Party,700,1.09
+Uttarakhand,38,Srinagar,2022,5,Sandeep Kumar,Socialist Unity Centre of India (Communist),463,0.72
+Uttarakhand,38,Srinagar,2022,6,Subhash Negi,Samajwadi Party,157,0.24
+Uttarakhand,38,Srinagar,2022,7,Ganesh Lal,Akhand Bharat Vikas Party,141,0.22
+Uttarakhand,38,Srinagar,2022,,None of the above (NOTA),,643,
+Uttarakhand,39,Chaubattakhal,2022,1,Satpal Maharaj,Bharatiya Janata Party,24927,59.55
+Uttarakhand,39,Chaubattakhal,2022,2,Keshar Singh,Indian National Congress,13497,32.25
+Uttarakhand,39,Chaubattakhal,2022,3,Digmohan Negi,Aam Aadmi Party,1908,4.56
+Uttarakhand,39,Chaubattakhal,2022,4,Ashwani Gusain,Independent,533,1.27
+Uttarakhand,39,Chaubattakhal,2022,5,Anu Pant,Uttarakhand Kranti Dal (Democratic),316,0.75
+Uttarakhand,39,Chaubattakhal,2022,6,Arun Kumar,Independent,260,0.62
+Uttarakhand,39,Chaubattakhal,2022,7,Virendra Singh Rawat,Uttarakhand Kranti Dal,180,0.43
+Uttarakhand,39,Chaubattakhal,2022,8,Shekhar Singh,Uttarakhand Raksha Morcha,126,0.30
+Uttarakhand,39,Chaubattakhal,2022,9,Jay Parkash,Samajwadi Party,110,0.26
+Uttarakhand,39,Chaubattakhal,2022,,None of the above (NOTA),,590,
+Uttarakhand,40,Lansdowne,2022,1,Daleep Singh Rawat,Bharatiya Janata Party,24504,59.82
+Uttarakhand,40,Lansdowne,2022,2,Anukriti Gusain Rawat,Indian National Congress,14636,35.73
+Uttarakhand,40,Lansdowne,2022,3,Anand Prakash,Uttarakhand Kranti Dal,843,2.06
+Uttarakhand,40,Lansdowne,2022,4,Mamta Devi,Independent,437,1.07
+Uttarakhand,40,Lansdowne,2022,5,Narendra Singh,Aam Aadmi Party,304,0.74
+Uttarakhand,40,Lansdowne,2022,6,Narendra Singh Rawat,Independent,135,0.33
+Uttarakhand,40,Lansdowne,2022,7,Ramesh Chandra Singh,Uttarakhand Raksha Morcha,101,0.25
+Uttarakhand,40,Lansdowne,2022,,None of the above (NOTA),,447,
+Uttarakhand,41,Kotdwar,2022,1,Ritu Khanduri Bhushan,Bharatiya Janata Party,32103,41.86
+Uttarakhand,41,Kotdwar,2022,2,Surendra Singh Negi,Indian National Congress,28416,37.05
+Uttarakhand,41,Kotdwar,2022,3,Dherandra Singh Chauhan,Independent,12484,16.28
+Uttarakhand,41,Kotdwar,2022,4,Arvind Kumar,Aam Aadmi Party,1975,2.58
+Uttarakhand,41,Kotdwar,2022,5,Vikas Kumar,Bahujan Samaj Party,579,0.75
+Uttarakhand,41,Kotdwar,2022,6,Mahima Chaudhary,Independent,364,0.47
+Uttarakhand,41,Kotdwar,2022,7,Sunil Bahukhandi,Independent,217,0.28
+Uttarakhand,41,Kotdwar,2022,8,(Captain Re.) Mukesh Kumar Rawat,Uttarakhand Kranti Dal,181,0.24
+Uttarakhand,41,Kotdwar,2022,9,Rohit Dandriyal,Uttarakhand Kranti Dal (Democratic),172,0.22
+Uttarakhand,41,Kotdwar,2022,10,Satish Chandra,Bahujan Mukti Party,119,0.16
+Uttarakhand,41,Kotdwar,2022,11,Akash Negi,Right to Recall Party,84,0.11
+Uttarakhand,41,Kotdwar,2022,,None of the above (NOTA),,506,
+Uttarakhand,42,Dharchula,2022,1,Harish Singh Dhami,Indian National Congress,27007,48.30
+Uttarakhand,42,Dharchula,2022,2,Dhan Singh Dhami (Dhan Da),Bharatiya Janata Party,25889,46.30
+Uttarakhand,42,Dharchula,2022,3,Jeevan Singh Thakur,Independent,825,1.48
+Uttarakhand,42,Dharchula,2022,4,Narayan Ram,Aam Aadmi Party,643,1.15
+Uttarakhand,42,Dharchula,2022,5,Kailash Singh Pangtey,Independent,575,1.03
+Uttarakhand,42,Dharchula,2022,6,Ramesh Singh,Uttarakhand Kranti Dal,406,0.73
+Uttarakhand,42,Dharchula,2022,7,Govind Ram,Bahujan Samaj Party,394,0.70
+Uttarakhand,42,Dharchula,2022,8,Manju Devi,Samajwadi Party,180,0.32
+Uttarakhand,42,Dharchula,2022,,None of the above (NOTA),,406,
+Uttarakhand,43,Didihat,2022,1,Vishan Singh,Bharatiya Janata Party,20594,38.27
+Uttarakhand,43,Didihat,2022,2,Kishan Bhandari,Independent,17368,32.28
+Uttarakhand,43,Didihat,2022,3,Pradeep Singh Pal,Indian National Congress,14298,26.57
+Uttarakhand,43,Didihat,2022,4,Govind Singh,Uttarakhand Kranti Dal,717,1.33
+Uttarakhand,43,Didihat,2022,5,Diwan Singh Mehta,Aam Aadmi Party,340,0.63
+Uttarakhand,43,Didihat,2022,6,Anil Singh,Independent,313,0.58
+Uttarakhand,43,Didihat,2022,7,Surendra Singh Gurung,Samajwadi Party,180,0.33
+Uttarakhand,43,Didihat,2022,,None of the above (NOTA),,831,
+Uttarakhand,44,Pithoragarh,2022,1,Mayukh Mahar,Indian National Congress,33269,47.86
+Uttarakhand,44,Pithoragarh,2022,2,Chandra Pant,Bharatiya Janata Party,27215,39.15
+Uttarakhand,44,Pithoragarh,2022,3,Nitin Markana,Independent,6585,9.47
+Uttarakhand,44,Pithoragarh,2022,4,Chandra Prakash Punera,Aam Aadmi Party,730,1.05
+Uttarakhand,44,Pithoragarh,2022,5,(Engineer) Kartik Tamta,Aazad Samaj Party (Kanshi Ram),717,1.03
+Uttarakhand,44,Pithoragarh,2022,6,Khursid Ahmad,Bahujan Samaj Party,526,0.76
+Uttarakhand,44,Pithoragarh,2022,7,Virendera Vir Vikram Singh,Samajwadi Party,470,0.68
+Uttarakhand,44,Pithoragarh,2022,,None of the above (NOTA),,558,
+Uttarakhand,45,Gangolihat,2022,1,Fakeer Ram,Bharatiya Janata Party,32296,56.74
+Uttarakhand,45,Gangolihat,2022,2,Khajan Chandra Guddu,Indian National Congress,22243,39.08
+Uttarakhand,45,Gangolihat,2022,3,Hari Prasad,Uttarakhand Kranti Dal,1004,1.76
+Uttarakhand,45,Gangolihat,2022,4,Babita Chandra,Aam Aadmi Party,554,0.97
+Uttarakhand,45,Gangolihat,2022,5,Rekha,Bahujan Samaj Party,535,0.94
+Uttarakhand,45,Gangolihat,2022,6,Bal Ram,Samajwadi Party,283,0.50
+Uttarakhand,45,Gangolihat,2022,,None of the above (NOTA),,1117,
+Uttarakhand,46,Kapkot,2022,1,Suresh Gariya,Bharatiya Janata Party,31275,49.43
+Uttarakhand,46,Kapkot,2022,2,Lalit Farswan,Indian National Congress,27229,43.04
+Uttarakhand,46,Kapkot,2022,3,Bhoopesh Upadhyay,Aam Aadmi Party,3529,5.58
+Uttarakhand,46,Kapkot,2022,4,Rajendra Singh,Independent,513,0.81
+Uttarakhand,46,Kapkot,2022,5,Har Govind Joshi,Bahujan Samaj Party,506,0.80
+Uttarakhand,46,Kapkot,2022,6,Hari Ram Shastry,Samajwadi Party,215,0.34
+Uttarakhand,46,Kapkot,2022,,None of the above (NOTA),,785,
+Uttarakhand,47,Bageshwar,2022,1,Chandan Ram Dass,Bharatiya Janata Party,32211,43.64
+Uttarakhand,47,Bageshwar,2022,2,Ranjeet Das,Indian National Congress,20070,27.19
+Uttarakhand,47,Bageshwar,2022,3,Basant Kumar,Aam Aadmi Party,16109,21.83
+Uttarakhand,47,Bageshwar,2022,4,Bharav Nath Tamta,Independent,1877,2.54
+Uttarakhand,47,Bageshwar,2022,5,Balkrishna,Independent,1512,2.05
+Uttarakhand,47,Bageshwar,2022,6,Dinesh Ram,Independent,798,1.08
+Uttarakhand,47,Bageshwar,2022,7,Om Prakash,Bahujan Samaj Party,722,0.98
+Uttarakhand,47,Bageshwar,2022,8,Laxmi Devi,Samajwadi Party,508,0.69
+Uttarakhand,47,Bageshwar,2022,,None of the above (NOTA),,864,
+Uttarakhand,48,Dwarahat,2022,1,Madan Singh Bisht,Indian National Congress,17766,36.78
+Uttarakhand,48,Dwarahat,2022,2,Anil Singh Shahi,Bharatiya Janata Party,17584,36.40
+Uttarakhand,48,Dwarahat,2022,3,Pushpesh Tripathi,Uttarakhand Kranti Dal,9804,20.30
+Uttarakhand,48,Dwarahat,2022,4,Bhupal Singh alias Pappu Bhandari,Independent,1138,2.36
+Uttarakhand,48,Dwarahat,2022,5,Prakash Chandra,Aam Aadmi Party,506,1.05
+Uttarakhand,48,Dwarahat,2022,6,Dr. Pramod Kumar,Peoples Party of India (Democratic),427,0.88
+Uttarakhand,48,Dwarahat,2022,7,Anand Ballabh,Bahujan Samaj Party,354,0.73
+Uttarakhand,48,Dwarahat,2022,8,Ganesh Chandra,Samajwadi Party,340,0.70
+Uttarakhand,48,Dwarahat,2022,9,Naveen Chandra Joshi,Independent,207,0.43
+Uttarakhand,48,Dwarahat,2022,10,Rajendra Singh,Independent,179,0.37
+Uttarakhand,48,Dwarahat,2022,,None of the above (NOTA),,791,
+Uttarakhand,49,Salt,2022,1,Mahesh Jeena,Bharatiya Janata Party,22393,50.02
+Uttarakhand,49,Salt,2022,2,Ranjeet Singh Rawat,Indian National Congress,18705,41.78
+Uttarakhand,49,Salt,2022,3,Rakesh Nath,Uttarakhand Kranti Dal,1292,2.89
+Uttarakhand,49,Salt,2022,4,Suresh Bisht,Aam Aadmi Party,628,1.40
+Uttarakhand,49,Salt,2022,5,Surendra Singh,Independent,540,1.21
+Uttarakhand,49,Salt,2022,6,Lalit Mohan Singh,Independent,442,0.99
+Uttarakhand,49,Salt,2022,7,Jagdish Chandra,Uttarakhand Parivartan Party,327,0.73
+Uttarakhand,49,Salt,2022,8,Bhole Shankar Arya (Advocate),Bahujan Samaj Party,324,0.72
+Uttarakhand,49,Salt,2022,9,Bhupendra Singh,Samajwadi Party,119,0.27
+Uttarakhand,49,Salt,2022,,None of the above (NOTA),,331,
+Uttarakhand,50,Ranikhet,2022,1,Pramod Nainwal,Bharatiya Janata Party,21047,50.73
+Uttarakhand,50,Ranikhet,2022,2,Karan Mahara,Indian National Congress,18463,44.50
+Uttarakhand,50,Ranikhet,2022,3,Nandan Singh Bisht,Aam Aadmi Party,656,1.58
+Uttarakhand,50,Ranikhet,2022,4,Deepak Kargeti,Independent,519,1.25
+Uttarakhand,50,Ranikhet,2022,5,Manoj Kumar,Bahujan Samaj Party,416,1.00
+Uttarakhand,50,Ranikhet,2022,6,Tula Singh Tariyal,Uttarakhand Kranti Dal,288,0.69
+Uttarakhand,50,Ranikhet,2022,7,Sunita Rikhari,Samajwadi Party,103,0.25
+Uttarakhand,50,Ranikhet,2022,,None of the above (NOTA),,562,
+Uttarakhand,51,Someshwar,2022,1,Rekha Arya,Bharatiya Janata Party,26161,53.15
+Uttarakhand,51,Someshwar,2022,2,Rajendra Barakoti,Indian National Congress,20868,42.40
+Uttarakhand,51,Someshwar,2022,3,Madhubala,Independent,735,1.49
+Uttarakhand,51,Someshwar,2022,4,Harish Chandra,Aam Aadmi Party,588,1.19
+Uttarakhand,51,Someshwar,2022,5,Kiran Arya,Uttarakhand Parivartan Party,426,0.87
+Uttarakhand,51,Someshwar,2022,6,Govind Lal,Independent,195,0.40
+Uttarakhand,51,Someshwar,2022,7,Dinesh Chandra,Peoples Party of India (Democratic),155,0.31
+Uttarakhand,51,Someshwar,2022,8,Balwant Arya,Samajwadi Party,90,0.18
+Uttarakhand,51,Someshwar,2022,,None of the above (NOTA),,1007,
+Uttarakhand,52,Almora,2022,1,Manoj Tewari,Indian National Congress,24439,45.23
+Uttarakhand,52,Almora,2022,2,Kailash Sharma,Bharatiya Janata Party,24312,45.00
+Uttarakhand,52,Almora,2022,3,Vinay Kirola,Independent,2067,3.83
+Uttarakhand,52,Almora,2022,4,Amit Joshi,Aam Aadmi Party,1665,3.08
+Uttarakhand,52,Almora,2022,5,Bhanu Prakash Joshi,Uttarakhand Kranti Dal,518,0.96
+Uttarakhand,52,Almora,2022,6,Vinod Chandra Tiwari,Independent,413,0.76
+Uttarakhand,52,Almora,2022,7,Ashok Kumar,Bahujan Samaj Party,365,0.68
+Uttarakhand,52,Almora,2022,8,Gopal Ram,Uttarakhand Parivartan Party,136,0.25
+Uttarakhand,52,Almora,2022,9,Arjun Singh Bhakuni,Samajwadi Party,112,0.21
+Uttarakhand,52,Almora,2022,,None of the above (NOTA),,401,
+Uttarakhand,53,Jageshwar,2022,1,Mohan Singh,Bharatiya Janata Party,27530,52.87
+Uttarakhand,53,Jageshwar,2022,2,Govind Singh Kunjwal,Indian National Congress,21647,41.57
+Uttarakhand,53,Jageshwar,2022,3,Manish Singh Negi,Uttarakhand Kranti Dal,936,1.80
+Uttarakhand,53,Jageshwar,2022,4,Taradatt Pandey,Aam Aadmi Party,840,1.61
+Uttarakhand,53,Jageshwar,2022,5,Narayan Ram,Bahujan Samaj Party,584,1.12
+Uttarakhand,53,Jageshwar,2022,6,Ramesh Sanwal,Samajwadi Party,269,0.52
+Uttarakhand,53,Jageshwar,2022,7,Narayan Ram,Uttarakhand Parivartan Party,268,0.51
+Uttarakhand,53,Jageshwar,2022,,None of the above (NOTA),,823,
+Uttarakhand,54,Lohaghat,2022,1,Khushal Singh Adhikari,Indian National Congress,32950,52.56
+Uttarakhand,54,Lohaghat,2022,2,Puran Singh Fartyal,Bharatiya Janata Party,26912,42.92
+Uttarakhand,54,Lohaghat,2022,3,Himesh Chandra Kalkhuriya,Independent,1247,1.99
+Uttarakhand,54,Lohaghat,2022,4,Rajesh Singh Bisht,Aam Aadmi Party,908,1.45
+Uttarakhand,54,Lohaghat,2022,5,Nisar Khan,Samajwadi Party,363,0.58
+Uttarakhand,54,Lohaghat,2022,6,Prakash Singh Dhami,Independent,178,0.28
+Uttarakhand,54,Lohaghat,2022,7,Dheeraj Singh Ladwal,Independent,138,0.22
+Uttarakhand,54,Lohaghat,2022,,None of the above (NOTA),,1104,
+Uttarakhand,55,Champawat,2022,1,Kailash Chandra Gahtori,Bharatiya Janata Party,32547,51.01
+Uttarakhand,55,Champawat,2022,2,Hemesh Kharkwal,Indian National Congress,27243,42.69
+Uttarakhand,55,Champawat,2022,3,Madan Singh Mahar,Aam Aadmi Party,2557,4.01
+Uttarakhand,55,Champawat,2022,4,Rakesh Chandra Verma,Bahujan Samaj Party,506,0.79
+Uttarakhand,55,Champawat,2022,5,Jagdish Bhatt,Independent,465,0.73
+Uttarakhand,55,Champawat,2022,6,Deepak Belwal,Independent,280,0.44
+Uttarakhand,55,Champawat,2022,7,Mohd. Harun,Samajwadi Party,211,0.33
+Uttarakhand,55,Champawat,2022,,None of the above (NOTA),,946,
+Uttarakhand,56,Lalkuwa,2022,1,Dr. Mohan Singh Bisht,Bharatiya Janata Party,46307,53.65
+Uttarakhand,56,Lalkuwa,2022,2,Harish Rawat,Indian National Congress,28780,33.35
+Uttarakhand,56,Lalkuwa,2022,3,Sandhya Dalakoti,Independent,3908,4.53
+Uttarakhand,56,Lalkuwa,2022,4,Pawan Kumar Chauhan,Independent,2339,2.71
+Uttarakhand,56,Lalkuwa,2022,5,Kundan Singh Mehta,Independent,1552,1.80
+Uttarakhand,56,Lalkuwa,2022,6,Yashpal Arya,Independent,901,1.04
+Uttarakhand,56,Lalkuwa,2022,7,Chandra Sekhar Pandey,Aam Aadmi Party,898,1.04
+Uttarakhand,56,Lalkuwa,2022,8,Virenderpuri Maharaj,Independent,527,0.61
+Uttarakhand,56,Lalkuwa,2022,9,Prithvipal Singh Rawat,Bahujan Samaj Party,410,0.48
+Uttarakhand,56,Lalkuwa,2022,10,Bahadur Singh Jangi,Communist Party of India (Marxist-Leninist) Liberation,324,0.38
+Uttarakhand,56,Lalkuwa,2022,11,Naveen Chandra Pant,Independent,162,0.19
+Uttarakhand,56,Lalkuwa,2022,12,Ram Singh,Republican Party of India (A),103,0.12
+Uttarakhand,56,Lalkuwa,2022,13,Manoj Pandey,Samajwadi Party,96,0.11
+Uttarakhand,56,Lalkuwa,2022,,None of the above (NOTA),,689,
+Uttarakhand,57,Bhimtal,2022,1,Ram Singh Kaira,Bharatiya Janata Party,25632,39.16
+Uttarakhand,57,Bhimtal,2022,2,Dan Singh Bhandari,Indian National Congress,15788,24.12
+Uttarakhand,57,Bhimtal,2022,3,Lakhan Singh Negi,Independent,12508,19.11
+Uttarakhand,57,Bhimtal,2022,4,Manoj Sah,Independent,5272,8.05
+Uttarakhand,57,Bhimtal,2022,5,Harish Chandra Joshi,Uttarakhand Kranti Dal,1797,2.75
+Uttarakhand,57,Bhimtal,2022,6,Prakash Chandra,Independent,1662,2.54
+Uttarakhand,57,Bhimtal,2022,7,Bhuwan Chandra Arya,Bahujan Samaj Party,975,1.49
+Uttarakhand,57,Bhimtal,2022,8,Sanjay Kumar Pandey,Aam Aadmi Party,874,1.34
+Uttarakhand,57,Bhimtal,2022,9,Vikram Singh,Samajwadi Party,549,0.84
+Uttarakhand,57,Bhimtal,2022,10,Suresh Chander Arya,Independent,399,0.61
+Uttarakhand,57,Bhimtal,2022,,None of the above (NOTA),,799,
+Uttarakhand,58,Nainital,2022,1,Sarita Arya,Bharatiya Janata Party,31770,52.79
+Uttarakhand,58,Nainital,2022,2,Sanjeev Arya,Indian National Congress,23889,39.69
+Uttarakhand,58,Nainital,2022,3,Hem Chandra Arya,Aam Aadmi Party,2789,4.63
+Uttarakhand,58,Nainital,2022,4,Om Prakash (Subhash Kumar),Uttarakhand Kranti Dal,904,1.50
+Uttarakhand,58,Nainital,2022,5,Rajkamal Sonkar,Bahujan Samaj Party,830,1.38
+Uttarakhand,58,Nainital,2022,,None of the above (NOTA),,695,
+Uttarakhand,59,Haldwani,2022,1,Sumit Hridayesh,Indian National Congress,50116,50.47
+Uttarakhand,59,Haldwani,2022,2,Dr. Jogender Pal Singh Rautela,Bharatiya Janata Party,42302,42.60
+Uttarakhand,59,Haldwani,2022,3,Shoeb Ahmed,Samajwadi Party,2196,2.21
+Uttarakhand,59,Haldwani,2022,4,Samit Tikkoo,Aam Aadmi Party,1759,1.77
+Uttarakhand,59,Haldwani,2022,5,Abdul Mateen Siddiqui,All India Majlis-e-Ittehadul Muslimeen,910,0.92
+Uttarakhand,59,Haldwani,2022,6,Jitendra Singh,Bahujan Samaj Party,741,0.75
+Uttarakhand,59,Haldwani,2022,7,Umesh Chandra Joshi (Yog Guru),Independent,291,0.29
+Uttarakhand,59,Haldwani,2022,8,Prashant Kumar Negi,Independent,270,0.27
+Uttarakhand,59,Haldwani,2022,9,Anil Kumar Singh,Jan Ekta Party,245,0.25
+Uttarakhand,59,Haldwani,2022,10,Rajendra Kumar Gupta,Independent,177,0.18
+Uttarakhand,59,Haldwani,2022,11,Divyanshu Verma,Independent,121,0.12
+Uttarakhand,59,Haldwani,2022,12,Ravi Valmiki,Uttarakhand Kranti Dal(P),115,0.12
+Uttarakhand,59,Haldwani,2022,13,Mahipal Singh,Janta Brigade Party,59,0.06
+Uttarakhand,59,Haldwani,2022,,None of the above (NOTA),,567,
+Uttarakhand,60,Kaladhungi,2022,1,Banshidhar Bhagat,Bharatiya Janata Party,67847,58.05
+Uttarakhand,60,Kaladhungi,2022,2,Mahesh Chandra,Indian National Congress,43916,37.57
+Uttarakhand,60,Kaladhungi,2022,3,Manju Tiwari,Aam Aadmi Party,1825,1.56
+Uttarakhand,60,Kaladhungi,2022,4,Sunder Lal Arya,Bahujan Samaj Party,1434,1.23
+Uttarakhand,60,Kaladhungi,2022,5,Suman Lata,Independent,473,0.40
+Uttarakhand,60,Kaladhungi,2022,6,Bhagwan Singh,Independent,386,0.33
+Uttarakhand,60,Kaladhungi,2022,7,Mohan Kandpal,Uttarakhand Kranti Dal,360,0.31
+Uttarakhand,60,Kaladhungi,2022,8,Jagat Singh Rawat,Independent,263,0.23
+Uttarakhand,60,Kaladhungi,2022,9,Prakash Chandra,Uttarakhand Parivartan Party,152,0.13
+Uttarakhand,60,Kaladhungi,2022,10,Rajendra Kumar Waliya,Samajwadi Party,127,0.11
+Uttarakhand,60,Kaladhungi,2022,11,Chandra Shekhar Tewari,Independent,97,0.08
+Uttarakhand,60,Kaladhungi,2022,,None of the above (NOTA),,1436,
+Uttarakhand,61,Ramnagar,2022,1,Diwan Singh Bisht,Bharatiya Janata Party,31094,37.85
+Uttarakhand,61,Ramnagar,2022,2,Mahendra Singh Pal,Indian National Congress,26349,32.08
+Uttarakhand,61,Ramnagar,2022,3,Sanjay Negi,Independent,16843,20.50
+Uttarakhand,61,Ramnagar,2022,4,Shweta Mashiwal,Independent,2576,3.14
+Uttarakhand,61,Ramnagar,2022,5,Shishupal Singh Rawat,Aam Aadmi Party,2375,2.89
+Uttarakhand,61,Ramnagar,2022,6,Hem Chandra Bhatt,Bahujan Samaj Party,1405,1.71
+Uttarakhand,61,Ramnagar,2022,7,Mohsin Khan,Independent,398,0.48
+Uttarakhand,61,Ramnagar,2022,8,Abdul Gaffar,Samajwadi Party,349,0.42
+Uttarakhand,61,Ramnagar,2022,9,Chinta Ram,Uttarakhand Parivartan Party,335,0.41
+Uttarakhand,61,Ramnagar,2022,10,Rakesh Chauhan,Uttarakhand Kranti Dal,271,0.33
+Uttarakhand,61,Ramnagar,2022,11,Jagdish Chandra Pandey,Independent,147,0.18
+Uttarakhand,61,Ramnagar,2022,,None of the above (NOTA),,915,
+Uttarakhand,62,Jaspur,2022,1,Adesh Singh Chauhan,Indian National Congress,42886,44.02
+Uttarakhand,62,Jaspur,2022,2,Dr. Shailendra Mohan Singhal,Bharatiya Janata Party,38714,39.74
+Uttarakhand,62,Jaspur,2022,3,Mohd Yoonus Chaudhari,Aam Aadmi Party,9454,9.70
+Uttarakhand,62,Jaspur,2022,4,Ajay Agarwal,Bahujan Samaj Party,5061,5.20
+Uttarakhand,62,Jaspur,2022,5,Jameel Ahamad Mansoori,Samajwadi Party,364,0.37
+Uttarakhand,62,Jaspur,2022,6,Saleem Ahmad,Independent,245,0.25
+Uttarakhand,62,Jaspur,2022,7,Sanjay Dutt,Independent,230,0.24
+Uttarakhand,62,Jaspur,2022,8,Lalman Singh,Independent,194,0.20
+Uttarakhand,62,Jaspur,2022,9,Nafees Azad,Bharatiya Jan Jagriti Party,160,0.16
+Uttarakhand,62,Jaspur,2022,10,Anita Agarwal,Independent,109,0.11
+Uttarakhand,62,Jaspur,2022,,None of the above (NOTA),,476,
+Uttarakhand,63,Kashipur,2022,1,Trilok Singh Cheema,Bharatiya Janata Party,48508,43.07
+Uttarakhand,63,Kashipur,2022,2,Narendra Chand Singh,Indian National Congress,32173,28.56
+Uttarakhand,63,Kashipur,2022,3,Deepak Bali,Aam Aadmi Party,16074,14.27
+Uttarakhand,63,Kashipur,2022,4,Gagan Singh Kamboj,Bahujan Samaj Party,14332,12.72
+Uttarakhand,63,Kashipur,2022,5,Manoj Kumar Dobariyal,Uttarakhand Kranti Dal,855,0.76
+Uttarakhand,63,Kashipur,2022,6,Baljinder Singh,Samajwadi Party,266,0.24
+Uttarakhand,63,Kashipur,2022,7,Shameem Jahan,Rashtriya Lok Dal,231,0.21
+Uttarakhand,63,Kashipur,2022,8,Ashok Kumar,Independent,195,0.17
+Uttarakhand,63,Kashipur,2022,,None of the above (NOTA),,726,
+Uttarakhand,64,Bajpur,2022,1,Yashpal Arya,Indian National Congress,40252,37.00
+Uttarakhand,64,Bajpur,2022,2,Rajesh Kumar,Bharatiya Janata Party,38641,35.51
+Uttarakhand,64,Bajpur,2022,3,Sunita Tamta,Aam Aadmi Party,20100,18.47
+Uttarakhand,64,Bajpur,2022,4,Vijay Pal Singh,Bahujan Samaj Party,8848,8.13
+Uttarakhand,64,Bajpur,2022,5,Manju Arya,Independent,581,0.53
+Uttarakhand,64,Bajpur,2022,6,Dhanraj Bharti,Samajwadi Party,380,0.35
+Uttarakhand,64,Bajpur,2022,,None of the above (NOTA),,706,
+Uttarakhand,65,Gadarpur,2022,1,Arvind Pandey,Bharatiya Janata Party,52841,48.81
+Uttarakhand,65,Gadarpur,2022,2,Premanand Mahajan,Indian National Congress,51721,47.77
+Uttarakhand,65,Gadarpur,2022,3,Jarnail Singh Kali,Aam Aadmi Party,1769,1.63
+Uttarakhand,65,Gadarpur,2022,4,Jasvant Singh,Bahujan Samaj Party,1294,1.20
+Uttarakhand,65,Gadarpur,2022,5,Shaheroom,Samajwadi Party,349,0.32
+Uttarakhand,65,Gadarpur,2022,6,Lal Bahadur Yadav,Nyaydharmsabha,293,0.27
+Uttarakhand,65,Gadarpur,2022,,None of the above (NOTA),,701,
+Uttarakhand,66,Rudrapur,2022,1,Shiv Arora,Bharatiya Janata Party,60602,45.88
+Uttarakhand,66,Rudrapur,2022,2,Meena Sharma,Indian National Congress,40852,30.93
+Uttarakhand,66,Rudrapur,2022,3,Rajkumar Thukral,Independent,26988,20.43
+Uttarakhand,66,Rudrapur,2022,4,Nand Lal,Aam Aadmi Party,1212,0.92
+Uttarakhand,66,Rudrapur,2022,5,Chandrakeshwar Rao,Bahujan Samaj Party,1095,0.83
+Uttarakhand,66,Rudrapur,2022,6,Ganga Sagar,Bharatiya Subhash Sena,383,0.29
+Uttarakhand,66,Rudrapur,2022,7,Surendra Singh,Independent,373,0.28
+Uttarakhand,66,Rudrapur,2022,8,Soni Srivastav,Nyaydharmsabha,305,0.23
+Uttarakhand,66,Rudrapur,2022,9,Satpal Singh Thukral,Samajwadi Party,287,0.22
+Uttarakhand,66,Rudrapur,2022,,None of the above (NOTA),,554,
+Uttarakhand,67,Kichha,2022,1,Tilak Raj Behar,Indian National Congress,49552,49.78
+Uttarakhand,67,Kichha,2022,2,Rajesh Shukla,Bharatiya Janata Party,39475,39.66
+Uttarakhand,67,Kichha,2022,3,Ajay Kumar Tiwari,Independent,6219,6.25
+Uttarakhand,67,Kichha,2022,4,Kulavanta Singh,Aam Aadmi Party,1671,1.68
+Uttarakhand,67,Kichha,2022,5,Ubaid Ullah Khan alias Nawab Rashid Khan,Bahujan Samaj Party,855,0.86
+Uttarakhand,67,Kichha,2022,6,Mohd. Ajam,All India Majlis-e-Ittehadul Muslimeen,474,0.48
+Uttarakhand,67,Kichha,2022,7,Riyaz Ahmed,Independent,309,0.31
+Uttarakhand,67,Kichha,2022,8,Hareram Rai,Independent,299,0.30
+Uttarakhand,67,Kichha,2022,9,Jeewan Singh Negi,Uttarakhand Kranti Dal,245,0.25
+Uttarakhand,67,Kichha,2022,10,Ram Naresh Dohare,Peoples Party of India (Democratic),156,0.16
+Uttarakhand,67,Kichha,2022,11,Pramod Kumar Shukla,Nyaydharmsabha,144,0.14
+Uttarakhand,67,Kichha,2022,12,Surendra Singh Bisht,Bharatiya Shakti Chetna Party,135,0.14
+Uttarakhand,67,Kichha,2022,,None of the above (NOTA),,554,
+Uttarakhand,68,Sitarganj,2022,1,Saurabh Bahuguna,Bharatiya Janata Party,43354,45.06
+Uttarakhand,68,Sitarganj,2022,2,Navtej Pal Singh,Indian National Congress,32416,33.69
+Uttarakhand,68,Sitarganj,2022,3,Ajay Jaiswal,Aam Aadmi Party,10135,10.53
+Uttarakhand,68,Sitarganj,2022,4,Narayan Pal,Bahujan Samaj Party,9258,9.62
+Uttarakhand,68,Sitarganj,2022,5,Raghuvir,Bharatiya Subhash Sena,444,0.46
+Uttarakhand,68,Sitarganj,2022,6,Mohmmad Ali,Samajwadi Party,350,0.36
+Uttarakhand,68,Sitarganj,2022,7,Mobeen Ali,Independent,267,0.28
+Uttarakhand,68,Sitarganj,2022,,None of the above (NOTA),,534,
+Uttarakhand,69,Nanak Matta,2022,1,Gopal Singh Rana,Indian National Congress,48746,53.50
+Uttarakhand,69,Nanak Matta,2022,2,Prem Singh Rana,Bharatiya Janata Party,35726,39.21
+Uttarakhand,69,Nanak Matta,2022,3,Anand Singh Rana,Aam Aadmi Party,3085,3.39
+Uttarakhand,69,Nanak Matta,2022,4,Mukesh Singh,Independent,1660,1.82
+Uttarakhand,69,Nanak Matta,2022,5,Vijay Singh Rana,Bahujan Samaj Party,1504,1.65
+Uttarakhand,69,Nanak Matta,2022,6,Jyoti Rana,Samajwadi Party,392,0.43
+Uttarakhand,69,Nanak Matta,2022,,None of the above (NOTA),,962,
+Uttarakhand,70,Khatima,2022,1,Bhuwan Chandra Kapri,Indian National Congress,48177,52.26
+Uttarakhand,70,Khatima,2022,2,Pushkar Singh Dhami,Bharatiya Janata Party,41598,45.12
+Uttarakhand,70,Khatima,2022,3,Ramesh Singh,Bahujan Samaj Party,937,1.02
+Uttarakhand,70,Khatima,2022,4,Sawindarjeet Singh Kaler,Aam Aadmi Party,764,0.83
+Uttarakhand,70,Khatima,2022,5,Babu Ram,Independent,437,0.47
+Uttarakhand,70,Khatima,2022,6,Rajesh,Bharatiya Subhash Sena,121,0.13
+Uttarakhand,70,Khatima,2022,7,Asif Miyan,All India Majlis-e-Ittehadul Muslimeen,80,0.09
+Uttarakhand,70,Khatima,2022,8,Vijay Pal,Samajwadi Party,80,0.09
+Uttarakhand,70,Khatima,2022,,None of the above (NOTA),,656,
