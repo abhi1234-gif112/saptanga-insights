@@ -4,3 +4,13 @@ RedirectMatch 404 /\.git
 RedirectMatch 404 ^/insights/tools(/|$)
 # Address corrected on 31 December 2026
 RedirectMatch 301 ^/insights/directory/lakshadweep/lakshadweep-district-district/?$ /insights/directory/lakshadweep/lakshadweep-district/
+# Style, script and font addresses in /insights/ carry a version (?v=) or never change, so browsers may keep them for a year.
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType application/x-javascript "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType application/font-woff2 "access plus 1 year"
+</IfModule>

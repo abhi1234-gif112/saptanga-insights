@@ -82,6 +82,7 @@ def ofp(n): return "as an independent" if n == "Independent" else f"for the {n}"
 
 # ---------------------------------------------------------------- page frame, taken from the live blog template
 tpl = (ROOT / "what-is-delimitation/index.html").read_text()
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "site")); import stamp as STAMP  # shared head lines: fonts, site.css, site.js
 HEADER = tpl[tpl.index("<body>"):tpl.index("<main")]
 HEADER = HEADER.replace('<a class="nl cur" href="/insights/" aria-current="page">', '<a class="nl" href="/insights/">').replace('<a class="nl" href="/insights/directory/">', '<a class="nl cur" href="/insights/directory/" aria-current="page">')
 FOOTER = tpl[tpl.index("</main>") + 7:]
@@ -109,7 +110,7 @@ CSS = BLOGCSS + """
 .facts{display:grid;grid-template-columns:minmax(150px,auto) minmax(0,1fr);gap:0;margin:0;background:#fff;border:1px solid #DCD6C8;border-radius:8px}.facts dt,.facts dd{margin:0;padding:11px 16px;border-bottom:1px solid #EEE9DD;font-size:15px;line-height:22px}.facts dt{color:#5B6475}.facts dt:last-of-type,.facts dd:last-of-type{border-bottom:0}
 .note{background:#fff;border:1px solid #DCD6C8;border-left:4px solid #F9C309;border-radius:8px;padding:18px 22px;max-width:860px}.note p{font-size:16px;line-height:26px}
 .mapbox path.ds{stroke:#fff;stroke-width:calc(0.7px*var(--k,1))}.mapbox path.cty{stroke:#fff;stroke-width:calc(0.7px*var(--k,1));fill:#0D254C}.mapbox path.c0{fill:#D6CDB8}.mapbox path.c1{fill:#CFE0F3}.mapbox path.c2{fill:#A3C4E8}.mapbox path.c3{fill:#6E9FD6}.mapbox path.c4{fill:#3C74B4}.mapbox circle.nd{fill:#fff;stroke:#0D254C;stroke-width:calc(1.2px*var(--k,1));vector-effect:non-scaling-stroke}.mapbox a:hover circle.nd,.mapbox a.on circle.nd{fill:#F9C309}.mapbox .base path{fill:#F1EEE6;stroke:#fff;stroke-width:calc(0.6px*var(--k,1));pointer-events:none}.mapbox .pcl path{fill:none;stroke:#0D254C;stroke-width:calc(1.1px*var(--k,1));pointer-events:none}.mapbox .edge path{fill:none;stroke:#8A93A5;stroke-width:calc(0.8px*var(--k,1));pointer-events:none}
-.pnav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:64px;z-index:5;background:#FBF8F1;padding:10px 0;margin:0 0 -8px}.pnav button{min-height:44px;padding:0 16px;border:1px solid #DCD6C8;border-radius:999px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:#0D254C;cursor:pointer}.pnav button[aria-selected=true]{background:#0D254C;border-color:#0D254C;color:#fff}.pnl{display:flex;flex-direction:column;gap:32px}.pnl[hidden]{display:none!important}.dwrap details{background:#fff;border:1px solid #DCD6C8;border-radius:8px;padding:0 16px}.dwrap details .tw2{margin:0 -16px;border-width:1px 0 0;border-radius:0}.dwrap summary{cursor:pointer;min-height:52px;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;font-weight:600;padding:8px 0}.dwrap summary small{font-weight:400;color:#5B6475}
+.tabs-wait .pnl~.pnl{display:none}html:not([class]) .pnav{display:none}.pnav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:64px;z-index:5;background:#FBF8F1;padding:10px 0;margin:0 0 -8px}.pnav button{min-height:44px;padding:0 16px;border:1px solid #DCD6C8;border-radius:999px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:#0D254C;cursor:pointer}.pnav button[aria-selected=true]{background:#0D254C;border-color:#0D254C;color:#fff}.pnl{display:flex;flex-direction:column;gap:32px}.pnl[hidden]{display:none!important}.dwrap details{background:#fff;border:1px solid #DCD6C8;border-radius:8px;padding:0 16px}.dwrap details .tw2{margin:0 -16px;border-width:1px 0 0;border-radius:0}.dwrap summary{cursor:pointer;min-height:52px;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;font-weight:600;padding:8px 0}.dwrap summary small{font-weight:400;color:#5B6475}
 @media (max-width:640px){.pnav{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px -8px;padding:10px 16px;scrollbar-width:none}.pnav button{flex:none;padding:0 14px;font-size:14px}}
 .flat .gh{display:none}#ct th{white-space:normal;vertical-align:bottom}@media (max-width:640px){#ct{font-size:14px}#ct td,#ct th{padding:10px 6px}#ct td:first-child,#ct th:first-child{padding-left:12px}}.mapbox .lb text{stroke:#fff;font-weight:600}.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end}.ctl label{display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:18px;color:#5B6475}.ctl select{min-height:44px;padding:0 12px;border:1px solid #DCD6C8;border-radius:6px;background:#fff;font:inherit;font-size:15px;color:#0D254C}.ctl button{min-width:44px;min-height:44px;border:1px solid #DCD6C8;border-radius:6px;background:#fff;font:inherit;font-weight:600;color:#0D254C;cursor:pointer}#cm{touch-action:pan-y}#cm.z{cursor:grab;touch-action:none}.dt tr[id]{scroll-margin-top:120px}
 .sy{background:#fff;border:1px solid #DCD6C8;border-radius:4px;vertical-align:middle;margin-right:7px;object-fit:contain}.key .sy{margin:0 5px 0 0}.mp .pty{display:flex;align-items:center;gap:4px;margin-top:8px}.only-s{display:none!important}.ver{display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:#5B6475}.ver b{color:#0D254C;font-weight:600}
@@ -125,14 +126,14 @@ CSSV = hashlib.md5(CSS.encode()).hexdigest()[:8]  # new address whenever the sty
 MAPJS = """<script>(function(){var V=window.visualViewport;if(V){var K=function(){document.documentElement.style.setProperty('--k',Math.max(.12,1/V.scale).toFixed(3))};V.addEventListener('resize',K);K()}document.querySelectorAll('.mapbox').forEach(function(b){var r=b.querySelector('.read'),on,r0=r&&r.textContent;function show(a){if(on)on.classList.remove('on');on=a;a.classList.add('on');r.innerHTML='';var n=document.createElement('b');n.textContent=a.getAttribute('data-n');r.appendChild(n);var s=document.createElement('span');s.textContent=a.getAttribute('data-t')||'';r.appendChild(s);var l=document.createElement('a');l.href=a.getAttribute('href');l.textContent=a.getAttribute('data-go')||'Open page \\u2192';r.appendChild(l)}
 b.querySelectorAll('svg a').forEach(function(a){var t=0;a.addEventListener('pointerdown',function(e){t=e.pointerType!=='mouse'});a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('click',function(e){if(t){e.preventDefault();show(a)}})});
 b.querySelectorAll('[data-lay]').forEach(function(x){x.addEventListener('click',function(){r.textContent=r0;if(on)on.classList.remove('on');b.querySelectorAll('[data-lay]').forEach(function(y){var o=y===x;y.classList.toggle('on',o);y.setAttribute('aria-pressed',o);b.querySelector('#'+y.getAttribute('data-lay')).toggleAttribute('hidden',!o);var k=b.querySelector('[data-key='+y.getAttribute('data-lay')+']');if(k)k.hidden=!o})})})});
-document.querySelectorAll('.pnav').forEach(function(n){var B=[].slice.call(n.querySelectorAll('button')),P=B.map(function(b){return document.getElementById(b.getAttribute('aria-controls'))});function go(i,s){B.forEach(function(b,j){b.setAttribute('aria-selected',j===i);P[j].hidden=j!==i});if(s)n.scrollIntoView({block:'nearest'})}function hash(){var h=location.hash.slice(1),e=h&&document.getElementById(h);if(!e)return;P.forEach(function(p,i){if(p===e||p.contains(e)){go(i);setTimeout(function(){e.scrollIntoView()},30)}})}n.hidden=false;B.forEach(function(b,i){b.addEventListener('click',function(){go(i,1)})});go(0);hash();window.addEventListener('hashchange',hash)});
+document.querySelectorAll('.pnav').forEach(function(n){var B=[].slice.call(n.querySelectorAll('button')),P=B.map(function(b){return document.getElementById(b.getAttribute('aria-controls'))});function go(i,s){B.forEach(function(b,j){b.setAttribute('aria-selected',j===i);P[j].hidden=j!==i});if(s)n.scrollIntoView({block:'nearest'})}function hash(){var h=location.hash.slice(1),e=h&&document.getElementById(h);if(!e)return;P.forEach(function(p,i){if(p===e||p.contains(e)){go(i);setTimeout(function(){e.scrollIntoView()},30)}})}B.forEach(function(b,i){b.addEventListener('click',function(){go(i,1)})});go(0);hash();window.addEventListener('hashchange',hash)});document.documentElement.classList.replace('tabs-wait','tabs-set');
 var q=document.getElementById('q');if(q)q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();document.querySelectorAll('[data-q]').forEach(function(r){r.hidden=v&&r.getAttribute('data-q').indexOf(v)<0})})})();</script>"""
 
 def panels(items):
     """One long page as tabs. Without JavaScript every section simply shows, one after the other."""
     items = [i for i in items if i[2]]
     nav = "".join(f'<button type="button" role="tab" aria-selected="{"true" if n == 0 else "false"}" aria-controls="p-{i}">{E(l)}</button>' for n, (i, l, _) in enumerate(items))
-    return f'<div class="pnav" role="tablist" aria-label="Sections" hidden>{nav}</div>' + "".join(f'<div class="pnl" id="p-{i}" role="tabpanel">{h}</div>' for i, _, h in items)
+    return f'<div class="pnav" role="tablist" aria-label="Sections">{nav}</div>' + "".join(f'<div class="pnl" id="p-{i}" role="tabpanel">{h}</div>' for i, _, h in items)
 ORG = {"@type": "Organization", "name": "SAPTANGA Labs LLP", "url": SITE + "/"}
 def crumbs(trail):
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -142,7 +143,17 @@ def crumbs(trail):
 
 STSRC = []   # extra sources of the state being built
 PAGES = []   # (url, indexed)
+# What to leave out, step by step, when a title or description is longer than Google shows (about 60 and 160 characters).
+TITLE_CUTS = [(r": MP, Winners Since \d+, Map$", ": MP and Past Winners"), (r": MP and Past Winners$", ": MP, Winners"), (r": Lok Sabha & Assembly Seats, MPs, Tehsils$", ": Lok Sabha & Assembly Seats, MPs"), (r": Lok Sabha & Assembly Seats, MPs$", ": Seats, MPs, Tehsils"), (r": Seats, MPs, Tehsils$", ": Seats and MPs"),
+    (r"Seats: Map, ", "Seats: "), (r": MLA and Past Winners$", ": MLA, Past Winners"), (r": MLA, Past Winners$", ": MLA, Winners"), (r": MLA, Winners$", ": MLA"), (r": MLA$", ""), (r"MLAs and Past Winners$", "MLAs and Winners")]
+DESC_CUTS = [(r", districts and the 2008 delimitation change\.$", " and districts."), (r"with margins, assembly seats and districts\.$", "with margins and assembly seats."), (r", its district and Lok Sabha seat\.$", "."), (r"seats \([^)]*\) and MPs", "seats and MPs"), (r" with margins and assembly seats\.$", " with margins."), (r": current MLA ", ": MLA ")]
+def fit(s, cuts, n):
+    for a, b in cuts:
+        if len(s) <= n: break
+        s = re.sub(a, b, s)
+    return s
 def page(url, title, desc, kicker, h1, sub, body, trail, ld, img, indexed):
+    title, desc = fit(title, TITLE_CUTS, 60), fit(desc, DESC_CUTS, 160)
     if len(title) > 70: title = title.split(":")[0] + (": MP and Past Winners" if title.split(":")[0].endswith("Lok Sabha Seat") and len(title.split(":")[0]) < 60 else "")
     assert len(title) <= 90, title
     nav, bc = crumbs([("Home", "/"), ("Insights", "/insights/"), ("Directory", BASE)] + trail)
@@ -172,12 +183,9 @@ def page(url, title, desc, kicker, h1, sub, body, trail, ld, img, indexed):
 <meta name="twitter:site" content="@saptanga">
 <meta name="theme-color" content="#0D254C">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="{BASE}directory.css?v={CSSV}">
-<script src="/assets/site.js" defer></script>
+{STAMP.HEAD}<link rel="stylesheet" href="{BASE}directory.css?v={CSSV}">
+<script>document.documentElement.classList.add("tabs-wait")</script>
+{STAMP.JS}
 {lds}</head>
 {HEADER}<main id="main">
 <div class="dark" style="background: transparent"><section aria-label="Opening"><div class="vframe sm" style="min-height: 0">{'<canvas id="hero-cv" data-scene="parliament" aria-hidden="true"></canvas>' if url == BASE else ""}<div class="vtop"><span class="vbadge caption-3">SAPTANGA Directory</span></div><div class="vcontent" style="padding-bottom: 40px"><div class="wrap" style="width: 100%"><div style="display: flex; flex-direction: column; gap: 16px; max-width: 860px"><p class="caption-3 gold kick">{E(kicker)}</p><h1 class="heading-1 grad" style="padding-bottom: 4px">{E(h1)}</h1><p class="title-2 muted" style="font-weight: 400">{E(sub)}</p></div></div></div></div></section></div>
@@ -787,7 +795,7 @@ def build_finder(live):
     sel = lambda i, l, o: f'<label>{l}<select id="f-{i}">' + "".join(f'<option value="{E(a)}">{E(b)}</option>' for a, b in o) + "</select></label>"
     chip = lambda l, o: f"<button type=\"button\" class=\"chip\" data-set='{json.dumps(o)}'>{l}</button>"
     body = f"""<section><p>Search all {inr(na)} assembly seats and {nl} Lok Sabha seats in one place. Filter by state, party, reservation or margin, compare seats side by side, and download the list for your own work.</p></section>
-<p id="wait" class="sm" role="status">Loading the seat list. This page needs JavaScript; without it, open a <a href="{BASE}">state page</a> instead.</p>
+<p id="wait" class="sm" role="status" style="min-height: 100vh">Loading the seat list. This page needs JavaScript; without it, open a <a href="{BASE}">state page</a> instead.</p>
 <div id="app" data-src="{FINDU}seats.json?v={h(data)}" hidden>
 <section><h2>Quick searches</h2><div class="chips">{chip("Won by under 2%, states voting in 2027", {"s": "due", "m": "0-2"})}{chip("Party changed at the last election", {"w": "chg"})}{chip("Same party three times in a row", {"w": "3", "o": "M"})}{chip("Vacant assembly seats", {"k": "v", "o": "n"})}{chip("Lok Sabha seats won by under 2%", {"h": "L", "m": "0-2"})}{chip("Lowest turnout", {"o": "t"})}</div></section>
 <section><h2>Find seats</h2><div class="ctl fnd">
@@ -805,7 +813,7 @@ def build_finder(live):
 <div class="note" id="sum" aria-live="polite"></div>
 <div class="chips"><button type="button" class="chip" id="csv">Download this list (CSV)</button><button type="button" class="chip" id="cp">Copy link to this search</button><button type="button" class="chip" id="clr">Clear all filters</button></div>
 <p class="sm" id="pmsg" aria-live="polite">Tick up to 4 seats to compare them side by side.</p>
-<div class="tw2"><table class="dt fdt"><thead><tr><th></th><th>Seat</th><th>Member now</th><th class="n">Margin, last election</th><th class="hide-s">Result then</th><th class="n hide-s">Turnout</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="tw2"><table class="dt fdt"><thead><tr><th scope="col"><span class="caption-5">Compare</span></th><th>Seat</th><th>Member now</th><th class="n">Margin, last election</th><th class="hide-s">Result then</th><th class="n hide-s">Turnout</th></tr></thead><tbody id="rows"></tbody></table></div>
 <div class="chips"><button type="button" class="chip" id="more" hidden>Show 100 more</button></div></section>
 <section id="cmp" hidden><h2>Compare seats</h2><div class="tw2"><table class="dt" id="ctab"></table></div><p class="sm">Source: Election Commission of India results, compiled in the SAPTANGA Political Directory (saptanga.com/insights/directory). Members last verified: {day(VER)}. Past results only, not a forecast.</p><div class="chips"><button type="button" class="chip" id="prt">Print or save as PDF</button><button type="button" class="chip" id="cclr">Clear comparison</button></div></section></div>
 <section><h2>How to read these figures</h2><ul class="src">
@@ -916,7 +924,7 @@ def build_hub(live):
 <script src="{sjs}" defer></script>"""
     sd = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "India Political Directory", "url": SITE + BASE, "publisher": ORG, "dateModified": VER, "about": {"@type": "Country", "name": "India"}},
           {"@context": "https://schema.org", "@type": "ItemList", "name": "States and union territories in the directory", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": s["show"], "url": SITE + s["url"]} for i, s in enumerate(x for x in sts if x["slug"] in live)]}]
-    page(BASE, "India Political Directory: Lok Sabha Seats, MPs and Districts", "Clickable map of India's 543 Lok Sabha seats by state, with sitting MPs, every past winner, linked districts and official sources.",
+    page(BASE, "India Political Directory: Lok Sabha Seats, MPs, Districts", "Clickable map of India's 543 Lok Sabha seats by state, with sitting MPs, every past winner, linked districts and official sources.",
          "Directory", "India Political Directory", "Every Lok Sabha seat, its MP, its past winners and its districts, from official records.", body, [], sd, "cover.jpg", True)
 
 def sitemap():
