@@ -350,5 +350,60 @@
    "kerala": "2026-12-31",
    "puducherry": "2026-12-31"
   }
+ },
+ "backfill": {
+  "note": "History to add, top to bottom (asked by Abhi on 1 Jan 2027). One piece per run. Rules: DAILY.md, \"Going backward\". Set done to the date when finished.",
+  "items": [
+   {
+    "id": "mlc-sitting",
+    "what": "Sitting MLCs of every state with a Legislative Council, one state per run. Confirm the list of councils and seat totals first.",
+    "order": [
+     "uttar-pradesh",
+     "maharashtra",
+     "karnataka",
+     "bihar",
+     "telangana",
+     "andhra-pradesh"
+    ],
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "mla-byelections",
+    "what": "Assembly by-elections, newest to oldest, with margins where ECI gives them. The seven states voting in 2027 first, then upkeep.order.",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "mla-older",
+    "what": "Assembly winners of elections before today's seat boundaries, newest to oldest, by election year. The seven states voting in 2027 first, then upkeep.order. Gaps in ECI files are listed in assembly_elections.json (no_data).",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "mp-byelections",
+    "what": "Lok Sabha by-elections still missing since 1952.",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "rs-sitting",
+    "what": "Sitting Rajya Sabha members by state, from sansad.in.",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "mlc-past",
+    "what": "Past MLCs, newest to oldest, one state at a time.",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "rs-past",
+    "what": "Past Rajya Sabha members, newest to oldest, one state at a time.",
+    "progress": "",
+    "done": null
+   }
+  ]
  }
 }

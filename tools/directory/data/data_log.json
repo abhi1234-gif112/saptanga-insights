@@ -1,0 +1,52 @@
+{
+ "note": "What was checked, when and against what. Rules: DAILY.md, \"Keeping the data proper\". Add lines, never delete.",
+ "batches": [
+  {
+   "date": "2026-12-31",
+   "what": "Punjab: all sitting MLAs",
+   "records": 117,
+   "sources": [
+    "https://cms.neva.gov.in/NeVA/PB/FileStructures//Notices/4bf85b79-d648-4231-b173-cae397890925.pdf"
+   ],
+   "result": "See upkeep.notes in queue.json"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Uttar Pradesh: all sitting MLAs",
+   "records": 403,
+   "sources": [
+    "https://upvidhansabhaproceedings.gov.in/web/guest/member-s-information",
+    "https://en.wikipedia.org/wiki/18th_Uttar_Pradesh_Assembly"
+   ],
+   "result": "No member, party or vacancy changed. One note was on the wrong seat. See upkeep.notes in queue.json"
+  }
+ ],
+ "spot_checks": [],
+ "errors": [
+  {
+   "date": "2027-01-01",
+   "where": "Uttar Pradesh, seats 219 Madhaugarh and 220 Kalpi",
+   "error": "The note on joining the BJP was on 219; it belongs to 220 (Vinod Chaturvedi).",
+   "cause": "Seat number off by one in current_mlas.json.",
+   "fixed": "2027-01-01",
+   "same_mistake_elsewhere": "Checked 1 Jan 2027: all 183 notes of the form \"Elected for party X\" match the party that won that seat. None wrong."
+  }
+ ],
+ "not_confirmed": [
+  {
+   "date": "2027-01-01",
+   "where": "Uttar Pradesh, Unchahar",
+   "what": "Shown as BJP; the assembly's own list says Samajwadi Party."
+  },
+  {
+   "date": "2027-01-01",
+   "where": "Uttar Pradesh, Chail",
+   "what": "Wikipedia shows Pooja Pal with the BJP since 2026; no second source."
+  },
+  {
+   "date": "2027-01-01",
+   "where": "Uttarakhand, Khanpur",
+   "what": "Resignation of 28 October 2026: no acceptance found."
+  }
+ ]
+}

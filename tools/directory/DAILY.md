@@ -12,12 +12,30 @@ Order of scripts when a state is rebuilt: `prepare_data.py` (one or two states a
    - "Convicted", "expelled" or "suspended" does not mean the seat is vacant. Look for the assembly secretariat's notice. (Dharwad was wrongly shown vacant until 30 Dec 2026.)
 2. **One state checked in full.** Take the first state in `upkeep.order` of `queue.json` whose date in `upkeep.full_check` is missing or oldest. Compare every member, party and vacancy with the assembly's own website, or the CEO's or Assembly's published list; use Wikipedia or Netakaun only as the second source. Only then set that state's `verified` to today and record the date in `upkeep.full_check`. If the assembly's site cannot be read, write that in `upkeep.notes`, do not move the date, and take the next state.
    - Never set `verified` for a state that was not checked in full. A single change does not count as a full check.
-3. **One open point**, if time is left: `open_points` in `queue.json`.
-4. Build, verify, look at the changed pages, publish (part 4). If nothing changed, publish nothing.
+3. **Go backward: add one piece of history** (Abhi, 1 Jan 2027). Take the first unfinished item in `backfill.items` of `queue.json`. See "Going backward" below.
+4. **Data check.** See "Keeping the data proper" below. Every run, even when nothing else changed.
+5. **One open point**, if time is left: `open_points` in `queue.json`.
+6. Build, verify, look at the changed pages, publish (part 4). If nothing changed, publish nothing.
 
 When the ECI announces a state's results, that state needs a rebuild with the new results (`prepare_assembly.py`, `prepare_assembly_history.py`) once the ECI file is in the results repository. Tell Abhi; do not type results in by hand.
 
 Watch now: Dharwad (Karnataka), where a new disqualification notice may come; the two Manipur MLAs and three Uttar Pradesh MLAs who joined the BJP without a recorded Speaker's decision; the 20 Trinamool MPs.
+
+## Going backward (since 1 Jan 2027)
+Goal: who held each seat in the past, for MPs, MLAs and MLCs, as far back as good sources go. Work from the newest gap to the oldest, one state or one election year at a time. A small piece that is right beats a big one that is not.
+- Finish a piece fully (data, sources, build, checks) before it goes live. If it does not fit in one run, commit the data as not yet shown and write where you stopped in the item's `progress`. Never publish a half-filled list without saying on the page which years are missing.
+- **MLAs before today's boundaries:** use the assembly database in the results repository (ECI reports). Older seats with the same name are often a different area: list them by election year as they were then, and never join them to today's seat as one history.
+- **MLCs:** only states with a Legislative Council. Confirm from official sources which states have one and its number of seats. Sitting members first, then past members. For each: name, party, how they got the seat (MLAs, local bodies, graduates, teachers, nominated), constituency if any, term start and end, source. An MLC has no assembly or Lok Sabha seat: do not link one.
+- **MPs:** Lok Sabha winners go back to 1951 already; fill the missing by-elections. Then the Rajya Sabha: sitting members by state, then past members.
+- A new kind of page needs its own checks in `verify.py` (counts against the official total, no duplicate member, dates in order, a source on every record) before it goes live. Keep the same design and rules, link it from the state page, and give Abhi the link the first time.
+- A gap stays a gap: write "not found" with the year, never a guess. Missing margins stay `null`.
+
+## Keeping the data proper
+`data/data_log.json` is the record of what was checked. Add to it in every run; never delete lines.
+- **Added or changed today:** one line per batch in `batches`: date, what, number of records, sources (links), second source, result. Compare the whole batch with totals from an official source (seats, seats per party). Then read at least 10 records, or all if fewer, by hand against a source other than the one they came from.
+- **Already live:** each run, pick 10 live records at random (mix of MPs, MLAs, old winners and, once live, MLCs; different states) and check name, party, year, votes or margin against an official source. Write them in `spot_checks` with the source link and the result: `ok`, `fixed`, or `not confirmed`.
+- **An error found:** fix it, then look for the same mistake everywhere (same script, same state, same batch) and write the cause in `errors`. If 2 or more of the 10 are wrong, stop adding history and check that whole batch first.
+- Where sources disagree: the official record (ECI, assembly, council, sansad.in) wins if it is current. Otherwise do not change the page; list it under `not_confirmed`.
 
 ## Party symbols
 `data/party_symbols.json` + `symbols/`. Pictures are from Wikimedia Commons: keep author and licence for each. Shown only next to current members. Leave a symbol out while the ECI has frozen it, or when it is not confirmed.
