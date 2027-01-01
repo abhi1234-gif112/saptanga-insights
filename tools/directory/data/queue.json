@@ -306,10 +306,12 @@
    "puducherry"
   ],
   "full_check": {
-   "punjab": "2026-12-31"
+   "punjab": "2026-12-31",
+   "uttar-pradesh": "2027-01-01"
   },
   "notes": {
-   "punjab": "31 Dec 2026: the live member list on punjabassembly.gov.in could not be read. Checked against the Secretariat's own printed list of all 117 members (record of the November 2025 session, published April 2026), then the ten seats vacated since, from news of the Speaker's decisions. Party strength of 84 for AAP on 22 Dec 2026 matches ours. Exact acceptance dates for Bathinda Urban and Shutrana not found.",
+   "uttar-pradesh": "1 Jan 2027: all 403 seats compared with the members' list on upvidhansabhaproceedings.gov.in. That list is not kept up to date: it still shows members who died or left, lacks the by-election winners of Meerapur, Kundarki, Milkipur and Gainsari, and mixes up seats of the same name (Fatehpur and Fatehpur Sikri, Katra and Katra Bazar, the three Meerut seats). Those were settled from by-election results, Wikipedia and news. Manoj Pandey (Unchahar) is shown as BJP although the assembly lists him under SP; he is a BJP minister and has been unattached since July 2025. Pooja Pal (Chail): Wikipedia says BJP since 2026, not confirmed elsewhere.",
+   "punjab": "31 Dec 2026: the live member list on punjabassembly.gov.in could not be read. Checked against the Secretariat's own printed list of all 117 members (record of the November 2025 session, published April 2026), then the ten seats vacated since (Banga became the eleventh on 31 Dec 2026), from news of the Speaker's decisions. Party strength of 84 for AAP on 22 Dec 2026 matches ours. Exact acceptance dates for Bathinda Urban and Shutrana not found.",
    "uttarakhand": "Khanpur: Umesh Kumar sent his resignation on 28 Oct 2026; no acceptance found up to 31 Dec 2026. Settle it at the full check."
   }
  },

@@ -188,7 +188,7 @@
    "28": "Ritesh Kumar Gupta",
    "29": "Zia Ur Rehman",
    "30": "Mohammad Faheem Irfan",
-   "31": "Gulab Debi",
+   "31": "Gulab Devi",
    "32": "Pinki Singh",
    "33": "Iqbal Mehmood",
    "34": "Mohammad Abdullah Azam Khan",
@@ -393,7 +393,7 @@
    "233": "Vishambhar Singh Yadav",
    "234": "Ommani Varma",
    "235": "Prakash Dwivedi",
-   "236": "Anil Kumar Anil Pradhan",
+   "236": "Anil Pradhan",
    "237": "Avinash Chandra Dwivedi",
    "238": "Rajendra Singh Patel",
    "239": "Jay Kumar Singh Jaiki",
@@ -713,16 +713,16 @@
    },
    "183": {
     "party": "BJP",
-    "note": "Elected in 2022 for the Samajwadi Party. Moved to the BJP in May 2024."
+    "note": "Elected in 2022 for the Samajwadi Party. Moved to the BJP in May 2024. The Speaker listed him as unattached to any party in July 2025, after the Samajwadi Party expelled him. He joined the state cabinet as a BJP minister in May 2026."
    },
    "185": {
-    "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
+    "note": "Elected in 2022 for the Samajwadi Party. The Speaker listed him as unattached to any party in July 2025, after the Samajwadi Party expelled him. He joined the BJP on 14 October 2026, according to news reports. We found no later Speaker's decision, so the seat is shown with the party that won it."
    },
-   "219": {
+   "220": {
     "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
    },
    "276": {
-    "note": "Elected in 2022 for the Samajwadi Party. Joined the BJP on 14 October 2026, according to news reports. We found no Speaker's decision on this, so the seat is shown with the party that won it."
+    "note": "Elected in 2022 for the Samajwadi Party. The Speaker listed him as unattached to any party in July 2025, after the Samajwadi Party expelled him. He joined the BJP on 14 October 2026, according to news reports. We found no later Speaker's decision, so the seat is shown with the party that won it."
    },
    "253": {
     "note": "Elected in 2022 for the Samajwadi Party, which expelled her in August 2025. The seat is shown with the party that won it."
@@ -931,7 +931,7 @@
    ]
   },
   "bye_note": "By-elections since 2022 are listed. Earlier ones are not listed yet.",
-  "verified": "2026-12-30",
+  "verified": "2027-01-01",
   "expect": {
    "BJP": 255,
    "SP": 111,
@@ -960,6 +960,18 @@
    [
     "ANI, 14 October 2026: three MLAs join the BJP",
     "https://www.aninews.in/news/national/politics/3-sp-rebel-mlas-rakesh-pratap-singh-abhay-singh-vinod-chaturvedi-join-bjp-today20261014173941/"
+   ],
+   [
+    "Uttar Pradesh Vidhan Sabha: members' information (the assembly's own list)",
+    "https://upvidhansabhaproceedings.gov.in/web/guest/member-s-information"
+   ],
+   [
+    "UP Tak, 10 July 2025: three MLAs listed as unattached",
+    "https://www.uptak.in/politics/story/up-assembly-took-this-decision-on-rakesh-singh-abhay-singh-manoj-pandey-expelled-from-sp-will-they-lose-their-mla-status-3185705-2025-07-10"
+   ],
+   [
+    "Amar Ujala, 10 May 2026: Manoj Pandey joins the cabinet",
+    "https://www.amarujala.com/lucknow/yogi-cabinet-expansion-manoj-pandey-appointed-minister-who-defected-from-sp-to-bjp-2026-05-10"
    ]
   ],
   "reserved": {
@@ -1087,7 +1099,8 @@
     "note": "Kuldeep Singh Dhillon of the Congress won a by-election in November 2024, after Gurmeet Singh Meet Hayer of the Aam Aadmi Party was elected to the Lok Sabha."
    },
    "46": {
-    "note": "Elected in 2022 for the Shiromani Akali Dal. Joined the Aam Aadmi Party in August 2024 and returned to the Akali Dal on 30 December 2026, according to news reports. The assembly's printed member list shows him with the Akali Dal, so that is what we show."
+    "vacant": "31 December 2026",
+    "note": "Sukhwinder Kumar Sukhi, elected in 2022 for the Shiromani Akali Dal, moved to the Aam Aadmi Party in August 2024. He resigned as MLA on 30 December 2026 and returned to the Akali Dal. The Speaker accepted the resignation on 31 December 2026."
    },
    "68": {
     "note": "Elected in 2022 for the Shiromani Akali Dal. Some lists now show him with the Akali Dal (Waris Punjab De). We show the party that won the seat."
@@ -1175,6 +1188,14 @@
    [
     "Free Press Journal, 30 December 2026: Banga MLA returns to the Akali Dal",
     "https://www.freepressjournal.in/india/ahead-of-2027-polls-aap-mla-sukhwinder-sukhi-quits-joins-sad"
+   ],
+   [
+    "Punjabi Tribune, 31 December 2026: Speaker accepts the Banga resignation, seat declared vacant",
+    "https://www.punjabitribuneonline.com/news/chandigarh/punjab-politics-sukhwinder-sukhis-resignation-accepted-banga-seat-declared-vacant"
+   ],
+   [
+    "PTC News, 31 December 2026: Banga seat vacant",
+    "https://www.ptcnews.tv/punjab-elections-2027/sukhwinder-sukhi-quits-aap-rejoins-akali-dal-banga-4433374"
    ],
    [
     "Wikipedia: 16th Punjab Assembly (members and changes)",
