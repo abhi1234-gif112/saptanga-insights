@@ -81,7 +81,7 @@ Rules for every page: neutral facts only, sources and "last verified" on every p
 1. Set `live` to today's date in `queue.json`.
 2. Commit (`Add <State> to the Political Directory`), `git pull --rebase`, push to `main`. If `index.html`, `sitemap.xml` or a template changed meanwhile, run build and verify again first. A clash in `sitemap.xml` is solved by taking theirs and running build.py.
 3. Deploy with the Hostinger connector: operation `hosting_git_deploy-website-repository`, params `{username:"u422155352", domain:"saptanga.com", repository_url:"https://github.com/abhi1234-gif112/saptanga-insights.git", branch:"main", directory:"insights"}`.
-4. Open the live state page and one seat page to confirm.
+4. Open the live state page and one seat page to confirm. When thousands of pages change, the deploy call can answer "HTTP 500, Request failed" although it worked (seen twice on 1 Jan 2027): wait a minute, then look at the live page or the last line of `public_html/insights/.git/logs/HEAD`. Deploy again only if the new commit is not there. It is a failure to report only when the second try fails too.
 
 ## 5. Keep live states true
 Replaced by "The daily job" at the top.
