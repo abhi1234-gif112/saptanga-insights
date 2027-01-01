@@ -19,6 +19,57 @@
     "https://en.wikipedia.org/wiki/18th_Uttar_Pradesh_Assembly"
    ],
    "result": "No member, party or vacancy changed. One note was on the wrong seat. See upkeep.notes in queue.json"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Rajya Sabha: all sitting members",
+   "records": 244,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha"
+   ],
+   "second_source": "ADR list of 226 sitting members (June 2026), Nagarik list of 14 December 2026 (six states and the nominated members compared), news of by-elections in July, October and November 2026",
+   "result": "Seats per state equal the Fourth Schedule (233) plus 12 nominated. One vacancy (Maharashtra). Party totals match Wikipedia's table of 22 November 2026."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Union Council of Ministers",
+   "records": 67,
+   "sources": [
+    "https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/"
+   ],
+   "second_source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
+   "result": "Official list of 25 July 2026 less two who left. Count by rank matches. Every minister found among sitting MPs."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Governors, Lieutenant Governors, Administrators and Chief Ministers",
+   "records": 67,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_current_Indian_chief_ministers",
+    "https://en.wikipedia.org/wiki/List_of_current_Indian_governors"
+   ],
+   "second_source": "https://verandarace.com/blog/list-of-chief-ministers-and-governors-of-india",
+   "result": "Both agree except Andaman and Nicobar Islands, where the second list is old; settled by news of the swearing-in on 15 September 2026."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Bihar Legislative Council",
+   "records": 75,
+   "sources": [
+    "https://vidhanparishad.bihar.gov.in/Member_Details_List"
+   ],
+   "second_source": "https://en.wikipedia.org/wiki/List_of_members_of_the_Bihar_Legislative_Council and news of the October 2026 results",
+   "result": "Official list used. Two news sites named the wrong winner for Darbhanga graduates; the official list and four later reports say Anil Kumar Jha."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Karnataka Legislative Council",
+   "records": 70,
+   "sources": [
+    "https://kla.kar.nic.in/council/members/roomsandpa.htm"
+   ],
+   "second_source": "https://en.wikipedia.org/wiki/List_of_members_of_the_Karnataka_Legislative_Council",
+   "result": "Both agree on all 70. Two members replaced after the October 2026 results (two sources)."
   }
  ],
  "spot_checks": [],
@@ -47,6 +98,16 @@
    "date": "2027-01-01",
    "where": "Uttarakhand, Khanpur",
    "what": "Resignation of 28 October 2026: no acceptance found."
+  },
+  {
+   "date": "2027-01-01",
+   "where": "Maharashtra Legislative Council",
+   "what": "Nagpur graduates' winner, and the party of Eknath Khadse and Sunil Shinde: sources disagree."
+  },
+  {
+   "date": "2027-01-01",
+   "where": "Karnataka Legislative Council",
+   "what": "Whether the other 5 nominated seats have been filled."
   }
  ]
 }

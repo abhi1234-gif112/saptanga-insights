@@ -360,11 +360,21 @@
     "order": [
      "uttar-pradesh",
      "maharashtra",
-     "karnataka",
-     "bihar",
      "telangana",
      "andhra-pradesh"
     ],
+    "progress": "Live 1 Jan 2027: Bihar and Karnataka (data/houses.json, councils.live). Uttar Pradesh: official list of 99 at vidhanparishadproceedings.up.gov.in/members/info (copy of Oct 2026); 11 graduates' and teachers' seats were decided in Oct 2026 and 12 MLA-quota seats vote on 7 Jan 2027, so finish it after that result. Check Vidyasagar Sonkar (now in the Rajya Sabha) and Dharmendra Senthwar. Maharashtra: sources disagree on Nagpur graduates (Wanjarri or Kohale), Eknath Khadse (NCP or NCP-SP) and Sunil Shinde (Shiv Sena or UBT). Telangana and Andhra Pradesh: Wikipedia lists are incomplete, use the official sites.",
+    "done": null
+   },
+   {
+    "id": "state-ministers",
+    "what": "Council of ministers of each state with departments, one state per run, from the state government's own list. The seven states voting in 2027 first. Add to data/houses.json and the state page.",
+    "progress": "",
+    "done": null
+   },
+   {
+    "id": "terms",
+    "what": "Term start and end of Rajya Sabha members and MLCs, only where a second source confirms.",
     "progress": "",
     "done": null
    },
@@ -389,8 +399,8 @@
    {
     "id": "rs-sitting",
     "what": "Sitting Rajya Sabha members by state, from sansad.in.",
-    "progress": "",
-    "done": null
+    "progress": "Live 1 Jan 2027 with the page /rajya-sabha/. Term dates are not shown: only Wikipedia has them so far. Add them once a second source confirms.",
+    "done": "2027-01-01"
    },
    {
     "id": "mlc-past",

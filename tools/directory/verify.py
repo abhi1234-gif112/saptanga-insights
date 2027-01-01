@@ -64,6 +64,27 @@ for f in (H / "data").glob("candidates_*.json"):
         if any(len(x) != 3 for x in q["c"]): bad.append(f"candidates {sl} {n}: more than name, party and votes")
         if (q["c"][0][1], q["c"][0][2]) != (a[n][0][2], a[n][0][3]) or [x[2] for x in q["c"]] != sorted((x[2] for x in q["c"]), reverse=True): bad.append(f"candidates {sl} {n}: order or winner is wrong")
     if sum('id="candidates"' in p.read_text() for p in (D / sl / "assembly").glob("*/index.html")) != len(a): bad.append(f"candidates {sl}: pages without the list")
+# Rajya Sabha seats per state: Fourth Schedule of the Constitution (233), plus 12 nominated
+FOURTH = {"Andhra Pradesh": 11, "Telangana": 7, "Assam": 7, "Bihar": 16, "Jharkhand": 6, "Goa": 1, "Gujarat": 11, "Haryana": 5, "Kerala": 9, "Madhya Pradesh": 11, "Chhattisgarh": 5, "Tamil Nadu": 18, "Maharashtra": 19, "Karnataka": 12, "Odisha": 10, "Punjab": 7, "Rajasthan": 10, "Uttar Pradesh": 31, "Uttarakhand": 3, "West Bengal": 16, "Jammu and Kashmir": 4, "Nagaland": 1, "Himachal Pradesh": 3, "Manipur": 1, "Tripura": 1, "Meghalaya": 1, "Sikkim": 1, "Mizoram": 1, "Arunachal Pradesh": 1, "Delhi": 3, "Puducherry": 1}
+ho = J("houses.json"); rs = ho["rajya_sabha"]
+for s in set(FOURTH) | set(rs["members"]):
+    if len(rs["members"].get(s, [])) + len(rs["vacant"].get(s, [])) != FOURTH.get(s): bad.append(f"Rajya Sabha: wrong number of seats in {s}")
+if len(rs["nominated"]) != 12: bad.append("Rajya Sabha: not 12 nominated seats")  # lower only when a nominated seat is vacant, with a source
+dup = [n for n, k in Counter(n for v in [*rs["members"].values(), rs["nominated"]] for n, _ in v).items() if k > 1]
+if dup: bad.append(f"Rajya Sabha: listed twice {dup}")
+mi = ho["ministers"]["list"]; mp = J("current_mps.json")
+if Counter(m["rank"] for m in mi)["P"] != 1 or len({m["name"] for m in mi}) != len(mi) or len(mi) > 81: bad.append("ministers: list is wrong (one Prime Minister, no repeats, at most 15% of the Lok Sabha)")
+for m in mi:
+    if m["house"] == "R" and m["rs"] not in [n for n, _ in rs["members"][m["state"]]]: bad.append(f"minister not in the Rajya Sabha list: {m['name']}")
+    if m["house"] == "L" and (m["seat"] not in mp[m["state"]]["names"] or "vacant" in mp[m["state"]]["changes"].get(m["seat"], {})): bad.append(f"minister without a Lok Sabha seat: {m['name']}")
+if set(ho["heads"]["list"]) != set(slugs) or {s for s, h in ho["heads"]["list"].items() if "cm" in h} != {s for s in mlas if s != "note"}: bad.append("heads of states: a Governor or Chief Minister is missing")
+for s, c in ho["councils"]["live"].items():
+    k = Counter(m["type"] for m in c["members"])
+    if sum(c["split"].values()) != ho["councils"]["total"][s] or any(k[t] > q for t, q in c["split"].items()) or (len(c["members"]) < ho["councils"]["total"][s] and not c.get("note")): bad.append(f"Legislative Council {s}: seats do not add up {k}")
+    if max(Counter((m["name"], m["type"], m.get("seat")) for m in c["members"]).values()) > 1: bad.append(f"Legislative Council {s}: listed twice")
+    if any((m["type"] in ("LOC", "GRA", "TEA")) != ("seat" in m) for m in c["members"]): bad.append(f"Legislative Council {s}: area missing or not needed")
+for k in ("rajya_sabha", "ministers", "heads"):
+    if len(ho[k]["sources"]) < 2: bad.append(f"{k}: fewer than two sources")
 pages = {p: p.read_text() for p in D.rglob("index.html")}
 titles, descs = Counter(), Counter()
 ids = {p: set(re.findall(r'\bid="([^"]+)"', t)) for p, t in pages.items()}

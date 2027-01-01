@@ -1,0 +1,2874 @@
+{
+ "note": "Members of the Rajya Sabha, Union ministers, heads of states and Legislative Councils. Checked by verify.py against fixed seat totals. Terms are not shown yet: only one source so far.",
+ "rajya_sabha": {
+  "verified": "2027-01-01",
+  "members": {
+   "Andhra Pradesh": [
+    [
+     "Bhashyam Rama Krishna",
+     "TDP"
+    ],
+    [
+     "Sana Sathish Babu",
+     "TDP"
+    ],
+    [
+     "Chintakayala Vijay",
+     "TDP"
+    ],
+    [
+     "Beeda Masthan Rao",
+     "TDP"
+    ],
+    [
+     "Y. V. Subba Reddy",
+     "YSRCP"
+    ],
+    [
+     "Meda Raghunadha Reddy",
+     "YSRCP"
+    ],
+    [
+     "Golla Babu Rao",
+     "YSRCP"
+    ],
+    [
+     "S. Niranjan Reddy",
+     "YSRCP"
+    ],
+    [
+     "R. Krishnaiah",
+     "BJP"
+    ],
+    [
+     "Paka Venkata Satyanarayana",
+     "BJP"
+    ],
+    [
+     "Lingamaneni Ramesh",
+     "JSP"
+    ]
+   ],
+   "Arunachal Pradesh": [
+    [
+     "Tai Tagak",
+     "BJP"
+    ]
+   ],
+   "Assam": [
+    [
+     "Jogen Mohan",
+     "BJP"
+    ],
+    [
+     "Terash Gowalla",
+     "BJP"
+    ],
+    [
+     "Kanad Purkayastha",
+     "BJP"
+    ],
+    [
+     "Pabitra Margherita",
+     "BJP"
+    ],
+    [
+     "Pramod Boro",
+     "UPPL"
+    ],
+    [
+     "Rwngwra Narzary",
+     "UPPL"
+    ],
+    [
+     "Birendra Prasad Baishya",
+     "AGP"
+    ]
+   ],
+   "Bihar": [
+    [
+     "Nitin Nabin",
+     "BJP"
+    ],
+    [
+     "Shivesh Kumar",
+     "BJP"
+    ],
+    [
+     "Dharamshila Gupta",
+     "BJP"
+    ],
+    [
+     "Bhim Singh",
+     "BJP"
+    ],
+    [
+     "Satish Chandra Dubey",
+     "BJP"
+    ],
+    [
+     "Shambhu Sharan Patel",
+     "BJP"
+    ],
+    [
+     "Manan Kumar Mishra",
+     "BJP"
+    ],
+    [
+     "Nitish Kumar",
+     "JD(U)"
+    ],
+    [
+     "Ram Nath Thakur",
+     "JD(U)"
+    ],
+    [
+     "Sanjay Kumar Jha",
+     "JD(U)"
+    ],
+    [
+     "Khiru Mahto",
+     "JD(U)"
+    ],
+    [
+     "Manoj Kumar Jha",
+     "RJD"
+    ],
+    [
+     "Sanjay Yadav",
+     "RJD"
+    ],
+    [
+     "Faiyaz Ahmad",
+     "RJD"
+    ],
+    [
+     "Upendra Kushwaha",
+     "RSHTLKM"
+    ],
+    [
+     "Akhilesh Prasad Singh",
+     "INC"
+    ]
+   ],
+   "Chhattisgarh": [
+    [
+     "Phulo Devi Netam",
+     "INC"
+    ],
+    [
+     "Ranjeet Ranjan",
+     "INC"
+    ],
+    [
+     "Rajeev Shukla",
+     "INC"
+    ],
+    [
+     "Laxmi Verma",
+     "BJP"
+    ],
+    [
+     "Raja Devendra Pratap Singh",
+     "BJP"
+    ]
+   ],
+   "Delhi": [
+    [
+     "Sanjay Singh",
+     "AAP"
+    ],
+    [
+     "Narain Dass Gupta",
+     "AAP"
+    ],
+    [
+     "Swati Maliwal",
+     "BJP"
+    ]
+   ],
+   "Goa": [
+    [
+     "Sadanand Tanavade",
+     "BJP"
+    ]
+   ],
+   "Gujarat": [
+    [
+     "Rajesh Shukla",
+     "BJP"
+    ],
+    [
+     "Mukesh Rathwa",
+     "BJP"
+    ],
+    [
+     "Mansingh Parmar",
+     "BJP"
+    ],
+    [
+     "Jitendra Kanjariya",
+     "BJP"
+    ],
+    [
+     "J. P. Nadda",
+     "BJP"
+    ],
+    [
+     "Govind Dholakia",
+     "BJP"
+    ],
+    [
+     "Mayankbhai Nayak",
+     "BJP"
+    ],
+    [
+     "Jasvantsinh Parmar",
+     "BJP"
+    ],
+    [
+     "S. Jaishankar",
+     "BJP"
+    ],
+    [
+     "Kesridevsinh Jhala",
+     "BJP"
+    ],
+    [
+     "Babubhai Desai",
+     "BJP"
+    ]
+   ],
+   "Haryana": [
+    [
+     "Sanjay Bhatia",
+     "BJP"
+    ],
+    [
+     "Subhash Barala",
+     "BJP"
+    ],
+    [
+     "Rekha Sharma",
+     "BJP"
+    ],
+    [
+     "Karamvir Singh Boudh",
+     "INC"
+    ],
+    [
+     "Kartikeya Sharma",
+     "IND"
+    ]
+   ],
+   "Himachal Pradesh": [
+    [
+     "Harsh Mahajan",
+     "BJP"
+    ],
+    [
+     "Sikander Kumar",
+     "BJP"
+    ],
+    [
+     "Anurag Sharma",
+     "INC"
+    ]
+   ],
+   "Jammu and Kashmir": [
+    [
+     "Sajjad Ahmad Kichloo",
+     "JKN"
+    ],
+    [
+     "Chowdhary Mohammad Ramzan",
+     "JKN"
+    ],
+    [
+     "Gurwinder Singh Oberoi",
+     "JKN"
+    ],
+    [
+     "Sat Paul Sharma",
+     "BJP"
+    ]
+   ],
+   "Jharkhand": [
+    [
+     "Baidyanath Ram",
+     "JMM"
+    ],
+    [
+     "Sarfaraz Ahmad",
+     "JMM"
+    ],
+    [
+     "Mahua Maji",
+     "JMM"
+    ],
+    [
+     "Pradip Kumar Varma",
+     "BJP"
+    ],
+    [
+     "Aditya Sahu",
+     "BJP"
+    ],
+    [
+     "Parimal Nathwani",
+     "IND"
+    ]
+   ],
+   "Karnataka": [
+    [
+     "Mallikarjun Kharge",
+     "INC"
+    ],
+    [
+     "Pawan Khera",
+     "INC"
+    ],
+    [
+     "Mansoor Ali Khan",
+     "INC"
+    ],
+    [
+     "Ajay Maken",
+     "INC"
+    ],
+    [
+     "G. C. Chandrasekhar",
+     "INC"
+    ],
+    [
+     "Syed Naseer Hussain",
+     "INC"
+    ],
+    [
+     "Jairam Ramesh",
+     "INC"
+    ],
+    [
+     "M. Nagaraja",
+     "BJP"
+    ],
+    [
+     "Narayana Bhandage",
+     "BJP"
+    ],
+    [
+     "Nirmala Sitharaman",
+     "BJP"
+    ],
+    [
+     "Jaggesh",
+     "BJP"
+    ],
+    [
+     "Lehar Singh Siroya",
+     "BJP"
+    ]
+   ],
+   "Kerala": [
+    [
+     "A. A. Rahim",
+     "CPM"
+    ],
+    [
+     "V. Sivadasan",
+     "CPM"
+    ],
+    [
+     "John Brittas",
+     "CPM"
+    ],
+    [
+     "P. P. Suneer",
+     "CPI"
+    ],
+    [
+     "P. Santhosh Kumar",
+     "CPI"
+    ],
+    [
+     "Haris Beeran",
+     "IUML"
+    ],
+    [
+     "P. V. Abdul Wahab",
+     "IUML"
+    ],
+    [
+     "Jose K. Mani",
+     "KEC(M)"
+    ],
+    [
+     "Jebi Mather",
+     "INC"
+    ]
+   ],
+   "Madhya Pradesh": [
+    [
+     "Mahesh Kewat",
+     "BJP"
+    ],
+    [
+     "Rajneesh Agrawal",
+     "BJP"
+    ],
+    [
+     "Tarun Chugh",
+     "BJP"
+    ],
+    [
+     "Maya Naroliya",
+     "BJP"
+    ],
+    [
+     "Umesh Nath Maharaj",
+     "BJP"
+    ],
+    [
+     "Bansilal Gurjar",
+     "BJP"
+    ],
+    [
+     "Hardeep Singh Puri",
+     "BJP"
+    ],
+    [
+     "Sumitra Valmiki",
+     "BJP"
+    ],
+    [
+     "Kavita Patidar",
+     "BJP"
+    ],
+    [
+     "Ashok Singh",
+     "INC"
+    ],
+    [
+     "Vivek Tankha",
+     "INC"
+    ]
+   ],
+   "Maharashtra": [
+    [
+     "Vinod Tawde",
+     "BJP"
+    ],
+    [
+     "Maya Ivnate",
+     "BJP"
+    ],
+    [
+     "Ashok Chavan",
+     "BJP"
+    ],
+    [
+     "Medha Kulkarni",
+     "BJP"
+    ],
+    [
+     "Ajit Gopchade",
+     "BJP"
+    ],
+    [
+     "Anil Bonde",
+     "BJP"
+    ],
+    [
+     "Dhananjay Mahadik",
+     "BJP"
+    ],
+    [
+     "Parth Pawar",
+     "NCP"
+    ],
+    [
+     "Praful Patel",
+     "NCP"
+    ],
+    [
+     "Nitin Patil",
+     "NCP"
+    ],
+    [
+     "Rajendra Jain",
+     "NCP"
+    ],
+    [
+     "Jyoti Waghmare",
+     "SHS"
+    ],
+    [
+     "Milind Deora",
+     "SHS"
+    ],
+    [
+     "Chandrakant Handore",
+     "INC"
+    ],
+    [
+     "Imran Pratapgarhi",
+     "INC"
+    ],
+    [
+     "Ramdas Athawale",
+     "RPI(A)"
+    ],
+    [
+     "Sharad Pawar",
+     "NCPSP"
+    ],
+    [
+     "Sanjay Raut",
+     "SHSUBT"
+    ]
+   ],
+   "Manipur": [
+    [
+     "Adhikarimayum Sharda Devi",
+     "BJP"
+    ]
+   ],
+   "Meghalaya": [
+    [
+     "James Sangma",
+     "NPEP"
+    ]
+   ],
+   "Mizoram": [
+    [
+     "K. Laltluangkima",
+     "ZPM"
+    ]
+   ],
+   "Nagaland": [
+    [
+     "S. Phangnon Konyak",
+     "BJP"
+    ]
+   ],
+   "Odisha": [
+    [
+     "Santrupt Misra",
+     "BJD"
+    ],
+    [
+     "Subhashish Khuntia",
+     "BJD"
+    ],
+    [
+     "Sasmit Patra",
+     "BJD"
+    ],
+    [
+     "Manas Mangaraj",
+     "BJD"
+    ],
+    [
+     "Sulata Deo",
+     "BJD"
+    ],
+    [
+     "Manmohan Samal",
+     "BJP"
+    ],
+    [
+     "Sujeet Kumar",
+     "BJP"
+    ],
+    [
+     "Ashwini Vaishnaw",
+     "BJP"
+    ],
+    [
+     "Debashish Samantaray",
+     "BJP"
+    ],
+    [
+     "Dilip Ray",
+     "IND"
+    ]
+   ],
+   "Puducherry": [
+    [
+     "S. Selvaganapathy",
+     "BJP"
+    ]
+   ],
+   "Punjab": [
+    [
+     "Vikramjit Singh Sahney",
+     "BJP"
+    ],
+    [
+     "Ashok Mittal",
+     "BJP"
+    ],
+    [
+     "Raghav Chadha",
+     "BJP"
+    ],
+    [
+     "Sandeep Pathak",
+     "BJP"
+    ],
+    [
+     "Harbhajan Singh",
+     "BJP"
+    ],
+    [
+     "Rajinder Gupta",
+     "BJP"
+    ],
+    [
+     "Balbir Singh Seechewal",
+     "AAP"
+    ]
+   ],
+   "Rajasthan": [
+    [
+     "Satish Poonia",
+     "BJP"
+    ],
+    [
+     "Alka Gurjar",
+     "BJP"
+    ],
+    [
+     "Chunnilal Garasiya",
+     "BJP"
+    ],
+    [
+     "Madan Rathore",
+     "BJP"
+    ],
+    [
+     "Ghanshyam Tiwari",
+     "BJP"
+    ],
+    [
+     "Neeraj Dangi",
+     "INC"
+    ],
+    [
+     "Sonia Gandhi",
+     "INC"
+    ],
+    [
+     "Randeep Singh Surjewala",
+     "INC"
+    ],
+    [
+     "Mukul Wasnik",
+     "INC"
+    ],
+    [
+     "Pramod Tiwari",
+     "INC"
+    ]
+   ],
+   "Sikkim": [
+    [
+     "Dorjee Tshering Lepcha",
+     "BJP"
+    ]
+   ],
+   "Tamil Nadu": [
+    [
+     "Tiruchi Siva",
+     "DMK"
+    ],
+    [
+     "Constandine Ravindran",
+     "DMK"
+    ],
+    [
+     "Rajathi",
+     "DMK"
+    ],
+    [
+     "S. R. Sivalingam",
+     "DMK"
+    ],
+    [
+     "P. Wilson",
+     "DMK"
+    ],
+    [
+     "K. R. N. Rajeshkumar",
+     "DMK"
+    ],
+    [
+     "R. Girirajan",
+     "DMK"
+    ],
+    [
+     "S. Kalyanasundaram",
+     "DMK"
+    ],
+    [
+     "M. Thambidurai",
+     "ADMK"
+    ],
+    [
+     "M. Dhanapal",
+     "ADMK"
+    ],
+    [
+     "I. S. Inbadurai",
+     "ADMK"
+    ],
+    [
+     "R. Dharmar",
+     "ADMK"
+    ],
+    [
+     "Christopher Tilak",
+     "INC"
+    ],
+    [
+     "P. Chidambaram",
+     "INC"
+    ],
+    [
+     "Praveen Chakravarty",
+     "INC"
+    ],
+    [
+     "Anbumani Ramadoss",
+     "PMK"
+    ],
+    [
+     "L. K. Sudhish",
+     "DMDK"
+    ],
+    [
+     "Kamal Haasan",
+     "MNM"
+    ]
+   ],
+   "Telangana": [
+    [
+     "Vem Narender Reddy",
+     "INC"
+    ],
+    [
+     "Abhishek Manu Singhvi",
+     "INC"
+    ],
+    [
+     "M. Anil Kumar Yadav",
+     "INC"
+    ],
+    [
+     "Renuka Chowdhury",
+     "INC"
+    ],
+    [
+     "Vaddiraju Ravichandra",
+     "BHRS"
+    ],
+    [
+     "B. Parthasaradhi Reddy",
+     "BHRS"
+    ],
+    [
+     "D. Damodar Rao",
+     "BHRS"
+    ]
+   ],
+   "Tripura": [
+    [
+     "Rajib Bhattacharjee",
+     "BJP"
+    ]
+   ],
+   "Uttar Pradesh": [
+    [
+     "Dharmpal Singh",
+     "BJP"
+    ],
+    [
+     "Radha Kant Ojha",
+     "BJP"
+    ],
+    [
+     "Prakash Pal",
+     "BJP"
+    ],
+    [
+     "Vidyasagar Sonkar",
+     "BJP"
+    ],
+    [
+     "Gopi Krishna Pandey",
+     "BJP"
+    ],
+    [
+     "Priyanka Singh Rawat",
+     "BJP"
+    ],
+    [
+     "Ram Pratap Singh Chauhan",
+     "BJP"
+    ],
+    [
+     "Shruti Gangwar",
+     "BJP"
+    ],
+    [
+     "Sudhanshu Trivedi",
+     "BJP"
+    ],
+    [
+     "Sanjay Seth",
+     "BJP"
+    ],
+    [
+     "Naveen Jain",
+     "BJP"
+    ],
+    [
+     "Sadhana Singh",
+     "BJP"
+    ],
+    [
+     "Sangeeta Balwant",
+     "BJP"
+    ],
+    [
+     "Ratanjit Pratap Narain Singh",
+     "BJP"
+    ],
+    [
+     "Chaudhary Tejveer Singh",
+     "BJP"
+    ],
+    [
+     "Amarpal Maurya",
+     "BJP"
+    ],
+    [
+     "Laxmikant Bajpai",
+     "BJP"
+    ],
+    [
+     "Radha Mohan Das Agarwal",
+     "BJP"
+    ],
+    [
+     "Surendra Singh Nagar",
+     "BJP"
+    ],
+    [
+     "Sangeeta Yadav",
+     "BJP"
+    ],
+    [
+     "Darshana Singh",
+     "BJP"
+    ],
+    [
+     "Baburam Nishad",
+     "BJP"
+    ],
+    [
+     "K. Laxman",
+     "BJP"
+    ],
+    [
+     "Mithlesh Kumar",
+     "BJP"
+    ],
+    [
+     "Ram Gopal Yadav",
+     "SP"
+    ],
+    [
+     "Dhanraj Nathwani",
+     "SP"
+    ],
+    [
+     "Jaya Bachchan",
+     "SP"
+    ],
+    [
+     "Ramji Lal Suman",
+     "SP"
+    ],
+    [
+     "Javed Ali Khan",
+     "SP"
+    ],
+    [
+     "Jayant Chaudhary",
+     "RLD"
+    ],
+    [
+     "Kapil Sibal",
+     "IND"
+    ]
+   ],
+   "Uttarakhand": [
+    [
+     "Dinesh Arya",
+     "BJP"
+    ],
+    [
+     "Mahendra Bhatt",
+     "BJP"
+    ],
+    [
+     "Kalpana Saini",
+     "BJP"
+    ]
+   ],
+   "West Bengal": [
+    [
+     "Babul Supriyo",
+     "AITC"
+    ],
+    [
+     "Menaka Guruswamy",
+     "AITC"
+    ],
+    [
+     "Rajeev Kumar",
+     "AITC"
+    ],
+    [
+     "Sagarika Ghose",
+     "AITC"
+    ],
+    [
+     "Mamata Bala Thakur",
+     "AITC"
+    ],
+    [
+     "Nadimul Haque",
+     "AITC"
+    ],
+    [
+     "Derek O'Brien",
+     "AITC"
+    ],
+    [
+     "Dola Sen",
+     "AITC"
+    ],
+    [
+     "Samirul Islam",
+     "AITC"
+    ],
+    [
+     "Rahul Sinha",
+     "BJP"
+    ],
+    [
+     "Koel Mallick",
+     "BJP"
+    ],
+    [
+     "Samik Bhattacharya",
+     "BJP"
+    ],
+    [
+     "Sushmita Dev",
+     "BJP"
+    ],
+    [
+     "Nagendra Ray",
+     "BJP"
+    ],
+    [
+     "Sukhendu Sekhar Roy",
+     "BJP"
+    ],
+    [
+     "Prakash Chik Baraik",
+     "BJP"
+    ]
+   ]
+  },
+  "nominated": [
+   [
+    "Harivansh Narayan Singh",
+    ""
+   ],
+   [
+    "Meenakshi Jain",
+    ""
+   ],
+   [
+    "Sudha Murty",
+    ""
+   ],
+   [
+    "Veerendra Heggade",
+    ""
+   ],
+   [
+    "Ilaiyaraaja",
+    ""
+   ],
+   [
+    "V. Vijayendra Prasad",
+    ""
+   ],
+   [
+    "P. T. Usha",
+    ""
+   ],
+   [
+    "Harsh Vardhan Shringla",
+    "BJP"
+   ],
+   [
+    "Ujjwal Nikam",
+    "BJP"
+   ],
+   [
+    "C. Sadanandan Master",
+    "BJP"
+   ],
+   [
+    "Satnam Singh Sandhu",
+    "BJP"
+   ],
+   [
+    "Ghulam Ali Khatana",
+    "BJP"
+   ]
+  ],
+  "vacant": {
+   "Maharashtra": [
+    {
+     "since": "22 November 2026",
+     "note": "Ramrao Wadkute of the BJP died on 22 November 2026."
+    }
+   ]
+  },
+  "sources": [
+   [
+    "Wikipedia: list of current members of the Rajya Sabha",
+    "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha"
+   ],
+   [
+    "Nagarik: Rajya Sabha members by state, 14 December 2026 (cross-check)",
+    "https://nagarik.co.in/rajya-sabha/"
+   ],
+   [
+    "Digital Sansad: Rajya Sabha, official members page",
+    "https://sansad.in/rs/members"
+   ],
+   [
+    "Punjab Kesari: members elected from Uttar Pradesh, Uttarakhand and West Bengal, October 2026",
+    "https://english.punjabkesari.com/india/bjp-wins-eight-sp-two-of-ups-10-rajya-sabha-seats-unopposed"
+   ],
+   [
+    "India TV, 17 July 2026: three members elected from West Bengal",
+    "https://www.indiatvnews.com/news/india/tmc-rebels-sukhendu-sekhar-roy-sushmita-dev-prakash-baraik-elected-unopposed-to-rajya-sabha-on-bjp-ticket-2026-07-17-1048585"
+   ],
+   [
+    "India TV, 22 November 2026: Ramrao Wadkute dies",
+    "https://www.indiatvnews.com/news/india/ramrao-wadkute-bjp-rajya-sabha-mp-passes-away-after-heart-attack-leaders-express-condolence-latest-updates-2026-11-22-1060061"
+   ]
+  ]
+ },
+ "ministers": {
+  "verified": "2027-01-01",
+  "list": [
+   {
+    "rank": "P",
+    "name": "Narendra Modi",
+    "portfolios": "Prime Minister; Personnel, Public Grievances and Pensions; Atomic Energy; Space; all important policy issues; and portfolios not given to any Minister",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "77"
+   },
+   {
+    "rank": "C",
+    "name": "Rajnath Singh",
+    "portfolios": "Defence",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "35"
+   },
+   {
+    "rank": "C",
+    "name": "Amit Shah",
+    "portfolios": "Home Affairs; Cooperation",
+    "house": "L",
+    "state": "Gujarat",
+    "seat": "6"
+   },
+   {
+    "rank": "C",
+    "name": "Nitin Gadkari",
+    "portfolios": "Road Transport and Highways",
+    "house": "L",
+    "state": "Maharashtra",
+    "seat": "10"
+   },
+   {
+    "rank": "C",
+    "name": "J. P. Nadda",
+    "portfolios": "Health and Family Welfare; Chemicals and Fertilizers",
+    "house": "R",
+    "state": "Gujarat",
+    "rs": "J. P. Nadda"
+   },
+   {
+    "rank": "C",
+    "name": "Shivraj Singh Chouhan",
+    "portfolios": "Agriculture and Farmers Welfare; Rural Development",
+    "house": "L",
+    "state": "Madhya Pradesh",
+    "seat": "18"
+   },
+   {
+    "rank": "C",
+    "name": "Nirmala Sitharaman",
+    "portfolios": "Finance; Corporate Affairs",
+    "house": "R",
+    "state": "Karnataka",
+    "rs": "Nirmala Sitharaman"
+   },
+   {
+    "rank": "C",
+    "name": "S. Jaishankar",
+    "portfolios": "External Affairs",
+    "house": "R",
+    "state": "Gujarat",
+    "rs": "S. Jaishankar"
+   },
+   {
+    "rank": "C",
+    "name": "Manohar Lal",
+    "portfolios": "Housing and Urban Affairs; Power",
+    "house": "L",
+    "state": "Haryana",
+    "seat": "5"
+   },
+   {
+    "rank": "C",
+    "name": "H. D. Kumaraswamy",
+    "portfolios": "Heavy Industries; Steel",
+    "house": "L",
+    "state": "Karnataka",
+    "seat": "20"
+   },
+   {
+    "rank": "C",
+    "name": "Piyush Goyal",
+    "portfolios": "Commerce and Industry",
+    "house": "L",
+    "state": "Maharashtra",
+    "seat": "26"
+   },
+   {
+    "rank": "C",
+    "name": "Jitan Ram Manjhi",
+    "portfolios": "Micro, Small and Medium Enterprises",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "38"
+   },
+   {
+    "rank": "C",
+    "name": "Rajiv Ranjan Singh (Lalan Singh)",
+    "portfolios": "Panchayati Raj; Fisheries, Animal Husbandry and Dairying",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "28"
+   },
+   {
+    "rank": "C",
+    "name": "Sarbananda Sonowal",
+    "portfolios": "Ports, Shipping and Waterways",
+    "house": "L",
+    "state": "Assam",
+    "seat": "13"
+   },
+   {
+    "rank": "C",
+    "name": "Virendra Kumar",
+    "portfolios": "Social Justice and Empowerment",
+    "house": "L",
+    "state": "Madhya Pradesh",
+    "seat": "6"
+   },
+   {
+    "rank": "C",
+    "name": "Ram Mohan Naidu Kinjarapu",
+    "portfolios": "Civil Aviation",
+    "house": "L",
+    "state": "Andhra Pradesh",
+    "seat": "2"
+   },
+   {
+    "rank": "C",
+    "name": "Pralhad Joshi",
+    "portfolios": "Consumer Affairs, Food and Public Distribution; New and Renewable Energy; Education",
+    "house": "L",
+    "state": "Karnataka",
+    "seat": "11"
+   },
+   {
+    "rank": "C",
+    "name": "Jual Oram",
+    "portfolios": "Tribal Affairs",
+    "house": "L",
+    "state": "Odisha",
+    "seat": "2"
+   },
+   {
+    "rank": "C",
+    "name": "Giriraj Singh",
+    "portfolios": "Textiles",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "24"
+   },
+   {
+    "rank": "C",
+    "name": "Ashwini Vaishnaw",
+    "portfolios": "Railways; Information and Broadcasting; Electronics and Information Technology",
+    "house": "R",
+    "state": "Odisha",
+    "rs": "Ashwini Vaishnaw"
+   },
+   {
+    "rank": "C",
+    "name": "Jyotiraditya Scindia",
+    "portfolios": "Communications; Development of North Eastern Region",
+    "house": "L",
+    "state": "Madhya Pradesh",
+    "seat": "4"
+   },
+   {
+    "rank": "C",
+    "name": "Bhupender Yadav",
+    "portfolios": "Environment, Forest and Climate Change",
+    "house": "L",
+    "state": "Rajasthan",
+    "seat": "8"
+   },
+   {
+    "rank": "C",
+    "name": "Gajendra Singh Shekhawat",
+    "portfolios": "Culture; Tourism",
+    "house": "L",
+    "state": "Rajasthan",
+    "seat": "16"
+   },
+   {
+    "rank": "C",
+    "name": "Annpurna Devi",
+    "portfolios": "Women and Child Development",
+    "house": "L",
+    "state": "Jharkhand",
+    "seat": "5"
+   },
+   {
+    "rank": "C",
+    "name": "Kiren Rijiju",
+    "portfolios": "Parliamentary Affairs; Minority Affairs",
+    "house": "L",
+    "state": "Arunachal Pradesh",
+    "seat": "1"
+   },
+   {
+    "rank": "C",
+    "name": "Hardeep Singh Puri",
+    "portfolios": "Petroleum and Natural Gas",
+    "house": "R",
+    "state": "Madhya Pradesh",
+    "rs": "Hardeep Singh Puri"
+   },
+   {
+    "rank": "C",
+    "name": "Mansukh Mandaviya",
+    "portfolios": "Labour and Employment; Youth Affairs and Sports",
+    "house": "L",
+    "state": "Gujarat",
+    "seat": "11"
+   },
+   {
+    "rank": "C",
+    "name": "G. Kishan Reddy",
+    "portfolios": "Coal; Mines",
+    "house": "L",
+    "state": "Telangana",
+    "seat": "8"
+   },
+   {
+    "rank": "C",
+    "name": "Chirag Paswan",
+    "portfolios": "Food Processing Industries",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "21"
+   },
+   {
+    "rank": "C",
+    "name": "C. R. Patil",
+    "portfolios": "Jal Shakti",
+    "house": "L",
+    "state": "Gujarat",
+    "seat": "25"
+   },
+   {
+    "rank": "I",
+    "name": "Rao Inderjit Singh",
+    "portfolios": "Statistics and Programme Implementation; Planning. Minister of State: Culture",
+    "house": "L",
+    "state": "Haryana",
+    "seat": "9"
+   },
+   {
+    "rank": "I",
+    "name": "Jitendra Singh",
+    "portfolios": "Science and Technology; Earth Sciences. Minister of State: Prime Minister's Office; Personnel, Public Grievances and Pensions; Atomic Energy; Space",
+    "house": "L",
+    "state": "Jammu and Kashmir",
+    "seat": "4"
+   },
+   {
+    "rank": "I",
+    "name": "Arjun Ram Meghwal",
+    "portfolios": "Law and Justice. Minister of State: Parliamentary Affairs",
+    "house": "L",
+    "state": "Rajasthan",
+    "seat": "2"
+   },
+   {
+    "rank": "I",
+    "name": "Prataprao Jadhav",
+    "portfolios": "Ayush. Minister of State: Health and Family Welfare",
+    "house": "L",
+    "state": "Maharashtra",
+    "seat": "5"
+   },
+   {
+    "rank": "I",
+    "name": "Jayant Chaudhary",
+    "portfolios": "Skill Development and Entrepreneurship. Minister of State: Education",
+    "house": "R",
+    "state": "Uttar Pradesh",
+    "rs": "Jayant Chaudhary"
+   },
+   {
+    "rank": "S",
+    "name": "Jitin Prasada",
+    "portfolios": "Commerce and Industry; Electronics and Information Technology",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "26"
+   },
+   {
+    "rank": "S",
+    "name": "Shripad Yesso Naik",
+    "portfolios": "Power; New and Renewable Energy",
+    "house": "L",
+    "state": "Goa",
+    "seat": "1"
+   },
+   {
+    "rank": "S",
+    "name": "Pankaj Chaudhary",
+    "portfolios": "Finance",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "63"
+   },
+   {
+    "rank": "S",
+    "name": "Krishan Pal Gurjar",
+    "portfolios": "Cooperation",
+    "house": "L",
+    "state": "Haryana",
+    "seat": "10"
+   },
+   {
+    "rank": "S",
+    "name": "Ramdas Athawale",
+    "portfolios": "Social Justice and Empowerment",
+    "house": "R",
+    "state": "Maharashtra",
+    "rs": "Ramdas Athawale"
+   },
+   {
+    "rank": "S",
+    "name": "Ram Nath Thakur",
+    "portfolios": "Agriculture and Farmers Welfare",
+    "house": "R",
+    "state": "Bihar",
+    "rs": "Ram Nath Thakur"
+   },
+   {
+    "rank": "S",
+    "name": "Nityanand Rai",
+    "portfolios": "Home Affairs",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "22"
+   },
+   {
+    "rank": "S",
+    "name": "Anupriya Patel",
+    "portfolios": "Health and Family Welfare; Chemicals and Fertilizers",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "79"
+   },
+   {
+    "rank": "S",
+    "name": "V. Somanna",
+    "portfolios": "Jal Shakti; Railways",
+    "house": "L",
+    "state": "Karnataka",
+    "seat": "19"
+   },
+   {
+    "rank": "S",
+    "name": "Chandra Sekhar Pemmasani",
+    "portfolios": "Rural Development; Communications",
+    "house": "L",
+    "state": "Andhra Pradesh",
+    "seat": "13"
+   },
+   {
+    "rank": "S",
+    "name": "S. P. Singh Baghel",
+    "portfolios": "Fisheries, Animal Husbandry and Dairying; Panchayati Raj",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "18"
+   },
+   {
+    "rank": "S",
+    "name": "Shobha Karandlaje",
+    "portfolios": "Micro, Small and Medium Enterprises; Labour and Employment",
+    "house": "L",
+    "state": "Karnataka",
+    "seat": "24"
+   },
+   {
+    "rank": "S",
+    "name": "Kirti Vardhan Singh",
+    "portfolios": "Environment, Forest and Climate Change; External Affairs",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "59"
+   },
+   {
+    "rank": "S",
+    "name": "Shantanu Thakur",
+    "portfolios": "Ports, Shipping and Waterways",
+    "house": "L",
+    "state": "West Bengal",
+    "seat": "14"
+   },
+   {
+    "rank": "S",
+    "name": "Suresh Gopi",
+    "portfolios": "Petroleum and Natural Gas; Tourism",
+    "house": "L",
+    "state": "Kerala",
+    "seat": "10"
+   },
+   {
+    "rank": "S",
+    "name": "Ajay Tamta",
+    "portfolios": "Road Transport and Highways",
+    "house": "L",
+    "state": "Uttarakhand",
+    "seat": "3"
+   },
+   {
+    "rank": "S",
+    "name": "Bandi Sanjay Kumar",
+    "portfolios": "Home Affairs",
+    "house": "L",
+    "state": "Telangana",
+    "seat": "3"
+   },
+   {
+    "rank": "S",
+    "name": "Kamlesh Paswan",
+    "portfolios": "Rural Development",
+    "house": "L",
+    "state": "Uttar Pradesh",
+    "seat": "67"
+   },
+   {
+    "rank": "S",
+    "name": "Bhagirath Choudhary",
+    "portfolios": "Agriculture and Farmers Welfare",
+    "house": "L",
+    "state": "Rajasthan",
+    "seat": "13"
+   },
+   {
+    "rank": "S",
+    "name": "Satish Chandra Dubey",
+    "portfolios": "Coal; Mines",
+    "house": "R",
+    "state": "Bihar",
+    "rs": "Satish Chandra Dubey"
+   },
+   {
+    "rank": "S",
+    "name": "Sanjay Seth",
+    "portfolios": "Defence",
+    "house": "L",
+    "state": "Jharkhand",
+    "seat": "8"
+   },
+   {
+    "rank": "S",
+    "name": "Durgadas Uikey",
+    "portfolios": "Tribal Affairs",
+    "house": "L",
+    "state": "Madhya Pradesh",
+    "seat": "29"
+   },
+   {
+    "rank": "S",
+    "name": "Raksha Khadse",
+    "portfolios": "Youth Affairs and Sports",
+    "house": "L",
+    "state": "Maharashtra",
+    "seat": "4"
+   },
+   {
+    "rank": "S",
+    "name": "Sukanta Majumdar",
+    "portfolios": "Education; Development of North Eastern Region",
+    "house": "L",
+    "state": "West Bengal",
+    "seat": "6"
+   },
+   {
+    "rank": "S",
+    "name": "Savitri Thakur",
+    "portfolios": "Women and Child Development",
+    "house": "L",
+    "state": "Madhya Pradesh",
+    "seat": "25"
+   },
+   {
+    "rank": "S",
+    "name": "Tokhan Sahu",
+    "portfolios": "Housing and Urban Affairs",
+    "house": "L",
+    "state": "Chhattisgarh",
+    "seat": "5"
+   },
+   {
+    "rank": "S",
+    "name": "Raj Bhushan Choudhary",
+    "portfolios": "Jal Shakti",
+    "house": "L",
+    "state": "Bihar",
+    "seat": "15"
+   },
+   {
+    "rank": "S",
+    "name": "Bhupathi Raju Srinivasa Varma",
+    "portfolios": "Heavy Industries; Steel",
+    "house": "L",
+    "state": "Andhra Pradesh",
+    "seat": "9"
+   },
+   {
+    "rank": "S",
+    "name": "Harsh Malhotra",
+    "portfolios": "Corporate Affairs; Road Transport and Highways",
+    "house": "L",
+    "state": "Delhi",
+    "seat": "3"
+   },
+   {
+    "rank": "S",
+    "name": "Nimuben Bambhaniya",
+    "portfolios": "Consumer Affairs, Food and Public Distribution",
+    "house": "L",
+    "state": "Gujarat",
+    "seat": "15"
+   },
+   {
+    "rank": "S",
+    "name": "Murlidhar Mohol",
+    "portfolios": "Cooperation; Civil Aviation",
+    "house": "L",
+    "state": "Maharashtra",
+    "seat": "34"
+   },
+   {
+    "rank": "S",
+    "name": "Pabitra Margherita",
+    "portfolios": "External Affairs; Textiles",
+    "house": "R",
+    "state": "Assam",
+    "rs": "Pabitra Margherita"
+   }
+  ],
+  "sources": [
+   [
+    "Prime Minister's Office: portfolios of the Union Council of Ministers, 25 July 2026",
+    "https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/"
+   ],
+   [
+    "Wikipedia: Third Modi ministry (changes since July 2026)",
+    "https://en.wikipedia.org/wiki/Third_Modi_ministry"
+   ],
+   [
+    "ANI, 30 November 2026: B. L. Verma's resignation accepted",
+    "https://aninews.in/news/national/general-news/bl-verma-resigns-as-minister-of-state-president-murmu-accepts-resignation20261130220124/"
+   ]
+  ],
+  "left": "Two ministers of state have left since the Prime Minister's Office list of 25 July 2026: L. Murugan (13 October 2026) and B. L. Verma (30 November 2026)."
+ },
+ "heads": {
+  "verified": "2027-01-01",
+  "list": {
+   "Andhra Pradesh": {
+    "governor": [
+     "Governor",
+     "S. Abdul Nazeer"
+    ],
+    "cm": [
+     "N. Chandrababu Naidu",
+     "TDP"
+    ]
+   },
+   "Arunachal Pradesh": {
+    "governor": [
+     "Governor",
+     "Kaiwalya Trivikram Parnaik"
+    ],
+    "cm": [
+     "Pema Khandu",
+     "BJP"
+    ]
+   },
+   "Assam": {
+    "governor": [
+     "Governor",
+     "Lakshman Prasad Acharya"
+    ],
+    "cm": [
+     "Himanta Biswa Sarma",
+     "BJP"
+    ]
+   },
+   "Bihar": {
+    "governor": [
+     "Governor",
+     "Syed Ata Hasnain"
+    ],
+    "cm": [
+     "Samrat Choudhary",
+     "BJP"
+    ]
+   },
+   "Chhattisgarh": {
+    "governor": [
+     "Governor",
+     "Ramen Deka"
+    ],
+    "cm": [
+     "Vishnu Deo Sai",
+     "BJP"
+    ]
+   },
+   "Goa": {
+    "governor": [
+     "Governor",
+     "Pusapati Ashok Gajapathi Raju"
+    ],
+    "cm": [
+     "Pramod Sawant",
+     "BJP"
+    ]
+   },
+   "Gujarat": {
+    "governor": [
+     "Governor",
+     "Acharya Devvrat"
+    ],
+    "cm": [
+     "Bhupendra Patel",
+     "BJP"
+    ]
+   },
+   "Haryana": {
+    "governor": [
+     "Governor",
+     "Ashim Kumar Ghosh"
+    ],
+    "cm": [
+     "Nayab Singh Saini",
+     "BJP"
+    ]
+   },
+   "Himachal Pradesh": {
+    "governor": [
+     "Governor",
+     "Kavinder Gupta"
+    ],
+    "cm": [
+     "Sukhvinder Singh Sukhu",
+     "INC"
+    ]
+   },
+   "Jharkhand": {
+    "governor": [
+     "Governor",
+     "Santosh Kumar Gangwar"
+    ],
+    "cm": [
+     "Hemant Soren",
+     "JMM"
+    ]
+   },
+   "Karnataka": {
+    "governor": [
+     "Governor",
+     "Sudha Yadav"
+    ],
+    "cm": [
+     "D. K. Shivakumar",
+     "INC"
+    ]
+   },
+   "Kerala": {
+    "governor": [
+     "Governor",
+     "Om Prakash Mathur"
+    ],
+    "cm": [
+     "V. D. Satheesan",
+     "INC"
+    ]
+   },
+   "Madhya Pradesh": {
+    "governor": [
+     "Governor",
+     "Mangubhai Chhaganbhai Patel"
+    ],
+    "cm": [
+     "Mohan Yadav",
+     "BJP"
+    ]
+   },
+   "Maharashtra": {
+    "governor": [
+     "Governor",
+     "Jishnu Dev Varma"
+    ],
+    "cm": [
+     "Devendra Fadnavis",
+     "BJP"
+    ]
+   },
+   "Manipur": {
+    "governor": [
+     "Governor",
+     "Ajay Kumar Bhalla"
+    ],
+    "cm": [
+     "Yumnam Khemchand Singh",
+     "BJP"
+    ]
+   },
+   "Meghalaya": {
+    "governor": [
+     "Governor",
+     "C. H. Vijayashankar"
+    ],
+    "cm": [
+     "Conrad K. Sangma",
+     "NPEP"
+    ]
+   },
+   "Mizoram": {
+    "governor": [
+     "Governor",
+     "V. K. Singh"
+    ],
+    "cm": [
+     "Lalduhoma",
+     "ZPM"
+    ]
+   },
+   "Nagaland": {
+    "governor": [
+     "Governor",
+     "Nand Kishore Yadav"
+    ],
+    "cm": [
+     "Neiphiu Rio",
+     "NPF"
+    ]
+   },
+   "Odisha": {
+    "governor": [
+     "Governor",
+     "Braj Mohan Ram"
+    ],
+    "cm": [
+     "Mohan Charan Majhi",
+     "BJP"
+    ]
+   },
+   "Punjab": {
+    "governor": [
+     "Governor",
+     "Gulab Chand Kataria"
+    ],
+    "cm": [
+     "Bhagwant Mann",
+     "AAP"
+    ]
+   },
+   "Rajasthan": {
+    "governor": [
+     "Governor",
+     "Haribhau Kisanrao Bagde"
+    ],
+    "cm": [
+     "Bhajan Lal Sharma",
+     "BJP"
+    ]
+   },
+   "Sikkim": {
+    "governor": [
+     "Governor",
+     "Dushyant Kumar Gautam"
+    ],
+    "cm": [
+     "Prem Singh Tamang",
+     "SKM"
+    ]
+   },
+   "Tamil Nadu": {
+    "governor": [
+     "Governor",
+     "Rajendra Vishwanath Arlekar"
+    ],
+    "cm": [
+     "C. Joseph Vijay",
+     "TVK"
+    ]
+   },
+   "Telangana": {
+    "governor": [
+     "Governor",
+     "Shiv Pratap Shukla"
+    ],
+    "cm": [
+     "A. Revanth Reddy",
+     "INC"
+    ]
+   },
+   "Tripura": {
+    "governor": [
+     "Governor",
+     "N. Indrasena Reddy"
+    ],
+    "cm": [
+     "Manik Saha",
+     "BJP"
+    ]
+   },
+   "Uttar Pradesh": {
+    "governor": [
+     "Governor",
+     "Anandiben Patel"
+    ],
+    "cm": [
+     "Yogi Adityanath",
+     "BJP"
+    ]
+   },
+   "Uttarakhand": {
+    "governor": [
+     "Governor",
+     "Dhal Singh Bisen"
+    ],
+    "cm": [
+     "Pushkar Singh Dhami",
+     "BJP"
+    ]
+   },
+   "West Bengal": {
+    "governor": [
+     "Governor",
+     "R. N. Ravi"
+    ],
+    "cm": [
+     "Suvendu Adhikari",
+     "BJP"
+    ]
+   },
+   "Andaman and Nicobar Islands": {
+    "governor": [
+     "Lieutenant Governor",
+     "Dinesh Sharma"
+    ]
+   },
+   "Delhi": {
+    "governor": [
+     "Lieutenant Governor",
+     "Taranjit Singh Sandhu"
+    ],
+    "cm": [
+     "Rekha Gupta",
+     "BJP"
+    ]
+   },
+   "Jammu and Kashmir": {
+    "governor": [
+     "Lieutenant Governor",
+     "Manoj Sinha"
+    ],
+    "cm": [
+     "Omar Abdullah",
+     "JKN"
+    ]
+   },
+   "Ladakh": {
+    "governor": [
+     "Lieutenant Governor",
+     "Vinai Kumar Saxena"
+    ]
+   },
+   "Puducherry": {
+    "governor": [
+     "Lieutenant Governor",
+     "Kuniyil Kailashnathan"
+    ],
+    "cm": [
+     "N. Rangaswamy",
+     "AINRC"
+    ]
+   },
+   "Chandigarh": {
+    "governor": [
+     "Administrator",
+     "Gulab Chand Kataria"
+    ]
+   },
+   "The Dadra and Nagar Haveli and Daman and Diu": {
+    "governor": [
+     "Administrator",
+     "Praful Khoda Patel"
+    ]
+   },
+   "Lakshadweep": {
+    "governor": [
+     "Administrator",
+     "Praful Khoda Patel"
+    ]
+   }
+  },
+  "sources": [
+   [
+    "Wikipedia: current chief ministers",
+    "https://en.wikipedia.org/wiki/List_of_current_Indian_chief_ministers"
+   ],
+   [
+    "Wikipedia: current governors",
+    "https://en.wikipedia.org/wiki/List_of_current_Indian_governors"
+   ],
+   [
+    "Veranda Race: chief ministers and governors, November 2026 (cross-check)",
+    "https://verandarace.com/blog/list-of-chief-ministers-and-governors-of-india"
+   ],
+   [
+    "Utkarsh: six governors appointed, October 2026",
+    "https://utkarsh.com/current-affairs/national/appointment-update/president-droupadi-murmu-appoints-six-new-governors-full-list-for-october-2026"
+   ],
+   [
+    "ThePrint: Dinesh Sharma sworn in as Lieutenant Governor of Andaman and Nicobar Islands",
+    "https://theprint.in/india/dinesh-sharma-sworn-in-as-lieutenant-governor-of-andaman-and-nicobar/3042960/"
+   ]
+  ]
+ },
+ "councils": {
+  "total": {
+   "Andhra Pradesh": 58,
+   "Bihar": 75,
+   "Karnataka": 75,
+   "Maharashtra": 78,
+   "Telangana": 40,
+   "Uttar Pradesh": 100
+  },
+  "live": {
+   "Bihar": {
+    "verified": "2027-01-01",
+    "split": {
+     "MLA": 27,
+     "LOC": 24,
+     "GRA": 6,
+     "TEA": 6,
+     "NOM": 12
+    },
+    "members": [
+     {
+      "name": "Lalan Prasad",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Anamika Singh Patel",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Rabindra Prasad Singh",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Afaque Ahmad Khan",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Qari Mohammad Sohaib",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Munni Rajak",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Anil Sharma",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Surya Kumar Sharma",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Ashok Kumar Pandey",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Urmila Thakur",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Lal Mohan Gupta",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Syed Faisal Ali",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Santosh Kumar Suman",
+      "party": "HAMS",
+      "type": "MLA"
+     },
+     {
+      "name": "Hari Sahni",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Khalid Anwar",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Sunil Kumar Singh",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Anil Thakur",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Sheela Pandit",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Shivrani Devi Prajapati",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Pawan Singh",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Sanjay Mayukh",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Nishant Kumar",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Abdul Bari Siddiqui",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Rabri Devi",
+      "party": "RJD",
+      "type": "MLA"
+     },
+     {
+      "name": "Shashi Yadav",
+      "party": "CPI(ML)(L)",
+      "type": "MLA"
+     },
+     {
+      "name": "Bharti Mehta",
+      "party": "JD(U)",
+      "type": "MLA"
+     },
+     {
+      "name": "Ashraf Ansari",
+      "party": "LJPRV",
+      "type": "MLA"
+     },
+     {
+      "name": "Ajay Kumar Singh",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Saharsa, Madhepura and Supaul"
+     },
+     {
+      "name": "Tarun Kumar",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Samastipur"
+     },
+     {
+      "name": "Dilip Kumar Jaiswal",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Purnia, Araria and Kishanganj"
+     },
+     {
+      "name": "Bhushan Kumar",
+      "party": "RLJP",
+      "type": "LOC",
+      "seat": "Vaishali"
+     },
+     {
+      "name": "Vinod Kumar Jaiswal",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Siwan"
+     },
+     {
+      "name": "Kartik Kumar",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Patna"
+     },
+     {
+      "name": "Vijay Kumar Singh",
+      "party": "JD(U)",
+      "type": "LOC",
+      "seat": "Bhagalpur and Banka"
+     },
+     {
+      "name": "Ashok Kumar Yadav",
+      "party": "IND",
+      "type": "LOC",
+      "seat": "Nawada"
+     },
+     {
+      "name": "Saurabh Kumar",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "West Champaran"
+     },
+     {
+      "name": "Sonu Kumar Rai",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Bhojpur and Buxar"
+     },
+     {
+      "name": "Dinesh Prasad Singh",
+      "party": "JD(U)",
+      "type": "LOC",
+      "seat": "Muzaffarpur"
+     },
+     {
+      "name": "Reena Devi",
+      "party": "JD(U)",
+      "type": "LOC",
+      "seat": "Nalanda"
+     },
+     {
+      "name": "Rajiv Kumar",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Begusarai and Khagaria"
+     },
+     {
+      "name": "Rajiv Kumar (Gappu Babu)",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Gopalganj"
+     },
+     {
+      "name": "Santosh Kumar Singh",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Rohtas and Kaimur"
+     },
+     {
+      "name": "Kumar Nagendra (Rinku Yadav)",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Gaya, Jehanabad and Arwal"
+     },
+     {
+      "name": "Rekha Kumari",
+      "party": "JD(U)",
+      "type": "LOC",
+      "seat": "Sitamarhi and Sheohar"
+     },
+     {
+      "name": "Ashok Kumar Agarwal",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Katihar"
+     },
+     {
+      "name": "Sunil Chaudhary",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Darbhanga"
+     },
+     {
+      "name": "Dilip Kumar Singh",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Aurangabad"
+     },
+     {
+      "name": "Maheshwar Singh",
+      "party": "IND",
+      "type": "LOC",
+      "seat": "East Champaran"
+     },
+     {
+      "name": "Ambika Gulab Yadav",
+      "party": "IND",
+      "type": "LOC",
+      "seat": "Madhubani"
+     },
+     {
+      "name": "Sachchidanand Rai",
+      "party": "IND",
+      "type": "LOC",
+      "seat": "Saran"
+     },
+     {
+      "name": "Ajay Kumar Singh",
+      "party": "RJD",
+      "type": "LOC",
+      "seat": "Munger, Jamui, Lakhisarai and Sheikhpura"
+     },
+     {
+      "name": "Virendra Narayan Yadav",
+      "party": "JD(U)",
+      "type": "GRA",
+      "seat": "Saran"
+     },
+     {
+      "name": "Neeraj Kumar",
+      "party": "JD(U)",
+      "type": "GRA",
+      "seat": "Patna"
+     },
+     {
+      "name": "Banshidhar Brajwasi",
+      "party": "IND",
+      "type": "GRA",
+      "seat": "Tirhut"
+     },
+     {
+      "name": "N. K. Yadav",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "Koshi"
+     },
+     {
+      "name": "Awadhesh Narain Singh",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "Gaya"
+     },
+     {
+      "name": "Anil Kumar Jha",
+      "party": "RJD",
+      "type": "GRA",
+      "seat": "Darbhanga"
+     },
+     {
+      "name": "Jeevan Kumar",
+      "party": "BJP",
+      "type": "TEA",
+      "seat": "Gaya"
+     },
+     {
+      "name": "Sanjeev Kumar Singh",
+      "party": "JD(U)",
+      "type": "TEA",
+      "seat": "Koshi"
+     },
+     {
+      "name": "Rahul Raj",
+      "party": "IND",
+      "type": "TEA",
+      "seat": "Saran"
+     },
+     {
+      "name": "Narendra Prasad Singh",
+      "party": "BJP",
+      "type": "TEA",
+      "seat": "Tirhut"
+     },
+     {
+      "name": "Sanjeev Kumar",
+      "party": "RJD",
+      "type": "TEA",
+      "seat": "Patna"
+     },
+     {
+      "name": "Suresh Prasad Rai",
+      "party": "JSUP",
+      "type": "TEA",
+      "seat": "Darbhanga"
+     },
+     {
+      "name": "Ram Bachan Rai",
+      "party": "JD(U)",
+      "type": "NOM"
+     },
+     {
+      "name": "Lalan Kumar Saraf",
+      "party": "JD(U)",
+      "type": "NOM"
+     },
+     {
+      "name": "Pramod Kumar Chandravanshi",
+      "party": "BJP",
+      "type": "NOM"
+     },
+     {
+      "name": "Raj Vardhan Azad",
+      "party": "JD(U)",
+      "type": "NOM"
+     },
+     {
+      "name": "Nivedita Singh",
+      "party": "BJP",
+      "type": "NOM"
+     },
+     {
+      "name": "Ashok Choudhary",
+      "party": "JD(U)",
+      "type": "NOM"
+     },
+     {
+      "name": "Sanjay Singh",
+      "party": "JD(U)",
+      "type": "NOM"
+     },
+     {
+      "name": "Ghanshyam Thakur",
+      "party": "BJP",
+      "type": "NOM"
+     },
+     {
+      "name": "Rajendra Prasad Gupta",
+      "party": "BJP",
+      "type": "NOM"
+     },
+     {
+      "name": "Janak Ram",
+      "party": "BJP",
+      "type": "NOM"
+     },
+     {
+      "name": "Deepak Prakash",
+      "party": "RSHTLKM",
+      "type": "NOM"
+     },
+     {
+      "name": "Sanjay Kumar Singh",
+      "party": "JD(U)",
+      "type": "NOM"
+     }
+    ],
+    "sources": [
+     [
+      "Bihar Legislative Council: list of all members (official)",
+      "https://vidhanparishad.bihar.gov.in/Member_Details_List"
+     ],
+     [
+      "Wikipedia: members of the Bihar Legislative Council",
+      "https://en.wikipedia.org/wiki/List_of_members_of_the_Bihar_Legislative_Council"
+     ],
+     [
+      "Deccan Herald: Anil Jha wins the Darbhanga graduates' seat, October 2026",
+      "https://www.deccanherald.com/india/bihar/bihar-mlc-polls-rjds-anil-jha-declared-elected-partys-overall-tally-climbs-to-17-4200906"
+     ],
+     [
+      "Daily Jagran: Bihar council results, October 2026",
+      "https://www.thedailyjagran.com/india/bihar-mlc-election-result-2026-full-winners-list-party-wise-seats-victory-margin-darbhanga-jan-suraaj-rjd-jdu-bjp-congress-10334338"
+     ]
+    ]
+   },
+   "Karnataka": {
+    "verified": "2027-01-01",
+    "split": {
+     "MLA": 25,
+     "LOC": 25,
+     "GRA": 7,
+     "TEA": 7,
+     "NOM": 11
+    },
+    "members": [
+     {
+      "name": "B. K. Hariprasad",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "P. V. Mohan",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Tippannappa Kamaknoor",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "B. S. Shivanna",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Vinay Karthik Prakash",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "N. S. Boseraju",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Yathindra Siddaramaiah",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "K. Govindaraj",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "A. Vasanth Kumar",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Bilkis Bano",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Ivan D'Souza",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Jagdev Guttedar",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "M. Nagaraju Yadav",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "K. Abdul Jabbar",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Basanagouda Badarli",
+      "party": "INC",
+      "type": "MLA"
+     },
+     {
+      "name": "Raghu Kautilya",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Lingaraj Patil",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "C. T. Ravi",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "N. Ravikumar",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "M. G. Muley",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "S. Keshava Prasad",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Hemalatha Nayak",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "Chalavadi Narayanaswamy",
+      "party": "BJP",
+      "type": "MLA"
+     },
+     {
+      "name": "T. N. Javarayi Gowda",
+      "party": "JD(S)",
+      "type": "MLA"
+     },
+     {
+      "name": "T. A. Sharavana",
+      "party": "JD(S)",
+      "type": "MLA"
+     },
+     {
+      "name": "Bhimrao Patil",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Bidar"
+     },
+     {
+      "name": "B. G. Patil",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Kalaburagi and Yadgir"
+     },
+     {
+      "name": "Sunil Gouda Patil",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Vijayapura and Bagalkot"
+     },
+     {
+      "name": "P. H. Pujar",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Vijayapura and Bagalkot"
+     },
+     {
+      "name": "Channaraj Hattiholi",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Belagavi"
+     },
+     {
+      "name": "Lakhan Jarkiholi",
+      "party": "IND",
+      "type": "LOC",
+      "seat": "Belagavi"
+     },
+     {
+      "name": "Ganapati Ulvekar",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Uttara Kannada"
+     },
+     {
+      "name": "Saleem Ahmed",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Dharwad, Gadag and Haveri"
+     },
+     {
+      "name": "Pradeep Shettar",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Dharwad, Gadag and Haveri"
+     },
+     {
+      "name": "Sharanagouda Bayyapur",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Raichur and Koppal"
+     },
+     {
+      "name": "Y. M. Satish",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Ballari and Vijayanagara"
+     },
+     {
+      "name": "K. S. Naveen",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Chitradurga and Davanagere"
+     },
+     {
+      "name": "D. S. Arun",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Shivamogga"
+     },
+     {
+      "name": "Kishor Kumar Puttur",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Dakshina Kannada and Udupi"
+     },
+     {
+      "name": "Manjunath Bhandari",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Dakshina Kannada and Udupi"
+     },
+     {
+      "name": "A. V. Gayathri Shanthegowda",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Chikkamagaluru"
+     },
+     {
+      "name": "Suraj Revanna",
+      "party": "JD(S)",
+      "type": "LOC",
+      "seat": "Hassan"
+     },
+     {
+      "name": "R. Rajendra",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Tumakuru"
+     },
+     {
+      "name": "Dinesh Gooligowda",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Mandya"
+     },
+     {
+      "name": "H. S. Gopinath Reddy",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Bengaluru Urban"
+     },
+     {
+      "name": "S. Ravi",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Bengaluru Rural and Ramanagara"
+     },
+     {
+      "name": "M. L. Anil Kumar",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Kolar and Chikkaballapura"
+     },
+     {
+      "name": "Suja Kushalappa",
+      "party": "BJP",
+      "type": "LOC",
+      "seat": "Kodagu"
+     },
+     {
+      "name": "C. N. Manje Gowda",
+      "party": "JD(S)",
+      "type": "LOC",
+      "seat": "Mysuru and Chamarajanagara"
+     },
+     {
+      "name": "D. Thimmaiah",
+      "party": "INC",
+      "type": "LOC",
+      "seat": "Mysuru and Chamarajanagara"
+     },
+     {
+      "name": "K. M. Suresh",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "South-East"
+     },
+     {
+      "name": "Chandrashekhar B. Patil",
+      "party": "INC",
+      "type": "GRA",
+      "seat": "North-East"
+     },
+     {
+      "name": "Hanumant Nirani",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "North-West"
+     },
+     {
+      "name": "Madhu G. Madegowda",
+      "party": "INC",
+      "type": "GRA",
+      "seat": "South"
+     },
+     {
+      "name": "S. V. Sankanur",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "West"
+     },
+     {
+      "name": "Ramoji Gowda",
+      "party": "INC",
+      "type": "GRA",
+      "seat": "Bengaluru"
+     },
+     {
+      "name": "Dhananjaya Sarji",
+      "party": "BJP",
+      "type": "GRA",
+      "seat": "South-West"
+     },
+     {
+      "name": "K. Vivekananda",
+      "party": "JD(S)",
+      "type": "TEA",
+      "seat": "South"
+     },
+     {
+      "name": "D. T. Srinivas",
+      "party": "INC",
+      "type": "TEA",
+      "seat": "South-East"
+     },
+     {
+      "name": "Shashil G. Namoshi",
+      "party": "BJP",
+      "type": "TEA",
+      "seat": "North-East"
+     },
+     {
+      "name": "A. P. Ranganath",
+      "party": "JD(S)",
+      "type": "TEA",
+      "seat": "Bengaluru"
+     },
+     {
+      "name": "Basavaraj Horatti",
+      "party": "BJP",
+      "type": "TEA",
+      "seat": "West"
+     },
+     {
+      "name": "Prakash Hukkeri",
+      "party": "INC",
+      "type": "TEA",
+      "seat": "North-West"
+     },
+     {
+      "name": "S. L. Bhojegowda",
+      "party": "JD(S)",
+      "type": "TEA",
+      "seat": "South-West"
+     },
+     {
+      "name": "Arathi Krishna",
+      "party": "INC",
+      "type": "NOM"
+     },
+     {
+      "name": "K. Shivakumar",
+      "party": "INC",
+      "type": "NOM"
+     },
+     {
+      "name": "F. H. Jakkappanavar",
+      "party": "INC",
+      "type": "NOM"
+     },
+     {
+      "name": "Umashree",
+      "party": "INC",
+      "type": "NOM"
+     },
+     {
+      "name": "M. R. Seetharam",
+      "party": "INC",
+      "type": "NOM"
+     },
+     {
+      "name": "H. P. Sudham Das",
+      "party": "INC",
+      "type": "NOM"
+     }
+    ],
+    "note": "The council's own member list shows 6 members in the 11 seats filled by nomination. We found no names for the other 5, so they are counted as not filled.",
+    "sources": [
+     [
+      "Karnataka Legislative Council: member directory (official)",
+      "https://kla.kar.nic.in/council/members/roomsandpa.htm"
+     ],
+     [
+      "Wikipedia: members of the Karnataka Legislative Council",
+      "https://en.wikipedia.org/wiki/List_of_members_of_the_Karnataka_Legislative_Council"
+     ],
+     [
+      "Telangana Today: four Karnataka council seats, 28 October 2026",
+      "https://telanganatoday.com/bjp-jds-alliance-wins-four-karnataka-legislative-council-seats"
+     ]
+    ]
+   }
+  }
+ }
+}
