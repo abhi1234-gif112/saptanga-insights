@@ -103,6 +103,9 @@
    "56": {
     "vacant": "20 February 2026",
     "note": "Vungzagin Valte of the BJP, elected in 2022, died on 20 February 2026."
+   },
+   "37": {
+    "note": "Elected in 2022 for the National People's Party. He left the party on 2 January 2027 and is still the MLA. We found no report that he joined another party, so we show the party that won the seat."
    }
   },
   "verified": "2026-12-30",
@@ -146,6 +149,10 @@
    [
     "The News Mill, 24 December 2026: two MLAs join the BJP",
     "https://thenewsmill.com/2026/12/suspended-npp-and-independent-mlas-join-bjp-in-manipur/"
+   ],
+   [
+    "Deccan Herald, 2 January 2027: Kakching MLA leaves the National People's Party",
+    "https://www.deccanherald.com/elections/manipur/ahead-of-manipur-assembly-polls-npp-mla-resigns-from-party-4275136"
    ]
   ],
   "bye_note": "By-elections are not listed here yet.",
@@ -1016,8 +1023,8 @@
     "note": "Elected in 2022 for the Congress. Eight of its members joined the BJP together on 14 September 2022, and the Speaker did not disqualify them."
    },
    "21": {
-    "vacant": "October 2025",
-    "note": "Ravi Naik of the BJP, elected in 2022, died in October 2025. A by-election set for April 2026 was cancelled by the Bombay High Court."
+    "vacant": "15 October 2025",
+    "note": "Ravi Naik of the BJP, elected in 2022, died on 15 October 2025. A by-election set for April 2026 was cancelled by the Bombay High Court."
    },
    "12": {
     "vacant": "19 July 2026",
@@ -1025,6 +1032,10 @@
    }
   },
   "sources": [
+   [
+    "Goa Legislative Assembly: members of the eighth assembly (official)",
+    "https://www.goavidhansabha.gov.in/mlas.php"
+   ],
    [
     "Wikipedia: 8th Goa Assembly (members and changes)",
     "https://en.wikipedia.org/wiki/8th_Goa_Assembly"
@@ -1042,7 +1053,7 @@
     "https://netakaun.com/en/india"
    ]
   ],
-  "verified": "2026-12-30",
+  "verified": "2027-01-02",
   "party_fix": {},
   "reserved": {
    "SC": 1
@@ -1981,7 +1992,7 @@
     "Deccan Herald: Dharwad by-election",
     "https://www.deccanherald.com/india/karnataka/dharwad-rural-gears-up-for-bypoll-as-cm-shivakumar-signals-february-poll-4271758"
    ],
-    [
+   [
     "The Bengaluru Live: Dharwad membership restored, August 2026",
     "https://thebengalurulive.com/karnataka-assembly-restores-vinay-kulkarnis-mla-status-after-high-court-stays-conviction/"
    ],

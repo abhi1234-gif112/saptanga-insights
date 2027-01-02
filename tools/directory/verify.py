@@ -82,6 +82,8 @@ for s, c in ho["councils"]["live"].items():
     k = Counter(m["type"] for m in c["members"])
     if sum(c["split"].values()) != ho["councils"]["total"][s] or any(k[t] > q for t, q in c["split"].items()) or (len(c["members"]) < ho["councils"]["total"][s] and not c.get("note")): bad.append(f"Legislative Council {s}: seats do not add up {k}")
     if max(Counter((m["name"], m["type"], m.get("seat")) for m in c["members"]).values()) > 1: bad.append(f"Legislative Council {s}: listed twice")
+    pg = (D / slugs[s] / "legislative-council/index.html").read_text(); import html
+    if any(html.escape(x) not in pg and x not in pg for m in c["members"] for x in (m["name"], m.get("note", ""))) or len(c["sources"]) < 2: bad.append(f"Legislative Council {s}: a member, note or source is missing on the page")
     if any((m["type"] in ("LOC", "GRA", "TEA")) != ("seat" in m) for m in c["members"]): bad.append(f"Legislative Council {s}: area missing or not needed")
 for k in ("rajya_sabha", "ministers", "heads"):
     if len(ho[k]["sources"]) < 2: bad.append(f"{k}: fewer than two sources")

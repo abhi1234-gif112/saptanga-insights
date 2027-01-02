@@ -307,12 +307,15 @@
   ],
   "full_check": {
    "punjab": "2026-12-31",
-   "uttar-pradesh": "2027-01-01"
+   "uttar-pradesh": "2027-01-01",
+   "goa": "2027-01-02"
   },
   "notes": {
    "uttar-pradesh": "1 Jan 2027: all 403 seats compared with the members' list on upvidhansabhaproceedings.gov.in. That list is not kept up to date: it still shows members who died or left, lacks the by-election winners of Meerapur, Kundarki, Milkipur and Gainsari, and mixes up seats of the same name (Fatehpur and Fatehpur Sikri, Katra and Katra Bazar, the three Meerut seats). Those were settled from by-election results, Wikipedia and news. Manoj Pandey (Unchahar) is shown as BJP although the assembly lists him under SP; he is a BJP minister and has been unattached since July 2025. Pooja Pal (Chail): Wikipedia says BJP since 2026, not confirmed elsewhere.",
    "punjab": "31 Dec 2026: the live member list on punjabassembly.gov.in could not be read. Checked against the Secretariat's own printed list of all 117 members (record of the November 2025 session, published April 2026), then the ten seats vacated since (Banga became the eleventh on 31 Dec 2026), from news of the Speaker's decisions. Party strength of 84 for AAP on 22 Dec 2026 matches ours. Exact acceptance dates for Bathinda Urban and Shutrana not found.",
-   "uttarakhand": "Khanpur: Umesh Kumar sent his resignation on 28 Oct 2026; no acceptance found up to 31 Dec 2026. Settle it at the full check."
+   "uttarakhand": "Khanpur: Umesh Kumar sent his resignation on 28 Oct 2026; no acceptance found up to 31 Dec 2026. Settle it at the full check.",
+   "goa": "2 Jan 2027: all 40 seats compared with goavidhansabha.gov.in/mlas.php, which is up to date. Everything matched.",
+   "manipur": "Kakching (37): the MLA left the NPP on 2 Jan 2027. Watch whether he joins another party or resigns the seat."
   }
  },
  "candidate_lists": {
@@ -363,7 +366,7 @@
      "telangana",
      "andhra-pradesh"
     ],
-    "progress": "Live 1 Jan 2027: Bihar and Karnataka (data/houses.json, councils.live). Uttar Pradesh: official list of 99 at vidhanparishadproceedings.up.gov.in/members/info (copy of Oct 2026); 11 graduates' and teachers' seats were decided in Oct 2026 and 12 MLA-quota seats vote on 7 Jan 2027, so finish it after that result. Check Vidyasagar Sonkar (now in the Rajya Sabha) and Dharmendra Senthwar. Maharashtra: sources disagree on Nagpur graduates (Wanjarri or Kohale), Eknath Khadse (NCP or NCP-SP) and Sunil Shinde (Shiv Sena or UBT). Telangana and Andhra Pradesh: Wikipedia lists are incomplete, use the official sites.",
+    "progress": "Live 1 Jan 2027: Bihar and Karnataka (data/houses.json, councils.live). Live 2 Jan 2027: Telangana (36 of 40; watch for the three Governor's nominees and a Nizamabad by-election; the council's own site, legislature.telangana.gov.in, could not be read). Uttar Pradesh: official list of 99 at vidhanparishadproceedings.up.gov.in/members/info (copy of Oct 2026); 11 graduates' and teachers' seats were decided in Oct 2026 and 12 MLA-quota seats vote on 7 Jan 2027, so finish it after that result. Check Vidyasagar Sonkar (now in the Rajya Sabha) and Dharmendra Senthwar. Maharashtra: sources disagree on Nagpur graduates (Wanjarri or Kohale), Eknath Khadse (NCP or NCP-SP) and Sunil Shinde (Shiv Sena or UBT). Next: Andhra Pradesh (Wikipedia's list is incomplete, use the official site), then Uttar Pradesh after 7 Jan, then Maharashtra (mls.org.in gave no member list in search).",
     "done": null
    },
    {

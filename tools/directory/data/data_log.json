@@ -70,9 +70,110 @@
    ],
    "second_source": "https://en.wikipedia.org/wiki/List_of_members_of_the_Karnataka_Legislative_Council",
    "result": "Both agree on all 70. Two members replaced after the October 2026 results (two sources)."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "Goa: all sitting MLAs",
+   "records": 40,
+   "sources": [
+    "https://www.goavidhansabha.gov.in/mlas.php"
+   ],
+   "second_source": "https://en.wikipedia.org/wiki/8th_Goa_Assembly",
+   "result": "All 38 members, their parties and both vacancies (Ponda, Taleigao) match. Exact date of the Ponda vacancy added: 15 October 2025."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "Telangana Legislative Council",
+   "records": 36,
+   "sources": [
+    "https://www.telangana.gov.in/legislature/members-of-legislative-council/"
+   ],
+   "second_source": "https://en.wikipedia.org/wiki/Telangana_Legislative_Council, Telangana Today (1 August 2025 and 7 April 2025), Nation Press and Andhra Jyothy (2026)",
+   "result": "36 members plus 4 seats not filled = 40 (14 by MLAs, 14 local bodies, 3 graduates, 3 teachers, 6 nominated). 30 of the 36 are on the state government's list, which is not up to date; the other 6 (five elected in March 2025, one nominated in April 2026) are in Wikipedia and a news report each. BRS total of 21 equals Telangana Today's 22 of August 2025 less K. Kavitha and Goreti Venkanna, whose seats are empty."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "Manipur, Kakching: note that the MLA left the National People's Party",
+   "records": 1,
+   "sources": [
+    "https://www.deccanherald.com/elections/manipur/ahead-of-manipur-assembly-polls-npp-mla-resigns-from-party-4275136"
+   ],
+   "second_source": "https://ukhrultimes.com/mla-m-rameshwar-singh-resigns-from-npp-cites-partys-failure-to-address-manipurs-concerns/",
+   "result": "Both say he left the party, not the seat."
   }
  ],
- "spot_checks": [],
+ "spot_checks": [
+  {
+   "date": "2027-01-02",
+   "record": "Lok Sabha 2024, Chennai Central (Tamil Nadu)",
+   "result": "ok",
+   "source": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/4-List-Of-Successful-Candidate.pdf",
+   "note": "Dayanidhi Maran, DMK, 413,848"
+  },
+  {
+   "date": "2027-01-02",
+   "record": "Lok Sabha 2024, Alappuzha (Kerala)",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/PcResultGenJune2024/candidateswise-S1115.htm",
+   "note": "K. C. Venugopal, INC, 404,560, margin 63,513"
+  },
+  {
+   "date": "2027-01-02",
+   "record": "Lok Sabha 2024, Lakshadweep",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/PcResultGenJune2024/candidateswise-U061.htm",
+   "note": "Muhammed Hamdullah Sayeed, INC, 25,726, margin 2,647"
+  },
+  {
+   "date": "2027-01-02",
+   "record": "MLA, Nagapattinam (Tamil Nadu, 2026)",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/ResultAcGenMay2026/candidateswise-S22163.htm",
+   "note": "M. H. Jawahirullah, DMK, 56,305, margin 9,781"
+  },
+  {
+   "date": "2027-01-02",
+   "record": "MLA, Khatima (Uttarakhand, 2022)",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/ResultAcGenMar2022/ConstituencywiseS2870.htm?ac=70",
+   "note": "Winner, party and order match. The page shows provisional shares with NOTA counted; ours match once NOTA is taken out."
+  },
+  {
+   "date": "2027-01-02",
+   "record": "MLA, Rae Bareli (Uttar Pradesh, 2022)",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/ResultAcGenMar2022/ConstituencywiseS24180.htm?ac=180",
+   "note": "Winner, party and order match. The page shows provisional shares with NOTA counted; ours match once NOTA is taken out."
+  },
+  {
+   "date": "2027-01-02",
+   "record": "MLA, Amlarem (Meghalaya, 2023)",
+   "result": "ok",
+   "source": "https://results.eci.gov.in/ResultAcGenMar2023/ConstituencywiseS157.htm?ac=7",
+   "note": "Winner, party and order match. The page shows provisional shares with NOTA counted; ours match once NOTA is taken out. Move to the BJP: Sentinel Assam, 18 October 2026, names Lahkmen Rymbui among the eight members."
+  },
+  {
+   "date": "2027-01-02",
+   "record": "Lok Sabha 1971, Jhargram (West Bengal)",
+   "result": "ok",
+   "source": "https://www.elections.in/west-bengal/parliamentary-constituencies/jhargram.html",
+   "note": "102,762 and 88,069 match. Not an official site: the ECI report was not opened."
+  },
+  {
+   "date": "2027-01-02",
+   "record": "Lok Sabha 1984, Ghosi (Uttar Pradesh)",
+   "result": "ok",
+   "source": "https://www.elections.in/uttar-pradesh/parliamentary-constituencies/ghosi.html",
+   "note": "160,102 and 95,256 match; Wikipedia agrees on the winner. Not an official site: the ECI report was not opened."
+  },
+  {
+   "date": "2027-01-02",
+   "record": "MLC, Saran teachers (Bihar)",
+   "result": "ok",
+   "source": "https://newsonair.gov.in/bihar-declares-results-for-five-legislative-council-seats/",
+   "note": "Rahul Raj, independent"
+  }
+ ],
  "errors": [
   {
    "date": "2027-01-01",
@@ -108,6 +209,16 @@
    "date": "2027-01-01",
    "where": "Karnataka Legislative Council",
    "what": "Whether the other 5 nominated seats have been filled."
+  },
+  {
+   "date": "2027-01-02",
+   "where": "Telangana Legislative Council",
+   "what": "Party of Gutha Sukender Reddy, Dande Vittal, T. Bhanu Prasad Rao, Patnam Mahender Reddy and Kuchukulla Damodar Reddy: elected for the BRS, shown with the Congress by Wikipedia. No decision by the Chairman found."
+  },
+  {
+   "date": "2027-01-02",
+   "where": "Uttarakhand, Khanpur",
+   "what": "Still no report that the resignation of 28 October 2026 was accepted."
   }
  ]
 }
